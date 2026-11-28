@@ -28,6 +28,8 @@ every queued request (see CLAUDE.md), so a multi-code command costs one run, not
         prints start=true|false to $GITHUB_OUTPUT
   python scripts/research_request.py list            pending requests, readable
   python scripts/research_request.py done <id> "<one-line result>"
+        (done and failed also remove that company's downloaded PDFs; see remove_reports)
+  python scripts/research_request.py cleanup         remove every downloaded PDF no queued request needs
   python scripts/research_request.py failed <id> "<reason>"
 """
 import datetime
@@ -35,6 +37,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 
 import cse
@@ -384,6 +387,45 @@ def list_pending():
     return 0
 
 
+def remove_reports(ticker=None):
+    """Delete downloaded report PDFs once their research is done. The figures are in the research
+    record with report and page; reports/<CODE>/index.json keeps each report's id, title, date and
+    CSE link, so /update still knows what was read and download() fetches a file again if it's needed.
+    PDFs a pending or in-progress request still lists are kept. Deletions are staged with git rm."""
+    reqs = load_requests()
+    keep = {f for r in reqs["requests"] if r["status"] in ("pending", "in-progress") for f in r.get("files") or []}
+    folders = [REPORTS / ticker] if ticker else sorted(d for d in REPORTS.iterdir() if d.is_dir()) if REPORTS.exists() else []
+    count = size = 0
+    for folder in folders:
+        if not folder.is_dir():
+            continue
+        gone = []
+        for pdf in sorted(folder.glob("*.pdf")):
+            rel = pdf.relative_to(ROOT).as_posix()
+            if rel in keep:
+                continue
+            size += pdf.stat().st_size
+            gone.append(rel)
+        if not gone:
+            continue
+        tracked = subprocess.run(["git", "rm", "-q", "--ignore-unmatch", "--", *gone], cwd=ROOT, capture_output=True)
+        for rel in gone:
+            (ROOT / rel).unlink(missing_ok=True)
+        count += len(gone)
+        index = downloaded(folder.name)
+        day = now().date().isoformat()
+        for x in index["reports"]:
+            if x.get("file") in gone:
+                x["removed"] = day
+        if index["reports"]:
+            write_json(folder / "index.json", index)
+        if tracked.returncode and tracked.stderr:
+            print(f"git rm: {tracked.stderr.decode().strip()}")
+    if count:
+        print(f"Removed {count} report PDF(s), {size / 1048576:.0f} MB (links kept in index.json).")
+    return count
+
+
 def finish(rid, status, result):
     reqs = load_requests()
     for r in reqs["requests"]:
@@ -391,6 +433,7 @@ def finish(rid, status, result):
             r["status"], r["result"], r["finishedAt"] = status, result, now().isoformat()
             write_json(REQUESTS, reqs)
             print(f"{rid}: {status}")
+            remove_reports(r["ticker"])
             if status == "failed":
                 say(f"⚠️ {html.escape(r['name'])} ({r['ticker']}): the {r['mode']} couldn't be finished. {html.escape(result)}", r.get("messageId"))
             return 0
@@ -407,6 +450,9 @@ def main():
         return check(args[1], args[2] if len(args) > 2 and args[2] else None)
     if args[0] == "list":
         return list_pending()
+    if args[0] == "cleanup":
+        remove_reports()
+        return 0
     if args[0] in ("done", "failed") and len(args) >= 3:
         return finish(args[1], args[0], args[2])
     print(__doc__)
