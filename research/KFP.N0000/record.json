@@ -1708,20 +1708,20 @@
   "valuationInputs": [
     {
       "name": "Beta",
-      "value": "0.69 (provisional)",
-      "reason": "8 steps, 28 Nov 2026. (1) Business: one business, branded processed meats (sausages, meatballs, crumbed products under Keells Krest and Elephant House) plus a small but fast-growing non-frozen range (pasta, peanuts, canned foods, spreads), made at Ja-Ela and Pannala and sold through general trade, supermarkets and hotels (Annual Report 2025/26, pp. 12–17, 31). Trading is 6% of revenue (Interim to 30 Sep 2026, p. 12). So one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: his site is blocked by this run's network settings. Stand-in: Food Processing unlevered, cash-corrected 0.56 (global, January 2026, web-search extract), as used for Bairaha Farms (BFL) and Chemical Industries (CIC). (3) Relevered with net debt Rs 1.440bn at 30 Sep 2026 (borrowings 1.500 + leases 0.010 − cash 0.071, Interim to 30 Sep 2026, p. 3) ÷ market value Rs 4.32bn (25.5mn shares × Rs 169.50, last traded 30 Sep 2026, p. 14) = 0.333, at the 2025/26 effective tax rate 30.3%: 0.56 × (1 + 0.697 × 0.333) = 0.69. (4) Local 5-year betas: none could be checked (the CSE and stockanalysis.com are blocked from this run), and the share trades thinly (10.05% public float, about 1,460 public holders), so a local beta would be unreliable anyway. Step 4 can't be completed. (5) 0.69. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Provisional: refresh in January 2027 with Damodaran's emerging-markets file.",
+      "value": "0.70 (provisional)",
+      "reason": "8 steps, 28 Nov 2026. (1) Business: one business, branded processed meats (sausages, meatballs, crumbed products under Keells Krest and Elephant House) plus a small but fast-growing non-frozen range (pasta, peanuts, canned foods, spreads), made at Ja-Ela and Pannala and sold through general trade, supermarkets and hotels (Annual Report 2025/26, pp. 12–17, 31). Trading is 6% of revenue (Interim to 30 Sep 2026, p. 12). So one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: his site is blocked by this run's network settings. Stand-in: Food Processing unlevered, cash-corrected 0.56 (global, January 2026, web-search extract), as used for Bairaha Farms (BFL) and Chemical Industries (CIC). (3) Relevered with net debt Rs 1.440bn at 30 Sep 2026 (borrowings 1.500 + leases 0.010 − cash 0.071, Interim to 30 Sep 2026, p. 3) ÷ market value Rs 4.08bn (25.5mn shares × Rs 160.00, CSE close 27 Nov 2026) = 0.353, at the 2025/26 effective tax rate 30.3%: 0.56 × (1 + 0.697 × 0.353) = 0.70. (4) Local 5-year betas: none could be checked (the CSE and stockanalysis.com are blocked from this run), and the share trades thinly (10.05% public float, about 1,460 public holders), so a local beta would be unreliable anyway. Step 4 can't be completed. (5) 0.70. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Provisional: refresh in January 2027 with Damodaran's emerging-markets file.",
       "since": "2026-11-28"
     },
     {
       "name": "Cost of equity",
-      "value": "Bear 16.8% / Base 15.3% / Bull 13.8%",
-      "reason": "From scripts/reinvestment.py on 28 Nov 2026: risk-free 8.24% (12.24% bond − 4.0% default spread) + beta 0.69 × (4.2% + 6.08%) = 15.3%; bear +1.5, bull −1.5 points.",
+      "value": "Bear 16.9% / Base 15.4% / Bull 13.9%",
+      "reason": "From scripts/reinvestment.py on 28 Nov 2026: risk-free 8.24% (12.24% bond − 4.0% default spread) + beta 0.70 × (4.2% + 6.08%) = 15.4%; bear +1.5, bull −1.5 points.",
       "since": "2026-11-28"
     },
     {
       "name": "WACC",
       "value": "Bear 13.9% / Base 12.8% / Bull 11.7%",
-      "reason": "From scripts/reinvestment.py at Rs 169.50 (last traded 30 Sep 2026, Interim to 30 Sep 2026, p. 14): market value Rs 4.32bn, net debt Rs 1.440bn at 30 Sep 2026 → debt weight 25.0%; cost of debt 7.59% (interest paid Rs 0.0887bn ÷ average borrowings and leases, FY 2026), effective tax 30.3%. The cost of debt is 4.65 points below the bond yield, just outside the house range: the debt is all short-term rupee bank loans and overdrafts, and short-term lending rates stayed below 10% in 2025/26 (Annual Report 2025/26, p. 12), so it is right for this company; it may rise as rates normalise.",
+      "reason": "From scripts/reinvestment.py at Rs 160.00 (CSE close 27 Nov 2026): market value Rs 4.08bn, net debt Rs 1.440bn at 30 Sep 2026 → debt weight 26.1%; cost of debt 7.59% (interest paid Rs 0.0887bn ÷ average borrowings and leases, FY 2026), effective tax 30.3%. The cost of debt is 4.65 points below the bond yield, just outside the house range: the debt is all short-term rupee bank loans and overdrafts, and short-term lending rates stayed below 10% in 2025/26 (Annual Report 2025/26, p. 12), so it is right for this company; it may rise as rates normalise.",
       "since": "2026-11-28"
     },
     {
@@ -1821,11 +1821,11 @@
     {
       "date": "2026-11-28",
       "basedOn": "H1 FY2027 (to Sep 2026)",
-      "summary": "Requested from Telegram (/add KFP.N0000). First analysis from the CSE copies of the 2025/26 annual report and the June and September 2026 interims; ten-year figures from the annual report's summary (pp. 296–297). Five methods (whole-company DCF, P/E, justified P/B, residual income, dividend model) at a 15.3% cost of equity (beta 0.69, provisional: Damodaran's site was blocked) and a 12.8% WACC. Business tests 1 of 4 (debt only): category 3. Analysis price Rs 169.50 is the last traded price printed in the September 2026 interim (30 Sep 2026), because the CSE could not be reached from this run and KFP was not in generated/prices.json. Not found: local 5-year betas; the 2024/25 annual report (not downloaded), so promises are checked against this year's report only; the H1 FY2026 loan balance (not printed).",
-      "fairValue": 61.42,
-      "buyPrice": 52.21,
-      "strongBuyPrice": 46.06,
-      "priceAtTime": 169.5,
+      "summary": "Requested from Telegram (/add KFP.N0000). First analysis from the CSE copies of the 2025/26 annual report and the June and September 2026 interims; ten-year figures from the annual report's summary (pp. 296–297). Five methods (whole-company DCF, P/E, justified P/B, residual income, dividend model) at a 15.4% cost of equity (beta 0.70, provisional: Damodaran's site was blocked) and a 12.8% WACC. Business tests 1 of 4 (debt only): category 3. Price Rs 160.00 is the CSE close of 27 Nov 2026, fetched by the site build after the first push (the first push used Rs 169.50, the last price in the September interim, because the CSE could not be reached from this run); beta, cost of equity and fair value were then updated (Rs 61.42 → Rs 60.90). Not found: local 5-year betas; the 2024/25 annual report (not downloaded), so promises are checked against this year's report only; the H1 FY2026 loan balance (not printed).",
+      "fairValue": 60.9,
+      "buyPrice": 51.76,
+      "strongBuyPrice": 45.67,
+      "priceAtTime": 160.0,
       "archive": null
     }
   ]
