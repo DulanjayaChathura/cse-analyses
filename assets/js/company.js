@@ -260,7 +260,7 @@
         netDebt: "Net debt", netDebtToEbitda: "Net debt / EBITDA", debtToEquity: "Debt to equity", sharesOutstanding: "Shares outstanding",
         fxGainLoss: "Exchange gain (loss)", contractedCapex: "Contracted capex", priceYearEnd: "Share price at year-end",
         operatingProfit: "Operating profit", profitBeforeTax: "Profit before tax", incomeTax: "Income tax", netProfitOwners: "Profit, owners' share",
-        financeCosts: "Finance costs", interestPaid: "Interest paid", purchasePPE: "Capex: plant and equipment", purchaseIntangibles: "Capex: intangibles",
+        financeCosts: "Finance costs", interestPaid: "Interest paid", purchasePPE: "Capex: plant and equipment", purchaseIntangibles: "Capex: intangibles", purchaseBiological: "Capex: field development",
         capexBooked: "Capex booked", depreciation: "Depreciation", depreciationAmortisation: "Depreciation and amortisation", leasePrincipal: "Lease payments",
         dividendsPaid: "Dividends paid", ebitda: "EBITDA", totalEquity: "Owners' equity", borrowings: "Borrowings", leaseLiabilities: "Lease liabilities",
         cash: "Cash", nonControllingInterest: "Minorities", taxRate: "Tax rate" };
@@ -284,7 +284,7 @@
       // Rows in tabs of a few figures each.
       const GROUPS = [
         ["Results", ["revenue", "grossProfit", "operatingProfit", "profitBeforeTax", "incomeTax", "netProfit", "netProfitOwners", "eps", "dividendPerShare", "financeCosts", "fxGainLoss"]],
-        ["Cash and capex", ["operatingCashFlow", "interestPaid", "capexPaid", "purchasePPE", "purchaseIntangibles", "capexBooked", "capexCommitted", "contractedCapex", "depreciation", "depreciationAmortisation", "leasePrincipal", "dividendsPaid", "freeCashFlow", "ebitda"]],
+        ["Cash and capex", ["operatingCashFlow", "interestPaid", "capexPaid", "purchasePPE", "purchaseIntangibles", "purchaseBiological", "capexBooked", "capexCommitted", "contractedCapex", "depreciation", "depreciationAmortisation", "leasePrincipal", "dividendsPaid", "freeCashFlow", "ebitda"]],
         ["Balance sheet", ["totalEquity", "navPerShare", "borrowings", "leaseLiabilities", "cash", "netDebt", "nonControllingInterest", "sharesOutstanding"]],
         ["Ratios", ["roe", "grossMarginPct", "peYearEnd", "priceYearEnd", "debtToEquity", "netDebtToEbitda", "taxRate"]],
       ];

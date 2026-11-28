@@ -7,6 +7,7 @@ so a worked-out number is never typed, copied or left stale.
 
 Definitions (amounts in Rs bn unless the figure is per share or %):
   capexPaid          = purchasePPE + purchaseIntangibles (when the record has the two lines)
+                       + purchaseBiological (plantations' field development, when printed)
   netDebt            = borrowings + leaseLiabilities − cash                         (CLAUDE.md)
   taxRate            = incomeTax ÷ profitBeforeTax × 100
   ebitda             = operatingProfit + depreciationAmortisation (else + depreciation)
@@ -42,7 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 RESEARCH = ROOT / "research"
 FLOWS = ("revenue", "grossProfit", "operatingProfit", "netProfit", "netProfitOwners", "eps", "operatingCashFlow",
-         "interestPaid", "capexPaid", "purchasePPE", "purchaseIntangibles", "capexBooked", "depreciationAmortisation",
+         "interestPaid", "capexPaid", "purchasePPE", "purchaseIntangibles", "purchaseBiological", "capexBooked", "depreciationAmortisation",
          "financeCosts", "incomeTax", "profitBeforeTax", "leasePrincipal", "dividendsPaid")
 WORKED_OUT = ("netDebt", "taxRate", "ebitda", "freeCashFlow", "capexPaid", "cashBeforeInterest")
 
@@ -90,7 +91,8 @@ class Record:
             return v
         if key == "capexPaid":
             a, b = self.raw(p, "purchasePPE"), self.raw(p, "purchaseIntangibles")
-            return a + b if None not in (a, b) else v
+            c = self.raw(p, "purchaseBiological") or 0.0   # plantations: field development (bearer plants)
+            return a + b + c if None not in (a, b) else v
         if key == "netDebt":
             b, l, c = self.raw(p, "borrowings"), self.raw(p, "leaseLiabilities"), self.raw(p, "cash")
             return b + l - c if None not in (b, l, c) else None

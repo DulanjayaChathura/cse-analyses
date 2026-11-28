@@ -335,6 +335,7 @@ App.FIGURES = {
   capexPaid: ["Capex paid", "Worked out", "Cash spent on long-term assets.", "Capex: plant and equipment + Capex: intangibles"],
   purchasePPE: ["Capex: plant and equipment", "Printed", "Cash paid for property, plant and equipment (statement of cash flows)."],
   purchaseIntangibles: ["Capex: intangibles", "Printed", "Cash paid for licences, software and other intangibles (statement of cash flows)."],
+  purchaseBiological: ["Capex: field development", "Printed", "Cash spent planting and developing tea, rubber and oil palm fields (bearer plants; statement of cash flows)."],
   capexBooked: ["Capex booked", "Printed", "Assets added in the period, paid or not yet paid (asset or segment notes)."],
   capexCommitted: ["Capex committed", "Printed", "Spending already contracted but not yet made (commitments note)."],
   contractedCapex: ["Contracted capex", "Printed", "Spending already contracted but not yet made (commitments note)."],
