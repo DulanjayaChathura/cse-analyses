@@ -196,15 +196,21 @@
   rows.forEach((r) => { const k = r.sector[0]; const m = mix.get(k) || { name: k, ic: r.sector[1], value: 0 }; m.value += r.value; mix.set(k, m); });
   const parts = [...mix.values()].sort((a, b) => b.value - a.value);
   const COLS = ["#0f766e", "#2563eb", "#c98400", "#9333ea", "#dc2626", "#0891b2", "#65a30d", "#db2777", "#475569"];
-  const R = 54, C = 2 * Math.PI * R;
+  const R = 56, C = 2 * Math.PI * R;
   let acc = 0;
-  const donut = `<svg class="pf-donut" viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r="${R}" fill="none" stroke="var(--rule)" stroke-width="18"/>${
-    parts.map((p, i) => { const f = p.value / T.value, seg = `<circle class="pf-seg" style="--i:${i}" cx="70" cy="70" r="${R}" fill="none" stroke="${COLS[i % COLS.length]}" stroke-width="18"
-      stroke-dasharray="${(f * C - 1.5).toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${(-acc * C).toFixed(1)}" transform="rotate(-90 70 70)"/>`; acc += f; return seg; }).join("")}
-    <text x="70" y="66" text-anchor="middle" font-size="11" fill="var(--ink-soft)">${parts.length} sectors</text>
-    <text x="70" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">${big(T.value).replace("Rs ", "")}</text></svg>`;
+  const donut = `<svg class="pf-donut" viewBox="0 0 150 150" role="img" aria-label="Money by sector"><circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--rule)" stroke-width="20"/>${
+    parts.map((p, i) => { const f = p.value / T.value, seg = `<circle class="pf-seg" data-k="${i}" style="--i:${i}" cx="75" cy="75" r="${R}" fill="none" stroke="${COLS[i % COLS.length]}" stroke-width="20"
+      stroke-dasharray="${Math.max(f * C - 2, 0.5).toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${(-acc * C).toFixed(1)}" transform="rotate(-90 75 75)"><title>${App.esc(p.name)} ${N(f * 100, 0)}%</title></circle>`; acc += f; return seg; }).join("")}
+    <text x="75" y="61" text-anchor="middle" font-size="8.5" fill="var(--ink-soft)">Value today, Rs</text>
+    <text x="75" y="80" text-anchor="middle" font-size="17" font-weight="800" fill="var(--ink)">${big(T.value).replace("Rs ", "")}</text>
+    <text x="75" y="96" text-anchor="middle" font-size="8.5" fill="var(--ink-soft)">${rows.length} shares · ${parts.length} sectors</text></svg>`;
   parts.forEach((p) => { const w = p.value / T.value * 100; if (w > 40) warn.push(`${p.ic} ${App.esc(p.name)} is ${N(w)}% of the portfolio (more than 40% in one sector).`); });
-  const legend = parts.map((p, i) => `<li><i style="background:${COLS[i % COLS.length]}"></i><span>${p.ic} ${App.esc(p.name)}</span><b>${N(p.value / T.value * 100, 0)}%</b></li>`).join("");
+  const legend = parts.map((p, i) => { const pct = p.value / T.value * 100, list = rows.filter((r) => r.sector[0] === p.name);
+    return `<li class="pf-sec" data-k="${i}" style="--c:${COLS[i % COLS.length]};--i:${i}">
+      <span class="pf-sec-ic" aria-hidden="true">${p.ic}</span>
+      <div class="pf-sec-main"><div class="pf-sec-top"><b>${App.esc(p.name)}</b><span class="pf-sec-pct">${N(pct, 0)}%</span></div>
+        <span class="pf-sec-bar"><i style="width:${pct.toFixed(1)}%"></i></span>
+        <div class="pf-sec-foot"><span class="pf-sec-logos">${list.map((r) => App.logo(r.c, "xs")).join("")}</span><span>${big(p.value)}</span></div></div></li>`; }).join("");
 
   // ---- holdings by category ----
   const bySector = parts.map((p) => ({ p, list: rows.filter((r) => r.sector[0] === p.name) }));
@@ -235,6 +241,8 @@
   root.innerHTML = `
     ${model.example ? `<div class="pf-demo"><span aria-hidden="true">🧪</span><div><b>Example portfolio.</b> The companies and prices are real (CSE closes);
       the trades, dates and dividends received are dummy data, to show how your own portfolio will look. ${sealed ? ` <a href="portfolio.html">Unlock yours</a>.` : " Add yours with <code>/buy</code> in your Telegram channel."}</div></div>` : ""}
+
+    <section class="pf-box pf-hero"><h2>🥧 Where the money is</h2><div class="pf-mix">${donut}<ul class="pf-secs">${legend}</ul></div></section>
 
     <div class="pf-tiles">
       ${tile("💼", "Value today", big(T.value), `cost ${big(T.cost)} incl. fees`)}
@@ -280,7 +288,6 @@
     ${warn.length ? `<div class="pf-warn"><span aria-hidden="true">⚠️</span><div><b>Concentration</b><ul>${warn.map((w) => `<li>${w}</li>`).join("")}</ul></div></div>` : ""}
 
     <div class="pf-row">
-      <section class="pf-box"><h2>🥧 Where the money is</h2><div class="pf-mix">${donut}<ul class="pf-legend">${legend}</ul></div></section>
       <section class="pf-box"><h2>📊 Return on each holding</h2>
         <div class="pf-vs">${rows.slice().sort((x, y) => y.totalPct - x.totalPct).map((r) => { const g = r.totalPct, top = Math.max(...rows.map((x) => Math.abs(x.totalPct)), 1);
           const wdt = Math.abs(g) / top * 50; return `<div class="pf-vs-r"><span>${App.esc(r.c.name.replace(/\s+PLC$/, "").replace(/ (Bank|Holdings|Company|Ceylon)$/, ""))}</span>
@@ -304,6 +311,12 @@
           const fee = x.fees; return `<div class="pf-log-r"><span class="pf-tag ${x.side}">${x.side === "buy" ? "Buy" : "Sell"}</span><span>${App.esc(nm)} · ${N(x.n)} × Rs ${N(x.p, 2)} <small>fees Rs ${N(fee)}</small></span><em>${App.date(x.d)}</em></div>`; }).join("")}</div></section>
     </div>`;
   if (App.reveal) App.reveal(root, ".pf-tiles, .pf-box, .pf-group");
+  // point at a sector: light up its slice
+  root.querySelectorAll(".pf-hero .pf-sec, .pf-hero .pf-seg").forEach((el) => {
+    const on = (v) => () => { const k = el.dataset.k; root.querySelector(".pf-hero").classList.toggle("focus", v);
+      root.querySelectorAll(`.pf-hero [data-k="${k}"]`).forEach((x) => x.classList.toggle("on", v)); };
+    el.addEventListener("mouseenter", on(true)); el.addEventListener("mouseleave", on(false));
+  });
   if (!model.example) {
     const lock = document.createElement("p"); lock.className = "pf-foot";
     lock.innerHTML = `🔒 Unlocked on this device${model.updated ? ` · last change ${App.date(model.updated.slice(0, 10))}` : ""} · <button type="button" class="pf-lockbtn">Lock</button>`;
