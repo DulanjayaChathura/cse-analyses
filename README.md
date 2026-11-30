@@ -120,6 +120,7 @@ If you have Python installed: `python scripts/validate.py path/to/FILE.json`
 - **The CSE data feed is unofficial.** It's the same feed the cse.lk website uses, and it can change without notice. If it stops working, the site falls back to the price inside each analysis file and labels it as such.
 - **GitHub pauses scheduled runs** in repositories with no activity for 60 days. The daily price commits normally count as activity. If prices stop updating, open the **Actions** tab: if there's a message about the workflow being disabled, click **Enable workflow**.
 - **To refresh a company's name or logo**, delete its entry in `generated/companies.json` (and its file in `generated/logos/`), then run the workflow.
+- **To use a better logo than the CSE's** (missing, or only the name in plain text), add the company to `research/logo-overrides.json` with the logo's address (e.g. from TradingView); the site build downloads it and uses it instead.
 - **Results-due warnings** follow CSE Listing Rule 7.4: quarterly results within 45 days of quarter-end, and within two months for the final quarter. They use the `fiscalYearEnd` in each file (`"12-31"` or `"03-31"`).
 - **Format reference:** `docs/json-format.md`. **Working example:** `data/DIAL.N0000.json`.
 

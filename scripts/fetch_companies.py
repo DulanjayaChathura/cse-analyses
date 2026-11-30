@@ -130,7 +130,51 @@ def share_names():
         write_json(path, dict(sorted(names.items())))
 
 
+def logo_overrides():
+    """research/logo-overrides.json: {code: {url, why, added}} for companies whose CSE logo is
+    missing or only plain text. Each url is downloaded once into generated/logos/<code>.<ext>
+    (again when the url changes) and used in companies.json and share-names.json instead of the
+    CSE's logo. A failed download keeps whatever logo the company had."""
+    wanted = {k: v for k, v in read_json(ROOT / "research" / "logo-overrides.json", {}).items() if not k.startswith("_") and isinstance(v, dict) and v.get("url")}
+    if not wanted:
+        return
+    files = {name: read_json(GENERATED / name, {}) for name in ("companies.json", "share-names.json")}
+    changed = set()
+    for code, o in wanted.items():
+        url = o["url"]
+        current = (files["companies.json"].get(code) or {}) if code in files["companies.json"] else (files["share-names.json"].get(code) or {})
+        if current.get("logoFrom") == url and current.get("logo") and (ROOT / current["logo"]).exists():
+            continue
+        try:
+            content, ctype = cse.download(url)
+        except Exception as e:
+            note_problem(f"{code}: the logo in research/logo-overrides.json could not be downloaded ({e}); keeping the old one.")
+            continue
+        ext = EXT.get(ctype.split(";")[0].strip().lower()) or "." + url.rsplit(".", 1)[-1].split("?")[0].lower()
+        folder = GENERATED / "logos"
+        folder.mkdir(parents=True, exist_ok=True)
+        for old in folder.glob(f"{code}.*"):
+            old.unlink()
+        out = folder / f"{code}{ext}"
+        out.write_bytes(content)
+        try:
+            from trim_logos import trim
+            trim(out)
+        except Exception:
+            pass
+        site_path = f"generated/logos/{code}{ext}"
+        for name, data in files.items():
+            if code in data and isinstance(data[code], dict):
+                data[code]["logo"] = site_path
+                data[code]["logoFrom"] = url
+                changed.add(name)
+        print(f"{code}: logo from {url}")
+    for name in changed:
+        write_json(GENERATED / name, files[name] if name == "companies.json" else dict(sorted(files[name].items())))
+
+
 if __name__ == "__main__":
     code = main()
     share_names()
+    logo_overrides()
     sys.exit(code)
