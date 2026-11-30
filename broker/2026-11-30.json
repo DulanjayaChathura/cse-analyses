@@ -1,0 +1,1184 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "source": "HNB Stockbrokers",
+  "posts": 5,
+  "messageIds": [
+    506,
+    508,
+    509,
+    510,
+    511
+  ],
+  "commands": [
+    512
+  ],
+  "callsPriceDate": "2026-11-27",
+  "note": "Message 506 ('update') is a one-word post with no broker content, so nothing is summarised from it. The Weekly Universe table is dated 27 Nov and uses 27 Nov closing prices; it now shows Dialog at Buy with the Rs 59.40 target from last week's report, and Commercial Bank moves from Moderate buy to Buy (same Rs 253 target; the upside is now 20% at Rs 211). Three news links could not be read: the Reliance/Maliban food-park link opened a Daily FT 'page not found' page, and the two global-news links (Asia rally, emerging markets) failed with HTTP 401, so those items are from the post text only. The Morning article on 2027 revenue gives Rs 2,643bn for interest and Rs 2,184bn for salaries out of Rs 6,180bn (about 43% and 35%, which add to about 78%), while the headline and the minister's summary say about 65% (75% with pensions); the budget itself puts salaries and wages at Rs 1,410bn. The daily update's foreign buying/selling by share chart has no figures on its bars, so those values are read against the gridlines (≈). The Bloomberg screen was taken at 09:04 Sri Lanka time on 30 Nov, so its American and European moves are Friday 27 Nov's sessions and its Asian moves are Monday morning's.",
+  "highlights": [
+    {
+      "icon": "📉",
+      "tone": "down",
+      "title": "Foreigners sold JKH and Dialog",
+      "figure": "ASPI −0.39%",
+      "text": "The ASPI fell 82.22 points (0.39%) to 21,116.02 and the S&P SL20 0.81% to 5,990.29 on turnover of Rs 2.07bn. Foreigners were net sellers of Rs 267.11M (bought Rs 49M, sold Rs 316M), mostly John Keells (≈Rs 188M) and Dialog (≈Rs 81M); JKH fell 3.23%, while LOLC rose 2.26%."
+    },
+    {
+      "icon": "🏦",
+      "tone": "up",
+      "title": "Commercial Bank now a Buy",
+      "figure": "Rs 211 → 253",
+      "text": "The broker's 27 Nov table moves Commercial Bank (COMB.N0000) from Moderate buy to Buy on an unchanged Rs 253 target, as the price fell to Rs 211 (20% upside). That is about 18% above this site's fair value of Rs 214.03 (buy below Rs 181.92), so the two views are not far apart; the site would not buy at today's price."
+    },
+    {
+      "icon": "⚖️",
+      "tone": "warn",
+      "title": "Broker targets far above this site",
+      "figure": "38 calls",
+      "text": "Most targets in the table remain far above this site's fair values: Tokyo Cement Rs 120 vs Rs 19.35, John Keells Hotels Rs 25 vs Rs 5.94, JAT Rs 49 vs Rs 11.98, Aitken Spence Hotels Rs 150 vs Rs 41.31, Ceylon Cold Stores Rs 160 vs Rs 48.26, ACL Cables Rs 115 vs Rs 37.64, Singer Rs 85 vs Rs 30.22, Melstacorp Rs 260 vs Rs 110.88 and Dialog Rs 59.40 vs Rs 29.05. The closest are Sampath (Rs 190 vs Rs 184.74) and Nations Trust (Rs 400 vs Rs 379.96)."
+    },
+    {
+      "icon": "🧾",
+      "tone": "info",
+      "title": "Treasury rejects all T-bill bids",
+      "figure": "Rs 80bn",
+      "text": "At the 26 Nov auction the Treasury rejected every bid across all three bill maturities (Rs 80bn offered), the first time since October 2018, saying higher rates would undercut the 2027 Budget's growth push. A pushback against rising local borrowing costs matters for bank margins and bond-rate-driven valuations."
+    },
+    {
+      "icon": "🌏",
+      "tone": "up",
+      "title": "Debt ratio falling, Eurobond return prepared",
+      "figure": "89%",
+      "text": "The debt office targets public debt of 89% of GDP by end-2026 (95% at end-2025, 114% in 2022) and 78% by 2031, after S&P and Fitch upgrades; interest now takes about 40% of revenue, down from 80%. The Treasury is preparing to return to global markets to cover about $2bn of foreign borrowing needs in 2027, waiting for the right moment."
+    }
+  ],
+  "market": {
+    "aspi": 21116.02,
+    "aspiChangePct": -0.39,
+    "aspiPoints": -82.22,
+    "sp20": 5990.29,
+    "sp20ChangePct": -0.81,
+    "turnoverBn": 2.07,
+    "marketPE": 10.87,
+    "marketPBV": 1.26,
+    "marketCapTn": 7.63,
+    "foreignBuyMn": 49,
+    "foreignSellMn": 316,
+    "foreignNetMn": -267.11,
+    "foreignFlows": [
+      {
+        "code": "DIST.N0000",
+        "mn": 13,
+        "approx": true
+      },
+      {
+        "code": "SAMP.N0000",
+        "mn": 9,
+        "approx": true
+      },
+      {
+        "code": "AMSL.N0000",
+        "mn": 5,
+        "approx": true
+      },
+      {
+        "code": "JINS.N0000",
+        "mn": 3,
+        "approx": true
+      },
+      {
+        "code": "SMOT.N0000",
+        "mn": 2,
+        "approx": true
+      },
+      {
+        "code": "HNB.N0000",
+        "mn": -1,
+        "approx": true
+      },
+      {
+        "code": "MASK.N0000",
+        "mn": -2,
+        "approx": true
+      },
+      {
+        "code": "COMB.N0000",
+        "mn": -22,
+        "approx": true
+      },
+      {
+        "code": "DIAL.N0000",
+        "mn": -81,
+        "approx": true
+      },
+      {
+        "code": "JKH.N0000",
+        "mn": -188,
+        "approx": true
+      }
+    ],
+    "momentum": [
+      {
+        "code": "SING.N0000",
+        "pct": 173.2
+      },
+      {
+        "code": "PARA.N0000",
+        "pct": 29.0
+      },
+      {
+        "code": "JINS.N0000",
+        "pct": 20.2
+      },
+      {
+        "code": "RWSL.N0000",
+        "pct": 12.7
+      },
+      {
+        "code": "MULL.N0000",
+        "pct": 10.5
+      },
+      {
+        "code": "BRR.N0000",
+        "pct": 10.3
+      },
+      {
+        "code": "PKME.N0000",
+        "pct": 8.0
+      },
+      {
+        "code": "PHAR.N0000",
+        "pct": 7.9
+      },
+      {
+        "code": "CABO.N0000",
+        "pct": 7.5
+      },
+      {
+        "code": "TESS.N0000",
+        "pct": 5.9
+      }
+    ],
+    "other": [
+      {
+        "label": "S&P SL20 points change",
+        "value": -48.73,
+        "unit": "points"
+      },
+      {
+        "label": "Turnover change",
+        "value": 0.44,
+        "unit": "% (as shown)"
+      },
+      {
+        "label": "Market cap change",
+        "value": 0.0,
+        "unit": "%"
+      },
+      {
+        "label": "Turnover to market cap",
+        "value": 0.03,
+        "unit": "%"
+      },
+      {
+        "label": "Market dividend yield",
+        "value": 3.1,
+        "unit": "% (3.10 before)"
+      },
+      {
+        "label": "Market P/E, previous",
+        "value": 10.92,
+        "unit": "x"
+      },
+      {
+        "label": "Market P/BV, previous",
+        "value": 1.26,
+        "unit": "x"
+      },
+      {
+        "label": "Net foreign outflow in dollars",
+        "value": -801.61,
+        "unit": "$ thousand"
+      },
+      {
+        "label": "Foreign flow in shares grouped as 'Other'",
+        "value": 1,
+        "unit": "≈ Rs mn net (≈ Rs 8M bought, ≈ Rs 7M sold)"
+      }
+    ],
+    "heatmap": [
+      {
+        "code": "PALM",
+        "pct": -6.93
+      },
+      {
+        "code": "AHPL",
+        "pct": -5.59
+      },
+      {
+        "code": "JKH",
+        "pct": -3.23
+      },
+      {
+        "code": "JXG",
+        "pct": -3.03
+      },
+      {
+        "code": "MGT",
+        "pct": -2.86
+      },
+      {
+        "code": "MAL",
+        "pct": -2.5
+      },
+      {
+        "code": "SUN",
+        "pct": -2.33
+      },
+      {
+        "code": "CFVF",
+        "pct": -2.14
+      },
+      {
+        "code": "LOFC",
+        "pct": -2.13
+      },
+      {
+        "code": "GREG",
+        "pct": -2.07
+      },
+      {
+        "code": "GLAS",
+        "pct": -1.98
+      },
+      {
+        "code": "PABC",
+        "pct": -1.89
+      },
+      {
+        "code": "UAL",
+        "pct": -1.82
+      },
+      {
+        "code": "NHL",
+        "pct": -1.71
+      },
+      {
+        "code": "VFIN",
+        "pct": -1.58
+      },
+      {
+        "code": "AEL",
+        "pct": -1.56
+      },
+      {
+        "code": "CFIN",
+        "pct": -1.51
+      },
+      {
+        "code": "FCT",
+        "pct": -1.49
+      },
+      {
+        "code": "COCR",
+        "pct": -1.37
+      },
+      {
+        "code": "PKME",
+        "pct": -1.33
+      },
+      {
+        "code": "AAIC",
+        "pct": -1.32
+      },
+      {
+        "code": "DOCK",
+        "pct": -1.2
+      },
+      {
+        "code": "COMB",
+        "pct": -1.18
+      },
+      {
+        "code": "SFCL",
+        "pct": -1.18
+      },
+      {
+        "code": "SAMP",
+        "pct": -1.17
+      },
+      {
+        "code": "VONE",
+        "pct": -1.12
+      },
+      {
+        "code": "EDEN",
+        "pct": -1.08
+      },
+      {
+        "code": "WLTH",
+        "pct": -0.95
+      },
+      {
+        "code": "LMF",
+        "pct": -0.93
+      },
+      {
+        "code": "CDB",
+        "pct": -0.91
+      },
+      {
+        "code": "BRWN",
+        "pct": -0.86
+      },
+      {
+        "code": "ACL",
+        "pct": -0.82
+      },
+      {
+        "code": "GUAR",
+        "pct": -0.82
+      },
+      {
+        "code": "CCS",
+        "pct": -0.81
+      },
+      {
+        "code": "HUNA",
+        "pct": -0.71
+      },
+      {
+        "code": "RCL",
+        "pct": -0.68
+      },
+      {
+        "code": "LFIN",
+        "pct": -0.65
+      },
+      {
+        "code": "JINS",
+        "pct": -0.65
+      },
+      {
+        "code": "HNB.X",
+        "pct": -0.58
+      },
+      {
+        "code": "PLC",
+        "pct": -0.57
+      },
+      {
+        "code": "GRAN",
+        "pct": -0.49
+      },
+      {
+        "code": "KCAB",
+        "pct": -0.48
+      },
+      {
+        "code": "DIAL",
+        "pct": -0.42
+      },
+      {
+        "code": "DFCC",
+        "pct": -0.39
+      },
+      {
+        "code": "OSEA",
+        "pct": -0.39
+      },
+      {
+        "code": "PLR",
+        "pct": -0.27
+      },
+      {
+        "code": "WATA",
+        "pct": -0.22
+      },
+      {
+        "code": "HNB",
+        "pct": -0.06
+      },
+      {
+        "code": "LION",
+        "pct": 0.0
+      },
+      {
+        "code": "CARS",
+        "pct": 0.0
+      },
+      {
+        "code": "BUKI",
+        "pct": 0.0
+      },
+      {
+        "code": "BREW",
+        "pct": 0.0
+      },
+      {
+        "code": "LAMB",
+        "pct": 0.0
+      },
+      {
+        "code": "MELS",
+        "pct": 0.0
+      },
+      {
+        "code": "CTEA",
+        "pct": 0.0
+      },
+      {
+        "code": "NTB",
+        "pct": 0.0
+      },
+      {
+        "code": "NDB",
+        "pct": 0.0
+      },
+      {
+        "code": "SLTL",
+        "pct": 0.0
+      },
+      {
+        "code": "CARG",
+        "pct": 0.0
+      },
+      {
+        "code": "CTHR",
+        "pct": 0.0
+      },
+      {
+        "code": "HAYL",
+        "pct": 0.0
+      },
+      {
+        "code": "RICH",
+        "pct": 0.0
+      },
+      {
+        "code": "CALH",
+        "pct": 0.0
+      },
+      {
+        "code": "CINS",
+        "pct": 0.0
+      },
+      {
+        "code": "TJL",
+        "pct": 0.0
+      },
+      {
+        "code": "WIND",
+        "pct": 0.0
+      },
+      {
+        "code": "DIPD",
+        "pct": 0.14
+      },
+      {
+        "code": "SPEN",
+        "pct": 0.17
+      },
+      {
+        "code": "CTC",
+        "pct": 0.19
+      },
+      {
+        "code": "AHUN",
+        "pct": 0.24
+      },
+      {
+        "code": "TAFL",
+        "pct": 0.28
+      },
+      {
+        "code": "LLUB",
+        "pct": 0.37
+      },
+      {
+        "code": "VLL",
+        "pct": 0.45
+      },
+      {
+        "code": "DIST",
+        "pct": 0.51
+      },
+      {
+        "code": "HAYC",
+        "pct": 0.57
+      },
+      {
+        "code": "KHL",
+        "pct": 0.62
+      },
+      {
+        "code": "EAST",
+        "pct": 0.64
+      },
+      {
+        "code": "SEYB",
+        "pct": 0.83
+      },
+      {
+        "code": "SINS",
+        "pct": 0.83
+      },
+      {
+        "code": "HHL",
+        "pct": 0.95
+      },
+      {
+        "code": "JAT",
+        "pct": 1.05
+      },
+      {
+        "code": "TKYO",
+        "pct": 1.1
+      },
+      {
+        "code": "LIOC",
+        "pct": 1.2
+      },
+      {
+        "code": "MERC",
+        "pct": 1.41
+      },
+      {
+        "code": "CIC",
+        "pct": 1.79
+      },
+      {
+        "code": "NAMU",
+        "pct": 1.87
+      },
+      {
+        "code": "BIL",
+        "pct": 2.22
+      },
+      {
+        "code": "LOLC",
+        "pct": 2.26
+      },
+      {
+        "code": "ASIR",
+        "pct": 2.65
+      },
+      {
+        "code": "SEYB.X",
+        "pct": 2.66
+      }
+    ],
+    "world": [
+      {
+        "name": "Dow Jones",
+        "pct": 1.18,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "S&P 500",
+        "pct": 1.6,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "S&P/TSX",
+        "pct": 1.2,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "Ibovespa",
+        "pct": -0.13,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "pct": 1.24,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "FTSE 100",
+        "pct": 0.84,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "CAC 40",
+        "pct": 0.58,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "DAX",
+        "pct": 0.9,
+        "asOf": "27 Nov"
+      },
+      {
+        "name": "Nikkei",
+        "pct": 1.28,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "Hang Seng",
+        "pct": 0.48,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "CSI 300",
+        "pct": 0.42,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "S&P/ASX 200",
+        "pct": 1.0,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "KOSPI",
+        "pct": 4.42,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "India Nifty",
+        "pct": -1.07,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "Taiwan TAIEX",
+        "pct": 3.37,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "Jakarta Composite",
+        "pct": 0.84,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "FTSE Bursa Malaysia KLCI",
+        "pct": 0.76,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "FTSE Straits Times",
+        "pct": 0.44,
+        "asOf": "30 Nov morning"
+      },
+      {
+        "name": "Bloomberg World index",
+        "pct": 0.3,
+        "asOf": null
+      }
+    ]
+  },
+  "calls": [
+    {
+      "code": "COMB.N0000",
+      "name": "Commercial Bank (voting)",
+      "sector": "Banks",
+      "price": 211.0,
+      "rating": "Buy",
+      "target": 253
+    },
+    {
+      "code": "HNB.N0000",
+      "name": "Hatton National Bank (voting)",
+      "sector": "Banks",
+      "price": 390.25,
+      "rating": "Buy",
+      "target": 575
+    },
+    {
+      "code": "HNB.X0000",
+      "name": "Hatton National Bank (non-voting)",
+      "sector": "Banks",
+      "price": 344.0,
+      "rating": "Buy",
+      "target": 469
+    },
+    {
+      "code": "SAMP.N0000",
+      "name": "Sampath Bank",
+      "sector": "Banks",
+      "price": 150.0,
+      "rating": "Buy",
+      "target": 190
+    },
+    {
+      "code": "NTB.N0000",
+      "name": "Nations Trust Bank (voting)",
+      "sector": "Banks",
+      "price": 307.0,
+      "rating": "Buy",
+      "target": 400
+    },
+    {
+      "code": "ACL.N0000",
+      "name": "ACL Cables",
+      "sector": "Capital goods",
+      "price": 97.8,
+      "rating": "Moderate buy",
+      "target": 115
+    },
+    {
+      "code": "HAYL.N0000",
+      "name": "Hayleys",
+      "sector": "Capital goods",
+      "price": 228.25,
+      "rating": "Moderate buy",
+      "target": 260
+    },
+    {
+      "code": "HHL.N0000",
+      "name": "Hemas Holdings",
+      "sector": "Capital goods",
+      "price": 31.6,
+      "rating": "Buy",
+      "target": 39
+    },
+    {
+      "code": "JKH.N0000",
+      "name": "John Keells Holdings",
+      "sector": "Capital goods",
+      "price": 18.6,
+      "rating": "Buy",
+      "target": 30
+    },
+    {
+      "code": "RCL.N0000",
+      "name": "Royal Ceramics Lanka",
+      "sector": "Capital goods",
+      "price": 44.6,
+      "rating": "Hold",
+      "target": null
+    },
+    {
+      "code": "CSLK.N0000",
+      "name": "Cable Solutions",
+      "sector": "Capital goods",
+      "price": 14.5,
+      "rating": "Hold",
+      "target": 13
+    },
+    {
+      "code": "AEL.N0000",
+      "name": "Access Engineering",
+      "sector": "Capital goods",
+      "price": 83.4,
+      "rating": "Hold",
+      "target": 90
+    },
+    {
+      "code": "MGT.N0000",
+      "name": "Hayleys Fabric",
+      "sector": "Consumer durables & apparel",
+      "price": 35.0,
+      "rating": "Hold",
+      "target": 32
+    },
+    {
+      "code": "TJL.N0000",
+      "name": "Teejay Lanka",
+      "sector": "Consumer durables & apparel",
+      "price": 34.0,
+      "rating": "Hold",
+      "target": 40
+    },
+    {
+      "code": "KHL.N0000",
+      "name": "John Keells Hotels",
+      "sector": "Consumer services",
+      "price": 16.5,
+      "rating": "Buy",
+      "target": 25
+    },
+    {
+      "code": "AHUN.N0000",
+      "name": "Aitken Spence Hotel Holdings",
+      "sector": "Consumer services",
+      "price": 82.8,
+      "rating": "Buy",
+      "target": 150
+    },
+    {
+      "code": "JETS.N0000",
+      "name": "Jetwing Symphony",
+      "sector": "Consumer services",
+      "price": 14.3,
+      "rating": "Hold",
+      "target": 16
+    },
+    {
+      "code": "DIAL.N0000",
+      "name": "Dialog Axiata",
+      "sector": "Telecommunication",
+      "price": 47.5,
+      "rating": "Buy",
+      "target": 59.4
+    },
+    {
+      "code": "SLTL.N0000",
+      "name": "Sri Lanka Telecom",
+      "sector": "Telecommunication",
+      "price": 90.6,
+      "rating": "Hold",
+      "target": 90
+    },
+    {
+      "code": "MELS.N0000",
+      "name": "Melstacorp",
+      "sector": "Food, beverage and tobacco",
+      "price": 194.0,
+      "rating": "Buy",
+      "target": 260
+    },
+    {
+      "code": "DIST.N0000",
+      "name": "Distilleries",
+      "sector": "Food, beverage and tobacco",
+      "price": 58.5,
+      "rating": "Hold",
+      "target": null
+    },
+    {
+      "code": "SUN.N0000",
+      "name": "Sunshine Holdings",
+      "sector": "Food, beverage and tobacco",
+      "price": 30.0,
+      "rating": "Hold",
+      "target": null
+    },
+    {
+      "code": "CCS.N0000",
+      "name": "Ceylon Cold Stores",
+      "sector": "Food, beverage and tobacco",
+      "price": 123.0,
+      "rating": "Buy",
+      "target": 160
+    },
+    {
+      "code": "LION.N0000",
+      "name": "Lion Brewery (Ceylon)",
+      "sector": "Food, beverage and tobacco",
+      "price": 1929.0,
+      "rating": "Buy",
+      "target": 2320
+    },
+    {
+      "code": "UAL.N0000",
+      "name": "Union Assurance",
+      "sector": "Insurance",
+      "price": 71.4,
+      "rating": "Hold",
+      "target": null
+    },
+    {
+      "code": "OSEA.N0000",
+      "name": "Overseas Realty (Ceylon)",
+      "sector": "Real estate",
+      "price": 51.0,
+      "rating": "Hold",
+      "target": null
+    },
+    {
+      "code": "CIC.N0000",
+      "name": "CIC Holdings (voting)",
+      "sector": "Materials",
+      "price": 27.9,
+      "rating": "Hold",
+      "target": null
+    },
+    {
+      "code": "DIPD.N0000",
+      "name": "Dipped Products",
+      "sector": "Materials",
+      "price": 69.7,
+      "rating": "Hold",
+      "target": 65
+    },
+    {
+      "code": "HAYC.N0000",
+      "name": "Haycarb",
+      "sector": "Materials",
+      "price": 218.0,
+      "rating": "Hold",
+      "target": 165
+    },
+    {
+      "code": "TKYO.N0000",
+      "name": "Tokyo Cement (voting)",
+      "sector": "Materials",
+      "price": 81.7,
+      "rating": "Buy",
+      "target": 120
+    },
+    {
+      "code": "TKYO.X0000",
+      "name": "Tokyo Cement (non-voting)",
+      "sector": "Materials",
+      "price": 67.4,
+      "rating": "Buy",
+      "target": 104
+    },
+    {
+      "code": "JAT.N0000",
+      "name": "JAT Holdings",
+      "sector": "Materials",
+      "price": 38.0,
+      "rating": "Buy",
+      "target": 49
+    },
+    {
+      "code": "CFIN.N0000",
+      "name": "Central Finance",
+      "sector": "Diversified financials",
+      "price": 215.25,
+      "rating": "Buy",
+      "target": 310
+    },
+    {
+      "code": "LFIN.N0000",
+      "name": "LB Finance",
+      "sector": "Diversified financials",
+      "price": 153.75,
+      "rating": "Buy",
+      "target": 200
+    },
+    {
+      "code": "VFIN.N0000",
+      "name": "Vallibel Finance",
+      "sector": "Diversified financials",
+      "price": 82.3,
+      "rating": "Buy",
+      "target": 120
+    },
+    {
+      "code": "COCR.N0000",
+      "name": "Commercial Credit and Finance",
+      "sector": "Diversified financials",
+      "price": 95.1,
+      "rating": "Buy",
+      "target": 153.5
+    },
+    {
+      "code": "PKME.N0000",
+      "name": "Digital Mobility Solutions (PickMe)",
+      "sector": "Transportation",
+      "price": 187.75,
+      "rating": "Hold",
+      "target": 180
+    },
+    {
+      "code": "SINS.N0000",
+      "name": "Singer (Sri Lanka)",
+      "sector": "Retailing",
+      "price": 72.5,
+      "rating": "Moderate buy",
+      "target": 85
+    }
+  ],
+  "dividends": [],
+  "news": [
+    {
+      "title": "Treasury rejects every T-bill bid to hold down rates",
+      "text": "All bids at the 26 Nov auction were rejected across the 91-, 182- and 364-day bills (Rs 80bn offered against about Rs 75.2bn maturing), the first time since October 2018. The Treasury Secretary said rising rates would eat the fiscal room created for growth and hurt businesses getting tax relief; the debt office will choose timing, volumes and rates instead of accepting any bid. Average debt maturity has been stretched from about six to eight years.",
+      "topic": "Policy",
+      "figure": "Rs 80bn"
+    },
+    {
+      "title": "Debt-to-GDP to fall to 89% this year",
+      "text": "The Public Debt Management Office targets 89% of GDP by end-2026 and 78% by 2031, down from 114% in 2022 and 95% at end-2025. Interest takes about 40% of government revenue (80% before), with a goal of the 30% range by 2031. Officials linked the recent S&P and Fitch upgrades to faster revenue growth and debt management; about Rs 97bn was released in 2026 to help SMEs export, with a similar programme planned for 2027.",
+      "topic": "Economy",
+      "figure": "89%"
+    },
+    {
+      "title": "Treasury preparing a return to global bond markets",
+      "text": "Sri Lanka needs about $2bn of foreign financing in 2027. The Treasury is assessing investor appetite with its advisers and will first count on exports, remittances and tourism, then multilateral lenders and instruments such as green finance and credit guarantees, borrowing commercially only for any gap left and only on acceptable terms. Small domestic dollar bond issues were used to test demand.",
+      "topic": "Economy",
+      "figure": "$2bn"
+    },
+    {
+      "title": "Interest and salaries take most of 2027 revenue",
+      "text": "The Deputy Finance Minister said debt interest and public salaries will take about 65% of the Rs 6,180bn revenue expected in 2027 (about 75% with pensions), citing Rs 2,643bn for interest and Rs 2,184bn for salaries, more than the Rs 2,000bn for capital investment. Basic public salaries rise about 30% from 1 Jan 2027, but public sector unions began protests and strikes on 30 Nov over allowances and pensions.",
+      "topic": "Budget",
+      "figure": "Rs 6,180bn"
+    },
+    {
+      "title": "Colombo ranks 17th among connected container ports",
+      "text": "UNCTAD's Review of Maritime Transport 2026 places Colombo 17th in the world for liner shipping connectivity (index 719.11, June 2026), with 56% of scheduled container capacity in the Indian subcontinent. Container capacity through the region's hubs rose 21% between February and June 2026, while Indian ports such as Mundra (+53%) and Nhava Sheva (+47%) grew faster.",
+      "topic": "Ports",
+      "figure": "17th"
+    },
+    {
+      "title": "Reliance looks at $100mn food park with Maliban",
+      "text": "India's Reliance Group is exploring an investment of about $100mn in a Sri Lankan food park, including a proposed joint venture with Maliban Biscuits for a new export-focused factory.",
+      "topic": "Investment",
+      "figure": "$100mn"
+    },
+    {
+      "title": "Asian shares rally after a rough month",
+      "text": "Asian markets rose on Monday as buyers returned, though Nvidia remains a risk and a US jobs report could seal another US interest-rate hike.",
+      "topic": "Global markets"
+    },
+    {
+      "title": "Emerging economies to outgrow developed ones by 2034",
+      "text": "A long-term projection expects emerging economies to produce more than half of world output within the next decade, shifting economic weight towards Asia.",
+      "topic": "Global markets",
+      "figure": "2034"
+    }
+  ],
+  "coverage": [
+    {
+      "post": 506,
+      "kind": "text",
+      "title": "One-word post 'update' (30 Nov)",
+      "items": [
+        {
+          "item": "Text 'update'",
+          "status": "left-out",
+          "reason": "no broker content"
+        }
+      ]
+    },
+    {
+      "post": 508,
+      "kind": "text",
+      "title": "News highlights, 30 Nov",
+      "items": [
+        {
+          "item": "Interest and salaries share of 2027 revenue (with linked article: amounts, salary rise, strikes)",
+          "status": "included"
+        },
+        {
+          "item": "Return to global debt market (with linked article: $2bn need, financing order)",
+          "status": "included"
+        },
+        {
+          "item": "Debt-to-GDP target 89% (with linked article: path, interest share, SME support)",
+          "status": "included"
+        },
+        {
+          "item": "Linked EconomyNext page: other stories in its sidebar (paddy lands, rupee, CSE close, construction PMI, Aswesuma allowance, CBC Finance debenture rating)",
+          "status": "left-out",
+          "reason": "not part of the broker's news item; the CSE close is taken from the broker's own daily update instead"
+        },
+        {
+          "item": "Treasury rejects high-rate T-bills (with linked article: auction details, maturity profile)",
+          "status": "included"
+        },
+        {
+          "item": "Colombo port connectivity ranking (with linked article: index, regional growth)",
+          "status": "included"
+        },
+        {
+          "item": "Linked article on Colombo port: Gulf and Red Sea hubs, Viet Nam connectivity",
+          "status": "left-out",
+          "reason": "not about Sri Lanka or its market"
+        },
+        {
+          "item": "Reliance $100mn food park with Maliban (link opened a 'page not found' page)",
+          "status": "included"
+        },
+        {
+          "item": "Link for the Reliance item",
+          "status": "left-out",
+          "reason": "the Daily FT link opened a 'page not found' page; item is from the post text"
+        },
+        {
+          "item": "Asia shares rally, Nvidia risk",
+          "status": "included"
+        },
+        {
+          "item": "Link for the Asia rally item",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 401: HTTP Forbidden"
+        },
+        {
+          "item": "Emerging markets to overtake developed economies by 2034",
+          "status": "included"
+        },
+        {
+          "item": "Link for the emerging markets item",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 401: HTTP Forbidden"
+        }
+      ]
+    },
+    {
+      "post": 509,
+      "kind": "image",
+      "title": "Bloomberg world equity indices (09:04, 30 Nov)",
+      "items": [
+        {
+          "item": "Daily % change of 19 indices",
+          "status": "included"
+        },
+        {
+          "item": "Index levels, futures, P/E, estimated P/E, dividend yield, volume and year-to-date columns",
+          "status": "left-out",
+          "reason": "the summary keeps the daily move only; valuation columns of foreign indices aren't used on this site"
+        }
+      ]
+    },
+    {
+      "post": 510,
+      "kind": "pdf",
+      "title": "HNB Stockbrokers Weekly Universe (recommendations), 27 Nov",
+      "items": [
+        {
+          "item": "Recommendation table, pages 1–3 (38 shares: price, rating, 12-month target)",
+          "status": "included"
+        },
+        {
+          "item": "Beta, trailing EPS, NAVPS, P/E, P/BV, ROE, EPS growth, 52-week high/low and upside columns",
+          "status": "left-out",
+          "reason": "the calls list keeps price, rating and target; upside follows from them"
+        },
+        {
+          "item": "Sector P/E and P/BV rows",
+          "status": "left-out",
+          "reason": "no field for sector valuations; not needed for the calls"
+        },
+        {
+          "item": "Rating scale and footnotes",
+          "status": "included"
+        }
+      ]
+    },
+    {
+      "post": 511,
+      "kind": "pdf",
+      "title": "Daily Market Update, 30 Nov",
+      "items": [
+        {
+          "item": "ASPI and S&P SL20 tiles",
+          "status": "included"
+        },
+        {
+          "item": "Turnover, market cap, turnover to market cap",
+          "status": "included"
+        },
+        {
+          "item": "Net foreign flow (Rs and $) and buying/selling doughnut",
+          "status": "included"
+        },
+        {
+          "item": "Metrics table (dividend yield, P/BV, P/E)",
+          "status": "included"
+        },
+        {
+          "item": "Top 10 momentum stocks (10 days)",
+          "status": "included"
+        },
+        {
+          "item": "Foreign buying/selling by share (chart without figures)",
+          "status": "approx"
+        },
+        {
+          "item": "Heat map by sector (page 2)",
+          "status": "included"
+        },
+        {
+          "item": "Heat map tiles too small to show a percentage",
+          "status": "left-out",
+          "reason": "no readable figure on the tile"
+        }
+      ]
+    }
+  ]
+}
