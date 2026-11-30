@@ -1228,7 +1228,7 @@
       "name": "Beta",
       "value": "0.91 (provisional)",
       "since": "2026-11-30",
-      "reason": "8 steps, 30 Nov 2026. (1) Business: in effect one business, aluminium extrusions for local construction (94% of 2025/26 group revenue before eliminations; the rest is Comark Engineers' fabrication, builders' hardware and solar mounting work, note 34, p. 122), so one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) couldn't be opened from this run (his site is blocked by the network settings); stand-in: his global Building Materials unlevered beta corrected for cash, 0.90 (January 2026, web-search extract), the figure Alumex and Tokyo Cement use on this site. (3) Relevered with net debt Rs 0.022bn at 30 Sep 2026 (short-term loans and overdrafts 0.220 + leases 0.033 − cash 0.232; Interim to 30 Sep 2026, p. 2) ÷ market value Rs 2.53bn (68.514mn shares × Rs 36.90, last traded price in the interim, p. 3) = 0.009, at the 2025/26 effective tax rate of 27.9%: 0.90 × (1 + 0.721 × 0.009) = 0.91. (4) Local 5-year betas: a web search found none for LALU. (5) Higher of 0.91 and (none) = 0.91. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with the emerging-markets file and any local 5-year betas."
+      "reason": "8 steps, 30 Nov 2026. (1) Business: in effect one business, aluminium extrusions for local construction (94% of 2025/26 group revenue before eliminations; the rest is Comark Engineers' fabrication, builders' hardware and solar mounting work, note 34, p. 122), so one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) couldn't be opened from this run (his site is blocked by the network settings); stand-in: his global Building Materials unlevered beta corrected for cash, 0.90 (January 2026, web-search extract), the figure Alumex and Tokyo Cement use on this site. (3) Relevered with net debt Rs 0.022bn at 30 Sep 2026 (short-term loans and overdrafts 0.220 + leases 0.033 − cash 0.232; Interim to 30 Sep 2026, p. 2) ÷ market value Rs 2.40bn (68.514mn shares × Rs 35.00, CSE close 30 Nov 2026) = 0.009, at the 2025/26 effective tax rate of 27.9%: 0.90 × (1 + 0.721 × 0.009) = 0.91. (4) Local 5-year betas: a web search found none for LALU. (5) Higher of 0.91 and (none) = 0.91. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with the emerging-markets file and any local 5-year betas."
     },
     {
       "name": "Cost of equity",
@@ -1239,7 +1239,7 @@
     {
       "name": "WACC",
       "value": "Bear 19.0% / Base 17.5% / Bull 16.0%",
-      "reason": "From scripts/reinvestment.py at Rs 36.90 (last traded price in the Interim to 30 Sep 2026, p. 3; the CSE couldn't be reached from this run): market value Rs 2.53bn, net debt Rs 0.022bn at 30 Sep 2026 → debt weight 0.9%; cost of debt 12.1% (interest paid Rs 5.1mn ÷ average overdrafts and leases, 2025/26, mostly lease interest), tax 27.9%. With almost no debt, WACC is practically the cost of equity.",
+      "reason": "From scripts/reinvestment.py at Rs 35.00 (CSE close 30 Nov 2026): market value Rs 2.40bn, net debt Rs 0.022bn at 30 Sep 2026 → debt weight 0.9%; cost of debt 12.1% (interest paid Rs 5.1mn ÷ average overdrafts and leases, 2025/26, mostly lease interest), tax 27.9%. With almost no debt, WACC is practically the cost of equity.",
       "since": "2026-11-30"
     },
     {
@@ -1346,11 +1346,11 @@
     {
       "date": "2026-11-30",
       "basedOn": "H1 FY2027 (to Sep 2026)",
-      "summary": "Requested from Telegram (/add LALU.N0000). First analysis from the CSE copies of the 2025/26 annual report and the September 2026 interim (scanned: read from page images); five-year figures from the annual report's summary (p. 136). Five methods (DCF plus investments as a sum of the parts, P/E, justified P/B, residual income, dividend model) at a 17.6% cost of equity (beta 0.91, provisional: Damodaran's site was blocked) and a 17.5% WACC. Business tests 2 of 4 (debt, steady profit): category 3. Price Rs 36.90 is the last traded price in the September interim (30 Sep 2026): the CSE couldn't be reached from this run and no newer price was found by web search. Not found: local 5-year betas; year-end prices before 2025; the 2024/25 annual report (not downloaded), so promises are checked against this year's report only; directors' holdings at September 2026 (not printed in the interim).",
+      "summary": "Requested from Telegram (/add LALU.N0000). First analysis from the CSE copies of the 2025/26 annual report and the September 2026 interim (scanned: read from page images); five-year figures from the annual report's summary (p. 136). Five methods (DCF plus investments as a sum of the parts, P/E, justified P/B, residual income, dividend model) at a 17.6% cost of equity (beta 0.91, provisional: Damodaran's site was blocked) and a 17.5% WACC. Business tests 2 of 4 (debt, steady profit): category 3. Price Rs 35.00 is the CSE close of 30 Nov 2026, fetched by the site build after the first push (the first push used Rs 36.90, the last price in the September interim, because the CSE couldn't be reached from this run); beta, cost of equity, WACC and fair value are unchanged. Not found: local 5-year betas; year-end prices before 2025; the 2024/25 annual report (not downloaded), so promises are checked against this year's report only; directors' holdings at September 2026 (not printed in the interim).",
       "fairValue": 16.55,
       "buyPrice": 14.07,
       "strongBuyPrice": 12.41,
-      "priceAtTime": 36.9,
+      "priceAtTime": 35.0,
       "archive": null
     }
   ]
