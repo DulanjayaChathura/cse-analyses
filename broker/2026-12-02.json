@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "source": "HNB Stockbrokers",
+  "posts": 3,
+  "messageIds": [
+    530,
+    531,
+    532
+  ],
+  "commands": [
+    533
+  ],
+  "callsPriceDate": null,
+  "note": "No recommendation table, research report or dividend card was posted today, so there are no broker calls. The two global-news links (India rate hike, South Korea inflation) failed with HTTP 401, so those items are from the post text only. The daily update's foreign buying/selling by share chart has no figures on its bars, so those values are read against the gridlines (≈); they add up to about the printed totals (Rs 18M bought, Rs 75M sold). The Bloomberg screen was taken at 08:33 Sri Lanka time on 2 Dec, so its American and European moves are Tuesday 1 Dec's sessions and its Asian moves are Wednesday morning's. Today's linked article puts the rupee at Rs 292.58 per dollar at end-November (down 6.9% this year); yesterday's summary quoted a different rate for the same 6.9% fall. Site comparisons use 2 Dec CSE closes from the site's price file.",
+  "highlights": [
+    {
+      "icon": "🌏",
+      "tone": "down",
+      "title": "Foreigners sold Dialog and Sampath",
+      "figure": "−Rs 57.16M",
+      "text": "The ASPI edged up 3.87 points (0.02%) to 21,092.05 while the S&P SL20 slipped 0.02%, on turnover of only Rs 806M. Foreigners were net sellers of Rs 57.16M (bought Rs 18M, sold Rs 75M), mostly Dialog (≈Rs 34M), Sampath (≈Rs 20M) and HDFC Bank (≈Rs 15M); they bought HNB (≈Rs 9M)."
+    },
+    {
+      "icon": "🏦",
+      "tone": "info",
+      "title": "Sampath below this site's buy price",
+      "figure": "Rs 147.75",
+      "text": "Sampath fell 0.67% to Rs 147.75 under foreign selling, below this site's buy price of Rs 157.03 (fair value Rs 184.74). Dialog, the other big foreign sale, closed unchanged at Rs 47.20, well above this site's fair value of Rs 29.05."
+    },
+    {
+      "icon": "✈️",
+      "tone": "up",
+      "title": "Record November for tourism",
+      "figure": "220,539",
+      "text": "Arrivals rose 3.59% to a November record of 220,539, the first 200,000+ month since February, with India 31% of visitors; the year to date (2.08M) is still about 1% behind 2025. October tourism earnings were $192.7M (+3.5%)."
+    },
+    {
+      "icon": "💸",
+      "tone": "warn",
+      "title": "Rs 3,800bn borrowing for 2027",
+      "figure": "Rs 3,800 bln",
+      "text": "The President said revenue won't cover 2027's debt service (Rs 4,850bn), pensions (Rs 2,185bn), capital spending (Rs 2,000bn) and welfare (Rs 1,400bn), so about Rs 3,800bn will be borrowed. Only 6.05bn of Rs 60bn of Treasury bills offered sold today, with yields flat (3-month 9.35%)."
+    },
+    {
+      "icon": "📦",
+      "tone": "up",
+      "title": "October exports up 14.5%",
+      "figure": "$1.88bn",
+      "text": "Goods and services exports rose 14.5% to $1,884M in October and the current account deficit shrank to $130M, helped by remittances of $735.6M; reserves were $7.1bn. Fuel imports for January–October are up 56.9% to $5,209M."
+    }
+  ],
+  "research": [],
+  "market": {
+    "aspi": 21092.05,
+    "aspiChangePct": 0.02,
+    "aspiPoints": 3.87,
+    "sp20": 6002.08,
+    "sp20ChangePct": -0.02,
+    "turnoverBn": 0.806,
+    "marketPE": 10.83,
+    "marketPBV": 1.26,
+    "marketCapTn": 7.61,
+    "foreignBuyMn": 18,
+    "foreignSellMn": 75,
+    "foreignNetMn": -57.16,
+    "foreignFlows": [
+      {
+        "code": "HNB.N0000",
+        "mn": 9,
+        "approx": true
+      },
+      {
+        "code": "SMOT.N0000",
+        "mn": 5,
+        "approx": true
+      },
+      {
+        "code": "JXG.N0000",
+        "mn": 1,
+        "approx": true
+      },
+      {
+        "code": "HAYC.N0000",
+        "mn": 0.5,
+        "approx": true
+      },
+      {
+        "code": "MULL.N0000",
+        "mn": 0.2,
+        "approx": true
+      },
+      {
+        "code": "ASHO.N0000",
+        "mn": -1.5,
+        "approx": true
+      },
+      {
+        "code": "BIL.N0000",
+        "mn": -2.5,
+        "approx": true
+      },
+      {
+        "code": "HDFC.N0000",
+        "mn": -15,
+        "approx": true
+      },
+      {
+        "code": "SAMP.N0000",
+        "mn": -20,
+        "approx": true
+      },
+      {
+        "code": "DIAL.N0000",
+        "mn": -34,
+        "approx": true
+      }
+    ],
+    "momentum": [
+      {
+        "code": "SING.N0000",
+        "pct": 214.7
+      },
+      {
+        "code": "JINS.N0000",
+        "pct": 21.4
+      },
+      {
+        "code": "LPRT.N0000",
+        "pct": 21.2
+      },
+      {
+        "code": "CPRT.N0000",
+        "pct": 17.6
+      },
+      {
+        "code": "RGEM.N0000",
+        "pct": 17.3
+      },
+      {
+        "code": "OFEQ.N0000",
+        "pct": 15.2
+      },
+      {
+        "code": "ATL.N0000",
+        "pct": 8.2
+      },
+      {
+        "code": "CABO.N0000",
+        "pct": 8.0
+      },
+      {
+        "code": "HDFC.N0000",
+        "pct": 7.3
+      },
+      {
+        "code": "TESS.X0000",
+        "pct": 7.1
+      }
+    ],
+    "other": [
+      {
+        "label": "S&P SL20 points change",
+        "value": -1.21,
+        "unit": "points"
+      },
+      {
+        "label": "Turnover change",
+        "value": -0.2,
+        "unit": "% (as shown)"
+      },
+      {
+        "label": "Market cap change",
+        "value": 0.0,
+        "unit": "%"
+      },
+      {
+        "label": "Turnover to market cap",
+        "value": 0.01,
+        "unit": "%"
+      },
+      {
+        "label": "Market dividend yield",
+        "value": 3.1,
+        "unit": "% (3.20 before)"
+      },
+      {
+        "label": "Market P/E, previous",
+        "value": 10.84,
+        "unit": "x"
+      },
+      {
+        "label": "Market P/BV, previous",
+        "value": 1.26,
+        "unit": "x"
+      },
+      {
+        "label": "Net foreign outflow in dollars",
+        "value": -171.66,
+        "unit": "$ thousand"
+      },
+      {
+        "label": "Foreign flow in shares grouped as 'Other'",
+        "value": 0,
+        "unit": "≈ Rs mn net (≈ Rs 1M bought, ≈ Rs 1M sold)"
+      },
+      {
+        "label": "Turnover",
+        "value": 805.99,
+        "unit": "Rs mn"
+      }
+    ],
+    "heatmap": [
+      {
+        "code": "CDB",
+        "pct": -2.47
+      },
+      {
+        "code": "MGT",
+        "pct": -2.35
+      },
+      {
+        "code": "WLTH",
+        "pct": -1.9
+      },
+      {
+        "code": "CFVF",
+        "pct": -1.86
+      },
+      {
+        "code": "JAT",
+        "pct": -1.84
+      },
+      {
+        "code": "SFCL",
+        "pct": -1.45
+      },
+      {
+        "code": "SEYB.X",
+        "pct": -1.44
+      },
+      {
+        "code": "NAMU",
+        "pct": -1.38
+      },
+      {
+        "code": "DIST",
+        "pct": -1.36
+      },
+      {
+        "code": "MELS",
+        "pct": -1.29
+      },
+      {
+        "code": "KHL",
+        "pct": -1.23
+      },
+      {
+        "code": "KCAB",
+        "pct": -1.19
+      },
+      {
+        "code": "DFCC",
+        "pct": -1.15
+      },
+      {
+        "code": "LFIN",
+        "pct": -1.15
+      },
+      {
+        "code": "SUN",
+        "pct": -1.01
+      },
+      {
+        "code": "NHL",
+        "pct": -0.88
+      },
+      {
+        "code": "WIND",
+        "pct": -0.81
+      },
+      {
+        "code": "PKME",
+        "pct": -0.81
+      },
+      {
+        "code": "DOCK",
+        "pct": -0.73
+      },
+      {
+        "code": "HUNA",
+        "pct": -0.71
+      },
+      {
+        "code": "RCL",
+        "pct": -0.68
+      },
+      {
+        "code": "SAMP",
+        "pct": -0.67
+      },
+      {
+        "code": "SEYB",
+        "pct": -0.62
+      },
+      {
+        "code": "GRAN",
+        "pct": -0.6
+      },
+      {
+        "code": "LIOC",
+        "pct": -0.59
+      },
+      {
+        "code": "PLC",
+        "pct": -0.56
+      },
+      {
+        "code": "LLUB",
+        "pct": -0.49
+      },
+      {
+        "code": "VLL",
+        "pct": -0.46
+      },
+      {
+        "code": "UAL",
+        "pct": -0.43
+      },
+      {
+        "code": "CARG",
+        "pct": -0.41
+      },
+      {
+        "code": "SINS",
+        "pct": -0.41
+      },
+      {
+        "code": "SLTL",
+        "pct": -0.33
+      },
+      {
+        "code": "GREG",
+        "pct": -0.31
+      },
+      {
+        "code": "TKYO",
+        "pct": -0.24
+      },
+      {
+        "code": "NDB",
+        "pct": -0.23
+      },
+      {
+        "code": "JINS",
+        "pct": -0.22
+      },
+      {
+        "code": "COCR",
+        "pct": -0.21
+      },
+      {
+        "code": "PALM",
+        "pct": -0.21
+      },
+      {
+        "code": "CCS",
+        "pct": -0.2
+      },
+      {
+        "code": "CTC",
+        "pct": -0.18
+      },
+      {
+        "code": "CFIN",
+        "pct": -0.12
+      },
+      {
+        "code": "HNB.X",
+        "pct": -0.07
+      },
+      {
+        "code": "LION",
+        "pct": 0.0
+      },
+      {
+        "code": "CARS",
+        "pct": 0.0
+      },
+      {
+        "code": "BUKI",
+        "pct": 0.0
+      },
+      {
+        "code": "BREW",
+        "pct": 0.0
+      },
+      {
+        "code": "WATA",
+        "pct": 0.0
+      },
+      {
+        "code": "LAMB",
+        "pct": 0.0
+      },
+      {
+        "code": "NTB",
+        "pct": 0.0
+      },
+      {
+        "code": "PABC",
+        "pct": 0.0
+      },
+      {
+        "code": "CBNK",
+        "pct": 0.0
+      },
+      {
+        "code": "DIAL",
+        "pct": 0.0
+      },
+      {
+        "code": "HAYC",
+        "pct": 0.0
+      },
+      {
+        "code": "DIPD",
+        "pct": 0.0
+      },
+      {
+        "code": "CTHR",
+        "pct": 0.0
+      },
+      {
+        "code": "JKH",
+        "pct": 0.0
+      },
+      {
+        "code": "SPEN",
+        "pct": 0.0
+      },
+      {
+        "code": "HHL",
+        "pct": 0.0
+      },
+      {
+        "code": "FCT",
+        "pct": 0.0
+      },
+      {
+        "code": "CINS",
+        "pct": 0.0
+      },
+      {
+        "code": "AHUN",
+        "pct": 0.0
+      },
+      {
+        "code": "EDEN",
+        "pct": 0.0
+      },
+      {
+        "code": "TJL",
+        "pct": 0.0
+      },
+      {
+        "code": "ASIR",
+        "pct": 0.0
+      },
+      {
+        "code": "COMB",
+        "pct": 0.12
+      },
+      {
+        "code": "HNB",
+        "pct": 0.13
+      },
+      {
+        "code": "TAFL",
+        "pct": 0.16
+      },
+      {
+        "code": "GLAS",
+        "pct": 0.33
+      },
+      {
+        "code": "EAST",
+        "pct": 0.33
+      },
+      {
+        "code": "LMF",
+        "pct": 0.35
+      },
+      {
+        "code": "CIC",
+        "pct": 0.35
+      },
+      {
+        "code": "OSEA",
+        "pct": 0.4
+      },
+      {
+        "code": "LOLC",
+        "pct": 0.44
+      },
+      {
+        "code": "GUAR",
+        "pct": 0.59
+      },
+      {
+        "code": "ACL",
+        "pct": 0.62
+      },
+      {
+        "code": "AAIC",
+        "pct": 0.68
+      },
+      {
+        "code": "HAYL",
+        "pct": 0.88
+      },
+      {
+        "code": "BRWN",
+        "pct": 0.88
+      },
+      {
+        "code": "MERC",
+        "pct": 0.95
+      },
+      {
+        "code": "VONE",
+        "pct": 1.14
+      },
+      {
+        "code": "AEL",
+        "pct": 1.23
+      },
+      {
+        "code": "VFIN",
+        "pct": 1.23
+      },
+      {
+        "code": "MAL",
+        "pct": 1.76
+      },
+      {
+        "code": "CTEA",
+        "pct": 1.86
+      },
+      {
+        "code": "RICH",
+        "pct": 1.92
+      },
+      {
+        "code": "LOFC",
+        "pct": 2.22
+      },
+      {
+        "code": "SMOT",
+        "pct": 5.25
+      },
+      {
+        "code": "JXG",
+        "pct": 5.26
+      },
+      {
+        "code": "BIL",
+        "pct": 6.52
+      },
+      {
+        "code": "CALH",
+        "pct": 7.14
+      },
+      {
+        "code": "AHPL",
+        "pct": 7.47
+      }
+    ],
+    "world": [
+      {
+        "name": "Dow Jones",
+        "pct": 0.22,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "pct": 0.81,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "S&P/TSX",
+        "pct": 0.12,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "Ibovespa",
+        "pct": -2.08,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "pct": 0.74,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "FTSE 100",
+        "pct": 0.84,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "CAC 40",
+        "pct": 0.83,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "DAX",
+        "pct": 0.73,
+        "asOf": "1 Dec"
+      },
+      {
+        "name": "Nikkei",
+        "pct": 1.66,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "Hang Seng",
+        "pct": -1.26,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "CSI 300",
+        "pct": -0.46,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "S&P/ASX 200",
+        "pct": 0.72,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "KOSPI",
+        "pct": 0.98,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "India Nifty",
+        "pct": -0.98,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "Taiex",
+        "pct": 0.1,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "Jakarta Comp",
+        "pct": -0.13,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "FTSE Bursa Malaysia KLCI",
+        "pct": -0.59,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "FTSE Straits Times",
+        "pct": -0.24,
+        "asOf": "2 Dec morning"
+      },
+      {
+        "name": "Bloomberg World L/M",
+        "pct": -0.02,
+        "asOf": "1 Dec"
+      }
+    ]
+  },
+  "calls": [],
+  "dividends": [],
+  "news": [
+    {
+      "title": "Current account deficit shrinks to $130mn as exports rise 14.5%",
+      "text": "October's current account deficit was $130.0mn ($218.6mn a year earlier); January–October $550.4mn. Merchandise exports rose 13.0% to $1,299.8mn and services exports 17.8% to $583.9mn, so total exports were $1,884mn (+14.5%). Imports rose 4.6% to $2,256.5mn, leaving a $956.6mn goods deficit; ten-month fuel imports are $5,209mn (+56.9%) and vehicle imports $2,028mn (+38.5%), though October vehicle imports fell 39.8%. Remittances were $735.6mn (+3.3%; $7,600.9mn year to date, +16.5%). Foreigners took $38.4mn out of government securities and $4.8mn out of the CSE in October. Reserves reached $7.1bn (3.4 months of imports, including the PBOC swap); the rupee is down 6.9% this year to Rs 292.58 per dollar; S&P upgraded Sri Lanka to B-/B (stable) on 27 Nov after Fitch's B- in September.",
+      "topic": "Economy",
+      "figure": "$1,884mn"
+    },
+    {
+      "title": "Government to borrow Rs 3,800bn in 2027",
+      "text": "The President listed 2027's four big spending items: debt service Rs 4,850bn, public pensions Rs 2,185bn, capital spending Rs 2,000bn and welfare (education, health, low-income support, fertiliser) Rs 1,400bn. Revenue won't cover them, so about Rs 3,800bn will be borrowed. He spoke at the start of work on the Kurunegala–Galewela expressway section.",
+      "topic": "Fiscal",
+      "figure": "Rs 3,800bn"
+    },
+    {
+      "title": "November tourist arrivals a record 220,539",
+      "text": "Arrivals rose 3.59% from 212,906 in November 2025 and beat November 2018 by 12.8%, the first month above 200,000 since February; the last week was up 10.5%. India sent 68,096 (31%), Russia 20,000, the UK 14,910 and China 12,545. Year-to-date arrivals of 2,082,843 are about 1% below last year, against a 3 million target. October tourism earnings were $192.7mn (+3.5%); ten-month earnings of $2.4bn are 8.3% lower.",
+      "topic": "Tourism",
+      "figure": "220,539"
+    },
+    {
+      "title": "Exports to India up 18 times since 2000",
+      "text": "The Ceylon Chamber's CEO said exports to India grew from about $58mn in 2000 to over $1bn last year (imports from $600mn to $4.3bn, 7.3 times), though only about 60% of exports used the free-trade preferences in 2024. He urged upgrading the India agreement first, starting with lifting apparel quotas; the government is moving to broader agreements covering services and investment.",
+      "topic": "Exports",
+      "figure": "18 times"
+    },
+    {
+      "title": "Cabinet approves $100mn ADB agriculture loan",
+      "text": "The package is a $30mn policy loan and a $70mn loan through financial intermediaries, plus a $2.5mn grant, for agricultural value chains, part of a $620mn ADB programme tied to the IMF reforms.",
+      "topic": "Agriculture",
+      "figure": "$100mn"
+    },
+    {
+      "title": "Weak demand at Treasury bill auction",
+      "text": "Only Rs 6.05bn of Rs 60bn offered was sold, with yields flat: 3-month 9.35%, 6-month 9.43%, 12-month 9.95%. Last week the debt office rejected all bids after the Central Bank raised its policy rate.",
+      "topic": "Bonds",
+      "figure": "Rs 6.05bn"
+    },
+    {
+      "title": "Excise beats its 2026 target a month early",
+      "text": "The Excise Department collected Rs 253.7bn by 30 November against a full-year target of Rs 245bn (2025: Rs 272bn). Officials said debt interest takes about 14.1% of the 2026 budget and Rs 2 trillion is set aside for infrastructure, including five expressways and three electric railway projects.",
+      "topic": "Fiscal",
+      "figure": "Rs 253.7bn"
+    },
+    {
+      "title": "Calls for a 50 bp rate hike in India",
+      "text": "Broad price pressures in India have led some analysts to call for an outsized hike at the Reserve Bank of India's review on Friday.",
+      "topic": "Global markets",
+      "figure": "50 bps"
+    },
+    {
+      "title": "South Korea inflation at a 7-month low",
+      "text": "November inflation eased more than expected, but policymakers remain wary of price pressure from the chip export boom and high oil prices after the Middle East conflict.",
+      "topic": "Global markets"
+    }
+  ],
+  "coverage": [
+    {
+      "post": 530,
+      "kind": "text",
+      "title": "News highlights, 2 Dec",
+      "items": [
+        {
+          "item": "Trade deficit trims, exports +14.5% (with linked article: current account, imports, fuel and vehicles, services, tourism, remittances, foreign flows, reserves, rupee, rating upgrades)",
+          "status": "included"
+        },
+        {
+          "item": "Govt to borrow Rs 3,800bn for 2027 (with linked article: four spending items)",
+          "status": "included"
+        },
+        {
+          "item": "November tourist arrivals record (with linked article: weekly and daily counts, source markets, year to date)",
+          "status": "included"
+        },
+        {
+          "item": "Linked tourism article: daily arrival ranges, full top-10 source market list and year-to-date market breakdown",
+          "status": "left-out",
+          "reason": "detail beyond the headline figures; the main markets and totals are included"
+        },
+        {
+          "item": "Exports to India 18x (with linked article)",
+          "status": "included"
+        },
+        {
+          "item": "Cabinet approves ADB loan (with linked article)",
+          "status": "included"
+        },
+        {
+          "item": "Linked EconomyNext page: Treasury bill auction and November arrivals stories in the sidebar",
+          "status": "included"
+        },
+        {
+          "item": "Linked EconomyNext page: 'stocks close flat' sidebar story",
+          "status": "left-out",
+          "reason": "cut off in the saved copy; the daily update gives the market figures"
+        },
+        {
+          "item": "Excise beats target (with linked article: salary commitments, budget remarks, excise reforms)",
+          "status": "included"
+        },
+        {
+          "item": "Linked excise article: salary increases, excise department reforms, beedi and toddy proposals",
+          "status": "left-out",
+          "reason": "administrative detail with no market figure"
+        },
+        {
+          "item": "India 50 bp rate hike calls",
+          "status": "included"
+        },
+        {
+          "item": "Link for the India item",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 401: HTTP Forbidden"
+        },
+        {
+          "item": "South Korea inflation 7-month low",
+          "status": "included"
+        },
+        {
+          "item": "Link for the South Korea item",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 401: HTTP Forbidden"
+        }
+      ]
+    },
+    {
+      "post": 531,
+      "kind": "image",
+      "title": "Bloomberg world equity indices (08:33, 2 Dec)",
+      "items": [
+        {
+          "item": "Daily % change of 19 indices",
+          "status": "included"
+        },
+        {
+          "item": "Index levels, futures, P/E, estimated P/E, dividend yield, volume and year-to-date columns",
+          "status": "left-out",
+          "reason": "the summary keeps the daily move only; valuation columns of foreign indices aren't used on this site"
+        }
+      ]
+    },
+    {
+      "post": 532,
+      "kind": "pdf",
+      "title": "HNB Research Daily Market Update, 2 Dec",
+      "items": [
+        {
+          "item": "ASPI and S&P SL20 levels, points and % change",
+          "status": "included"
+        },
+        {
+          "item": "Turnover, market cap and their % change, turnover to market cap",
+          "status": "included"
+        },
+        {
+          "item": "Net foreign flow in Rs and $",
+          "status": "included"
+        },
+        {
+          "item": "Total foreign buying/selling donut",
+          "status": "included"
+        },
+        {
+          "item": "Metrics table (dividend yield, P/BV, P/E, current and previous)",
+          "status": "included"
+        },
+        {
+          "item": "Top 10 momentum stocks (10 days)",
+          "status": "included"
+        },
+        {
+          "item": "Foreign buying/selling by stock chart",
+          "status": "approx"
+        },
+        {
+          "item": "Sector heat map (market cap > Rs 5bn), tiles with a printed % change",
+          "status": "included"
+        },
+        {
+          "item": "Heat map tiles too small to carry a printed % change (e.g. ABL, UBC, SINH, TYRE, AMSL)",
+          "status": "left-out",
+          "reason": "no figure printed on the tile"
+        }
+      ]
+    }
+  ]
+}
