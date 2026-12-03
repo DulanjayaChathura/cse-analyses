@@ -33,24 +33,46 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Save new channel posts
+      # Telegram gives at most 100 posts per request, oldest first. Each batch is committed and
+      # pushed before the next is asked for: asking for the next batch is what tells Telegram it
+      # can drop this one, so nothing is acknowledged before it's saved. If a push fails, the
+      # loop stops (and the run fails) rather than ask for more; the next run collects from the
+      # last pushed batch, as Telegram still has the rest.
+      - name: Save new channel posts (in batches of 100)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scripts/broker_collect.py
-
-      - name: Fetch links for earlier posts (catch-up)
-        if: ${{ github.event.inputs.links_since != '' }}
-        run: python scripts/broker_collect.py --links-since "${{ github.event.inputs.links_since }}"
-
-      # "[skip ci]" stops this commit from rebuilding the site; the site is
-      # rebuilt when the summary itself is added to broker/.
-      - name: Commit the saved posts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          save() {
+            git add inbox
+            git diff --cached --quiet && return 0
+            git commit -q -m "Collect broker messages [skip ci]"
+            for i in 1 2 3; do
+              git pull -q --rebase && git push -q && return 0
+              sleep 5
+            done
+            echo "::error::Couldn't push the collected posts; stopping before asking Telegram for more."
+            return 1
+          }
+          for round in $(seq 1 30); do
+            rc=0
+            python scripts/broker_collect.py || rc=$?
+            if [ "$rc" != 0 ] && [ "$rc" != 3 ]; then exit "$rc"; fi
+            save || exit 1
+            [ "$rc" = 3 ] || exit 0
+            echo "Batch $round saved; asking Telegram for the next one."
+          done
+          echo "::warning::Stopped after 30 batches (3,000 posts); the next run collects the rest."
+
+      - name: Fetch links for earlier posts (catch-up)
+        if: ${{ github.event.inputs.links_since != '' }}
+        run: |
+          python scripts/broker_collect.py --links-since "${{ github.event.inputs.links_since }}"
           git add inbox
           if ! git diff --cached --quiet; then
-            git commit -m "Collect broker messages [skip ci]"
-            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+            git commit -q -m "Fetch links for earlier broker posts [skip ci]"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+            echo "::error::Couldn't push the fetched links."; exit 1
           fi

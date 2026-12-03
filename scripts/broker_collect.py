@@ -23,7 +23,7 @@ note) are followed here, because this job can reach the internet and the summary
 the PDF or page is saved to inbox/<date>/files/links/ and the post gets
 "links": [{url, finalUrl, file, textFile, type, status, error}]. Social media links are skipped.
 
-  python scripts/broker_collect.py                   collect new posts (and their links)
+  python scripts/broker_collect.py                   collect the next batch of new posts (and their links)
   python scripts/broker_collect.py --links-since D   fetch links again for posts saved from day D
                                                      (YYYY-MM-DD) on that don't have them yet
 """
@@ -43,6 +43,12 @@ from common import ROOT, read_json, write_json
 INBOX = ROOT / "inbox"
 LAST_ID = INBOX / "last_update_id.txt"
 MAX_FILE = 20 * 1024 * 1024        # the Bot API can't download larger files
+# Telegram hands over at most 100 updates per request, oldest first. A full batch means more
+# may be waiting: the script then exits with MORE, and broker.yml commits and pushes this batch
+# before running it again. The next request (offset past this batch) is what tells Telegram
+# it can drop these posts, so a batch is only acknowledged once it's safely in the repository.
+BATCH = 100
+MORE = 3
 OWN_PREFIXES = ("🔔", "📊", "📋", "📄", "✅ Test", "⏳", "⚠️", "ℹ️")   # messages this site (and the listener) posts itself
 # "/summary", "/summary12", "/summary-12", "/summary 12", "/summary@SomeBot": a summary command.
 # Add " redo" ("/summary12 redo") to rewrite that day's summary from all its posts.
@@ -237,7 +243,7 @@ def main():
         return 1
     chat_id = os.environ["TELEGRAM_CHAT_ID"]
     last = int(LAST_ID.read_text().strip()) if LAST_ID.exists() else 0
-    params = {"timeout": "0", "allowed_updates": json.dumps(["channel_post"])}
+    params = {"timeout": "0", "limit": str(BATCH), "allowed_updates": json.dumps(["channel_post"])}
     if last:
         params["offset"] = str(last + 1)
     updates = telegram.call("getUpdates", params) or []
@@ -298,6 +304,9 @@ def main():
         INBOX.mkdir(exist_ok=True)
         LAST_ID.write_text(f"{newest}\n")
     print(f"Saved {new} new post(s) to inbox/{day}/ ({skipped} skipped as the site's own or already saved).")
+    if len(updates) >= BATCH:
+        print(f"Telegram sent a full batch of {BATCH}: more may be waiting (commit this batch, then run again).")
+        return MORE
     return 0
 
 
