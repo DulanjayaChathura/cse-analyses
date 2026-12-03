@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "ticker": "VFIN.N0000",
+  "analysisDate": "2026-12-03",
   "company": {
     "name": "Vallibel Finance PLC",
-    "sector": "Banks and finance",
+    "sector": "Finance (leasing, loans and gold loans)",
     "fiscalYearEnd": "03-31"
   },
   "shareClasses": [
@@ -12,68 +13,68 @@
       "label": "Voting"
     }
   ],
-  "analysisDate": "2026-11-12",
   "resultsCovered": {
     "label": "Six months to 30 September 2026",
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual reports 2024/25 and 2025/26 (Ernst & Young)",
-      "Interim reports to 31 Mar, 30 Jun and 30 Sep 2026 (unaudited)"
+      "Annual Report 2025/26 (year to 31 March 2026, Ernst & Young)",
+      "Interim financial statements to 30 June 2026 (unaudited)",
+      "Interim financial statements to 30 September 2026 (unaudited)"
     ]
   },
   "price": {
-    "value": 90.0,
-    "date": "2026-11-11",
-    "source": "CSE closing price (cse.lk)",
-    "note": "12-month range Rs 73.50–115.50. July–September 2026 Rs 84.00–97.70, closed September at Rs 84.50. Rights issue in May 2026 at Rs 72."
+    "value": 82.0,
+    "date": "2026-12-03",
+    "source": "CSE closing price (generated/prices.json)",
+    "note": "Down from Rs 90.00 at the first analysis (11 Nov 2026). Twelve months to Sep 2026 Rs 73.50–128.00; September quarter Rs 84.00–97.70. Rights issue in May 2026 at Rs 72."
   },
   "summary": {
-    "verdict": "overpriced",
-    "headline": "High returns, but growth has outrun its capital",
-    "text": "Vallibel Finance (VFIN.N0000) is a fast-growing finance company controlled by the Vallibel (Dhammika Perera) group, offering leasing, vehicle loans, gold loans and deposits. Its profits are strong (return on equity about 22%, group EPS Rs 8.96 in the six months to September 2026, up 21%), but the growth has been extreme: loans rose 70% in 2025/26 and another 9% by September, funded largely by borrowings that tripled. Capital is now thin even after a May 2026 rights issue at Rs 72: core capital 10.82% against a 10% minimum, total capital 14.75% against 14%. Non-performing loans doubled to Rs 7.5bn in a year, impairment charges rose sixfold, and no dividend was paid for 2025/26. At Rs 90.00 (CSE, 11 November 2026) it trades at 1.02x NAV (Rs 88.25) and 5.4x trailing earnings. Three methods put fair value at about Rs 80, so the price is about 13% above it. I'd buy at up to Rs 67.90 and treat under Rs 59.90 as a strong buy."
+    "verdict": "fair",
+    "headline": "Strong profits, thin capital: about fair value at Rs 82; buy at Rs 68.55 or lower",
+    "text": "Vallibel Finance (VFIN.N0000) is a fast-growing Colombo finance company (vehicle loans, gold loans, leases and deposits), controlled by the Dhammika Perera group (Vallibel Investments 51.4%, Mr Perera 21.4%). Profit is strong: group profit rose 31% to Rs 2.35bn in the six months to September 2026 (EPS Rs 8.96), and return on equity is about 21%. But the growth has run ahead of its capital. Loans grew 70% in 2025/26 and another 10% by September, funded mostly by borrowing; even after a Rs 2.12bn rights issue at Rs 72 in May, core capital is 10.82% against a 10% minimum. Bad loans more than doubled in a year to Rs 7.5bn, impairment charges rose sixfold, and no dividend was paid for 2025/26. At Rs 82.00 (CSE close, 3 December 2026) the share trades at 0.93x NAV of Rs 88.25 and 4.9x trailing earnings. Using the site's standard 18.2% required return, four equity methods give a fair value of Rs 80.64, so the price is about 2% above it. I'd buy at Rs 68.55 or lower and treat Rs 60.48 as a strong buy. It passes two of four business tests (thin capital, no dividend), so it stays in category 3: avoid for now."
   },
   "quality": {
     "rating": "weak",
     "passed": 2,
     "outOf": 4,
-    "reason": "High returns and steady profits, but capital is barely above the minimum and no dividend was paid for 2025/26.",
-    "assessed": "2026-11-12",
+    "reason": "High returns and profit every year, but capital is barely above the minimum and profit is being kept (and new capital raised) instead of paid out.",
+    "assessed": "2026-12-03",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": true,
-        "value": "About 22%",
-        "note": "21.8% annualised (H1 2026/27); 19.9% (2025/26), 17.4%, 16.5%; 12.1% in 2022/23."
+        "value": "About 21%",
+        "note": "Company ROE 27.33% (2021/22), 12.08%, 16.51%, 17.39%, 19.90% (2025/26; 21.65% on average equity); five-year average 18.6%. Group 21.0% for the twelve months to September (calculated); company 21.84% for H1 annualised. Helped by high leverage."
       },
       {
         "id": "debt",
         "label": "Capital comfortably above the minimum (finance company)",
         "pass": false,
         "value": "Core capital 10.82%",
-        "note": "Minimum 10%; total capital 14.75% (minimum 14%). Down from 16.5% and 21.5% in March 2025 despite a Rs 2.1bn rights issue."
+        "note": "Minimum 10%; total capital 14.75% (minimum 14%) at 30 Sep 2026, against 16.54% and 21.51% in March 2025. The May 2026 rights issue (Rs 2.12bn) and a Rs 1.5bn subordinated loan only held the ratios steady because loans kept growing."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year",
-        "note": "EPS halved in 2022/23 (Rs 5.69 from Rs 12.37) but no loss."
+        "note": "Profit in every year of the ten-year summary; it fell 54% in 2022/23 (EPS Rs 5.69 from Rs 12.37) and has grown every year since. H1 2026/27 up 31%."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": false,
         "value": "No dividend for 2025/26",
-        "note": "Rs 2.75 for 2024/25; profit is being retained (and new capital raised) to fund loan growth. Interest cover only 1.5x."
+        "note": "Rs 2.75 for 2024/25, nothing for 2025/26 and nothing paid in H1 2026/27; shareholders were asked for Rs 2.12bn in the rights issue instead. Operating cash flow is negative as loans grow (−Rs 46.0bn in 2025/26), as usual for a fast-growing lender."
       }
     ]
   },
   "valuation": {
-    "fairValue": 79.9,
-    "buyPrice": 67.9,
-    "strongBuyPrice": 59.9,
+    "fairValue": 80.64,
+    "buyPrice": 68.55,
+    "strongBuyPrice": 60.48,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -84,12 +85,13 @@
       "bull": 20
     },
     "nav": 88.25,
-    "note": "Fair value weights the bear/base/bull averages of three methods 30/50/20 (about 0.91x NAV). The dividend model isn't used because no dividend was paid for 2025/26."
+    "note": "Fair value weights the bear/base/bull values of four equity methods 30/50/20 and averages them (about 0.91x NAV). No cash-flow DCF: a finance company's deposits and borrowings are its raw material, so it is valued on equity. All four methods are computed by scripts/valuation.py."
   },
   "dividend": {
-    "perShare": 2.75,
-    "label": "for 2024/25 (none for 2025/26)",
-    "source": "Annual Report 2025/26, ten-year summary (p. 399)"
+    "perShare": 0,
+    "label": "for 2025/26 (none; Rs 2.75 for 2024/25)",
+    "source": "Annual Report 2025/26, p. 16 and ten-year summary (p. 398)",
+    "note": "Nothing declared or paid in H1 2026/27 (Interim to 30 Sep 2026, p. 7)."
   },
   "keyMetrics": [
     {
@@ -97,27 +99,28 @@
       "label": "NAV per share (group)",
       "value": 88.25,
       "unit": "Rs",
-      "note": "30 Sep 2026"
+      "note": "30 Sep 2026; Rs 80.28 in March"
     },
     {
       "id": "pnav",
       "label": "Price to NAV",
-      "value": 1.02,
-      "unit": "x"
+      "value": 0.93,
+      "unit": "x",
+      "note": "At Rs 82.00"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 5.4,
+      "value": 4.9,
       "unit": "x",
-      "note": "Group EPS Rs 16.67"
+      "note": "Group EPS Rs 16.67, twelve months to Sep 2026 (calculated)"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 21.84,
+      "value": 21.0,
       "unit": "%",
-      "note": "Annualised, H1 2026/27"
+      "note": "Group, twelve months to Sep 2026 (calculated); company 21.84% H1 annualised"
     },
     {
       "id": "tier1",
@@ -134,11 +137,11 @@
       "note": "Minimum 14%"
     },
     {
-      "id": "npl",
+      "id": "npa",
       "label": "Gross non-performing loans",
-      "value": 4.4,
-      "unit": "%",
-      "note": "Rs 7.5bn of Rs 171bn; 2.5% in March"
+      "value": 7.53,
+      "unit": "Rs bn",
+      "note": "Rs 3.52bn a year earlier; about 4.4% of net loans and leases (calculated)"
     },
     {
       "id": "dividendYield",
@@ -148,29 +151,40 @@
       "note": "None for 2025/26"
     },
     {
+      "id": "requiredReturn",
+      "label": "Required return",
+      "value": 18.2,
+      "unit": "%",
+      "note": "Beta 0.97 (finance sector)"
+    },
+    {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 23.8,
+      "value": 21.72,
       "unit": "Rs bn",
-      "display": "~Rs 24bn"
+      "note": "264.9m shares at Rs 82.00"
     }
   ],
   "highlights": [
     {
       "title": "Six months to September 2026 (unaudited)",
-      "text": "Group profit up 31% to Rs 2.35bn (EPS Rs 8.96 against Rs 7.41). Net interest income up 44% to Rs 7.24bn; impairment charges Rs 886m against Rs 140m. ROE 21.8%."
+      "text": "Group profit up 31% to Rs 2.35bn; EPS Rs 8.96 against Rs 7.41 (restated for the rights issue). Q2 profit up 25% to Rs 1.21bn (EPS Rs 4.59)."
     },
     {
-      "title": "Bad loans doubling",
-      "text": "Gross non-performing loans rose to Rs 7.53bn from Rs 3.52bn a year earlier (about 4.4% of loans, from 2.5% in March). Net NPLs Rs 2.16bn against a net negative a year ago."
+      "title": "What drove it",
+      "text": "Interest income up 59% to Rs 16.1bn and interest expense up 74% to Rs 8.9bn, so net interest income rose 44% to Rs 7.24bn. Fee income doubled to Rs 1.05bn. Impairment charges Rs 886m against Rs 140m; staff costs up 30%."
     },
     {
-      "title": "Thin capital despite a rights issue",
-      "text": "A 1-for-8 rights issue at Rs 72 raised Rs 2.12bn in May 2026, but core capital is only 10.82% (minimum 10%) and total capital 14.75% (minimum 14%), because loans keep growing (Rs 171bn, up 9% in six months)."
+      "title": "Bad loans",
+      "text": "Gross non-performing loans Rs 7.53bn at September, up from Rs 6.94bn in June and Rs 3.52bn a year earlier; net Rs 2.16bn against a net negative a year ago. Gross NPL was 2.53% in March."
+    },
+    {
+      "title": "Capital",
+      "text": "Rights issue of 29.4m shares at Rs 72 (one for eight) raised Rs 2.12bn in May, plus a Rs 1.5bn subordinated loan in April. Core capital 10.82% and total capital 14.75% (minimums 10% and 14%), against 10.55% and 14.79% in March. Debt to equity 358%; interest cover 1.52x."
     },
     {
       "title": "2025/26 (audited)",
-      "text": "EPS Rs 15.12 (group), ROE about 20–22%. Lending up 70% to Rs 156.5bn, borrowings up from Rs 21bn to Rs 70bn. No dividend (Rs 2.75 the year before)."
+      "text": "Group profit up 36% to Rs 3.67bn (EPS Rs 15.12). Loans and leases up 70% to Rs 156.5bn; borrowings up from Rs 13.5bn to Rs 57.8bn and deposits up 24% to Rs 83.5bn. Gross NPL 2.53% (3.56%). No dividend (Rs 2.75 the year before). 87 branches."
     }
   ],
   "history": {
@@ -180,30 +194,9 @@
       "2023/24",
       "2024/25",
       "2025/26",
-      "Last 12 months"
+      "Latest"
     ],
     "series": [
-      {
-        "id": "eps",
-        "label": "EPS (company)",
-        "unit": "Rs",
-        "values": [
-          12.37,
-          5.69,
-          9.1,
-          10.82,
-          14.77,
-          16.16
-        ],
-        "notes": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "To Sep 2026"
-        ]
-      },
       {
         "id": "roe",
         "label": "Return on equity",
@@ -214,15 +207,36 @@
           16.51,
           17.39,
           19.9,
-          21.84
+          21.0
         ],
         "notes": [
-          "Company figure",
-          "Company figure",
-          "Company figure",
-          "Company figure",
-          "Company figure",
-          "Annualised H1"
+          "Company, ten-year summary",
+          null,
+          null,
+          null,
+          "21.65% on average equity",
+          "Group, 12 months to Sep 2026 (calculated)"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS (company to 2024/25 in the ten-year summary)",
+        "unit": "Rs",
+        "values": [
+          12.37,
+          5.69,
+          9.1,
+          10.82,
+          14.77,
+          16.67
+        ],
+        "notes": [
+          "Company",
+          null,
+          null,
+          "Company; group 11.10",
+          "Company; group 15.12",
+          "Group, 12 months to Sep 2026 (calculated)"
         ]
       },
       {
@@ -235,15 +249,15 @@
           4.29,
           5.0,
           6.23,
-          5.4
+          4.92
         ],
         "notes": [
           "Company figure",
-          "Company figure",
-          "Company figure",
-          "Company figure",
-          "Company figure",
-          "Group EPS, at Rs 90.00"
+          null,
+          null,
+          null,
+          "Rs 92.00",
+          "Rs 82.00 on group EPS Rs 16.67"
         ]
       },
       {
@@ -264,7 +278,7 @@
           null,
           null,
           "None",
-          null
+          "Nothing declared for 2026/27 yet"
         ]
       }
     ]
@@ -273,71 +287,80 @@
     {
       "method": "NAV",
       "value": "Rs 88.25",
-      "reading": "Group NAV at 30 September 2026; 1.02x."
+      "reading": "Group NAV at 30 September 2026 (company Rs 84.41); the price is 0.93x. Up from Rs 80.28 in March, partly from the rights issue."
     },
     {
       "method": "Return on equity",
-      "value": "21.8%",
-      "reading": "High, but partly from very high leverage (debt and deposits about 8x equity)."
+      "value": "About 21%",
+      "reading": "High, but leveraged: debt and deposits were 8.5x equity in March. Five-year average 18.6%."
     },
     {
       "method": "P/E",
-      "value": "5.4x",
-      "reading": "Trailing group EPS Rs 16.67; year-end P/E 3.0–6.2x over five years."
+      "value": "4.9x",
+      "reading": "On trailing group EPS Rs 16.67; 4.5x on Q2 × 4 (Rs 18.36). Year-end P/E 3.0–6.2x over five years."
     },
     {
       "method": "Dividends",
       "value": "None for 2025/26",
-      "reading": "Profit is retained to fund growth; a dividend model would give only Rs 12–36, so it isn't used."
+      "reading": "Profit is kept to fund growth; the dividend model assumes a cautious restart and gives the lowest value."
     },
     {
       "method": "Capital",
       "value": "Core 10.82%",
-      "reading": "Barely above the 10% minimum; more capital raising (and dilution) is likely if growth continues."
+      "reading": "0.8 points above the minimum even after new capital; further fast growth means more rights issues or slower lending."
     },
     {
       "method": "Asset quality",
-      "value": "NPL about 4.4%",
-      "reading": "Doubled in a year as the 2025 loan book seasons; impairments up sixfold."
+      "value": "Rs 7.5bn gross NPL",
+      "reading": "More than doubled in a year as the 2025 loan surge seasons; impairments up sixfold in H1."
     }
   ],
   "models": [
     {
       "id": "pb",
       "name": "Justified price to book",
-      "bear": 49.6,
-      "base": 74.7,
-      "bull": 109.3,
-      "weighted": 74.1,
-      "comment": "Book value Rs 88.25 × (ROE − growth) ÷ (cost of equity − growth): ROE 14% / 17% / 20%."
+      "bear": 54.03,
+      "base": 79.57,
+      "bull": 118.27,
+      "weighted": 79.65,
+      "comment": "NAV Rs 88.25 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 14% / 17% / 20%, growth 5% / 6% / 7%, cost of equity 19.7% / 18.2% / 16.7% (0.61x / 0.90x / 1.34x book)."
     },
     {
       "id": "pe",
-      "name": "P/E method",
-      "bear": 60,
-      "base": 87.5,
-      "bull": 114,
-      "weighted": 84.5,
-      "comment": "2026/27 EPS of Rs 15.00 / 17.50 / 19.00 at 4 / 5 / 6 times."
+      "name": "P/E on normal earnings",
+      "bear": 67.78,
+      "base": 92.82,
+      "bull": 127.32,
+      "weighted": 92.21,
+      "comment": "2026/27 group EPS of Rs 15.50 / 17.50 / 19.00 at the justified forward P/E (1 − g ÷ ROE) ÷ (cost of equity − g): 4.4x / 5.3x / 6.7x. Base EPS is 4.7% below the Rs 18.36 run-rate (Q2 × 4); bear 16% below, for impairments rising further (Rs 408m in Q1, Rs 478m in Q2) and funding costs up 74% in H1."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "bear": 35.21,
+      "base": 63.35,
+      "bull": 102.65,
+      "weighted": 62.77,
+      "comment": "Rs 0 / 1.50 / 2.75 next year (no dividend for 2025/26), growing 5% / 8% / 10% for five years (below the supported 19.9%); then EPS grows at 5% / 6% / 7% with the stable payout 1 − g ÷ ROE (64% / 65% / 65%), at the cost of equity. Lowest of the four because profit is being kept to rebuild capital."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 48.5,
-      "base": 80.2,
-      "bull": 132.2,
-      "weighted": 81.1,
-      "comment": "ROE moving from 21.8% to 14% / 17% / 20% over ten years; 20% payout."
+      "bear": 48.98,
+      "base": 85.12,
+      "bull": 153.43,
+      "weighted": 87.94,
+      "comment": "Used instead of a cash-flow DCF: book Rs 88.25 plus profit above the 18.2% required return; ROE moves from the twelve-month 21.0% to 14% / 17% / 20% over ten years, 10% payout, then excess returns grow at 5% / 6% / 7%."
     }
   ],
-  "modelsNote": "A finance company, so residual income and justified price-to-book replace a DCF, alongside P/E. I use a higher cost of equity (19% base) than for the banks because capital is thin, leverage high and bad loans rising.",
+  "modelsNote": "Four equity methods, all computed by scripts/valuation.py from modelInputs; no cash-flow DCF for a finance company. Growth check: with no dividend for 2025/26, 100% of profit kept × 19.9% ROE supports 19.9% growth; the 5% / 8% / 10% five-year growth and 5–7% long-run growth are well below it. Ratio check (docs/ratio-ranges.md): beta 0.97 and cost of equity 18.2% are in range (the first analysis used a hand-set 19%); long-run growth is below the 12.24% bond yield; P/Es are the justified ones. Base EPS is 4.7% below the run-rate, within the 10% rule.",
   "scenarios": {
     "assumptions": [
       {
         "label": "Cost of equity",
-        "bear": "21%",
-        "base": "19%",
-        "bull": "17.5%"
+        "bear": "19.7%",
+        "base": "18.2%",
+        "bull": "16.7%"
       },
       {
         "label": "Long-run ROE",
@@ -346,33 +369,51 @@
         "bull": "20%"
       },
       {
-        "label": "Long-term growth",
+        "label": "Long-run growth",
         "bear": "5%",
         "base": "6%",
         "bull": "7%"
       },
       {
         "label": "2026/27 EPS × P/E",
-        "bear": "15.00 × 4",
-        "base": "17.50 × 5",
-        "bull": "19.00 × 6"
+        "bear": "15.50 × 4.4",
+        "base": "17.50 × 5.3",
+        "bull": "19.00 × 6.7"
+      },
+      {
+        "label": "Next dividend, five-year growth",
+        "bear": "Rs 0, 5%",
+        "base": "Rs 1.50, 8%",
+        "bull": "Rs 2.75, 10%"
+      },
+      {
+        "label": "Stable payout (1 − g ÷ ROE)",
+        "bear": "64%",
+        "base": "65%",
+        "bull": "65%"
+      },
+      {
+        "label": "ROE path (residual income)",
+        "bear": "21% to 14% in 10 years",
+        "base": "21% to 17% in 10 years",
+        "bull": "21% to 20% in 10 years"
       }
     ],
     "averages": {
-      "bear": 52.7,
-      "base": 80.8,
-      "bull": 118.5
+      "bear": 51.5,
+      "base": 80.22,
+      "bull": 125.42
     },
-    "common": "10-year government bond about 12.4% plus about 6.5 points for a highly leveraged finance company with thin capital. Base EPS assumes the second half is similar to the first, with impairments still elevated."
+    "common": "Cost of equity from the house formula: risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 0.97 × (4.2% + 6.08% country premium). Starting NAV Rs 88.25 (group, 30 Sep 2026); 264.9m shares after the rights issue. Group figures throughout (the subsidiary owns the head-office building)."
   },
   "sensitivity": {
     "title": "Residual income base case, Rs per share",
     "rowLabel": "Cost of equity",
     "columnLabel": "Long-run ROE",
     "rows": [
-      "17.5%",
-      "19%",
-      "21%"
+      "16.7%",
+      "18.2%",
+      "19.7%"
     ],
     "columns": [
       "14%",
@@ -381,106 +422,534 @@
     ],
     "values": [
       [
-        69.7,
-        97.3,
-        130.5
+        72.1,
+        107.2,
+        150.2
       ],
       [
-        58.2,
-        80.2,
-        106.4
+        57.8,
+        85.1,
+        118.6
       ],
       [
-        47.0,
-        63.6,
-        83.3
+        47.2,
+        68.9,
+        95.4
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Today's Rs 90 needs a long-run ROE of about 18% at a 19% cost of equity."
+    "note": "Rs 82.00 is what an 18.2% cost of equity gives if long-run ROE settles at about 16.7%, a little below the five-year average of 18.6%."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
+        "shares": 150,
+        "maxPrice": 80.64
+      },
+      {
         "shares": 200,
-        "maxPrice": 79.9
+        "maxPrice": 68.55
       },
       {
         "shares": 150,
-        "maxPrice": 67.9
-      },
-      {
-        "shares": 150,
-        "maxPrice": 59.9
+        "maxPrice": 60.48
       }
     ],
-    "averagePrice": 70.3,
-    "totalCost": 35150,
-    "note": "About Rs 35,150 in total, against Rs 45,000 at Rs 90.00.",
-    "realism": "Rs 67.90 is below the 12-month low of Rs 73.50 and the Rs 72 rights price, so it needs a market fall or bad news on loans."
+    "averagePrice": 69.76,
+    "totalCost": 34878,
+    "note": "About Rs 34,900 in total, against Rs 41,000 for 500 shares at Rs 82.00. The first tier is at fair value, only 2% below today's price; I'd wait for the December quarter's bad-loan figures before buying it.",
+    "realism": "Possible but not near. The twelve-month low was Rs 73.50 (June 2026 quarter) and the rights price Rs 72, so Rs 68.55 needs a 16% fall from today, below anything seen this year. More likely if bad loans keep climbing or another capital raise is announced."
   },
   "changeMyView": {
     "higher": [
-      "Capital rebuilt to 13%+ core without heavy dilution.",
-      "NPLs stabilising below 4% with ROE above 20%.",
+      "Core capital back above 12% without another deep-discount rights issue.",
+      "Gross non-performing loans levelling off near Rs 7.5bn as the book keeps growing.",
+      "ROE holding above 20% as leverage stops rising.",
       "Dividends resuming."
     ],
     "lower": [
-      "Another rights issue at a low price.",
-      "NPLs rising above 6%.",
-      "Capital ratios breaching the minimum, forcing slower growth.",
-      "Higher funding costs (interest cover is only 1.5x)."
+      "Another rights issue at a low price, or core capital touching the 10% minimum.",
+      "Bad loans above Rs 10bn, or impairments rising faster than income.",
+      "Funding costs rising further (interest expense up 74% in H1; interest cover 1.52x).",
+      "A sharp fall in gold prices hitting the gold-loan book (about 25% of loans)."
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.97,
+    "betaBasis": "Provisional. A finance company, so the sector's levered beta is used without relevering: Damodaran's Financial Svcs. (Non-bank & Insurance) 0.97 (January 2026). Only one local 5-year beta was found (StockAnalysis 0.83, undated), lower than the sector figure, so 0.97 is used. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 19.7,
+      "base": 18.2,
+      "bull": 16.7
+    },
+    "costOfDebt": null,
+    "wacc": null,
+    "debtWeight": null,
+    "asOf": "2026-12-03",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran's sector beta (January 2026), as used for other finance companies on this site; StockAnalysis 5-year beta 0.83 (checked 3 Dec 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.97 × (4.2% + 6.08%) = 18.2%; bear +1.5, bull −1.5 points. No WACC: a finance company is valued on its equity."
+  },
+  "management": {
+    "asOf": "2026-12-03",
+    "source": "Annual Report 2025/26: Chairman's statement (pp. 28–30) and Managing Director's review (pp. 31–35); progress from the interim reports to 30 June and 30 September 2026",
+    "takeaway": "Management celebrates 70% loan growth and says capital is now 'well above' the minimums after the rights issue, but by September core capital was only 0.8 points above the floor and bad loans had doubled, so growth will have to slow or more capital will be needed.",
+    "said": [
+      {
+        "text": "Lending up 69.9% to Rs 156.5bn; total assets up 61% to Rs 180.3bn; deposits up 24% to Rs 83.5bn",
+        "ref": "pp. 29, 31–32"
+      },
+      {
+        "text": "Profit after tax up 36.5% to Rs 3.59bn; ROE 21.65%; cost-to-income down to 41.7%",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Gross NPL cut to 2.53% from 3.56% despite the growth, which they present as proof that scale and discipline can co-exist",
+        "ref": "pp. 28–29"
+      },
+      {
+        "text": "Gold loans are a key growth driver; collateral valuation, exposure limits and real-time monitoring guard against gold-price swings",
+        "ref": "p. 33"
+      },
+      {
+        "text": "Credit rating upgraded to A- (lka) from BBB+ by Lanka Rating Agency",
+        "ref": "pp. 29, 34"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Reach 100 branches by the end of 2026/27 (87 in March), four more planned for June 2026",
+        "ref": "p. 35"
+      },
+      {
+        "text": "Become the fastest company to Rs 200bn in assets",
+        "ref": "p. 31"
+      },
+      {
+        "text": "Keep capital ratios well above the minimums to fund the next phase of growth",
+        "ref": "pp. 29, 34–35"
+      },
+      {
+        "text": "More digital self-service: mobile app, CEFT switching, international debit cards, VFIN Digital Centre",
+        "ref": "pp. 33, 35"
+      },
+      {
+        "text": "Push green and SME financing, using IFRS S1/S2 climate risk in credit policy",
+        "ref": "pp. 30, 35"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Rights issue (one for eight at Rs 72) to strengthen Tier 1 capital and expand lending",
+        "amount": "Rs 2.12bn, May 2026",
+        "ref": "p. 34; Interim to 30 Sep 2026, note 7"
+      },
+      {
+        "text": "Subordinated loan to support capital",
+        "amount": "Rs 1.5bn, April 2026",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Property, equipment and intangibles bought (branches, technology)",
+        "amount": "Rs 610m (2025/26); Rs 232m (six months to Sep 2026)",
+        "ref": "p. 274; Interim, p. 7"
+      },
+      {
+        "text": "12 new branches in 2025/26, including the first in the Eastern Province",
+        "amount": null,
+        "ref": "pp. 30, 33"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Reach Rs 200bn in total assets",
+        "result": "Group total assets Rs 210.1bn at 30 Sep 2026 (Rs 180.2bn in March)",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Keep capital adequacy well above statutory minimums after the rights issue",
+        "result": "Core capital 10.82% (minimum 10%) and total capital 14.75% (minimum 14%) at September, barely changed from March's 10.55% / 14.79%",
+        "status": "missed",
+        "ref": "Interim, p. 11"
+      },
+      {
+        "promise": "Further strengthen asset quality",
+        "result": "Gross non-performing loans Rs 7.53bn at September against Rs 3.52bn a year earlier and Rs 6.94bn in June; impairment charges Rs 886m in H1 against Rs 140m",
+        "status": "missed",
+        "ref": "Interim, pp. 3, 11"
+      },
+      {
+        "promise": "100 branches by the end of 2026/27",
+        "result": "No branch count in the interim reports",
+        "status": "too-early",
+        "ref": "p. 35"
+      },
+      {
+        "promise": "Keep growing profit",
+        "result": "H1 group profit up 31% to Rs 2.35bn; ROE 21.84% (company, annualised)",
+        "status": "on-track",
+        "ref": "Interim, pp. 3, 11"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026: twenty largest shareholders, directors' holdings and public holding (p. 13), against the June interim's list (p. 12). The September list uses initials where June gave full names (e.g. Mr. K.A.D.D. Perera = Mr. Kulappuarachchige Don Dhammika Perera).",
+    "takeaway": "The Dhammika Perera group controls about 73%: Vallibel Investments 51.44% and Mr Perera 21.43%, both unchanged. Moves were small; the largest was the Sampath Bank margin account of Mr A. Sithampalam cutting about 2.4m shares (0.9%).",
+    "groups": [
+      {
+        "name": "Vallibel Investments (Pvt) Ltd",
+        "pct": 51.44
+      },
+      {
+        "name": "Mr K.A.D.D. (Dhammika) Perera",
+        "pct": 21.43
+      },
+      {
+        "name": "Directors (Chairman K.D.A. Perera, MD S.B. Rangamuwa)",
+        "pct": 5.86
+      },
+      {
+        "name": "Public",
+        "pct": 21.26
+      }
+    ],
+    "publicFloat": 21.26,
+    "publicHolders": 7347,
+    "publicHoldersPrev": 7213,
+    "directors": [
+      {
+        "name": "Mr. K D A Perera (Chairman)",
+        "shares": 9599580
+      },
+      {
+        "name": "Mr. S B Rangamuwa (Managing Director; Seylan Bank PLC account)",
+        "shares": 5925000
+      },
+      {
+        "name": "Mr. S S Weerabahu",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Janaka Kumarasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Ms. C P Malalgoda",
+        "shares": 0
+      },
+      {
+        "name": "Mr. M A K B Dodamgoda",
+        "shares": 0
+      },
+      {
+        "name": "Mr. M. P. U. Perera",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Vallibel Investments (Pvt) Limited",
+        "shares": 136246500,
+        "pct": 51.44,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. K.A.D.D. Perera",
+        "shares": 56773197,
+        "pct": 21.43,
+        "change": 2400,
+        "new": false
+      },
+      {
+        "name": "Mr. K.D.A. Perera",
+        "shares": 9599580,
+        "pct": 3.62,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. K.D.H. Perera",
+        "shares": 8741473,
+        "pct": 3.3,
+        "change": 252400,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/S.B.Rangamuwa",
+        "shares": 5925000,
+        "pct": 2.24,
+        "change": 18750,
+        "new": false
+      },
+      {
+        "name": "DFCC Bank PLC A/C No.02",
+        "shares": 1368684,
+        "pct": 0.52,
+        "change": 4997,
+        "new": false
+      },
+      {
+        "name": "People's Leasing and Finance PLC/M.E.Amarasinghe",
+        "shares": 1307040,
+        "pct": 0.49,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. A. Ragupathy",
+        "shares": 1096408,
+        "pct": 0.41,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/A.C.Senanka",
+        "shares": 1078909,
+        "pct": 0.41,
+        "change": -6718,
+        "new": false
+      },
+      {
+        "name": "ISP Securities Ltd",
+        "shares": 1000000,
+        "pct": 0.38,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Deutsche Bank AG-National Equity Fund",
+        "shares": 967418,
+        "pct": 0.37,
+        "change": 40580,
+        "new": false
+      },
+      {
+        "name": "Sampath Bank PLC/A.Sithampalam",
+        "shares": 794876,
+        "pct": 0.3,
+        "change": -2384818,
+        "new": false,
+        "note": "Taken as the same Sampath Bank account as June's 'Sampath Bank PLC/Mr. Abishek Sithampalam' (3,179,694); the initial alone doesn't say which Mr A. Sithampalam"
+      },
+      {
+        "name": "MSS Investments (Private) Limited",
+        "shares": 777111,
+        "pct": 0.29,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Miss. S. Durga",
+        "shares": 742960,
+        "pct": 0.28,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "DFCC Bank PLC A/C 1",
+        "shares": 640058,
+        "pct": 0.24,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. N. Balasingam",
+        "shares": 539600,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "People's Leasing & Finance PLC/Mr.D.M.P.Disanayake",
+        "shares": 517569,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mrs. S. Umeshwary",
+        "shares": 513532,
+        "pct": 0.19,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC- Astrue Alpha Fund",
+        "shares": 500000,
+        "pct": 0.19,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. G.B.D. Thilakaratne",
+        "shares": 500000,
+        "pct": 0.19,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr. Arunasalam Sithampalam",
+        "prevShares": 853338
+      },
+      {
+        "name": "Seylan Bank PLC./Sarath Kumara Wijekoon",
+        "prevShares": 494028
+      }
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2024/25 and 2025/26 annual reports and the interim reports to September 2026 (unaudited). This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025/26 annual report and the unaudited interim reports to 30 June and 30 September 2026, at the CSE close of 3 December 2026. This is analysis, not personal financial advice."
   },
   "Decision box": {
-    "Verdict": "Overpriced: about 13% above fair value of Rs 80.",
-    "Expected yearly return at Rs 90": "About 11% a year: no dividend + book growth about 15% − about 4% a year if the price moved to fair value, with high risk.",
-    "Compared with": "One-year T-bill about 9.1%; 10-year bond about 12.4%.",
-    "Downside / upside": "Bear case −41% (Rs 52.70); bull case +32% (Rs 118.50).",
+    "Verdict": "Fair: about 2% above fair value of Rs 80.64.",
+    "Expected yearly return at Rs 82": "About 15% a year with high risk: no dividend; book value growing about 15–19% a year if ROE stays at 17–21% and 90% is kept, less a small drag (about 0.3% a year) as the price moves to fair value.",
+    "Compared with": "10-year government bond about 12.2%.",
+    "Downside / upside": "Bear case −37% (Rs 51.50); bull case +53% (Rs 125.42).",
     "Confidence": "Low to medium: profits are strong, but capital is thin and bad loans are rising fast.",
-    "Margin of safety": "Buy 15% below fair value (Rs 67.90), strong buy 25% below (Rs 59.90)."
-  },
-  "Business and moat": {
-    "What it does": "Leasing, vehicle loans, gold loans and other lending, funded by deposits and bank borrowings; a subsidiary holds property.",
-    "Moat": "Narrow: part of the Vallibel group, with a growing branch network; competes with banks and larger finance companies."
-  },
-  "Management and governance": {
-    "Ownership": "Vallibel Investments (Pvt) Ltd 51.4% and K.A.D.D. (Dhammika) Perera 21.4%; the Perera family about 7% more. Public float small.",
-    "Auditor": "Ernst & Young.",
-    "Rating": "OK"
+    "Margin of safety": "Buy 15% below fair value (Rs 68.55), strong buy 25% below (Rs 60.48)."
   },
   "Sri Lanka checks": {
-    "Interest rates": "Risk: interest cover 1.5x; funding is mostly deposits and bank borrowings.",
-    "Credit cycle": "Risk: loans grew 70% in a year; NPLs are rising.",
-    "Regulation": "Capital barely above Central Bank minimums.",
-    "Liquidity": "OK."
-  },
-  "Investment case and sell rules": {
-    "Why own it": "High-ROE lender, only at a discount to NAV.",
-    "Sell triggers": "Price above Rs 103.90 (30% above fair value); core capital below the minimum; NPLs above 6%."
+    "Interest rates": "Risk: interest cover 1.52x; borrowings Rs 68.6bn plus Rs 12.0bn subordinated debt alongside Rs 98.1bn of deposits.",
+    "Credit cycle": "Risk: loans grew 70% in 2025/26; bad loans more than doubled in a year.",
+    "Gold prices": "Gold loans are about 25% of gross loans to customers (Rs 34.9bn in March).",
+    "Regulation": "Capital barely above Central Bank minimums."
   },
   "Suggested Telegram alerts (not set; needs your approval)": {
-    "Buy": "Rs 67.90 or lower",
-    "Strong buy": "Rs 59.90 or lower",
-    "Sell trigger": "Rs 103.90 or higher"
+    "Buy": "Rs 68.55 or lower",
+    "Strong buy": "Rs 60.48 or lower",
+    "Sell trigger": "Rs 104.80 or higher (30% above fair value)"
   },
-  "Key ratios (five-year trend)": {
-    "EPS (company)": "2021/22 Rs 12.37 · 2022/23 Rs 5.69 · 2023/24 Rs 9.10 · 2024/25 Rs 10.82 · 2025/26 Rs 14.77",
-    "NAV per share": "Rs 45.25 · Rs 47.09 · Rs 55.10 · Rs 64.23 · Rs 76.59 · Sep 2026 Rs 84.41 (company)",
-    "Growth in advances": "2023/24 11% · 2024/25 35% · 2025/26 70%",
-    "Core capital": "Mar 2025 16.5% · Mar 2026 10.6% · Sep 2026 10.8%",
-    "Gross NPL": "Mar 2025 3.56% · Mar 2026 2.53% · Sep 2026 about 4.4%"
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 19.7,
+      "base": 18.2,
+      "bull": 16.7
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 264.885,
+    "netDebt": null,
+    "pb": {
+      "book": 88.25,
+      "bear": {
+        "roe": 14,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 17,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 20,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: H1 2026/27.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 15.5,
+        "roe": 14,
+        "longRun": 5
+      },
+      "base": {
+        "eps": 17.5,
+        "roe": 17,
+        "longRun": 6
+      },
+      "bull": {
+        "eps": 19,
+        "roe": 20,
+        "longRun": 7
+      },
+      "basis": {
+        "eps": "valuationInputs: Normal EPS 2026/27",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 0,
+        "growth": 5,
+        "longRun": 5,
+        "eps": 15.5,
+        "roe": 14
+      },
+      "base": {
+        "dividend": 1.5,
+        "growth": 8,
+        "longRun": 6,
+        "eps": 17.5,
+        "roe": 17
+      },
+      "bull": {
+        "dividend": 2.75,
+        "growth": 10,
+        "longRun": 7,
+        "eps": 19,
+        "roe": 20
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividends",
+        "growth": "valuationInputs: Dividends",
+        "eps": "valuationInputs: Normal EPS 2026/27",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 88.25,
+      "payout": 10,
+      "roeStart": 21.016,
+      "bear": {
+        "roe": 14,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 17,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 20,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: H1 2026/27.navPerShare",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "shares": "latest.sharesOutstanding"
+    }
   },
-  "What this analysis doesn't cover": [
-    "Loan mix by product (gold, vehicle, SME) and where the NPLs are.",
-    "The subsidiary's separate results."
-  ],
-  "fullText": "Summary: Vallibel Finance (VFIN.N0000) is a fast-growing finance company controlled by the Vallibel (Dhammika Perera) group, offering leasing, vehicle loans, gold loans and deposits. Its profits are strong (return on equity about 22%, group EPS Rs 8.96 in the six months to September 2026, up 21%), but the growth has been extreme: loans rose 70% in 2025/26 and another 9% by September, funded largely by borrowings that tripled. Capital is now thin even after a May 2026 rights issue at Rs 72: core capital 10.82% against a 10% minimum, total capital 14.75% against 14%. Non-performing loans doubled to Rs 7.5bn in a year, impairment charges rose sixfold, and no dividend was paid for 2025/26. At Rs 90.00 (CSE, 11 November 2026) it trades at 1.02x NAV (Rs 88.25) and 5.4x trailing earnings. Three methods put fair value at about Rs 80, so the price is about 13% above it. I'd buy at up to Rs 67.90 and treat under Rs 59.90 as a strong buy.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 49.6 | 74.7 | 109.3 | 74.1\nP/E method | 60 | 87.5 | 114 | 84.5\nResidual income | 48.5 | 80.2 | 132.2 | 81.1\nAverage | 52.7 | 80.8 | 118.5 | 79.9\n\nBusiness tests: 2 of 4 passed (returns, steady profit; fails capital and dividends), so it's weak: avoid for now.\n\n500-share plan\n200 shares up to Rs 79.90, 150 up to Rs 67.90, 150 up to Rs 59.90."
+  "fullText": "Summary: Vallibel Finance (VFIN.N0000) is a Colombo-based licensed finance company (vehicle loans, gold loans, leases and deposits) with Rs 210bn of assets, controlled by the Dhammika Perera group. At Rs 82.00 (CSE close, 3 December 2026) it trades at 0.93x NAV of Rs 88.25 and 4.9x trailing earnings, and pays no dividend. My fair value is Rs 80.64; buy at Rs 68.55 or lower, strong buy at Rs 60.48. It passes two of four business tests, so it stays in category 3 (avoid for now): a very profitable lender whose growth has used up its capital.\n\n**What happened**\n2025/26 was a year of extreme growth. Loans and leases rose 70% to Rs 156.5bn, funded mainly by borrowing (up from Rs 13.5bn to Rs 57.8bn) and deposits (up 24% to Rs 83.5bn). Group profit rose 36% to Rs 3.67bn (EPS Rs 15.12), ROE was about 20–22% and gross bad loans fell to 2.53%. But core capital fell from 16.54% to 10.55% against a 10% minimum, and no dividend was paid.\n\nThe six months to September 2026 kept the pace: profit up 31% to Rs 2.35bn (EPS Rs 8.96), net interest income up 44%, fee income doubled. The cost is showing. Gross non-performing loans reached Rs 7.53bn, up from Rs 3.52bn a year earlier, and impairment charges rose to Rs 886m from Rs 140m. A Rs 2.12bn rights issue at Rs 72 and a Rs 1.5bn subordinated loan only held core capital at 10.82% (total 14.75% against 14%), because loans grew another 10%.\n\n**Valuation (Rs per share, bear / base / bull, weighted 30/50/20)**\n- Justified price to book: 54.03 / 79.57 / 118.27 → 79.65\n- P/E on normal earnings: 67.78 / 92.82 / 127.32 → 92.21\n- Dividend model: 35.21 / 63.35 / 102.65 → 62.77\n- Residual income: 48.98 / 85.12 / 153.43 → 87.94\nAverage of the four: Rs 80.64 (first analysis: Rs 79.90).\n\n**Assumptions**\nCost of equity 19.7% / 18.2% / 16.7%, now from the site's standard formula (risk-free 8.24% + beta 0.97 × 10.28%); the first analysis used a hand-set 21% / 19% / 17.5%. Long-run ROE 14% / 17% / 20% and growth 5% / 6% / 7%, unchanged. 2026/27 group EPS Rs 15.50 / 17.50 / 19.00 against a Rs 18.36 run-rate (Q2 × 4). Next dividend Rs 0 / 1.50 / 2.75. With all profit kept and 19.9% ROE, supported growth is 19.9%, so every case is well within it.\n\nThe lower required return raised the value, while the bigger share count after the rights issue and rising bad loans held it back, so fair value barely moved. The price implies a long-run ROE of about 16.7%.\n\n**Business tests (2 of 4)**\n- Returns: pass, five-year average 18.6%, about 21% now.\n- Capital: fail; core capital 10.82% against a 10% minimum.\n- Steady profit: pass; profit every year, though it fell 54% in 2022/23.\n- Cash and dividends: fail; no dividend for 2025/26, and shareholders were asked for Rs 2.12bn instead.\n\n**Buy plan (500 shares)**\n150 at Rs 80.64 or less, 200 at Rs 68.55 or less, 150 at Rs 60.48 or less: about Rs 34,900 in total. This year's low was Rs 73.50 and the rights price Rs 72, so the buy price needs a 16% fall.\n\n**Management**\nThe Chairman and MD celebrate the growth, the lower bad-loan ratio and the rating upgrade, and promise capital well above the minimums, better asset quality and 100 branches by March 2027. The Rs 200bn asset milestone is already passed, but capital is still at the floor and bad loans have doubled, so two key promises have been missed so far.\n\n**What would change my view**\nHigher: capital rebuilt above 12% core without a cheap rights issue, bad loans levelling off, dividends resuming. Lower: another rights issue, bad loans above Rs 10bn, funding costs rising further, a fall in gold prices.\n\n**Uncertain**\nThe beta is a sector figure (one local 5-year beta found, 0.83). The interim reports don't print a non-performing ratio, so the 4.4% is my calculation on net loans. The September list names \"A. Sithampalam\" without a full name; I treated it as the same Sampath Bank account as June."
 }
