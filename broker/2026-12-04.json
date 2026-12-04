@@ -10,10 +10,12 @@
     576
   ],
   "commands": [
-    577
+    577,
+    597,
+    599
   ],
   "callsPriceDate": null,
-  "note": "No recommendation table, dividend card or company research note was posted, so there are no broker calls, targets or dividends to set against this site's fair values; the comparisons in the highlights are with foreign-flow and momentum names only (site prices are the CSE close of 4 Dec). Post 553 ('add LFIN.N0000') isn't broker content and wasn't summarised. Charts without figures in the Weekly Market Update (foreign flows by share, sector turnover, daily foreign turnover, insider deals, moving averages, RSI, overnight liquidity) are read against gridlines and marked ≈; the inflation figures are the latest chart labels (headline from the inflation chart, core from the real-interest-rate chart). The rupee/bond-yield news link couldn't be downloaded (HTTP 520), so the post's own text is used. Checks on the weekly report: (1) its text gives last week's net foreign outflow as 'LKR 53.7 Bn', but last week's purchases (Rs 305.1mn) less sales (Rs 358.8mn) is Rs 53.7mn; (2) the net-flow doughnut shows inflow Rs 261.38mn and outflow Rs 244.74mn (net Rs 16.64mn), while the headline tile says Rs 16.16mn and the text gives purchases Rs 568.5mn and sales Rs 552.4mn (net Rs 16.1mn); (3) last week's turnover is Rs 6.60bn on the tile but Rs 6.59bn in the text.",
+  "note": "Rewritten on request (/summary4 redo, sent twice) from the same four posts; site fair values are as of the rewrite (JKH.N0000 was revalued on 4 Dec to Rs 7.42 from Rs 13.20, DIST.N0000 to Rs 30.77) and prices are the CSE close of 4 Dec. No recommendation table, dividend card or company research note was posted, so there are no broker calls, targets or dividends to set against this site's fair values; the comparisons in the highlights are with foreign-flow and momentum names only. Post 553 ('add LFIN.N0000') isn't broker content and wasn't summarised. Charts without figures in the Weekly Market Update (foreign flows by share, sector turnover, daily foreign turnover, insider deals, moving averages, RSI, overnight liquidity) are read against gridlines and marked ≈. The 3-month T-bill label is partly hidden behind the 12-month label and reads ≈9.35%. The rupee/bond-yield news link couldn't be downloaded (HTTP 520), so the post's own text is used. Checks on the weekly report: (1) its text gives last week's net foreign outflow as 'LKR 53.7 Bn', but last week's purchases (Rs 305.1mn) less sales (Rs 358.8mn) is Rs 53.7mn; (2) the net-flow doughnut shows inflow Rs 261.38mn and outflow Rs 244.74mn (net Rs 16.64mn), while the headline tile says Rs 16.16mn and the text gives purchases Rs 568.5mn and sales Rs 552.4mn (net Rs 16.1mn); (3) last week's turnover is Rs 6.60bn on the tile but Rs 6.59bn in the text; (4) core inflation's latest label is 3.99% y/y on the inflation chart but 6.10% on the real-interest-rate chart, whose real rate (12-month T-bill 9.95% less 6.10% = 3.85%) uses the higher figure.",
   "highlights": [
     {
       "icon": "📉",
@@ -27,14 +29,14 @@
       "tone": "warn",
       "title": "Inflation climbing",
       "figure": "CCPI 9.40%",
-      "text": "The weekly report's latest labels put headline CCPI inflation at 9.40% y/y (8.30% a week ago) and core at 6.10% (5.60%). With the 12-month T-bill at 9.95%, the real rate narrowed to 3.85% from 4.35%, which leans toward higher rates."
+      "text": "Headline CCPI inflation's latest label is 9.40% y/y, up from 5.40% a few months earlier on the same chart. With the 12-month T-bill at 9.95%, the report's real rate is 3.85% (it uses core at 6.10%; the inflation chart itself shows core at 3.99%), which leans toward higher rates."
     },
     {
       "icon": "🌍",
       "tone": "warn",
       "title": "Foreigners buy JKH, sell DIAL",
       "figure": "JKH +Rs 0.18bn",
-      "text": "Foreigners were small net buyers (+Rs 16.2mn). John Keells (JKH.N0000) drew almost all the buying, while Dialog (DIAL.N0000) took the most selling for a second week (≈Rs 0.13bn). Both close above this site's fair value: JKH Rs 18.60 vs Rs 13.20, DIAL Rs 47.20 vs Rs 29.05."
+      "text": "Foreigners were small net buyers (+Rs 16.2mn). John Keells (JKH.N0000) drew almost all the buying and Dialog (DIAL.N0000) took the most selling (≈Rs 0.13bn). Both close far above this site's fair value: JKH Rs 18.60 vs Rs 7.42 (cut from Rs 13.20 today), DIAL Rs 47.20 vs Rs 29.05."
     },
     {
       "icon": "🏛️",
@@ -293,7 +295,7 @@
       },
       {
         "label": "Insider deals, trailing 90 days (≈, chart)",
-        "value": "bought: NHL ≈1.0, RHTL ≈0.7, DIMO ≈0.3, WATA ≈0.1, SPEN ≈0.05; sold: CARG ≈4.7, SIRA ≈1.2, AMSL ≈1.0, HNB ≈0.7, CHOT ≈0.55",
+        "value": "bought: NHL ≈1.0, RHTL ≈0.7, DIMO ≈0.3, WATA ≈0.1, SPEN ≈0.05; sold: CARG ≈4.7, SIRA ≈1.2, AMSL ≈1.0, HNB ≈0.7, CHOT ≈0.6",
         "unit": "Rs bn"
       },
       {
@@ -322,8 +324,8 @@
         "unit": "% y/y"
       },
       {
-        "label": "CCPI core inflation (latest label, real-rate chart)",
-        "value": "6.10",
+        "label": "CCPI core inflation, latest label (real-rate chart / inflation chart)",
+        "value": "6.10 / 3.99",
         "unit": "% y/y"
       },
       {
@@ -332,8 +334,8 @@
         "unit": "%"
       },
       {
-        "label": "3-month T-bill (chart label)",
-        "value": "9.35",
+        "label": "3-month T-bill (≈, label partly hidden)",
+        "value": "≈9.35",
         "unit": "%"
       },
       {
@@ -355,6 +357,11 @@
         "label": "Rupee spot close, 3 Dec",
         "value": "332.90/333.00 (flat)",
         "unit": "Rs per US$"
+      },
+      {
+        "label": "CCPI headline inflation, earlier label (same chart, ≈Sep–Oct 2026)",
+        "value": "5.40",
+        "unit": "% y/y"
       }
     ],
     "world": [
@@ -662,6 +669,10 @@
         },
         {
           "item": "Market highlights text (turnover, market cap, sectors, net foreign position)",
+          "status": "included"
+        },
+        {
+          "item": "Check: core inflation differs between the inflation and real-rate charts",
           "status": "included"
         }
       ]
