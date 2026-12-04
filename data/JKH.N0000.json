@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ticker": "JKH.N0000",
-  "analysisDate": "2026-11-10",
+  "analysisDate": "2026-12-04",
   "company": {
     "name": "John Keells Holdings PLC",
     "sector": "Diversified holdings",
@@ -18,25 +18,25 @@
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual reports 2024/25 and 2025/26",
-      "Interim financial statements to 31 Mar 2026, 30 Jun 2026 and 30 Sep 2026"
+      "Annual Report 2025/26 (audited)",
+      "Interim financial statements to 30 Jun 2026 and 30 Sep 2026"
     ]
   },
   "price": {
-    "value": 19.7,
-    "date": "2026-11-10",
+    "value": 18.6,
+    "date": "2026-12-04",
     "source": "CSE closing price",
-    "note": "Closed Rs 18.80 on 30 September 2026; range since April 2026 Rs 18.20–21.00 (2025/26: Rs 17.80–26.10)."
+    "note": "Range since April 2026 Rs 18.20–21.00 (Q1 high 21.00, low 18.20; Q2 high 20.40, low 18.70); 2025/26 range Rs 17.80–26.10."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "A blue chip with returns far below its cost of capital: at Rs 19.70 it's above fair value; wait for Rs 11.2 or lower",
-    "text": "John Keells Holdings (JKH.N0000) is Sri Lanka's largest listed group: ports and bunkering, Keells supermarkets, Elephant House drinks and ice cream, hotels, property, Nations Trust Bank and Union Assurance, and the new City of Dreams resort. At Rs 19.70 the share trades at 0.83x its NAV of Rs 23.60, so it passes your NAV rule, but at 19.3x trailing earnings it isn't cheap, because the group earns very little on its equity: return on equity was 3.4% in 2025/26 and has been 1–7.5% for ten years, while the group spent heavily on City of Dreams and the West Container Terminal. Those projects are now ramping up, and that is what the market is paying for. On a 16% cost of equity the four methods put fair value at about Rs 13.2, so the price is about 49% above it. I'd buy at up to about Rs 11.2 and treat under Rs 9.9 as a strong buy. First-half 2026/27 profit to shareholders jumped to Rs 5.2bn from Rs 0.8bn, but it fails two of the four business tests, so it is one to avoid for now unless returns clearly improve."
+    "headline": "Strong franchise, weak returns: at Rs 18.60 the share is well above a fair value of about Rs 7.4; buy only at Rs 6.3 or lower",
+    "text": "John Keells Holdings (JKH.N0000) is Sri Lanka's largest listed group: bunkering and ports, Keells supermarkets, BYD cars (50% owned), Elephant House drinks and ice cream, hotels, property, Union Assurance and a stake in Nations Trust Bank, plus the new City of Dreams resort. At Rs 18.60 it trades at 0.79x its NAV of Rs 23.60, but return on equity has been 1–7.5% for five years and is 4.4% over the last twelve months, against an 18.6% required return. The heavy spending on City of Dreams and the West Container Terminal is over (capex fell from Rs 57.5bn to Rs 20.7bn) and both are improving, which is what the market is paying for. Valued on the returns the group earns, even with ROE doubling to 9%, the five methods give about Rs 7.4 (Rs 7.42); buy up to Rs 6.30 and treat Rs 5.56 or less as a strong buy. The fair value is down from Rs 13.2 mainly because the required return is now worked out the site's standard way (18.6% instead of 16% typed by hand) and the hand-picked P/E of 14–22x is replaced by the P/E these returns justify. It still fails two of the four business tests: category 3, avoid for now (unchanged)."
   },
   "valuation": {
-    "fairValue": 13.2,
-    "buyPrice": 11.2,
-    "strongBuyPrice": 9.9,
+    "fairValue": 7.42,
+    "buyPrice": 6.3,
+    "strongBuyPrice": 5.56,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -47,16 +47,17 @@
       "bull": 20
     },
     "nav": 23.6,
-    "note": "Fair value weights the bear/base/bull averages of the four methods 30/50/20 (about 0.56x NAV). No sum of the parts was done."
+    "note": "Average of five methods, each weighted bear 30 / base 50 / bull 20: four from scripts/valuation.py (price to book, residual income, P/E, dividends) at an 18.6% cost of equity, and price to NAV on the share's own history by hand. About 0.31x NAV."
   },
   "dividend": {
-    "perShare": 0.25,
-    "label": "paid in 2025/26",
-    "source": "Annual report 2025/26, note 20",
+    "perShare": 0.3,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, p. 21 (three dividends of Rs 0.10)",
+    "note": "The income statement shows Rs 0.25 paid during 2025/26.",
     "latest": {
       "perShare": 0.1,
       "label": "first interim for 2026/27",
-      "source": "Interim to 30 Sep 2026, PDF p. 3"
+      "source": "Interim to 30 Sep 2026, p. 28 (note 14.2)"
     }
   },
   "keyMetrics": [
@@ -70,76 +71,80 @@
     {
       "id": "pnav",
       "label": "Price to NAV",
-      "value": 0.83,
+      "value": 0.79,
       "unit": "x",
-      "note": "Passes your NAV rule"
+      "note": "At Rs 18.60"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 19.3,
+      "value": 18.2,
       "unit": "x",
-      "note": "Trailing EPS about Rs 1.02"
+      "note": "Twelve-month EPS Rs 1.02"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 3.4,
+      "value": 4.4,
       "unit": "%",
-      "note": "2025/26; trailing about 4.3%"
+      "note": "Twelve months to Sep 2026; 3.4% in 2025/26"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield",
-      "value": 1.3,
+      "value": 1.6,
       "unit": "%",
-      "note": "Rs 0.25 paid in 2025/26"
+      "note": "Rs 0.30 declared for 2025/26"
     },
     {
       "id": "payout",
       "label": "Payout ratio",
       "value": 32,
       "unit": "%",
-      "note": "2025/26"
+      "note": "Group, 2025/26 (p. 25)"
     },
     {
       "id": "netDebtEquity",
       "label": "Net debt / equity",
-      "value": 0.31,
+      "value": 0.37,
       "unit": "x",
-      "note": "31 Mar 2026, excluding leases"
+      "note": "30 Sep 2026, with leases; company's own figure 0.31x without leases (Mar 2026)"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Required return",
+      "value": 18.6,
+      "unit": "%",
+      "note": "Beta 1.01"
     },
     {
       "id": "ebitdaGrowth",
       "label": "EBITDA growth (H1)",
       "value": 11,
       "unit": "%",
-      "note": "Rs 34.65bn in April–September 2026"
-    },
-    {
-      "id": "marketCap",
-      "label": "Market cap",
-      "value": 349,
-      "unit": "Rs bn",
-      "display": "~Rs 349bn"
+      "note": "Rs 34.65bn, company definition"
     }
   ],
   "highlights": [
     {
       "title": "First half of 2026/27 (unaudited)",
-      "text": "Revenue rose 10% to Rs 283.7bn and group EBITDA 11% to Rs 34.65bn. Profit to shareholders rose to Rs 5.23bn (EPS Rs 0.30) from Rs 0.85bn (Rs 0.05). Q2 profit to shareholders was Rs 5.17bn against Rs 1.65bn."
+      "text": "Revenue up 10% to Rs 283.7bn; company EBITDA up 11% to Rs 34.65bn; profit before tax up 10% to Rs 12.0bn. Profit to shareholders Rs 5.23bn (EPS Rs 0.30) against Rs 0.85bn (Rs 0.05), because less of the profit now comes from JKCG, which is only 50% owned."
     },
     {
       "title": "What drove it",
-      "text": "Ports and bunkering EBITDA nearly tripled (the West Container Terminal is beyond phase 1 capacity; bunkering volumes up 31%). City of Dreams turned EBITDA-positive, property sales at Cinnamon Life and Tri-Zen were booked, and Nations Trust Bank's profit rose."
+      "text": "Transport EBITDA nearly tripled to Rs 9.9bn: bunkering volumes up 31% with better margins, and the West Container Terminal handled 502,351 boxes in Q2, beyond its phase 1 capacity. City of Dreams EBITDA turned positive (Rs 729mn against a Rs 1.06bn loss). Associates' profit up 79% (ports, NTB with a one-off tax credit)."
     },
     {
       "title": "What held it back",
-      "text": "John Keells CG Auto (BYD cars, 50% owned) fell back from last year's one-off rush of vehicle imports, cutting retail EBITDA 37%. Maldives resorts and Colombo hotels earned less as the Middle East conflict disrupted travel. City of Dreams still lost Rs 1.19bn before tax in Q2."
+      "text": "JKCG fell back from last year's pent-up demand and the May 2026 duty surcharge: retail EBITDA down 37%. Leisure outside City of Dreams fell 78% in H1 on the Middle East conflict. City of Dreams still lost Rs 1.19bn before tax in Q2. Operating profit before associates fell 8%."
     },
     {
-      "title": "Balance sheet and cash",
-      "text": "NAV per share Rs 23.60. Net debt about 31% of equity (March 2026), interest cover 2.5x. Operating cash flow was Rs 18.8bn in the half, against Rs 2.8bn a year earlier. Management says the big investment phase is over and the group should now generate net positive cash."
+      "title": "Cash and debt",
+      "text": "Operating cash Rs 18.8bn (Rs 10.4bn of it policyholder money at Union Assurance); capex Rs 7.0bn. Borrowings excluding leases rose to Rs 244.7bn from Rs 238.1bn; net debt with leases about Rs 156.6bn. Guarantees rose to Rs 20.6bn over the JKCG Customs dispute."
+    },
+    {
+      "title": "Health checks",
+      "text": "Piotroski 6 of 9, Altman Z″ 1.79 (grey zone, held down by thin working capital), Beneish −2.00 (borderline only because sales grew 67% with JKCG). No red flags."
     }
   ],
   "history": {
@@ -170,7 +175,7 @@
           null,
           null,
           "Recurring Rs 0.75",
-          "Trailing"
+          "Twelve months to Sep 2026"
         ]
       },
       {
@@ -183,7 +188,7 @@
           3.2,
           1.0,
           3.4,
-          4.3
+          4.4
         ],
         "notes": [
           null,
@@ -191,7 +196,7 @@
           null,
           null,
           null,
-          "Trailing, approximate"
+          "Twelve months to Sep 2026"
         ]
       },
       {
@@ -204,7 +209,7 @@
           28.1,
           63.1,
           23.9,
-          19.3
+          18.2
         ],
         "notes": [
           "Year-end, split-adjusted",
@@ -212,7 +217,7 @@
           "Year-end, split-adjusted",
           "Year-end",
           "Year-end",
-          "At Rs 19.70"
+          "At Rs 18.60"
         ]
       },
       {
@@ -242,232 +247,682 @@
     {
       "method": "NAV",
       "value": "Rs 23.60",
-      "reading": "30 September 2026. The price is 0.83x NAV, so it passes your NAV rule. Much of the book value is new hotel, casino and port assets that don't yet earn a full return."
+      "reading": "30 Sep 2026. The price is 0.79x NAV, within the 0.73–0.96x range of the last five year-ends. About Rs 376bn of land and buildings are at valuers' fair value."
     },
     {
       "method": "Return on equity",
-      "value": "3.4%",
-      "reading": "2025/26. Ten-year range 1.0–11.1%; last above 10% in 2017/18. About 4.3% on trailing profit."
+      "value": "4.4%",
+      "reading": "Twelve months to Sep 2026; 3.4% in 2025/26 and 1–7.5% since 2021/22. Management's group ROCE is 9%, 17% excluding City of Dreams."
     },
     {
       "method": "P/E",
-      "value": "19.3x",
-      "reading": "On trailing EPS of about Rs 1.02. Year-end: 23.9x (2025/26), 63x (2024/25), 28x (2023/24), 12–13x in 2021/22–2022/23."
+      "value": "18.2x",
+      "reading": "On twelve-month EPS of Rs 1.02 (Rs 1.16 on Q2 × 4). The P/E a 9% ROE and 18.6% required return justify is about 3.3x."
     },
     {
       "method": "Dividends",
-      "value": "1.3% yield",
-      "reading": "Rs 0.25 paid in 2025/26; first interim of Rs 0.10 for 2026/27 declared. Too small to value the share on."
+      "value": "1.6% yield",
+      "reading": "Rs 0.30 declared for 2025/26, up from Rs 0.15; first interim of Rs 0.10 for 2026/27. Payout 32% of group profit."
     },
     {
       "method": "Debt",
-      "value": "Net debt 31% of equity",
-      "reading": "About Rs 245bn of borrowings excluding leases at 30 September 2026, partly offset by cash and investments. Interest cover 2.5x in 2025/26."
-    },
-    {
-      "method": "EBITDA",
-      "value": "Rs 78bn recurring",
-      "reading": "2025/26, up 71%, including a one-off Rs 18bn from JKCG. First half of 2026/27 Rs 34.65bn, up 11%."
+      "value": "Net debt 0.37x equity",
+      "reading": "Rs 244.7bn of borrowings and Rs 36.3bn of leases against Rs 124.3bn of cash and short-term investments (part of which backs insurance policies). Net debt to EBITDA about 2.7x on code-worked twelve-month figures; management quotes 1.7x."
     }
   ],
   "models": [
     {
       "id": "pb",
       "name": "Justified price to book",
-      "bear": 3.93,
-      "base": 9.44,
-      "bull": 17.7,
-      "weighted": 9.44,
-      "comment": "Book value times (long-run ROE − growth) ÷ (cost of equity − growth). With ROE far below the cost of equity, this is harsh: 0.17x / 0.4x / 0.75x NAV."
+      "bear": 2.93,
+      "base": 6.94,
+      "bull": 12.76,
+      "weighted": 6.9,
+      "comment": "Book Rs 23.60 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 6% / 9% / 12%, growth 4% / 5% / 6%, cost of equity 20.1% / 18.6% / 17.1% (0.12x / 0.29x / 0.54x book). Harsh, because ROE stays far below the required return."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 3.5,
-      "base": 7.23,
-      "bull": 13.97,
-      "weighted": 7.46,
-      "comment": "ROE rising from 4.5% / 5.5% / 6.5% to 7% / 10% / 13% over five years as City of Dreams and the port terminal mature."
+      "bear": 2.6,
+      "base": 4.61,
+      "bull": 8.05,
+      "weighted": 4.7,
+      "comment": "Book Rs 23.60 plus profit above the 18.6% required return: ROE moves from the twelve-month 4.4% to 6% / 9% / 12% over ten years, 35% paid out, then excess returns grow at 4% / 5% / 6%. Negative excess returns pull it below book; it needs a 18–19% ROE to reach today's price."
     },
     {
       "id": "pe",
-      "name": "P/E method",
-      "bear": 11.2,
-      "base": 18.0,
-      "bull": 26.4,
-      "weighted": 17.64,
-      "comment": "2026/27 EPS of Rs 0.80 / 1.00 / 1.20 times 14 / 18 / 22, roughly the market's range when profits recovered."
+      "name": "Justified P/E",
+      "bear": 1.76,
+      "base": 3.43,
+      "bull": 5.41,
+      "weighted": 3.33,
+      "comment": "2026/27 EPS Rs 0.85 / 1.05 / 1.20 at the justified forward P/E (1 − g ÷ ROE) ÷ (cost of equity − g): 2.1x / 3.3x / 4.5x. Base 9.5% below the Rs 1.16 run-rate (Q2 × 4, helped by a one-off NTB tax credit). Replaces the 14–22x picked by hand on 10 Nov, which a 7–13% ROE doesn't justify."
     },
     {
-      "id": "ev",
-      "name": "EV / EBITDA",
-      "bear": 12.28,
-      "base": 18.71,
-      "bull": 26.37,
-      "weighted": 18.31,
-      "comment": "Group EBITDA of Rs 65bn / 72bn / 80bn for 2026/27 at 6x / 7x / 8x, less about Rs 172bn of net debt and other claims (2025/26 EV less market value)."
+      "id": "ddm",
+      "name": "Dividend model (two-stage)",
+      "bear": 1.81,
+      "base": 3.32,
+      "bull": 5.32,
+      "weighted": 3.27,
+      "comment": "Dividend Rs 0.30 / 0.35 / 0.40 next year, growing 4% / 8% / 10% for five years, then the stable payout 1 − g ÷ ROE on EPS growing at 4% / 5% / 6%, at the cost of equity."
+    },
+    {
+      "id": "nav",
+      "name": "Price to NAV (history)",
+      "bear": 16.52,
+      "base": 18.88,
+      "bull": 22.42,
+      "weighted": 18.88,
+      "comment": "By hand: NAV Rs 23.60 × 0.70x / 0.80x / 0.95x, the range of year-end price to NAV since 2022 (0.73–0.96x). A market-relative check, not a value from the business's returns; it is what keeps the fair value from being lower."
     }
   ],
-  "modelsNote": "JKH's cash flow has been swamped by investment in City of Dreams and the port terminal, so a cash-flow DCF isn't reliable yet; EV/EBITDA stands in for a cash-flow view. A dividend model doesn't suit a group paying Rs 0.25 a share. No sum of the parts using listed subsidiaries' prices was done.",
+  "modelsNote": "Four methods computed by scripts/valuation.py from modelInputs at an 18.6% cost of equity, plus price to NAV on the share's own history by hand. No whole-company DCF: operating cash includes the growth in Union Assurance's policyholder liabilities (Rs 15.3bn in 2025/26) and JKCG's inventory swings, so cash flow doesn't measure the business. No sum of the parts using listed subsidiaries' prices was done. Growth check: supported growth 5.5% (reinvestment 117% × return on capital 4.7%); the base 8% and bull 10% dividend growth are above it because City of Dreams and the port terminal are already built. Ratio check (docs/ratio-ranges.md): beta 1.01 and cost of equity 18.6% in range; ROE below 15% explained in the Long-run ROE input; WACC 14.3% below the cost of equity. Base EPS is 9.5% below the run-rate, within the 10% rule.",
   "scenarios": {
     "assumptions": [
       {
         "label": "Cost of equity",
-        "bear": "17%",
-        "base": "16%",
-        "bull": "15%"
+        "bear": "20.1%",
+        "base": "18.6%",
+        "bull": "17.1%"
       },
       {
         "label": "Long-run ROE",
-        "bear": "7%",
-        "base": "10%",
-        "bull": "13%"
-      },
-      {
-        "label": "Return on equity path",
-        "bear": "4.5% rising to 7%",
-        "base": "5.5% rising to 10%",
-        "bull": "6.5% rising to 13%"
+        "bear": "6%",
+        "base": "9%",
+        "bull": "12%"
       },
       {
         "label": "Long-term growth",
-        "bear": "5%",
-        "base": "6%",
-        "bull": "7%"
+        "bear": "4%",
+        "base": "5%",
+        "bull": "6%"
       },
       {
-        "label": "EPS 2026/27 × P/E",
-        "bear": "0.80 × 14",
-        "base": "1.00 × 18",
-        "bull": "1.20 × 22"
+        "label": "EPS 2026/27",
+        "bear": "Rs 0.85",
+        "base": "Rs 1.05",
+        "bull": "Rs 1.20"
       },
       {
-        "label": "EBITDA 2026/27 × multiple",
-        "bear": "Rs 65bn × 6",
-        "base": "Rs 72bn × 7",
-        "bull": "Rs 80bn × 8"
+        "label": "Dividend next year, then growth for 5 years",
+        "bear": "Rs 0.30, 4%",
+        "base": "Rs 0.35, 8%",
+        "bull": "Rs 0.40, 10%"
+      },
+      {
+        "label": "Price to NAV",
+        "bear": "0.70x",
+        "base": "0.80x",
+        "bull": "0.95x"
       }
     ],
     "averages": {
-      "bear": 7.73,
-      "base": 13.34,
-      "bull": 21.11
+      "bear": 5.12,
+      "base": 7.44,
+      "bull": 10.79
     },
-    "common": "The same cost of equity as Hayleys: Sri Lankan government bonds yield about 11–12%, plus a premium for equity. Payout 30%. Management's own figure is a 17% return on capital outside City of Dreams; the bull case assumes City of Dreams gets the group close to that."
+    "common": "Cost of equity = 8.24% risk-free + beta 1.01 × (4.2% mature premium + 6.08% Sri Lanka premium). Residual income starts from the twelve-month ROE of 4.4% with 35% paid out. NAV Rs 23.60 at 30 September 2026."
   },
   "sensitivity": {
-    "title": "Residual income base case, Rs per share",
+    "title": "Residual income, Rs per share",
     "rowLabel": "Cost of equity",
     "columnLabel": "Long-run ROE",
     "rows": [
-      "15%",
-      "16%",
-      "17%"
+      "17.1%",
+      "18.6%",
+      "20.1%"
     ],
     "columns": [
-      "7%",
-      "10%",
-      "13%"
+      "6%",
+      "9%",
+      "12%",
+      "15%"
     ],
     "values": [
       [
-        3.66,
-        8.2,
-        13.88
+        2.75,
+        5.33,
+        8.37,
+        11.93
       ],
       [
-        3.37,
-        7.23,
-        12.03
+        2.5,
+        4.61,
+        7.09,
+        9.98
       ],
       [
-        3.13,
-        6.44,
-        10.55
+        2.29,
+        4.05,
+        6.1,
+        8.48
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Even a 13% long-run ROE gives only about Rs 11–14; today's Rs 19.70 needs ROE in the mid-teens, or investors accepting a lower return."
+    "note": "Even a 15% long-run ROE gives about Rs 10; today's Rs 18.60 needs ROE of about 18–19% at an 18.6% required return, or investors accepting a much lower return."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 13.0
+        "maxPrice": 7.4
       },
       {
         "shares": 150,
-        "maxPrice": 11.2
+        "maxPrice": 6.3
       },
       {
         "shares": 150,
-        "maxPrice": 10.0
+        "maxPrice": 5.55
       }
     ],
-    "averagePrice": 11.56,
-    "totalCost": 5780,
-    "note": "About Rs 5,780 in total, against Rs 9,850 for 500 shares at Rs 19.70. At this share price 500 shares is a small position; scale the tiers up in the same proportions if you want more.",
-    "realism": "The range since April 2026 is Rs 18.20–21.00 and the 2025/26 low was Rs 17.80. Rs 11.2 is about 43% below today's price and well below anything seen in the last two years (year-end prices were Rs 14.00–14.50 in 2022 and 2023, split-adjusted). It would take a market crash or a profit setback."
+    "averagePrice": 6.52,
+    "totalCost": 3257.5,
+    "note": "About Rs 3,260 in total, against Rs 9,300 for 500 shares at Rs 18.60. Start only if returns improve enough to lift the fair value, or the price falls into the tiers.",
+    "realism": "Not realistic on today's market: the range since April 2026 is Rs 18.20–21.00 and the 2025/26 low was Rs 17.80; split-adjusted year-end prices have not been below Rs 14.00 since 2021. Rs 6.30 is 66% below today's price. Watch for ROE moving towards 9–10% instead."
   },
   "changeMyView": {
     "higher": [
-      "City of Dreams reaching a profit after interest and depreciation, with the casino's variable rent starting.",
-      "The West Container Terminal's full capacity (December 2026) lifting the port profit share.",
+      "City of Dreams making a profit after interest and depreciation, with the casino's variable rent starting.",
+      "The West Container Terminal at full capacity from December 2026 lifting the port profit share for a full year.",
       "Group ROE above 8% for a full year without one-off vehicle sales.",
-      "Debt falling as management promises net positive cash flow.",
-      "Lower interest rates, which would lower the cost of equity."
+      "Net debt falling, as management promised when the investment phase ended.",
+      "A lower required return (bond yields, Sri Lanka's country premium) would raise every method."
     ],
     "lower": [
       "City of Dreams staying loss-making after depreciation and interest.",
-      "Vehicle import curbs or duty changes hitting JKCG further.",
-      "Tourism disrupted by the Middle East conflict.",
-      "New large investments that delay cash returns again.",
-      "Rupee weakness raising costs on the US-dollar City of Dreams loan."
+      "JKCG's Customs dispute or the duty surcharge cutting vehicle sales further.",
+      "Tourism hit by a long Middle East conflict.",
+      "New large projects (Vauxhall DSTRCT, more terminals) delaying cash returns again.",
+      "Rupee weakness raising the cost of the USD 150mn City of Dreams loan."
     ]
   },
   "quality": {
     "rating": "weak",
     "passed": 2,
     "outOf": 4,
-    "reason": "A strong franchise, but returns on equity have been far too low for years.",
-    "assessed": "2026-11-10",
+    "reason": "A strong franchise with a sound balance sheet, but returns on equity have been far too low for years and recent profit leaned on a one-off vehicle boom.",
+    "assessed": "2026-12-04",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": false,
-        "value": "3.4%",
-        "note": "Between 1% and 7.5% every year since 2018/19."
+        "value": "4.4%",
+        "note": "Twelve months to Sep 2026; 3.4% in 2025/26 and 1–7.5% each year since 2021/22."
       },
       {
         "id": "debt",
         "label": "Net debt no more than equity",
         "pass": true,
-        "value": "0.31x equity",
-        "note": "Excluding leases; interest cover 2.5x."
+        "value": "0.37x equity",
+        "note": "Net debt Rs 156.6bn including leases at 30 Sep 2026 against owners' equity of Rs 418.6bn; interest cover 2.5x in 2025/26."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": false,
         "value": "Uneven",
-        "note": "No full-year loss, but EPS fell to Rs 0.32 in 2024/25 and 2025/26 relied on a one-off rush of vehicle sales."
+        "note": "No full-year loss, but EPS fell to Rs 0.32 in 2024/25, and 2025/26 relied on JKCG's one-off rush of vehicle imports (Rs 18.3bn of EBITDA)."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": true,
-        "value": "Positive",
-        "note": "Operating cash flow Rs 25.9bn in 2025/26 against Rs 22.1bn profit; Rs 18.8bn in H1 2026/27."
+        "value": "Yes, with a caveat",
+        "note": "Operating cash Rs 25.9bn in 2025/26 and Rs 18.8bn in H1 2026/27 against profit of Rs 22.1bn and Rs 6.6bn; but Rs 15.3bn and Rs 10.4bn of those were Union Assurance policyholder money. Without it, 2025/26 was weak (JKCG stock), H1 2026/27 strong."
       }
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2024/25 and 2025/26 annual reports and the 2026 interim reports. The interim figures are unaudited, and the price is from 2026-11-10 (CSE closing price), so check it before ordering. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025/26 annual report and the 2026/27 interim reports. The interim figures are unaudited, and the price is the CSE close of 2026-12-04, so check it before ordering. This is analysis, not personal financial advice."
   },
-  "fullText": "Summary: John Keells Holdings (JKH.N0000) is Sri Lanka's largest listed group: ports and bunkering, Keells supermarkets, Elephant House drinks and ice cream, hotels, property, Nations Trust Bank and Union Assurance, and the new City of Dreams resort. At Rs 19.70 the share trades at 0.83x its NAV of Rs 23.60, so it passes your NAV rule, but at 19.3x trailing earnings it isn't cheap, because the group earns very little on its equity: return on equity was 3.4% in 2025/26 and has been 1–7.5% for ten years, while the group spent heavily on City of Dreams and the West Container Terminal. Those projects are now ramping up, and that is what the market is paying for. On a 16% cost of equity the four methods put fair value at about Rs 13.2, so the price is about 49% above it. I'd buy at up to about Rs 11.2 and treat under Rs 9.9 as a strong buy. First-half 2026/27 profit to shareholders jumped to Rs 5.2bn from Rs 0.8bn, but it fails two of the four business tests, so it is one to avoid for now unless returns clearly improve.\n\nPrice and key figures\nPrice: Rs 19.70 (CSE closing price, 2026-11-10). It closed at Rs 18.80 on 30 September 2026 and has traded between Rs 18.20 and Rs 21.00 since April 2026.\nFirst half of 2026/27 (April–September, unaudited): revenue Rs 283.7bn (up 10%), EBITDA Rs 34.65bn (up 11%), profit before tax Rs 12.0bn (up 10%), profit to shareholders Rs 5.23bn against Rs 0.85bn; EPS Rs 0.30 against Rs 0.05.\nBy business (H1 EBITDA): transport Rs 9.9bn (up 184%: bunkering and the West Container Terminal); retail Rs 10.9bn (down 37%: supermarkets up 8%, JKCG down 55%); financial services Rs 5.6bn (up 29%); consumer foods Rs 3.5bn (up 19%); property Rs 1.8bn; leisure Rs 1.2bn (City of Dreams Rs 0.7bn against a Rs 1.1bn loss).\n2025/26 (audited): revenue Rs 528.9bn (up 67%), recurring EBITDA Rs 78.0bn (up 71%, of which Rs 18.3bn from JKCG), profit to shareholders Rs 13.6bn, EPS Rs 0.77 (recurring Rs 0.75), ROE 3.4%, dividend paid Rs 0.25.\nTen-year record: EPS (split-adjusted) Rs 1.00–1.29 in 2016/17–2017/18, then Rs 0.29–1.25 since; ROE 1–7.5% since 2018/19. The group has invested heavily: total debt rose from Rs 23bn in 2017 to Rs 273bn in 2026.\nNAV Rs 23.60 per share; price to NAV 0.83x.\n\nValuation (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 3.93 | 9.44 | 17.7 | 9.44\nResidual income | 3.5 | 7.23 | 13.97 | 7.46\nP/E method | 11.2 | 18.0 | 26.4 | 17.64\nEV / EBITDA | 12.28 | 18.71 | 26.37 | 18.31\nAverage | 7.73 | 13.34 | 21.11 | 13.2\nFair value Rs 13.2 (weights 30/50/20), buy price Rs 11.2 (15% below), strong buy Rs 9.9 (25% below).\nThe two book-value methods say Rs 7–9 because JKH earns far less than the 16% an investor should demand. The two market methods (P/E and EV/EBITDA) say about Rs 18, close to today's price, because they assume the market keeps valuing JKH as it does now. Fair value sits between them.\n\nAssumptions\nCost of equity 17% / 16% / 15%; long-run ROE 7% / 10% / 13%; growth 5% / 6% / 7%; 2026/27 EPS Rs 0.80 / 1.00 / 1.20 at 14x / 18x / 22x; EBITDA Rs 65bn / 72bn / 80bn at 6x / 7x / 8x less Rs 172bn of net claims.\n\nBuy plan (500 shares)\n200 at up to Rs 13.00, 150 at up to Rs 11.2, 150 at up to Rs 10.00.\nThe range since April 2026 is Rs 18.20–21.00 and the 2025/26 low was Rs 17.80. Rs 11.2 is about 43% below today's price and well below anything seen in the last two years (year-end prices were Rs 14.00–14.50 in 2022 and 2023, split-adjusted). It would take a market crash or a profit setback.\n\nWhat would change my view\nHigher: City of Dreams reaching a profit after interest and depreciation, with the casino's variable rent starting.; The West Container Terminal's full capacity (December 2026) lifting the port profit share.; Group ROE above 8% for a full year without one-off vehicle sales.; Debt falling as management promises net positive cash flow.; Lower interest rates, which would lower the cost of equity.\nLower: City of Dreams staying loss-making after depreciation and interest.; Vehicle import curbs or duty changes hitting JKCG further.; Tourism disrupted by the Middle East conflict.; New large investments that delay cash returns again.; Rupee weakness raising costs on the US-dollar City of Dreams loan.\n\nBusiness tests: 2 of 4 passed (debt and cash pass; return on equity and steady profit fail), so it's in 'avoid for now'. The test to watch is return on equity: if City of Dreams and the port lift it to 10% or more, the picture changes."
+  "fullText": "**Summary**\nJohn Keells Holdings (JKH.N0000) is Sri Lanka's largest listed group: bunkering and ports, Keells supermarkets, BYD cars through John Keells CG Auto (JKCG, 50% owned), Elephant House drinks and ice cream, hotels in Sri Lanka and the Maldives, property, Union Assurance and a stake in Nations Trust Bank, and the new City of Dreams integrated resort. At Rs 18.60 (CSE close, 4 December 2026) the share trades at 0.79x NAV of Rs 23.60 and 18.2x twelve-month earnings.\n\nThe problem is returns. Return on equity was 3.4% in 2025/26 and 4.4% over the twelve months to September 2026, and between 1% and 7.5% every year since 2021/22, while a shareholder should demand about 18.6% (beta 1.01). The big projects are finished: capex fell from Rs 57.5bn to Rs 20.7bn, City of Dreams turned EBITDA-positive and the West Container Terminal is already beyond its phase 1 capacity. That recovery is what the market pays for.\n\nValued on the returns the group earns, even allowing ROE to double to 9% in the base case, the five methods give a fair value of about Rs 7.42. Buy price Rs 6.30 (15% below), strong buy Rs 5.56 (25% below). The share is about 150% above fair value. It passes two of the four business tests (debt and cash), so it stays in category 3, avoid for now.\n\nWhy the fair value fell from Rs 13.2 (10 November): the figures barely changed. The required return is now worked out the site's standard way (CAPM with a beta of 1.01: 18.6%, instead of 16% typed by hand); the P/E method now uses the P/E a 6–12% ROE justifies (2–4.5x) instead of 14–22x picked by hand; the EV/EBITDA method, which isn't one of the site's published formulas, was replaced by the dividend model and price to NAV.\n\n**Price and key figures**\nPrice Rs 18.60 (CSE close, 4 Dec 2026). Range since April 2026 Rs 18.20–21.00; 2025/26 Rs 17.80–26.10.\n2025/26 (audited): revenue Rs 528.9bn (up 67%, JKCG's first full year); results from operations Rs 43.0bn; profit before tax Rs 37.7bn; profit to shareholders Rs 13.64bn (recurring Rs 13.24bn); EPS Rs 0.77; dividends declared Rs 0.30.\nFirst half of 2026/27 (unaudited): revenue Rs 283.7bn (up 10%); company EBITDA Rs 34.65bn (up 11%); profit before tax Rs 12.0bn (up 10%); profit to shareholders Rs 5.23bn against Rs 0.85bn; EPS Rs 0.30 (Q2 Rs 0.29). First interim dividend Rs 0.10.\nBalance sheet at 30 Sep 2026: owners' equity Rs 418.6bn; borrowings Rs 244.7bn; leases Rs 36.3bn; cash and short-term investments Rs 124.3bn (part of it Union Assurance's policyholder assets); net debt about Rs 156.6bn, 0.37x equity.\n\n**By business (H1 2026/27 EBITDA, company definition)**\n- Transportation Rs 9.9bn (up 184%): bunkering volumes up 31% with better margins; the West Container Terminal handled 502,351 boxes in Q2.\n- Retail Rs 10.9bn (down 37%): supermarkets Rs 5.2bn (up 8%, same-store sales up 13%); JKCG and office automation Rs 5.7bn (down 55%) after last year's pent-up demand and the May 2026 duty surcharge.\n- Financial services Rs 5.6bn (up 29%): NTB, including a one-off tax credit from the HSBC retail purchase.\n- Consumer foods Rs 3.5bn (up 19%).\n- Property Rs 1.8bn (up 420%): Cinnamon Life and Tri-Zen unit sales.\n- Leisure Rs 1.2bn: City of Dreams Rs 729mn (from a Rs 1.06bn loss); other hotels down 78% on Middle East travel disruption.\n\n**Valuation (Rs per share: bear / base / bull → weighted)**\n- Justified price to book: 2.93 / 6.94 / 12.76 → 6.90.\n- Residual income: 2.60 / 4.61 / 8.05 → 4.70.\n- Justified P/E: 1.76 / 3.43 / 5.41 → 3.33.\n- Dividend model: 1.81 / 3.32 / 5.32 → 3.27.\n- Price to NAV (history): 16.52 / 18.88 / 22.42 → 18.88.\nFair value Rs 7.42 (average), buy Rs 6.30, strong buy Rs 5.56.\nThe four return-based methods agree that a 9% ROE is worth only 0.2–0.3x book at an 18.6% required return. Price to NAV on the share's own history is the only method near today's price; it says what the market usually pays, not what the returns are worth. No whole-company DCF: operating cash includes Union Assurance's policyholder money (Rs 15.3bn in 2025/26) and JKCG's stock swings.\n\n**Assumptions**\n- Cost of equity 20.1% / 18.6% / 17.1%: 8.24% risk-free + 1.01 × (4.2% + 6.08%). Beta from the industry groups' sector betas weighted by 2025/26 EBITDA; only one local 5-year beta could be found (0.23), so the sector figure is used.\n- Long-run ROE 6% / 9% / 12%: history 1–7.5%; management's ROCE 9% for the group and 17% outside City of Dreams.\n- Long-term growth 4% / 5% / 6%, below the 8.24% risk-free rate and the 12.24% bond yield.\n- 2026/27 EPS Rs 0.85 / 1.05 / 1.20 against a run-rate of Rs 1.16 (Q2 × 4, helped by a one-off NTB tax credit and an exchange gain) and Rs 1.02 over twelve months.\n- Dividend Rs 0.30 / 0.35 / 0.40, growing 4% / 8% / 10% for five years. Supported growth is 5.5% (reinvestment 117% × return on capital 4.7%); the base and bull are above it because City of Dreams and the terminal are already built and paid for.\n- Price to NAV 0.70x / 0.80x / 0.95x (year-ends since 2022: 0.73–0.96x).\n\n**Business tests (2 of 4)**\n- Return on equity 15%+: fail (4.4%).\n- Net debt no more than equity: pass (0.37x).\n- Steady profit: fail (EPS Rs 0.32 in 2024/25; 2025/26 leaned on JKCG's one-off vehicle boom).\n- Profit into cash: pass, with a caveat: operating cash includes policyholder money; without it 2025/26 was weak (JKCG stock), the first half of 2026/27 strong.\nHealth checks: Piotroski 6/9, Altman Z″ 1.79 (grey zone, thin working capital), Beneish −2.00 (borderline only on 67% sales growth from JKCG). No red flags.\n\n**Management and plans**\nThe Chairperson says the investment phase is over and the group moves from spending to cash generation, with gradual deleveraging. So far: the terminal and City of Dreams are on track, but borrowings excluding leases rose Rs 6.6bn in the first half, as overdrafts replaced long-term loans repaid. Supermarkets opened 4 net outlets in six months against a plan of at least 10 a year. Vauxhall DSTRCT has 241 of 749 flats sold; building starts in Q4 2026/27.\n\n**Shareholders**\nHWIC Asia Fund (Fairfax) 26.5%, Melstacorp 8.0%, public 72.4% (47,250 holders). In the September quarter the Employees' Provident Fund bought 169.8mn shares and Mr S E Captain sold 86.8mn. The Chairperson's holding rose by 5.7mn to 144.9mn.\n\n**Buy plan (500 shares)**\n200 at up to Rs 7.40, 150 at up to Rs 6.30, 150 at up to Rs 5.55: average about Rs 6.52, about Rs 3,260 in total (Rs 9,300 at today's price). Not realistic on today's market: the share hasn't been below Rs 14 (split-adjusted) at a year-end since 2021. The more likely route to a buy is the fair value rising: each extra point of long-run ROE adds roughly Rs 0.8 to residual income.\n\n**What would change the view**\nHigher: City of Dreams profitable after interest and depreciation; a full year of the terminal at capacity; ROE above 8% without vehicle one-offs; falling net debt; a lower required return.\nLower: City of Dreams still loss-making; more vehicle import curbs or the Customs dispute; a long Middle East conflict; new big projects; a weaker rupee on the USD 150mn resort loan.\n",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 20.1,
+      "base": 18.6,
+      "bull": 17.1
+    },
+    "wacc": {
+      "bear": 15.3,
+      "base": 14.3,
+      "bull": 13.3
+    },
+    "debtWeight": 32.2,
+    "shares": 17741.205,
+    "netDebt": 156.645,
+    "pb": {
+      "book": 23.6,
+      "bear": {
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 0.85,
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 1.05,
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 1.2,
+        "roe": 12,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 23.6,
+      "payout": 35,
+      "roeStart": 4.4,
+      "bear": {
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 0.3,
+        "eps": 0.85,
+        "growth": 4,
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "dividend": 0.35,
+        "eps": 1.05,
+        "growth": 8,
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "dividend": 0.4,
+        "eps": 1.2,
+        "growth": 10,
+        "roe": 12,
+        "longRun": 6
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "growth": "valuationInputs: Growth check",
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "requiredReturn": {
+    "beta": 1.01,
+    "betaBasis": "Provisional. Industry groups weighted by 2025/26 recurring EBITDA (p. 10), Damodaran's January 2026 sector betas as used elsewhere on this site (transport 0.71, food and drinks 0.55, grocery retail 0.69, autos 1.15, hotels 0.66, property 0.56, services 0.91), relevered at net debt ÷ market value 0.47; financial services at the bank beta 0.70. Only one local 5-year beta found (StockAnalysis 0.23), fewer than three, so 1.01 is used. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 20.1,
+      "base": 18.6,
+      "bull": 17.1
+    },
+    "costOfDebt": 9.0,
+    "wacc": {
+      "bear": 15.3,
+      "base": 14.3,
+      "bull": 13.3
+    },
+    "debtWeight": 32.2,
+    "asOf": "2026-12-04",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran's January 2026 sector betas (stand-ins used across this site) weighted by recurring EBITDA, Annual Report 2025/26 p. 10",
+      "Cost of debt: interest paid ÷ average borrowings and leases, Annual Report 2025/26 pp. 465–466"
+    ],
+    "note": "Cost of equity = 8.24% + 1.01 × (4.2% + 6.08%) = 18.6%; bear +1.5, bull −1.5 points. WACC shown for reference only; no DCF is used."
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025/26 (Chairperson's message pp. 9–21, group highlights p. 25); Interim to 30 Sep 2026 (Chairperson pp. 1–5) for the track record",
+    "takeaway": "Management says the biggest investment phase in the group's history is over and JKH now moves from spending to generating cash; the test is whether City of Dreams and the port terminal lift returns and cut debt.",
+    "said": [
+      {
+        "text": "Reported EBITDA rose 75% to Rs 80.0bn; profit to shareholders rose 156% to Rs 13.6bn (recurring Rs 13.2bn).",
+        "ref": "p. 9, 11"
+      },
+      {
+        "text": "With City of Dreams and the West Container Terminal running, funding needs have fallen and the group expects net positive cash flow and gradual deleveraging.",
+        "ref": "p. 9"
+      },
+      {
+        "text": "Group ROCE improved to 9.0% from 5.1%; excluding City of Dreams the rest of the portfolio earned 17%.",
+        "ref": "p. 9"
+      },
+      {
+        "text": "JKCG (BYD) had an exceptional year from pent-up demand, handing over 10,081 vehicles; it was a key reason group debt rose.",
+        "ref": "p. 9, 14"
+      },
+      {
+        "text": "Non-core and low-yield assets were sold: Tea Smallholder Factories, the Fairfirst stake (about Rs 3bn together) and Cinnamon Citadel Kandy (Rs 2.78bn).",
+        "ref": "p. 9, 15"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Finish the West Container Terminal's phase 2, with full operations around the end of calendar 2026.",
+        "ref": "p. 13"
+      },
+      {
+        "text": "Open at least 10 supermarkets a year; seven were under construction.",
+        "ref": "p. 14"
+      },
+      {
+        "text": "Build Indian demand for City of Dreams, including underwriting seats on a new thrice-weekly Ahmedabad flight for 12 months.",
+        "ref": "p. 10"
+      },
+      {
+        "text": "Start Vauxhall DSTRCT (749 flats, Colombo 2) once pre-sales reach the threshold.",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Raise dividends in line with profit while keeping funds for the investment pipeline.",
+        "ref": "p. 21"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Group capex in 2025/26 (property, plant, equipment and intangibles), down from Rs 57.5bn as the big projects finished.",
+        "amount": "Rs 20.7bn in 2025/26",
+        "ref": "p. 25"
+      },
+      {
+        "text": "Final deferred payments to City of Dreams contractors and the final equity tranche in the port terminal company.",
+        "amount": null,
+        "ref": "p. 25"
+      },
+      {
+        "text": "Bunkering investments, Cinnamon Wild Yala refurbishment, and consumer foods capacity (new extruder line commissioned).",
+        "amount": null,
+        "ref": "p. 25"
+      },
+      {
+        "text": "Refinanced City of Dreams' loan at a lower rate and cut it to a long-term USD 150mn facility.",
+        "amount": "USD 189mn refinanced, March 2026",
+        "ref": "p. 9; Interim p. 4"
+      },
+      {
+        "text": "Dividends declared for 2025/26.",
+        "amount": "Rs 0.30 a share (Rs 4.42bn paid in the year)",
+        "ref": "p. 21"
+      }
+    ],
+    "track": [
+      {
+        "promise": "West Container Terminal full operations by December 2026.",
+        "result": "Phase 2 operations started; 502,351 boxes in Q2, beyond phase 1 capacity; all phase 2 equipment arrived, commissioning by December.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "City of Dreams' earnings keep improving, helped by lower interest after the refinancing.",
+        "result": "H1 EBITDA Rs 729mn against a Rs 1.06bn loss; Q2 loss before tax Rs 1.19bn against Rs 3.39bn.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 1, 4"
+      },
+      {
+        "promise": "Net positive cash flow and gradual deleveraging.",
+        "result": "Borrowings excluding leases rose to Rs 244.7bn from Rs 238.1bn in six months (overdrafts up Rs 17.1bn while long-term loans were repaid); net debt with leases about flat at Rs 156.6bn.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 9"
+      },
+      {
+        "promise": "At least 10 new supermarkets a year.",
+        "result": "151 outlets at 30 Sep 2026 against 147 at March: 4 net in six months, a little behind that pace.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 4"
+      },
+      {
+        "promise": "Start Vauxhall DSTRCT once pre-sales reach the threshold.",
+        "result": "241 of 749 units under sale agreements; construction expected to start in Q4 2026/27.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 5"
+      },
+      {
+        "promise": "Dividends to follow profit growth.",
+        "result": "First interim Rs 0.10, the same as last year, while H1 EPS rose to Rs 0.30 from Rs 0.05.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 28"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, p. 28 (twenty largest, both dates), p. 27 (directors, public holding)",
+    "takeaway": "No controlling owner: Fairfax's HWIC Asia Fund holds 26.5% and Melstacorp 8.0%, and 72.4% is public. In the quarter the Employees' Provident Fund bought 169.8mn shares (1.6% → 2.5%), while Mr S E Captain sold 86.8mn (7.2% → 6.7%).",
+    "groups": [
+      {
+        "name": "HWIC Asia Fund (Fairfax)",
+        "pct": 26.5
+      },
+      {
+        "name": "Directors",
+        "pct": 0.9
+      },
+      {
+        "name": "Public",
+        "pct": 72.37
+      }
+    ],
+    "publicFloat": 72.37,
+    "publicHolders": 47250,
+    "publicHoldersPrev": 45351,
+    "directors": [
+      {
+        "name": "K N J Balendra (Chairperson/CEO)",
+        "shares": 144910068
+      },
+      {
+        "name": "J G A Cooray (Deputy Chairperson/Group Finance Director)",
+        "shares": 11144778
+      },
+      {
+        "name": "D A Cabraal",
+        "shares": 2767030
+      },
+      {
+        "name": "S A Coorey",
+        "shares": 0
+      },
+      {
+        "name": "D V R S Fernando",
+        "shares": 477400
+      },
+      {
+        "name": "H M A Jayesinghe",
+        "shares": 525670
+      },
+      {
+        "name": "M K Menon",
+        "shares": 0
+      },
+      {
+        "name": "R Shukla",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "HWIC Asia Fund",
+        "shares": 4700070872,
+        "pct": 26.5,
+        "change": 0
+      },
+      {
+        "name": "Melstacorp PLC",
+        "shares": 1418088220,
+        "pct": 8.0,
+        "change": 0
+      },
+      {
+        "name": "Mr S E Captain",
+        "shares": 1191990594,
+        "pct": 6.7,
+        "change": -86796226
+      },
+      {
+        "name": "Polypak Secco Ltd",
+        "shares": 738109610,
+        "pct": 4.2,
+        "change": 8578153
+      },
+      {
+        "name": "Paints & General Industries Limited",
+        "shares": 679713127,
+        "pct": 3.8,
+        "change": 0
+      },
+      {
+        "name": "CIC Holdings PLC",
+        "shares": 658664950,
+        "pct": 3.7,
+        "change": 0
+      },
+      {
+        "name": "Asian Development Bank",
+        "shares": 650420060,
+        "pct": 3.7,
+        "change": 0
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 450541524,
+        "pct": 2.5,
+        "change": 169756171
+      },
+      {
+        "name": "Schroder International Selection Fund",
+        "shares": 359908419,
+        "pct": 2.0,
+        "change": 0
+      },
+      {
+        "name": "Amana Bank PLC / CIC Holdings PLC",
+        "shares": 244205050,
+        "pct": 1.4,
+        "change": 0
+      },
+      {
+        "name": "Link Natural Products (Pvt) Ltd",
+        "shares": 209537327,
+        "pct": 1.2,
+        "change": 13759545
+      },
+      {
+        "name": "Mrs Swyrie Balendra",
+        "shares": 199161075,
+        "pct": 1.1,
+        "change": 0
+      },
+      {
+        "name": "Hostplus Pooled Superannuation Trust",
+        "shares": 179933272,
+        "pct": 1.0,
+        "change": 0
+      },
+      {
+        "name": "Chemanex PLC A/c No. 1",
+        "shares": 176872817,
+        "pct": 1.0,
+        "change": 0
+      },
+      {
+        "name": "Mrs C S De Fonseka",
+        "shares": 176069910,
+        "pct": 1.0,
+        "change": 0
+      },
+      {
+        "name": "Emrevival Master Fund LP",
+        "shares": 161720678,
+        "pct": 0.9,
+        "change": -14092842
+      },
+      {
+        "name": "Allan Gray Frontier Markets Equity Fund Limited",
+        "shares": 153263383,
+        "pct": 0.9,
+        "change": 0
+      },
+      {
+        "name": "CIC Cropguard (Private) Limited",
+        "shares": 150000010,
+        "pct": 0.8,
+        "change": 5112256
+      },
+      {
+        "name": "Aberdeen Asia Focus PLC",
+        "shares": 146629603,
+        "pct": 0.8,
+        "change": 0
+      },
+      {
+        "name": "Ms L A Captain",
+        "shares": 145328993,
+        "pct": 0.8,
+        "change": 19323098
+      }
+    ],
+    "gone": []
+  }
 }
