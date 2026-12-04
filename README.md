@@ -137,6 +137,7 @@ If you have Python installed: `python scripts/validate.py path/to/FILE.json`
 | `.github/workflows/price-check.yml` | Backup: three times each weekday afternoon, reruns the site build if today's prices are missing. Skips weekends and market holidays (`research/market-holidays.json`). |
 | `.github/workflows/alerts.yml` | The 30-minute alert checks during trading. |
 | `.github/workflows/telegram-test.yml` | The "Test Telegram" button. |
+| `.github/workflows/tests.yml` | Runs the automated tests in `tests/` on every pull request and code push (`python -m unittest discover -s tests`, `node --test tests/*.test.mjs`). |
 | `.github/workflows/reports.yml` | The twice-daily check for new company reports on the CSE. |
 | `alerts.json` | Your price targets. |
 | `research/` | Research records and archived analyses, one folder per company (the PDFs stay on your laptop). |

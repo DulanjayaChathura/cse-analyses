@@ -166,6 +166,16 @@ To write the summaries:
 4. Run `python scripts/build_site.py`, commit to `main` and push. The build publishes the page and posts the short version to Telegram.
 5. Don't change any company's analysis because of a broker call. Mention big disagreements in the highlights instead.
 
+## Tests (every code change)
+Automated tests live in `tests/` and run on every pull request and every push to `main` that changes code (the "Tests" workflow, `tests.yml`). Run them before committing:
+- `python -m unittest discover -s tests` (Python: `tests/test_*.py`, standard library only);
+- `node --test tests/*.test.mjs` (Node: the Cloudflare worker and other JavaScript).
+
+Nothing real is contacted in a test: Telegram, GitHub and the Claude task's start address are replaced by stand-ins (see `tests/test_broker_gate.py` and `tests/worker.test.mjs` for the pattern), and files go to a temporary folder, never the real `inbox/`, `data/` or `broker/`.
+- **Every code change comes with its tests in the same commit or pull request**: a new script gets a test file; a fix gets a test that fails without the fix. Describe the cases in the pull request.
+- **Don't weaken or delete a test to make a change pass.** If a test's expectation is really outdated, change it in the same pull request and say why.
+- Analyses (`data/`, `research/`) and broker summaries are checked by `validate.py` and `validate_broker.py`, not by these tests.
+
 ## Rules
 - Never invent a figure. If something can't be found, use `null`, add a note, and mention it in the pull request.
 - Numbers in JSON are plain numbers (42, not "Rs 42").
