@@ -44,6 +44,7 @@
     const badges = [];
     const cat = catOf(c);
     if (cat) badges.push(`<span class="badge ${cat.cls}" title="${App.esc((c.quality && c.quality.reason) || "")}">Category ${cat.n}: ${cat.name}</span>`);
+    if (c.health && c.health.flags) c.health.flags.forEach((f) => badges.push(`<span class="badge hc-flag" title="Health check in the red zone: see the company page">⚠ ${App.esc(f)}</span>`));
     if (App.isRecentResearch(c.latestResearch)) badges.push(`<span class="badge new">${c.latestResearch.kind === "updated" ? "Updated" : "New research"} ${App.date(c.latestResearch.date)}</span>`);
     // (where the price sits against buy and fair value is now shown by the pills under the price bar)
     const rs = App.resultsStatus(c.resultsCovered, c.fiscalYearEnd);

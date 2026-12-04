@@ -181,6 +181,46 @@
     }).join("")}</div>`;
   }
 
+  /* ---------- Health checks: Piotroski, Altman Z'', Beneish (worked out by scripts/scores.py at build) ---------- */
+  function healthHtml(h) {
+    const head = `<h2>Health checks <span class="hc-pill">Warnings only</span></h2>`;
+    if (h.skipped) return `${head}<p class="section-lead">${App.esc(h.skipped)}</p>`;
+    const num = (x, dp) => (x < 0 ? "−" : "") + Math.abs(x).toFixed(dp);
+    const ICON = { green: "✓", amber: "!", red: "!" };
+    const bar = (zones, lo, hi, val, ticks) => {
+      const pos = Math.max(0, Math.min(100, (val - lo) / (hi - lo) * 100));
+      return `<div class="hc-bar" aria-hidden="true">${zones.map(([c, w]) => `<i class="${c}" style="flex:${w}"></i>`).join("")}<b style="left:${pos}%"></b></div>
+        <div class="hc-ticks2" aria-hidden="true">${ticks.map((t, k) => `<span style="left:${(t - lo) / (hi - lo) * 100}%">${num(t, Number.isInteger(t) ? 0 : 2).replace(/\.?0+$/, "") || "0"}${k === ticks.length - 1 && hi === 5 ? "+" : ""}</span>`).join("")}</div>`;
+    };
+    const card = (title, score, src, body, workings) => !score
+      ? `<div class="hc-card none"><div class="hc-top"><span>${title}</span></div><div class="hc-say">Needs figures from the latest annual report; filled in at the next update.</div><div class="hc-src">${src}</div></div>`
+      : `<div class="hc-card ${score.zone}"><div class="hc-top"><span>${title}</span><span class="hc-ic" aria-hidden="true">${ICON[score.zone]}</span></div>
+        ${body}<div class="hc-say">${App.esc(score.say)}</div>
+        <details class="hc-work"><summary>${src} · Workings</summary>${workings}</details></div>`;
+    const p = h.piotroski, a = h.altman, b = h.beneish;
+    const pBody = p && `<div class="hc-num">${p.score}<small> / 9</small></div>
+      <div class="hc-chips">${p.signals.map((x) => `<span class="hc-chip ${x.pass ? "y" : "n"}" title="${App.esc(x.label)}: ${App.esc(x.detail)}">${x.pass ? "✓" : "✗"} ${App.esc(x.short)}</span>`).join("")}</div>`;
+    const pWork = p && `<ul class="hc-list">${p.signals.map((x) => `<li class="${x.pass ? "y" : "n"}"><b>${x.pass ? "✓" : "✗"}</b><div><span>${App.esc(x.label)}</span><small>${App.esc(x.detail)}</small></div></li>`).join("")}</ul>
+      <p class="hc-ref">Piotroski (2000), Journal of Accounting Research. One point per sign; 7–9 strong, 0–2 weak.</p>`;
+    const aBody = a && `<div class="hc-num">${num(a.score, 1)}</div>${bar([["r", 1.1], ["a", 1.5], ["g", 2.4]], 0, 5, a.score, [0, 1.1, 2.6, 5])}
+      <div class="hc-ticks"><span>Distress</span><span>Grey</span><span>Safe</span></div>`;
+    const aWork = a && `<table class="hc-tbl"><thead><tr><th>Ratio</th><th>Value</th><th>Weight</th><th>Points</th></tr></thead><tbody>
+      ${a.parts.map((x) => `<tr><td><span>${App.esc(x.label)}</span><small>${App.esc(x.meaning)}</small></td><td>${x.value.toFixed(3)}</td><td>×${x.weight}</td><td><b>${x.points.toFixed(2)}</b></td></tr>`).join("")}
+      <tr class="tot"><td>Total</td><td></td><td></td><td><b>${a.score.toFixed(2)}</b></td></tr></tbody></table>
+      <p class="hc-ref">Altman Z″ (emerging-market model). 2.6 or more safe, below 1.1 distress.</p>`;
+    const bBody = b && `<div class="hc-num">${num(b.score, 2)}</div>${bar([["g", 1.78], ["a", 0.44], ["r", 1.78]], -4, 0, b.score, [-4, -1.78, 0])}
+      <div class="hc-ticks"><span>No sign</span><span></span><span>Warning</span></div>`;
+    const bWork = b && `<table class="hc-tbl b"><thead><tr><th>Check</th><th>This</th><th>Honest avg</th><th>Manip. avg</th></tr></thead><tbody>
+      ${b.parts.map((x) => `<tr class="${x.flag ? "warn" : ""}"><td><span>${App.esc(x.question)}</span><small>${App.esc(x.label)}</small></td><td>${num(x.value, 2)}</td><td>${num(x.honest, 2)}</td><td>${num(x.manipulator, 2)}</td></tr>`).join("")}
+      </tbody></table><p class="hc-ref">Beneish (1999), Financial Analysts Journal. Above −1.78 is a warning; averages from his sample.</p>`;
+    return `${head}<p class="section-lead">Three published scores from the ${App.esc(h.period || "latest")} annual report, compared with ${App.esc(h.comparedWith || "the year before")}. They don't change the category; a red card means read that part of the report before buying.</p>
+      <div class="hc-grid">
+        ${card("Getting stronger?", p, "Piotroski F-score", pBody, pWork)}
+        ${card("Risk of trouble?", a, "Altman Z″-score", aBody, aWork)}
+        ${card("Profits dressed up?", b, "Beneish M-score", bBody, bWork)}
+      </div>`;
+  }
+
   const sections = [
     { id: "overview", title: "Overview", always: true, html: () => {
       const rows = classes.map((sc, i) => {
@@ -241,6 +281,8 @@
           <div class="test-value">${App.esc(t.value || "")}</div>${t.note ? `<div class="test-note">${App.esc(t.note)}</div>` : ""}</div></div>`).join("")}</div>
       ${q.assessed ? `<p class="section-lead">Assessed ${App.date(q.assessed)}.</p>` : ""}`;
     } },
+
+    { id: "health", title: "Health checks", key: "_health", html: () => healthHtml(d._health) },
 
     { id: "figures", title: "Key figures", key: "keyMetrics", html: () => `<h2>Key figures</h2>
       <div class="figures">${d.keyMetrics.map((m) => `<div class="figure"><div class="lbl"><span class="fig-ic" aria-hidden="true">${iconFor(m.label)}</span>${App.term(m.label)}</div>
@@ -545,7 +587,7 @@
       el.after(btn);
     });
   }
-  const SEC_IC = window.SEC_IC = { overview: "🏠", shareholders: "👥", quality: "✅", figures: "🔢", results: "🗓️", changes: "🔄", methods: "🧮", history: "📈",
+  const SEC_IC = window.SEC_IC = { overview: "🏠", shareholders: "👥", quality: "✅", health: "🩺", figures: "🔢", results: "🗓️", changes: "🔄", methods: "🧮", history: "📈",
     scenarios: "🎲", sensitivity: "🌡️", whatif: "🎛️", "buy-plan": "🛒", change: "⚖️", full: "📄", other: "🔎" };
   toc.innerHTML = sections.map((s) => `<a href="#${s.id}"><span class="toc-ic" aria-hidden="true">${SEC_IC[s.id] || "•"}</span>${App.esc(s.title)}</a>`).join("");
 

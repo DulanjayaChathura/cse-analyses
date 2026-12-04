@@ -16,6 +16,7 @@ from common import DATA, GENERATED, PROBLEMS, ROOT, read_json, write_json
 from validate import validate_text
 import alerts
 import cse
+import scores
 
 SITE = ROOT / "_site"
 STATIC = ["index.html", "company.html", "broker.html", "portfolio.html", "assets"]
@@ -109,6 +110,8 @@ def summarize(data, warnings, bad, previous, companies):
         "quality": {k: data["quality"].get(k) for k in ("rating", "passed", "outOf", "reason")} if ok("quality") else None,
         # Latest dividend per share for the card.
         "dividend": data["dividend"] if ok("dividend") else None,
+        # Red health-check flags for the card ("Check profits" and so on); None when there are none.
+        "health": scores.card_summary(data.get("_health")),
         "badSections": bad,
         "warningCount": len(warnings),
         "usingPreviousVersion": previous,
@@ -242,6 +245,10 @@ def main():
                 bad = [k for k in bad if k != "modelInputs"]  # the site's copy now matches its inputs
             if live:
                 data["_rate"] = live
+        # Health checks (Piotroski, Altman Z'', Beneish) from the research record's report figures.
+        health = scores.for_ticker(data["ticker"], (data.get("company") or {}).get("sector", "") if isinstance(data.get("company"), dict) else "")
+        if health:
+            data["_health"] = health
         data["_build"] = {"warnings": warnings, "badSections": bad, "previousVersion": previous, "market": MARKET}
         write_json(SITE / "data" / "tickers" / f"{data['ticker']}.json", data)
         manifest.append(summarize(data, warnings, bad, previous, companies))

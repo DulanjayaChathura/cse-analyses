@@ -63,3 +63,18 @@ Saved assumptions (`valuationInputs`) that go with them:
 - `Beta`: the company's beta, with the 8-step working in `reason` (CLAUDE.md, "Required return and the DCF"). Refresh each January.
 - `Cost of equity`, `WACC`: bear / base / bull, as the calculator prints them, with the date.
 - `Growth check`: the growth each scenario assumes against the growth the company's reinvestment supports, and the reason for any scenario more than 2 percentage points above it, e.g. `"Assumed 3% / 6% / 8%; supported 5.4%. Bull 2.6 pts above: the new kiln is built and starts in 2027."`
+
+## Health-check figures (companies that aren't banks, finance companies or insurers)
+
+Record these printed lines from every annual report's statement of financial position (both the year and its comparative column), so `scripts/scores.py` can work out the Piotroski F-score, Altman Z″-score and Beneish M-score. Total assets for the year before the comparative comes from the ten-year summary. Like every figure, each one is the line as printed, with its report and page; `null` with a note if the report doesn't print it.
+
+- `totalAssets`, `currentAssets`, `currentLiabilities`, `nonCurrentLiabilities`: the statement's subtotals.
+- `longTermBorrowings`: the non-current borrowings line(s), including non-current lease or Ijara payables. Name the lines in `note`.
+- `receivables`: trade and other receivables (current).
+- `retainedEarnings`: retained earnings (accumulated profit) in equity.
+- `ppe`: property, plant and equipment (net).
+- `longTermInvestments`: non-current investments other than subsidiaries, joint ventures and associates (e.g. "other investments"), when printed.
+- `statedCapital`: stated capital. It shows whether new shares were issued; share splits don't change it.
+- `distributionCosts`, `administrativeCosts`: from the income statement ("selling and distribution" goes in `distributionCosts`).
+
+The scores also use `revenue`, `grossProfit`, `operatingProfit`, `profitAfterTax`, `operatingCashFlow`, `depreciation` and `totalEquity`, which are recorded already. Cash flow is used as the company reports it: purchases the report puts under investing (machines, breeder birds, replanting) count like capex.
