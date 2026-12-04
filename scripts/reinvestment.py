@@ -437,7 +437,13 @@ def capital(o, eps_assumed=None, dcf_spec=None, price=None):
         prev = annuals[-2] if len(annuals) > 1 else None
         debt0 = ((bn(prev, "borrowings") or 0) + (bn(prev, "leases") or 0)) if prev else 0
         avg_debt = (debt + debt0) / 2 if debt0 else debt
-        if interest is not None and avg_debt > 0:
+        kd_saved = saved_input(record, "Cost of debt")
+        kd_override = first_number(kd_saved.get("value")) if kd_saved else None
+        if kd_override is not None:
+            # Interest the cash flow statement doesn't show as interest paid (e.g. land-lease interest
+            # paid inside lease rentals under financing): the record's reasoned `Cost of debt` input.
+            kd, kd_basis = kd_override, f"saved `Cost of debt` input: {kd_saved.get('reason') or ''}".strip()
+        elif interest is not None and avg_debt > 0:
             kd, kd_basis = interest / avg_debt * 100, f"interest paid ÷ average borrowings and leases, {last.get('period')}"
         else:
             kd, kd_basis = m["bondYield10y"], "10-year bond yield (interest paid or borrowings not recorded)"
