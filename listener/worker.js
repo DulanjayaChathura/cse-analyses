@@ -7,7 +7,9 @@
  * "Collect broker messages" workflow on GitHub (broker.yml). That workflow is the gate:
  * once the posts are collected and pushed it starts the Claude summary task itself
  * (scripts/broker_gate.py) and replies in the channel, or says the collection failed or
- * there was nothing new. This worker replies only if GitHub can't be reached.
+ * there was nothing new. If a file or link failed to download it asks first; the owner's
+ * "yes" reply to that question comes back here and starts it anyway. This worker replies
+ * only if GitHub can't be reached.
  * For "/update CODE", "/add CODE" and "/redo CODE" it starts the "Research request"
  * workflow on GitHub (research-request.yml), which checks the command, downloads the
  * reports and starts the "Research on request" Claude task; that workflow replies in
@@ -61,6 +63,7 @@ const COMMAND_LIST = [
   "/summary: summarise the broker posts since the last summary",
   "/summary12: the same, filed under the 12th (any day number)",
   "/summary redo: rewrite that day's summary from the same posts",
+  "Tap <i>Build summary without them</i> (or reply yes) on a <i>Couldn't download</i> message to summarise without those files",
   "",
   "<b>Company research</b> (uses Claude; several codes at once is still one run)",
   "/update DIAL: update from a new report (reports downloaded from the CSE)",
@@ -101,7 +104,7 @@ export default {
       const res = await telegram(env, "setWebhook", {
         url: `${url.origin}/telegram`,
         secret_token: env.WEBHOOK_SECRET,
-        allowed_updates: ["channel_post"],
+        allowed_updates: ["channel_post", "callback_query"],   // callback_query: button taps
         drop_pending_updates: true,
       });
       const info = await telegram(env, "getWebhookInfo", {});
@@ -118,6 +121,12 @@ export default {
     if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("Forbidden", { status: 403 });
 
     const update = await request.json().catch(() => ({}));
+    if (update.callback_query) {
+      const cq = update.callback_query;
+      if (!sameChat((cq.message || {}).chat || {}, env.CHANNEL)) return new Response("ignored");
+      ctx.waitUntil(buttonTap(env, cq));
+      return new Response("ok");
+    }
     const post = update.channel_post;
     if (!post || !sameChat(post.chat || {}, env.CHANNEL)) return new Response("ignored");
     const text = (post.text || "").trim();
@@ -138,6 +147,12 @@ export default {
       return new Response("ok");
     }
 
+    // "yes" (go, ok, start…) in reply to the gate's "failed to download" question: summarise
+    // without what failed (broker_gate.py --action go).
+    if (isSummaryYes(post)) {
+      ctx.waitUntil(collect(env, post, "go"));
+      return new Response("ok");
+    }
     const replyText = replyCommand(post);
     if (replyText) {
       ctx.waitUntil(research(env, post, replyText));
@@ -151,16 +166,60 @@ export default {
     if (!m) return new Response("ignored");
 
     // Answer Telegram at once; do the work in the background.
-    ctx.waitUntil(start(env, post, text, m[1] ? Number(m[1]) : null, Boolean(m[2])));
+    ctx.waitUntil(collect(env, post, "summary", m[1] ? Number(m[1]) : null, Boolean(m[2])));
     return new Response("ok");
   },
 };
 
-async function start(env, post, text, day, redo) {
+// broker_gate.py's question when a download failed starts with this (ASK_HEADING there).
+// It carries a "Build summary without them" button (callback data BUTTON_GO); a "yes"
+// reply to it works too, for when the question had to be posted without the button.
+const SUMMARY_ASK = "⚠️ Couldn't download these";
+const BUTTON_GO = "summary:go";
+const YES = /^(yes|y|yeah|yep|go|go ahead|ok|okay|k|start|build( it)?|do it)[.!]?$/i;
+
+function isSummaryYes(post) {
+  const orig = post.reply_to_message;
+  return Boolean(orig && (orig.text || "").startsWith(SUMMARY_ASK) && YES.test((post.text || "").trim()));
+}
+
+// A tap on the question's "Build summary without them" button. Only the channel's admins can
+// start it. The button is replaced by "✅ Starting…" so it can't be tapped twice; if GitHub
+// can't be reached it's put back with the reason, so it can be tapped again.
+async function buttonTap(env, cq) {
+  const msg = cq.message || {};
+  if (cq.data !== BUTTON_GO || !(msg.text || "").startsWith(SUMMARY_ASK)) {
+    await telegram(env, "answerCallbackQuery", { callback_query_id: cq.id });
+    return;
+  }
+  const member = await telegram(env, "getChatMember", { chat_id: msg.chat.id, user_id: cq.from.id });
+  const status = ((member && member.result) || {}).status;
+  if (!["creator", "administrator"].includes(status)) {
+    await telegram(env, "answerCallbackQuery", {
+      callback_query_id: cq.id, text: "Only the channel's admins can start the summary.", show_alert: true,
+    });
+    return;
+  }
+  await telegram(env, "answerCallbackQuery", { callback_query_id: cq.id, text: "Starting the summary…" });
+  await telegram(env, "editMessageText", {
+    chat_id: msg.chat.id, message_id: msg.message_id, text: `${msg.text}\n\n✅ Starting the summary without them`,
+  });
+  const problem = await collect(env, msg, "go", null, false, true);
+  if (problem) {
+    await telegram(env, "editMessageText", {
+      chat_id: msg.chat.id, message_id: msg.message_id,
+      text: `${msg.text}\n\n⚠️ Couldn't start it (${problem}). Tap again in a few minutes.`,
+      reply_markup: { inline_keyboard: [[{ text: "Build summary without them", callback_data: BUTTON_GO }]] },
+    });
+  }
+}
+
+// Start the "Collect broker messages" workflow (broker.yml). That workflow is the gate: once
+// the posts are collected and pushed it starts the Claude summary task itself
+// (scripts/broker_gate.py), or asks first when a download failed, and replies in the channel.
+// action: "summary" after /summary, "go" after the owner's yes.
+async function collect(env, post, action, day = null, redo = false, quiet = false) {
   const repo = env.REPO || "DulanjayaChathura/cse-analyses";
-  // Only collect. broker.yml starts Claude itself once the posts are safely collected
-  // ("summary" tells it this came from a /summary, so it may restart an unfinished one),
-  // and replies in the channel.
   let problem = null;
   try {
     const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/broker.yml/dispatches`, {
@@ -171,17 +230,17 @@ async function start(env, post, text, day, redo) {
         "User-Agent": "cse-summary-listener",
         "X-GitHub-Api-Version": "2022-11-28",
       },
-      body: JSON.stringify({ ref: "main", inputs: { summary: String(post.message_id) } }),
+      body: JSON.stringify({ ref: "main", inputs: { summary: String(post.message_id), action } }),
     });
     if (!r.ok) problem = `GitHub answered ${r.status}`;
   } catch (e) {
     problem = "GitHub couldn't be reached";
   }
-  if (!problem) return;
+  if (!problem || quiet) return problem;
   const target = day ? `for the ${ordinal(day)}` : "";
   await telegram(env, "sendMessage", {
     chat_id: post.chat.id,
-    text: `${REPLY_PREFIX} Summary ${redo ? "rewrite " : ""}${target} not started: the collection couldn't be started (${problem}). Send the command again in a few minutes.`.replace("  ", " "),
+    text: `${REPLY_PREFIX} Summary ${redo ? "rewrite " : ""}${target} not started: the collection couldn't be started (${problem}). Send ${action === "go" ? "yes" : "the command"} again in a few minutes.`.replace("  ", " "),
     reply_to_message_id: post.message_id,
     disable_notification: true,
   });

@@ -25,11 +25,19 @@ import telegram         # noqa: E402
 
 class FakeClaude(http.server.BaseHTTPRequestHandler):
     """Stand-in for the Claude task's start (Fire) address. Answers with the next code in
-    `answers` (200 when empty) and records each request."""
-    answers, requests = [], []
+    `answers` (200 when empty) and records each request. Requests to /bot<token>/... play the
+    listener's Telegram bot: recorded in `bot`, answered ok unless `bot_down`."""
+    answers, requests, bot, bot_down = [], [], [], False
 
     def do_POST(self):
         body = json.loads(self.rfile.read(int(self.headers["Content-Length"])).decode())
+        if self.path.startswith("/bot"):
+            FakeClaude.bot.append({"path": self.path, "body": body})
+            self.send_response(500 if FakeClaude.bot_down else 200)
+            self.send_header("Content-Type", "application/json")
+            self.end_headers()
+            self.wfile.write(json.dumps({"ok": not FakeClaude.bot_down}).encode())
+            return
         FakeClaude.requests.append({"auth": self.headers["Authorization"],
                                     "beta": self.headers["anthropic-beta"], "body": body})
         code = FakeClaude.answers.pop(0) if FakeClaude.answers else 200
@@ -75,7 +83,8 @@ class GateTest(unittest.TestCase):
         self.root = root
         # Point both scripts at the temporary folder.
         self._saved = (broker_pending.ROOT, broker_pending.DONE, broker_gate.STARTED, broker_gate.WAITS,
-                       telegram.call, telegram.configured, dict(os.environ), list(sys.argv))
+                       telegram.call, telegram.configured, telegram.API, dict(os.environ), list(sys.argv))
+        telegram.API = self.url.rsplit("/fire", 1)[0]     # the listener's bot talks to the stand-in
         broker_pending.ROOT = root
         broker_pending.DONE = root / "inbox" / "summary_commands.json"
         broker_gate.STARTED = root / "inbox" / "summary_started.json"
@@ -86,11 +95,12 @@ class GateTest(unittest.TestCase):
         telegram.configured = lambda: True
         os.environ.update({"TELEGRAM_CHAT_ID": "-100", "BROKER_ROUTINE_URL": self.url,
                            "BROKER_ROUTINE_TOKEN": "sk-test"})
-        FakeClaude.answers, FakeClaude.requests = [], []
+        FakeClaude.answers, FakeClaude.requests, FakeClaude.bot, FakeClaude.bot_down = [], [], [], False
+        os.environ.pop("LISTENER_BOT_TOKEN", None)
 
     def tearDown(self):
         (broker_pending.ROOT, broker_pending.DONE, broker_gate.STARTED, broker_gate.WAITS,
-         telegram.call, telegram.configured, env, argv) = self._saved
+         telegram.call, telegram.configured, telegram.API, env, argv) = self._saved
         os.environ.clear()
         os.environ.update(env)
         sys.argv[:] = argv
@@ -125,10 +135,26 @@ class GateTest(unittest.TestCase):
             command(110),
         ])
 
-    # ---- the cases ----
+    def with_failed_download(self, also_video=False):
+        atts = [{"kind": "document", "name": "AR.pdf", "status": "failed", "reason": "larger than 20 MB", "tries": 0}]
+        if also_video:
+            atts.append({"kind": "video", "status": "not-saved", "reason": "videos aren't read by the summary"})
+        p1 = post(100, "Annual report", files=[])
+        p1["attachments"] = atts
+        self.inbox([p1, post(101, "Market update", files=["files/101.jpg"]), command(110)])
+
+    # ---- the daily run ----
+    def test_daily_run_never_starts_a_summary(self):
+        self.three_posts_and_summary()
+        self.assertEqual(self.gate(), 0)                 # no --action: the daily collection
+        self.assertEqual(FakeClaude.requests, [])
+        self.assertEqual(self.sent, [])
+        self.assertEqual(self.handled(), [])
+
+    # ---- /summary, everything downloaded ----
     def test_posts_waiting_starts_claude_once_and_replies(self):
         self.three_posts_and_summary()
-        self.assertEqual(self.gate("--retry-started"), 0)
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "110"), 0)
         self.assertEqual(len(FakeClaude.requests), 1)
         req = FakeClaude.requests[0]
         self.assertEqual(req["auth"], "Bearer sk-test")
@@ -141,58 +167,156 @@ class GateTest(unittest.TestCase):
         self.assertEqual(self.sent[0]["reply_to_message_id"], "110")
         self.assertIn("Watch the run", self.sent[0]["reply_markup"])
 
-    def test_daily_run_does_not_start_claude_twice(self):
-        self.three_posts_and_summary()
-        self.gate("--retry-started")
-        self.sent.clear()
-        self.assertEqual(self.gate(), 0)            # the daily run: no --retry-started
-        self.assertEqual(len(FakeClaude.requests), 1)
-        self.assertEqual(self.sent, [])
-
     def test_summary_sent_again_restarts_an_unfinished_one(self):
         self.three_posts_and_summary()
-        self.gate("--retry-started")
-        self.assertEqual(self.gate("--retry-started"), 0)
+        self.gate("--action", "summary")
+        self.assertEqual(self.gate("--action", "summary"), 0)
         self.assertEqual(len(FakeClaude.requests), 2)
 
+    def test_never_readable_items_are_listed_but_do_not_hold_it_up(self):
+        p1 = post(100, "Watch this", links=[{"url": "https://www.youtube.com/watch?v=1", "status": "skipped",
+                                             "error": "social media link"}])
+        p1["attachments"] = [{"kind": "video", "status": "not-saved", "reason": "videos aren't read by the summary"}]
+        self.inbox([p1, command(110)])
+        self.assertEqual(self.gate("--action", "summary"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)
+        self.assertIn("Not readable: 1 video, 1 social media link.", self.texts()[0])
+
+    # ---- /summary, a download failed: ask first ----
+    def test_failed_download_asks_with_a_button(self):
+        self.with_failed_download(also_video=True)
+        os.environ["LISTENER_BOT_TOKEN"] = "listener"
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "110"), 0)
+        self.assertEqual(FakeClaude.requests, [])
+        self.assertEqual(self.started(), {})
+        self.assertEqual(self.sent, [])                              # not the main bot
+        [msg] = FakeClaude.bot
+        self.assertEqual(msg["path"], "/botlistener/sendMessage")
+        text = msg["body"]["text"]
+        self.assertEqual(text, "⚠️ Couldn't download these (4 Dec, 2 posts):\n"
+                               "• 📄 AR.pdf: too big for Telegram bots (over 20 MB)")
+        self.assertNotIn("post 100", text)
+        self.assertNotIn("Not readable", text)
+        self.assertEqual(msg["body"]["reply_markup"], {"inline_keyboard": [[
+            {"text": "Build summary without them", "callback_data": "summary:go"}]]})
+        self.assertEqual(msg["body"]["reply_to_message_id"], 110)
+
+    def test_without_the_listener_bot_asks_for_a_yes_reply(self):
+        self.with_failed_download()
+        self.gate("--action", "summary", "--reply-to", "110")
+        self.assertEqual(FakeClaude.bot, [])
+        text = self.texts()[0]
+        self.assertTrue(text.startswith(broker_gate.ASK_HEADING))
+        self.assertTrue(text.endswith(broker_gate.ASK_REPLY_LINE))
+        self.assertEqual(self.sent[0]["reply_to_message_id"], "110")
+
+    def test_listener_bot_down_falls_back_to_a_yes_reply(self):
+        self.with_failed_download()
+        os.environ["LISTENER_BOT_TOKEN"] = "listener"
+        FakeClaude.bot_down = True
+        self.gate("--action", "summary")
+        self.assertEqual(len(FakeClaude.bot), 1)
+        self.assertTrue(self.texts()[0].endswith(broker_gate.ASK_REPLY_LINE))
+
+    def test_failed_link_also_asks_with_plain_reason_and_tries(self):
+        self.inbox([post(100, "Press release", links=[{"url": "https://www.cbsl.gov.lk/sites/press/2026/a.pdf",
+                                                       "status": "failed", "error": "HTTP Error 503: Service Unavailable",
+                                                       "tries": 3}]), command(110)])
+        self.gate("--action", "summary")
+        self.assertEqual(FakeClaude.requests, [])
+        self.assertIn("• 🔗 cbsl.gov.lk/…/a.pdf: the site was unavailable (503), tried 3 times", self.texts()[0])
+
+    def test_plain_words(self):
+        cases = {
+            "larger than 20 MB (Telegram doesn't give bots files that big)": "too big for Telegram bots (over 20 MB)",
+            "HTTP Error 503: Service Unavailable": "the site was unavailable (503)",
+            "HTTP Error 404: Not Found": "page not found (404)",
+            "HTTP Error 403: Forbidden": "the site refused (403)",
+            "HTTP Error 429: Too Many Requests": "the site said too many requests (429)",
+            "HTTP Error 400: Bad Request": "the site answered with an error (400)",
+            "The read operation timed out": "timed out",
+            "<urlopen error [Errno -2] Name or service not known>": "the site's address couldn't be found",
+            "<urlopen error [Errno 111] Connection refused>": "the site dropped the connection",
+            "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED]>": "the site's security certificate wasn't accepted",
+            "Telegram didn't give a download address": "Telegram didn't give a download address",
+            "x" * 100: "x" * 77 + "…",
+        }
+        for raw, words in cases.items():
+            self.assertEqual(broker_gate.plain(raw), words, raw)
+
+    def test_item_mentions_tries_only_when_retried(self):
+        x = {"what": "photo", "label": "photo", "reason": "The read operation timed out"}
+        self.assertEqual(broker_gate.item(dict(x, tries=3)), "• 🖼 photo: timed out, tried 3 times")
+        self.assertEqual(broker_gate.item(dict(x, tries=1)), "• 🖼 photo: timed out")
+        self.assertEqual(broker_gate.item(dict(x, tries=None)), "• 🖼 photo: timed out")
+
+    def test_yes_starts_without_what_failed(self):
+        self.with_failed_download(also_video=True)
+        self.gate("--action", "summary")
+        self.sent.clear()
+        self.assertEqual(self.gate("--action", "go", "--reply-to", "120"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)
+        text = self.texts()[0]
+        self.assertIn("Summary started", text)
+        self.assertIn("Left out: 1 that failed to download.", text)
+        self.assertIn("Not readable: 1 video.", text)
+        self.assertEqual(self.sent[0]["reply_to_message_id"], "120")
+
+    def test_yes_with_nothing_waiting(self):
+        self.inbox([post(100, "Market update"), command(110)])
+        (self.root / "inbox" / "summary_commands.json").write_text(
+            json.dumps({"done": {"110": {"date": "2026-12-04", "posts": 1}}}))
+        self.assertEqual(self.gate("--action", "go", "--reply-to", "120"), 0)
+        self.assertEqual(FakeClaude.requests, [])
+        self.assertIn("Nothing is waiting", self.texts()[0])
+
+    # ---- starting Claude ----
     def test_busy_then_started(self):
         self.three_posts_and_summary()
         FakeClaude.answers = [429, 503, 200]
-        self.assertEqual(self.gate("--retry-started"), 0)
+        self.assertEqual(self.gate("--action", "summary"), 0)
         self.assertEqual(len(FakeClaude.requests), 3)
         self.assertIn("Summary started", self.texts()[0])
+
+    def test_down_every_time(self):
+        self.three_posts_and_summary()
+        FakeClaude.answers = [503, 503, 503, 503]
+        self.assertEqual(self.gate("--action", "summary"), 1)
+        self.assertEqual(len(FakeClaude.requests), 4)
+        self.assertIn("didn't start (503)", self.texts()[0])
 
     def test_wrong_token_no_pointless_retries(self):
         self.three_posts_and_summary()
         FakeClaude.answers = [401, 200]
-        self.assertEqual(self.gate("--retry-started"), 1)
+        self.assertEqual(self.gate("--action", "summary"), 1)
         self.assertEqual(len(FakeClaude.requests), 1)
         self.assertIn("BROKER_ROUTINE_TOKEN", self.texts()[0])
         self.assertEqual(self.started(), {})         # not recorded, so it can be retried
 
+    def test_missing_secrets(self):
+        self.three_posts_and_summary()
+        del os.environ["BROKER_ROUTINE_URL"], os.environ["BROKER_ROUTINE_TOKEN"]
+        self.assertEqual(self.gate("--action", "summary"), 1)
+        self.assertEqual(FakeClaude.requests, [])
+        self.assertIn("add BROKER_ROUTINE_URL and BROKER_ROUTINE_TOKEN", self.texts()[0])
+
+    # ---- nothing to do ----
     def test_nothing_new_records_handled_and_no_claude(self):
         self.inbox([post(100, "Market update"), command(110), command(111, time="2026-12-04T11:30")])
         (self.root / "inbox" / "summary_commands.json").write_text(
             json.dumps({"done": {"110": {"date": "2026-12-04", "posts": 1}}}))
-        self.assertEqual(self.gate("--retry-started"), 0)
+        self.assertEqual(self.gate("--action", "summary"), 0)
         self.assertEqual(FakeClaude.requests, [])
         self.assertEqual(self.handled(), ["110", "111"])
         self.assertEqual(len(self.sent), 1)
         self.assertIn("Nothing new", self.sent[0]["text"])
         self.assertEqual(self.sent[0]["reply_to_message_id"], "111")
 
-    def test_missing_secrets(self):
-        self.three_posts_and_summary()
-        del os.environ["BROKER_ROUTINE_URL"], os.environ["BROKER_ROUTINE_TOKEN"]
-        self.assertEqual(self.gate("--retry-started"), 1)
-        self.assertEqual(FakeClaude.requests, [])
-        self.assertIn("add BROKER_ROUTINE_URL and BROKER_ROUTINE_TOKEN", self.texts()[0])
-
     def test_nothing_pending(self):
         self.inbox([post(100, "Market update"), command(110)])
         (self.root / "inbox" / "summary_commands.json").write_text(
             json.dumps({"done": {"110": {"date": "2026-12-04", "posts": 1}}}))
-        self.assertEqual(self.gate(), 0)
+        self.assertEqual(self.gate("--action", "summary"), 0)
         self.assertEqual(FakeClaude.requests, [])
         self.assertEqual(self.sent, [])
 
@@ -201,13 +325,21 @@ class GateTest(unittest.TestCase):
         # and a new /summary right after it with nothing new.
         self.inbox([post(574, "News highlights"), post(575, files=["files/575.jpg"]),
                     command(577, time="2026-12-04T17:28"), command(579, time="2026-12-04T19:55")])
-        self.assertEqual(self.gate("--retry-started"), 0)
+        self.assertEqual(self.gate("--action", "summary"), 0)
         self.assertEqual(len(FakeClaude.requests), 1)
         self.assertEqual(self.handled(), ["579"])
         self.assertEqual(list(self.started()), ["577"])
         replies = {m["reply_to_message_id"]: m["text"] for m in self.sent}
         self.assertIn("Nothing new", replies["579"])
         self.assertIn("Summary started", replies["577"])
+
+    def test_telegram_failure_never_breaks_the_gate(self):
+        self.three_posts_and_summary()
+        def broken(method, params):
+            raise RuntimeError("Telegram down")
+        telegram.call = broken
+        self.assertEqual(self.gate("--action", "summary"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)
 
 
 if __name__ == "__main__":

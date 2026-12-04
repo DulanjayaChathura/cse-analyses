@@ -30,6 +30,8 @@ Output: {"pending": [{"commandId", "command", "commandTime", "date", "dateNote",
 """
 import datetime
 import json
+import re
+import urllib.parse
 import sys
 
 from common import ROOT, read_json, write_json
@@ -83,6 +85,32 @@ def target_date(cmd):
     return None, f"Day {day} isn't a valid date for this month or the previous one."
 
 
+def missed_of(post):
+    """What the summary won't be able to read in a post. Each: {post, what, label, reason,
+    failed}. `failed` True: a download that failed after its tries (the gate asks the owner
+    before summarising without it); False: something never readable (a video, a social media
+    link), only listed. Posts saved before attachments were recorded only have their links."""
+    out = []
+    for a in post.get("attachments") or []:
+        if a.get("status") == "saved":
+            continue
+        out.append({"post": post["id"], "what": a.get("kind") or "file", "label": a.get("name") or a.get("kind") or "file",
+                    "reason": a.get("reason") or "not saved", "failed": a.get("status") == "failed", "tries": a.get("tries")})
+    for l in post.get("links") or []:
+        if l.get("status") in ("failed", "skipped"):
+            out.append({"post": post["id"], "what": "link", "label": link_label(l["url"]),
+                        "reason": l.get("error") or l["status"], "failed": l["status"] == "failed", "tries": l.get("tries")})
+    return out
+
+
+def link_label(url):
+    """'cbsl.gov.lk/…/press.pdf': the site and the last part of the address, short enough for Telegram."""
+    parts = urllib.parse.urlsplit(url)
+    host = re.sub(r"^www\.", "", parts.netloc.lower())
+    tail = [x for x in parts.path.split("/") if x]
+    return host + (f"/…/{tail[-1]}" if len(tail) > 1 else f"/{tail[0]}" if tail else "")
+
+
 def pending():
     messages = load_messages()
     summarised, done = load_done()
@@ -111,8 +139,10 @@ def pending():
             "posts": [{"id": p["id"], "folder": p["folder"], "time": p["time"],
                        "files": [f"inbox/{p['folder']}/{f}" for f in p.get("files") or []],
                        "links": [dict(l, **{k: f"inbox/{p['folder']}/{l[k]}" for k in ("file", "textFile") if l.get(k)})
-                                 for l in p.get("links") or []]} for p in window],
+                                 for l in p.get("links") or []],
+                       "missed": missed_of(p)} for p in window],
         })
+        out[-1]["missed"] = [x for post in out[-1]["posts"] for x in post["missed"]]
     return out
 
 
@@ -146,6 +176,9 @@ def main():
                     print(f"    post {post['id']} file: {f}")
                 for l in post["links"]:
                     print(f"    post {post['id']} link: {l['url']} → " + (l.get("textFile") or l.get("file") or f"{l['status']}: {l.get('error', '')}"))
+                for x in post["missed"]:
+                    print(f"    post {post['id']} NOT READ: {x['what']} {x['label']} ({x['reason']}): "
+                          "put it in coverage as left-out with this reason")
         return 0
     print(json.dumps({"pending": result}, indent=2, ensure_ascii=False))
     return 0

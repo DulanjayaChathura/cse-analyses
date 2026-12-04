@@ -6,13 +6,21 @@ messages forwarded from WhatsApp, as "channel_post" updates. Telegram keeps
 these for about 24 hours, so one run a day is enough.
 
 Saved to:
-  inbox/<YYYY-MM-DD>/messages.json   one entry per post (text, time, forwarded-from, files)
+  inbox/<YYYY-MM-DD>/messages.json   one entry per post (text, time, forwarded-from, files,
+                                     attachments: every photo, document, video... with what
+                                     happened to it, so nothing is missed silently)
   inbox/<YYYY-MM-DD>/files/          full-size photos and documents
   inbox/last_update_id.txt           the last update saved; the next run asks
                                      Telegram only for newer ones, which also
                                      tells Telegram it can drop the older ones
 
-The site's own posts (price alerts, research and broker summaries) are skipped.
+The site's own posts (price alerts, research and broker summaries) are skipped, and so are
+the owner's replies to them (e.g. "yes" to the summary's "couldn't download" question).
+
+Every photo, document and link gets up to 3 attempts (ATTEMPTS, with a pause between them).
+What still fails is recorded with the reason ("status": "failed"), and the summary gate
+(broker_gate.py) asks the owner before summarising without it. Videos, voice notes, audio and
+GIFs are recorded as "not-saved": the summary can't read them.
 
 The owner's commands "/summary" and "/summary<day>" (e.g. "/summary12") are saved
 too, marked with "command": {"day": <day or null>}. They mark where each broker
@@ -33,6 +41,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -43,6 +52,15 @@ from common import ROOT, read_json, write_json
 INBOX = ROOT / "inbox"
 LAST_ID = INBOX / "last_update_id.txt"
 MAX_FILE = 20 * 1024 * 1024        # the Bot API can't download larger files
+ATTEMPTS = 3                       # tries per file or link before it's recorded as failed
+RETRY_WAITS = (10, 30)             # seconds to wait before the 2nd and 3rd try
+NOT_READ = {                       # attachments the summary can't read: recorded, not downloaded
+    "video": "videos aren't read by the summary",
+    "video_note": "video messages aren't read by the summary",
+    "animation": "GIFs aren't read by the summary",
+    "voice": "voice notes aren't read by the summary",
+    "audio": "audio isn't read by the summary",
+}
 OWN_PREFIXES = ("🔔", "📊", "📋", "📄", "✅ Test", "⏳", "⚠️", "ℹ️")   # messages this site (and the listener) posts itself
 # "/summary", "/summary12", "/summary-12", "/summary 12", "/summary@SomeBot": a summary command.
 # Add " redo" ("/summary12 redo") to rewrite that day's summary from all its posts.
@@ -82,18 +100,93 @@ def forwarded_from(post):
     return None
 
 
+class DownloadFailed(Exception):
+    """A file that couldn't be downloaded; `retry` is False when trying again can't help."""
+    def __init__(self, reason, retry=True):
+        super().__init__(reason)
+        self.reason, self.retry = reason, retry
+
+
 def download(file_id, dest_dir, name):
-    """Download a photo or document; returns its path relative to the day folder, or None."""
-    info = telegram.call("getFile", {"file_id": file_id})
-    if not info or not info.get("file_path") or (info.get("file_size") or 0) > MAX_FILE:
-        return None
+    """Download a photo or document; returns its path relative to the day folder.
+    Raises DownloadFailed with the reason when it can't."""
+    try:
+        info = telegram.call("getFile", {"file_id": file_id})
+    except Exception as e:
+        raise DownloadFailed(f"Telegram didn't answer ({str(e)[:120]})")
+    if info and (info.get("file_size") or 0) > MAX_FILE:
+        raise DownloadFailed("larger than 20 MB (Telegram doesn't give bots files that big)", retry=False)
+    if not info or not info.get("file_path"):
+        raise DownloadFailed("Telegram didn't give a download address")
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
     ext = os.path.splitext(info["file_path"])[1] or ""
     dest_dir.mkdir(parents=True, exist_ok=True)
     target = dest_dir / (name if name.endswith(ext) or not ext else name + ext)
-    with urllib.request.urlopen(f"{telegram.API}/file/bot{token}/{info['file_path']}", timeout=60) as r:
-        target.write_bytes(r.read())
+    try:
+        with urllib.request.urlopen(f"{telegram.API}/file/bot{token}/{info['file_path']}", timeout=60) as r:
+            target.write_bytes(r.read())
+    except Exception as e:
+        raise DownloadFailed(str(e)[:200] or e.__class__.__name__)
     return f"files/{target.name}"
+
+
+def tries(attempt, failed):
+    """Run attempt() up to ATTEMPTS times, pausing RETRY_WAITS between tries. `failed(result or
+    error)` says whether to try again. Returns (last result or error, number of tries)."""
+    out, n = None, 0
+    for n in range(1, ATTEMPTS + 1):
+        try:
+            out = attempt()
+        except Exception as e:   # noqa: BLE001: recorded, never raised
+            out = e
+        again = failed(out)
+        if not again:
+            break
+        if n < ATTEMPTS:
+            time.sleep(RETRY_WAITS[min(n - 1, len(RETRY_WAITS) - 1)])
+    return out, n
+
+
+def save_file(file_id, dest_dir, name):
+    """download() with up to ATTEMPTS tries: (path, None, n) or (None, DownloadFailed, n)."""
+    out, n = tries(lambda: download(file_id, dest_dir, name),
+                   lambda r: isinstance(r, Exception) and getattr(r, "retry", True))
+    if isinstance(out, Exception):
+        return None, out if isinstance(out, DownloadFailed) else DownloadFailed(str(out)[:200]), n
+    return out, None, n
+
+
+def attachments_of(post, day_dir):
+    """Every attachment on a post, downloaded where the summary can read it.
+    Returns (files, attachments): `files` the saved paths (as before), `attachments` one record
+    per attachment: {kind, name, fileId, size, status: saved|failed|not-saved, file, reason, tries}."""
+    files, out = [], []
+    mid = post["message_id"]
+    kinds = [k for k in NOT_READ if post.get(k)]
+    for kind in kinds:
+        a = post[kind]
+        out.append({"kind": kind, "name": a.get("file_name"), "fileId": a.get("file_id"), "size": a.get("file_size"),
+                    "status": "not-saved", "reason": NOT_READ[kind]})
+    wanted = []
+    if post.get("photo"):
+        biggest = max(post["photo"], key=lambda p: p.get("width", 0) * p.get("height", 0))
+        wanted.append(("photo", biggest, None, f"{mid}"))
+    if post.get("document") and "animation" not in kinds:       # a GIF also arrives as a document
+        doc = post["document"]
+        wanted.append(("document", doc, doc.get("file_name"), f"{mid}-{doc.get('file_name', 'file')}"))
+    for kind, f, name, stem in wanted:
+        rec = {"kind": kind, "name": name, "fileId": f.get("file_id"), "size": f.get("file_size")}
+        if (f.get("file_size") or 0) > MAX_FILE:
+            out.append(dict(rec, status="failed", reason="larger than 20 MB (Telegram doesn't give bots files that big)", tries=0))
+            continue
+        path, err, n = save_file(f["file_id"], day_dir / "files", stem)
+        if path:
+            files.append(path)
+            out.append(dict(rec, status="saved", file=path, tries=n))
+        else:
+            out.append(dict(rec, status="failed", reason=err.reason, tries=n))
+            print(f"::warning::Post {mid}: {name or kind} failed to download after {n} tries ({err.reason}).")
+    return files, out
 
 
 # ---------- Links ----------
@@ -205,7 +298,11 @@ def fetch_links(entry, entities, day_dir):
     urls = links_in(entry.get("text"), entities)
     if not urls:
         return
-    entry["links"] = [fetch_link(u, day_dir / "files" / "links", f"{entry['id']}-{i + 1}") for i, u in enumerate(urls)]
+    entry["links"] = []
+    for i, u in enumerate(urls):
+        rec, n = tries(lambda u=u, i=i: fetch_link(u, day_dir / "files" / "links", f"{entry['id']}-{i + 1}"),
+                       lambda r: r["status"] == "failed" and not r.get("error", "").startswith("larger than"))
+        entry["links"].append(dict(rec, tries=n) if rec["status"] != "skipped" else rec)
     for l in entry["links"]:
         print(f"  post {entry['id']}: {l['url']} → {l['status']}{' ' + l.get('file', '') if l.get('file') else ''}{' (' + l['error'] + ')' if l.get('error') else ''}")
 
@@ -258,22 +355,17 @@ def main():
         if text.startswith(OWN_PREFIXES) or post["message_id"] in seen:
             skipped += 1
             continue
+        # The owner's replies to the site's own messages ("yes" to the summary's question,
+        # "ok"/"full" to a research question) are instructions, not broker news.
+        replied = (post.get("reply_to_message") or {})
+        if (replied.get("text") or replied.get("caption") or "").startswith(OWN_PREFIXES):
+            skipped += 1
+            continue
         # Other commands (/update, /add, /redo, …) are for the research requests, not broker news.
         if text.strip().startswith("/") and not post.get("photo") and not post.get("document") and not command_of(text):
             skipped += 1
             continue
-        files = []
-        try:
-            if post.get("photo"):
-                biggest = max(post["photo"], key=lambda p: p.get("width", 0) * p.get("height", 0))
-                f = download(biggest["file_id"], day_dir / "files", f"{post['message_id']}")
-                files.append(f) if f else None
-            if post.get("document"):
-                doc = post["document"]
-                f = download(doc["file_id"], day_dir / "files", f"{post['message_id']}-{doc.get('file_name', 'file')}")
-                files.append(f) if f else None
-        except Exception as e:
-            print(f"::warning::Couldn't download the file in post {post['message_id']}: {e}")
+        files, attachments = attachments_of(post, day_dir)
         entry = {
             "id": post["message_id"],
             "time": colombo_time(post["date"]),
@@ -282,7 +374,9 @@ def main():
             "text": text,
             "files": files,
         }
-        cmd = command_of(text) if not files else None
+        if attachments:
+            entry["attachments"] = attachments
+        cmd = command_of(text) if not attachments else None
         if cmd:
             entry["command"] = cmd
         else:
