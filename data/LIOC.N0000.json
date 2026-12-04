@@ -1,0 +1,1052 @@
+{
+  "schemaVersion": 1,
+  "ticker": "LIOC.N0000",
+  "analysisDate": "2026-12-04",
+  "company": {
+    "name": "Lanka IOC PLC",
+    "sector": "Energy: petroleum products import and distribution (fuel retail, bunkering, lubricants)",
+    "fiscalYearEnd": "03-31"
+  },
+  "valuation": {
+    "fairValue": 120.99,
+    "buyPrice": 102.84,
+    "strongBuyPrice": 90.74,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 172.53,
+    "note": "Fair value averages five methods' weighted values (bear 30 / base 50 / bull 20): sum of the parts (DCF of the fuel business plus treasury), P/E, justified P/B, residual income and the dividend model. Scenario averages Rs 79.6 / 119.6 / 186.4. NAV Rs 172.53 is shown, not averaged (the P/B and residual income methods use it)."
+  },
+  "models": [
+    {
+      "id": "sotp",
+      "name": "DCF of the fuel business + treasury investments",
+      "bear": 151.22,
+      "base": 211.82,
+      "bull": 293.74,
+      "weighted": 210.02,
+      "comment": "The fuel business valued by DCF (finance income left out), plus the treasury at book. After-tax operating profit Rs 4.25 / 5.77 / 7.29bn (operating profit for the twelve months to Sep 2026, halfway, and 2025/26, taxed at the 15% business rate); start cash the same plus depreciation Rs 0.62bn less maintenance capex Rs 0.80 / 0.62 / 0.62bn; growth 2% / 4% / 6% for five years, then 3% / 4% / 5%; return on new capital 12% / 18% / 25%; at WACC 14.5% / 13.0% / 11.6%; less net debt Rs 1.46bn: Rs 48 / 95 / 177 a share. About 56% / 66% / 75% of that comes after year 5 (bull just over the 75% mark). Plus treasury: Rs 102.88 (bear, deposits, bonds and unit trusts only) / Rs 117.19 (base and bull, with the CPSTL and Trinco terminal stakes)."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "bear": 48.43,
+      "base": 76.09,
+      "bull": 124.0,
+      "weighted": 77.37,
+      "comment": "EPS to March 2027 Rs 8.50 / 11.00 / 13.50 (H1 Rs 4.68, then Rs 1.91 / 3.16 / 4.41 a quarter) × justified P/E 5.7 / 6.9 / 9.2 (payout 1 − growth ÷ ROE at long-run ROE 9% / 11% / 13%, growth 3% / 4% / 5%, cost of equity 14.7% / 13.2% / 11.7%). Base is 25% below the Rs 14.60 run-rate because that includes October 2025–March 2026, before war-driven import premiums squeezed regulated pump margins; the September quarter earned Rs 1.81."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 88.48,
+      "base": 131.27,
+      "bull": 206.01,
+      "weighted": 133.38,
+      "comment": "NAV Rs 172.53 (30 Sep 2026) × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 9% / 11% / 13%, growth 3% / 4% / 5%. Justified P/B 0.51 / 0.76 / 1.19, against 0.76 today."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 67.43,
+      "base": 108.14,
+      "bull": 187.71,
+      "weighted": 111.84,
+      "comment": "Book Rs 172.53; ROE moving from 8.8% (twelve months to Sep 2026) to 9% / 11% / 13% over ten years; 25% payout; then excess returns grow at 3% / 4% / 5%. Below book in the bear and base cases because ROE stays under the cost of equity."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "bear": 42.51,
+      "base": 70.85,
+      "bull": 120.78,
+      "weighted": 72.33,
+      "comment": "Next dividend Rs 4.00 / 5.00 / 5.50 (Rs 5.00 for 2025/26), growing 3% / 5% / 7% for five years, then the stable payout 1 − growth ÷ ROE at long-run ROE 9% / 11% / 13% and growth 3% / 4% / 5%, at the cost of equity. The lowest method, because today's 25% payout leaves most of the cash with the company."
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 14.7,
+      "base": 13.2,
+      "bull": 11.7
+    },
+    "wacc": {
+      "bear": 14.5,
+      "base": 13.0,
+      "bull": 11.6
+    },
+    "debtWeight": 2.1,
+    "shares": 532.466,
+    "netDebt": 1.456,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 4.075,
+        "nopat": 4.25,
+        "growth": 2,
+        "longRun": 3,
+        "roc": 12,
+        "maintenance": 0.8
+      },
+      "base": {
+        "start": 5.768,
+        "nopat": 5.768,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 18,
+        "maintenance": 0.624
+      },
+      "bull": {
+        "start": 7.285,
+        "nopat": 7.285,
+        "growth": 6,
+        "longRun": 5,
+        "roc": 25,
+        "maintenance": 0.624
+      },
+      "addOn": {
+        "bear": 102.88,
+        "base": 117.191,
+        "bull": 117.191
+      },
+      "addOnNote": "Treasury investments at book, 30 Sep 2026: long-term deposits and bonds Rs 36.12bn and short-term investments (unit trusts, PMS, deposits) Rs 18.66bn = Rs 102.88 a share in the bear case; base and bull also add the 33⅓% CPSTL stake and 49% of Trinco Petroleum Terminal at fair value (Rs 7.62bn), Rs 117.19 a share.",
+      "basis": {
+        "growth": "valuationInputs: Growth",
+        "roc": "valuationInputs: Return on new capital",
+        "longRun": "valuationInputs: Long-term growth",
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "start": "valuationInputs: After-tax operating profit (start)",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Treasury investments (add-on)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 8.5,
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 11.0,
+        "roe": 11,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 13.5,
+        "roe": 13,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 172.53,
+      "bear": {
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 11,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: H1 FY2027.navPerShare"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 172.53,
+      "payout": 25,
+      "roeStart": 8.772,
+      "bear": {
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 11,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "basis": {
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: H1 FY2027.navPerShare"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 4.0,
+        "eps": 8.5,
+        "growth": 3,
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "dividend": 5.0,
+        "eps": 11.0,
+        "growth": 5,
+        "roe": 11,
+        "longRun": 4
+      },
+      "bull": {
+        "dividend": 5.5,
+        "eps": 13.5,
+        "growth": 7,
+        "roe": 13,
+        "longRun": 5
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "growth": "valuationInputs: Dividend growth",
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 15 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.base.nopat": {
+        "calc": "(ttm.operatingProfit + annual.operatingProfit) / 2 * (1 - 15 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bull.nopat": {
+        "calc": "annual.operatingProfit * (1 - 15 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bear.start": "nopat + annual.depreciation - maintenance",
+      "dcf.base.start": "nopat + annual.depreciation - maintenance",
+      "dcf.bull.start": "nopat + annual.depreciation - maintenance",
+      "dcf.addOn.bear": {
+        "calc": "(latest.longTermInvestments + latest.shortTermInvestments) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Treasury investments (add-on)"
+      },
+      "dcf.addOn.base": {
+        "calc": "(latest.longTermInvestments + latest.shortTermInvestments + latest.investmentsFVOCI) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Treasury investments (add-on)"
+      },
+      "dcf.addOn.bull": {
+        "calc": "(latest.longTermInvestments + latest.shortTermInvestments + latest.investmentsFVOCI) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Treasury investments (add-on)"
+      }
+    }
+  },
+  "shareClasses": [
+    {
+      "symbol": "LIOC.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (audited)",
+      "Interim report to 30 Jun 2026 (unaudited)",
+      "Interim report to 30 Sep 2026 (unaudited)"
+    ]
+  },
+  "price": {
+    "value": 130.5,
+    "date": "2026-09-30",
+    "source": "Interim to 30 Sep 2026, note 8 (last trade price)",
+    "note": "No newer CSE close was available to this run (the share wasn't yet in generated/prices.json and cse.lk couldn't be reached); the site's daily CSE close replaces it. July–September 2026 Rs 129.50–143.00; April–June Rs 130.00–147.00; 2025/26 Rs 121.00–158.00."
+  },
+  "summary": {
+    "verdict": "fair",
+    "headline": "A cash-rich fuel retailer: the treasury is worth most of the price, but war-hit margins and a 25% payout keep returns low",
+    "text": "Lanka IOC (LIOC.N0000), 75.12% owned by Indian Oil Corporation, imports and sells fuel in Sri Lanka through 273 filling stations, and also sells bunker fuel to ships, SERVO lubricants and petrochemicals. Two things decide its value. First, a treasury of about Rs 62bn (deposits, bonds, unit trusts and a one-third stake in the state oil terminal company), worth about Rs 117 a share, almost as much as the share price; with it, the company has no net debt. Second, a fuel business whose margin is set largely by government pricing: in 2025/26 it earned operating profit of Rs 8.57bn on record volumes, but after the Middle East war pushed import costs above regulated pump prices, the September 2026 quarter made an operating loss of Rs 0.30bn and half-year profit fell 53% to Rs 2.49bn (EPS Rs 4.68 against Rs 9.92). At Rs 130.50 (last trade on 30 September 2026) the share trades at 0.76 times book (NAV Rs 172.53) and 8.9 times trailing earnings, with a 3.8% yield (Rs 5.00). Return on equity is only 11% because so much equity sits in treasury, and the parent pays out just a quarter of profit, so the market doesn't give the cash full credit. Five methods at a 13.2% cost of equity put fair value at Rs 120.99: the sum of the parts (Rs 210) values the cash in full, while the earnings and dividend methods (Rs 72–112) value it only through the income it earns. I'd buy at up to Rs 102.84 and treat under Rs 90.74 as a strong buy. Category 2 (watch list): three of four business tests pass (return on equity fails), and the price is above the buy price."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 3,
+    "outOf": 4,
+    "reason": "No net debt, profitable every year and profit backed by cash and interest received; but return on equity is only 11–13% because about two-thirds of equity is held as treasury investments.",
+    "assessed": "2026-12-04",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "11% (2025/26); 8.8% (12 months to Sep 2026)",
+        "note": "Company ROE 20% (2021/22), 62% (2022/23, a windfall year), 19%, 13%, 11% (2025/26) (p. 16). About Rs 62bn of the Rs 92bn equity is in deposits, bonds, unit trusts and the CPSTL stake, earning roughly 9% before 30% tax; the fuel business alone earned about 29% on its Rs 25bn of operating capital in 2025/26, but the shareholder gets the blend."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net debt Rs 1.46bn incl. leases (30 Sep 2026)",
+        "note": "Borrowings Rs 5.90bn (short-term dollar loans) + leases Rs 0.46bn − cash Rs 4.91bn, against equity Rs 91.87bn; treasury investments of Rs 54.78bn more than cover it. Borrowings rose from Rs 1.52bn in March as working capital grew."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": true,
+        "value": "Profit every year",
+        "note": "Profit after tax Rs 4.82bn (2021/22), 37.70bn (2022/23 windfall from the crisis-era price formula), 13.95bn, 11.15bn, 10.56bn (2025/26) (p. 16). Passes on the test's terms, but it is volatile: about 40% of 2025/26 pre-tax profit was finance income, and H1 FY2027 profit fell 53%, with an operating loss in the September quarter."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "1.17× over two years (with interest received)",
+        "note": "Operating cash −Rs 2.92bn (2024/25) and Rs 18.11bn (2025/26) as oil-price-driven inventory swung; interest received (Rs 5.02bn and Rs 5.33bn) is shown under investing. Together Rs 25.54bn against profit of Rs 21.71bn. H1 FY2027 operating cash was −Rs 5.40bn (receivables up Rs 7.97bn). Dividends (Rs 2.66bn a year) are paid in cash and covered many times."
+      }
+    ]
+  },
+  "dividend": {
+    "perShare": 5.0,
+    "label": "final for 2025/26 (paid Sep quarter 2026)",
+    "source": "Interim to 30 Jun 2026, note 7; Interim to 30 Sep 2026, p. 4",
+    "note": "Rs 5.00 for 2024/25 as well; one dividend a year. Nothing declared yet for 2026/27."
+  },
+  "keyMetrics": [
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 8.9,
+      "unit": "x",
+      "note": "EPS Rs 14.60, 12 months to Sep 2026"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 8.8,
+      "unit": "%",
+      "note": "12 months to Sep 2026 (11% in 2025/26)"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 3.8,
+      "unit": "%",
+      "note": "Rs 5.00 for 2025/26"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 172.53,
+      "unit": "Rs",
+      "note": "30 Sep 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.76,
+      "unit": "x"
+    },
+    {
+      "id": "treasury",
+      "label": "Treasury investments per share",
+      "value": 117.19,
+      "unit": "Rs",
+      "note": "Deposits, bonds, unit trusts and terminal stakes, 30 Sep 2026"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt incl. leases",
+      "value": 1.46,
+      "unit": "Rs bn",
+      "note": "30 Sep 2026, before Rs 54.8bn of treasury investments"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Cost of equity",
+      "value": 13.2,
+      "unit": "%",
+      "note": "Beta 0.48; WACC 13.0%"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 69.5,
+      "unit": "Rs bn",
+      "display": "~Rs 69bn"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "April–September 2026 (unaudited)",
+      "text": "Revenue up 43% to Rs 189.4bn as fuel prices rose, but gross profit fell 41% to Rs 6.26bn (margin 3.3% against 7.9%), because import costs rose faster than regulated pump prices. Operating profit Rs 0.80bn against Rs 4.37bn; finance income rose to Rs 2.82bn and carried profit, which fell 53% to Rs 2.49bn (EPS Rs 4.68 against Rs 9.92). The September quarter alone: operating loss Rs 0.30bn, EPS Rs 1.81 against Rs 5.55."
+    },
+    {
+      "title": "2025/26 (audited)",
+      "text": "Revenue Rs 280.7bn (+2%) on record auto fuel sales of 873 thousand kilolitres (petrol +16%, diesel +14%); gross profit Rs 22.1bn (+5%), but selling costs rose 20% and operating profit fell 8% to Rs 8.57bn. Finance income Rs 5.33bn; profit Rs 10.56bn (−5%), EPS Rs 19.84. Dividend Rs 5.00 (25% of profit)."
+    },
+    {
+      "title": "Cash swings with oil prices",
+      "text": "Operating cash was Rs 18.1bn in 2025/26 (inventories down Rs 6.1bn, payables up Rs 5.4bn) after −Rs 2.9bn in 2024/25; it was −Rs 5.4bn in April–September 2026 as receivables rose Rs 8.0bn. Borrowings rose to Rs 5.9bn from Rs 1.5bn and short-term investments were drawn down by Rs 8.6bn. Capex is small: Rs 0.77bn in 2025/26, against depreciation of Rs 0.62bn."
+    },
+    {
+      "title": "A large treasury",
+      "text": "Long-term deposits and bonds Rs 36.1bn and short-term investments Rs 18.7bn at September 2026, plus the 33⅓% stake in Ceylon Petroleum Storage Terminals (Rs 7.5bn at fair value): together about Rs 117 a share, against a share price of Rs 130.50. It earned Rs 5.3bn in 2025/26, taxed at 30%."
+    },
+    {
+      "title": "War squeeze and subsidies",
+      "text": "After the Middle East conflict, pump prices were raised about 34% (diesel) and 33% (petrol) and the government added a Rs 100 a litre diesel and Rs 20 petrol subsidy, but the MD says this didn't fully offset product premiums and freight, and expects the coming year to stay challenging (p. 28)."
+    },
+    {
+      "title": "Health checks",
+      "text": "Piotroski F-score 6 of 9, Altman Z″ 7.6 (safe), Beneish M −2.78 (no sign of earnings manipulation), on 2025/26 against 2024/25."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25",
+      "2025/26",
+      "Last 12 months"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          9.05,
+          70.79,
+          26.19,
+          20.94,
+          19.84,
+          14.6
+        ],
+        "notes": [
+          null,
+          "Windfall year",
+          null,
+          null,
+          null,
+          "To Sep 2026"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          20,
+          62,
+          19,
+          13,
+          11,
+          8.8
+        ],
+        "notes": [
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Average equity, to Sep 2026"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year-end)",
+        "unit": "x",
+        "values": [
+          4.3,
+          2.4,
+          4.5,
+          6.1,
+          7.1,
+          8.9
+        ],
+        "notes": [
+          "Year-end price ÷ EPS",
+          "Same",
+          "Same",
+          "Same",
+          "Same",
+          "At Rs 130.50"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          0.85,
+          2.25,
+          4.0,
+          5.0,
+          5.0,
+          null
+        ],
+        "notes": [
+          "Paid in the year",
+          "Paid in the year",
+          "Paid in the year",
+          "For 2024/25",
+          "For 2025/26 (final)",
+          "None declared for 2026/27 yet"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "P/E",
+      "value": "8.9x",
+      "reading": "Trailing EPS Rs 14.60; year-end P/E 2.4–7.1 over five years. The justified forward P/E at 13.2% is about 6.9x, applied to base-case EPS of Rs 11.00."
+    },
+    {
+      "method": "Return on equity",
+      "value": "8.8%",
+      "reading": "Low because two-thirds of equity is treasury; the fuel business itself earned about 29% on its operating capital in 2025/26."
+    },
+    {
+      "method": "NAV",
+      "value": "Rs 172.53",
+      "reading": "0.76x book; most of book is cash-like (treasury Rs 117 a share, plus working capital)."
+    },
+    {
+      "method": "Dividends",
+      "value": "3.8% yield",
+      "reading": "Rs 5.00 a year; payout only 25%, so it's safe but small."
+    },
+    {
+      "method": "Sum of the parts",
+      "value": "Rs 210",
+      "reading": "Fuel business about Rs 95 a share (base) plus treasury Rs 117: the highest figure, because it counts the cash in full."
+    },
+    {
+      "method": "Free cash flow",
+      "value": "Swings",
+      "reading": "Operating cash −Rs 2.9bn, +Rs 18.1bn, −Rs 5.4bn (H1) as oil prices move inventory and receivables; capex only about Rs 0.8bn a year."
+    }
+  ],
+  "modelsNote": "Five methods are averaged in each scenario: the sum of the parts (DCF of the fuel business plus treasury), P/E, justified price to book, residual income and the dividend model. They split in two: the sum of the parts counts the Rs 117 a share of treasury in full (Rs 210), while the earnings and dividend methods value it only through the interest it earns after 30% tax and a 25% payout (Rs 72–133). At Rs 130.50 the market values the fuel business at only about Rs 16 a share once the cash is counted in full, which is another way of saying it doesn't count the cash in full. Growth check: 2% / 4% / 6% against −13.0% supported by 2025/26 reinvestment (a Rs 11.7bn working-capital release as oil prices fell, on a 7.5% return on all capital including treasury); all three exceed it because that figure reflects one year's inventory swing, not the business, which earned about 29% on its own operating capital; the DCF still takes off growth ÷ return on new capital. Maintenance capex: no company split; bear uses the two-year average capex booked (Rs 0.80bn), base and bull PPE depreciation (Rs 0.62bn); the report calls 2025/26's Rs 0.77bn mostly retail network expansion, so it's largely growth spending. Ratio notes: beta 0.48 is low but in range (a regulated retailer; local betas near zero); the cost of debt (6.8%) is below the house range because the loans are dollar loans at SOFR + margin, with a 2% weight; ROE 8.8% is below the 15% test because of the treasury. Warnings: operating cash was negative in 2024/25 and H1 FY2027 (working capital), with borrowings up to Rs 5.9bn; dividends were then paid from treasury, which easily covers them; no capex cut or debt-funded capex.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.48)",
+        "bear": "14.7%",
+        "base": "13.2%",
+        "bull": "11.7%"
+      },
+      {
+        "label": "WACC (debt weight 2.1%)",
+        "bear": "14.5%",
+        "base": "13.0%",
+        "bull": "11.6%"
+      },
+      {
+        "label": "After-tax operating profit (start)",
+        "bear": "Rs 4.25bn",
+        "base": "Rs 5.77bn",
+        "bull": "Rs 7.29bn"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 0.80bn",
+        "base": "Rs 0.62bn",
+        "bull": "Rs 0.62bn"
+      },
+      {
+        "label": "Growth: five years, then long-term",
+        "bear": "2%, then 3%",
+        "base": "4%, then 4%",
+        "bull": "6%, then 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "12%",
+        "base": "18%",
+        "bull": "25%"
+      },
+      {
+        "label": "Treasury added (a share)",
+        "bear": "Rs 102.88",
+        "base": "Rs 117.19",
+        "bull": "Rs 117.19"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 8.50",
+        "base": "Rs 11.00",
+        "bull": "Rs 13.50"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "11%",
+        "bull": "13%"
+      },
+      {
+        "label": "Next dividend, growth",
+        "bear": "Rs 4.00, 3%",
+        "base": "Rs 5.00, 5%",
+        "bull": "Rs 5.50, 7%"
+      }
+    ],
+    "averages": {
+      "bear": 79.61,
+      "base": 119.63,
+      "bull": 186.45
+    },
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.48. Weights bear 30 / base 50 / bull 20. Net debt Rs 1.46bn (leases included) and NAV Rs 172.53 at 30 Sep 2026; 532.47mn shares. Business profit taxed at 15%, interest income at 30%."
+  },
+  "sensitivity": {
+    "title": "Sum of the parts base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "Long-term growth",
+    "rows": [
+      "11.5%",
+      "13.0%",
+      "14.5%"
+    ],
+    "columns": [
+      "3%",
+      "4%",
+      "5%"
+    ],
+    "values": [
+      [
+        226.03,
+        231.29,
+        238.03
+      ],
+      [
+        208.92,
+        211.82,
+        215.33
+      ],
+      [
+        196.3,
+        197.91,
+        199.77
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "The sum of the parts moves little with the discount rate because over half of it is treasury at book. What matters more is how much credit the cash deserves: valuing it at the price the market implies (about half) would cut this method to about Rs 150."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 120.99
+      },
+      {
+        "shares": 150,
+        "maxPrice": 102.84
+      },
+      {
+        "shares": 150,
+        "maxPrice": 90.74
+      }
+    ],
+    "averagePrice": 106.47,
+    "totalCost": 53235,
+    "note": "About Rs 53,235 in total, against Rs 65,250 for 500 shares at Rs 130.50. Category 2 (watch list): three of four business tests pass, and the price is above the buy price.",
+    "realism": "Possible but not near. The buy price Rs 102.84 is 21% below Rs 130.50; July–September 2026 traded at Rs 129.50–143.00 and 2025/26 at Rs 121.00–158.00. The share was last near it in 2024/25 (low Rs 100.00 on 11 September 2024) and closed 2023/24 at Rs 116.75. Another quarter of operating losses, or a broad market fall, could bring it back."
+  },
+  "changeMyView": {
+    "higher": [
+      "Fuel margins recovering in the December quarter, or a pricing formula that compensates for import costs.",
+      "A higher payout or a special dividend from the Rs 55bn treasury.",
+      "Bunkering and petrochemicals adding clearly to profit (segment results published).",
+      "A lower country risk premium."
+    ],
+    "lower": [
+      "Operating losses continuing beyond the September 2026 quarter.",
+      "The treasury being spent on low-return projects, or lent to the parent.",
+      "Falling deposit and bond rates cutting finance income (about 40% of pre-tax profit).",
+      "Adverse NBT rulings (Rs 549mn contingent) or a new windfall tax on fuel companies.",
+      "A local 5-year beta from three sources well above 0.48."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim reports to 30 June and 30 September 2026 (unaudited), with 2021/22–2023/24 from the annual report's five-year summary. This is analysis, not personal financial advice."
+  },
+  "requiredReturn": {
+    "beta": 0.48,
+    "betaBasis": "Provisional. Damodaran's Oil/Gas Distribution unlevered, cash-corrected beta 0.47 (January 2026, US; global 0.46; web-search extract, his emerging-markets file couldn't be opened), relevered at net debt 2.1% of market value: 0.48. Local 5-year betas (StockAnalysis −0.03, Simply Wall St −0.08) are near zero and fewer than three, so not used.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 14.7,
+      "base": 13.2,
+      "bull": 11.7
+    },
+    "costOfDebt": 6.78,
+    "wacc": {
+      "bear": 14.5,
+      "base": 13.0,
+      "bull": 11.6
+    },
+    "debtWeight": 2.1,
+    "asOf": "2026-12-04",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: interest paid Rs 0.340bn ÷ average borrowings and leases (Annual Report 2025/26, pp. 186, 188, 212)",
+      "Beta: Damodaran Oil/Gas Distribution unlevered beta 0.47 (web-search extract, January 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.48 × (4.2% + 6.08%) = 13.2%; bear +1.5, bull −1.5 points. WACC weights equity 97.9% and after-tax debt 2.1% at Rs 130.50."
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025/26 (Chairman's message pp. 23–26, MD's review pp. 27–30, financial capital pp. 74–80); interims to 30 Jun and 30 Sep 2026 for the track record",
+    "takeaway": "Management is broadening beyond regulated fuel (bunkering, lubricants, petrochemicals, EV charging) and keeping a very large treasury, but says the war-driven squeeze on regulated fuel margins will make 2026/27 difficult.",
+    "said": [
+      {
+        "text": "Revenue rose 2% to Rs 280.7bn and profit was Rs 10.6bn; auto fuel sales reached a record 873 thousand kilolitres (petrol +16.1%, diesel +14.4%).",
+        "ref": "p. 24"
+      },
+      {
+        "text": "Bunker profit rose 114% and petrochemical volumes 104%, offsetting lower auto fuel margins after pump-price cuts.",
+        "ref": "pp. 24, 28"
+      },
+      {
+        "text": "After the Middle East conflict, pump prices rose about a third and the state added subsidies (Rs 100 a litre diesel, Rs 20 petrol), but these didn't cover higher import premiums and freight.",
+        "ref": "p. 28"
+      },
+      {
+        "text": "Expects the coming year to remain challenging, with focus on supply security, efficiency and prudent finance.",
+        "ref": "p. 28"
+      },
+      {
+        "text": "Treasury management lifted finance income to Rs 5.3bn; 98% of capital is equity.",
+        "ref": "pp. 24, 76"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Automate all retail stations with digital, IoT-based monitoring.",
+        "ref": "p. 29"
+      },
+      {
+        "text": "EV charging with LOLC's Ishara Trading: about 75 outlets within six months and 175 within eighteen months, aiming at all 273.",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Build up bunkering capability at Colombo Port and other locations.",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Grow the PROPEL petrochemicals range and lubricants into meaningful profit contributors.",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Strengthen downstream fuel infrastructure for supply resilience.",
+        "ref": "p. 26"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capex of about Rs 0.77bn in 2025/26, mostly retail network expansion and upgrades; plans to keep investing in capacity and infrastructure.",
+        "amount": "Rs 0.77bn in 2025/26",
+        "ref": "p. 80"
+      },
+      {
+        "text": "Surplus cash moved from short-term placements into longer-term deposits and bonds for higher yield.",
+        "amount": null,
+        "ref": "p. 80"
+      },
+      {
+        "text": "Capital spending contracted but not yet incurred at March 2026.",
+        "amount": "Rs 407mn",
+        "ref": "p. 219"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Keep growing auto fuel volumes (record 873 thousand kilolitres in 2025/26)",
+        "result": "Revenue up 43% in April–September 2026, mostly price; no volumes in the interims",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Prudent financial management through a challenging 2026/27",
+        "result": "Operating profit fell to Rs 0.80bn in the half (Rs 4.37bn a year before), with a Rs 0.30bn loss in the September quarter; operating cash −Rs 5.40bn; borrowings Rs 5.90bn",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, pp. 2–5"
+      },
+      {
+        "promise": "Treasury income to support earnings",
+        "result": "Finance income Rs 2.82bn in the half, up from Rs 2.45bn, and more than all of operating profit",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "EV charging at about 75 outlets within six months",
+        "result": "No update in the interims",
+        "status": "too-early",
+        "ref": "Annual Report 2025/26, p. 29"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, notes 11–13 (p. 7); Annual Report 2025/26, p. 230 for March 2026",
+    "takeaway": "Indian Oil Corporation controls 75.12% (unchanged); the public holds 24.88% across 17,553 holders. The biggest move: the Employees' Provident Fund almost quadrupled its holding to 9.0mn shares (1.69%), now the second-largest holder; J.B. Cocoshell sold 1.1mn.",
+    "groups": [
+      {
+        "name": "Indian Oil Corporation",
+        "pct": 75.12
+      },
+      {
+        "name": "Public",
+        "pct": 24.88
+      }
+    ],
+    "publicFloat": 24.88,
+    "publicHolders": 17553,
+    "publicHoldersPrev": 16202,
+    "directors": [
+      {
+        "name": "Mr. Anuj Jain (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "Mr. K Raghu (Managing Director)",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Saumitra P Srivastava",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Rajesh Singh",
+        "shares": 0
+      },
+      {
+        "name": "Mr. H Manil Anthony Jayasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Sivakrishnarajah Renganathan",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Indian Oil Corporation Limited, India",
+        "shares": 400000005,
+        "pct": 75.12,
+        "change": 0
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "shares": 8989674,
+        "pct": 1.69,
+        "change": 6643116
+      },
+      {
+        "name": "J.B.Cocoshell (Pvt) Ltd",
+        "shares": 7218831,
+        "pct": 1.36,
+        "change": -1099127
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Life Ltd - Participating Portfolio A/C 01",
+        "shares": 6605558,
+        "pct": 1.24,
+        "change": null,
+        "new": true,
+        "note": "Sri Lanka Insurance's life fund (7,975,875 in March) appears split into two accounts in September (6,605,558 + 1,630,442 = 8,236,000); treated as new because the accounts differ"
+      },
+      {
+        "name": "Hatton National Bank PLC-Senfin Growth Fund",
+        "shares": 4929718,
+        "pct": 0.93,
+        "change": 350000
+      },
+      {
+        "name": "Mr.K.A.S.R.Nissanka",
+        "shares": 4450519,
+        "pct": 0.84,
+        "change": 0
+      },
+      {
+        "name": "Bank of Ceylon A/C Ceybank Unit Trust",
+        "shares": 4158839,
+        "pct": 0.78,
+        "change": 0
+      },
+      {
+        "name": "Employees' Trust Fund Board",
+        "shares": 2746962,
+        "pct": 0.52,
+        "change": -192390
+      },
+      {
+        "name": "Odyssey Capital Partners (Pvt) Limited",
+        "shares": 2742969,
+        "pct": 0.52,
+        "change": 0
+      },
+      {
+        "name": "Seylan Bank PLC/K. L. G.Udayananda",
+        "shares": 2078678,
+        "pct": 0.39,
+        "change": 431010
+      },
+      {
+        "name": "Deutsche Bank AG as Trustee for JB Vantage Value Equity Fund",
+        "shares": 1794026,
+        "pct": 0.34,
+        "change": 0
+      },
+      {
+        "name": "Mr.N.Samarasuriya & Mrs. C. Samarasuriya",
+        "shares": 1704000,
+        "pct": 0.32,
+        "change": 0
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Life Ltd Other Liability Portfolio A/C 04",
+        "shares": 1630442,
+        "pct": 0.31,
+        "change": null,
+        "new": true,
+        "note": "See the Participating Portfolio account above"
+      },
+      {
+        "name": "Insite Holdings (Pvt) Ltd",
+        "shares": 1500000,
+        "pct": 0.28,
+        "change": 28863
+      },
+      {
+        "name": "British American Technologies (Pvt) Ltd",
+        "shares": 1451796,
+        "pct": 0.27,
+        "change": 0,
+        "note": "Listed in March as 'Assetline Finance Limited/British American Technologies'; same holding"
+      },
+      {
+        "name": "ISP Securities Ltd",
+        "shares": 1250000,
+        "pct": 0.24,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "National Savings Bank",
+        "shares": 1241959,
+        "pct": 0.23,
+        "change": 0
+      },
+      {
+        "name": "Mr.M.A.Jafferjee",
+        "shares": 1085009,
+        "pct": 0.2,
+        "change": 0
+      },
+      {
+        "name": "Mr.S.V.Somasunderam",
+        "shares": 1036257,
+        "pct": 0.19,
+        "change": 0
+      },
+      {
+        "name": "Mrs.R.Rajudin",
+        "shares": 1000000,
+        "pct": 0.19,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LTD-LIFE FUND",
+        "prevShares": 7975875
+      },
+      {
+        "name": "MR. L.J.M.A. JAYASUNDARA & MRS. R.R. JAYASUNDARA",
+        "prevShares": 1794459
+      },
+      {
+        "name": "MR. R.P. WEERASOORIYA",
+        "prevShares": 1335307
+      },
+      {
+        "name": "MERCHANT BANK OF SRI LANKA & FINANCE PLC/J.A.S.M. JAYAWICKRAMA",
+        "prevShares": 1100000
+      }
+    ]
+  },
+  "Decision box": {
+    "Verdict": "Fair to slightly high: about 8% above fair value of Rs 120.99.",
+    "Expected yearly return at Rs 130.50": "Around 9–12%: dividend 3.8% plus 4–5% growth, plus some catch-up if margins recover, against a 13.2% cost of equity.",
+    "Compared with": "10-year government bond 12.24%; cost of equity 13.2%.",
+    "Downside / upside": "Bear case −39% (Rs 79.61); bull case +43% (Rs 186.45).",
+    "What the price assumes": "Little for the fuel business if the cash is counted in full: Rs 130.50 less treasury and cash net of debt (about Rs 114 a share) leaves about Rs 16 a share, roughly two years of the fuel business's after-tax operating profit. Put the other way, the market discounts the cash heavily because the parent keeps most of it.",
+    "Confidence": "Medium: the treasury is solid, but fuel margins depend on government pricing and oil-market shocks.",
+    "Margin of safety": "Buy 15% below fair value (Rs 102.84), strong buy 25% below (Rs 90.74)."
+  },
+  "Business and moat": {
+    "What it does": "Imports and sells petrol, diesel and fuel oils (auto fuel 76% of revenue), bunker fuel to ships at Colombo and Trincomalee (19%), SERVO lubricants blended at Trincomalee (4%), petrochemicals (PROPEL) and bitumen. 273 filling stations; storage at Trincomalee (16 tanks).",
+    "Moat": "Moderate: Sri Lanka's longest-standing private fuel retailer, with a retail licence renewed for 20 years (p. 19), its own Trincomalee storage and lubricant plant, and supply backing from Indian Oil; but new entrants are competing (p. 68) and pump prices and margins are set by the government."
+  },
+  "Management and governance": {
+    "Ownership": "Indian Oil Corporation 75.12%; public 24.88% (17,553 holders). Directors hold no shares.",
+    "Auditor": "BDO Partners (re-appointment proposed in the notice of meeting, p. 238).",
+    "Rating": "OK: conservative balance sheet; watch related-party flows (Rs 13.5bn owed to the parent for fuel at March 2026, loans from an IOC affiliate) and the low payout."
+  },
+  "Sri Lanka checks": {
+    "Pricing": "High risk: the government sets pump prices and subsidies; the September 2026 quarter shows what happens when it lags import costs.",
+    "Currency": "Fuel is bought in dollars; loans are dollar loans at SOFR + margin.",
+    "Tax": "Business profit 15%, interest 30%; NBT cases for 2012–2017 pending (Rs 549mn contingent).",
+    "Liquidity": "Good: 24.88% public float, about 90mn shares traded in 2025/26."
+  },
+  "Investment case and sell rules": {
+    "Why own it": "A fuel retailer with no net debt whose treasury alone is worth most of the share price, at about 0.6 times book at the buy price.",
+    "Sell triggers": "Price more than 30% above fair value (above Rs 157.29); treasury lent to the parent or spent on poor projects; operating losses for a full year."
+  },
+  "Suggested Telegram alerts (not set; needs your approval)": {
+    "Buy": "Rs 102.84 or lower",
+    "Strong buy": "Rs 90.74 or lower",
+    "Sell trigger": "Rs 157.29 or higher"
+  },
+  "What this analysis doesn't cover": [
+    "Segment profit (bunkering, lubricants, petrochemicals): not published.",
+    "Volumes for April–September 2026 (the interims don't give them).",
+    "A company split of capex between upkeep and growth.",
+    "A current CSE closing price (Rs 130.50 is the 30 September 2026 last trade).",
+    "A local 5-year beta from three sources (the two found are near zero)."
+  ],
+  "fullText": "Summary: Lanka IOC (LIOC.N0000), 75.12% owned by Indian Oil Corporation, imports and sells fuel in Sri Lanka through 273 filling stations, and also sells bunker fuel to ships, SERVO lubricants and petrochemicals. Two things decide its value. First, a treasury of about Rs 62bn (deposits, bonds, unit trusts and a one-third stake in the state oil terminal company), worth about Rs 117 a share, almost as much as the share price; with it, the company has no net debt. Second, a fuel business whose margin is set largely by government pricing: in 2025/26 it earned operating profit of Rs 8.57bn on record volumes, but after the Middle East war pushed import costs above regulated pump prices, the September 2026 quarter made an operating loss of Rs 0.30bn and half-year profit fell 53% to Rs 2.49bn (EPS Rs 4.68 against Rs 9.92). At Rs 130.50 (last trade on 30 September 2026) the share trades at 0.76 times book (NAV Rs 172.53) and 8.9 times trailing earnings, with a 3.8% yield (Rs 5.00). Return on equity is only 11% because so much equity sits in treasury, and the parent pays out just a quarter of profit, so the market doesn't give the cash full credit. Five methods at a 13.2% cost of equity put fair value at Rs 120.99: the sum of the parts (Rs 210) values the cash in full, while the earnings and dividend methods (Rs 72–112) value it only through the income it earns. I'd buy at up to Rs 102.84 and treat under Rs 90.74 as a strong buy. Category 2 (watch list): three of four business tests pass (return on equity fails), and the price is above the buy price.\n\n**Verdict:** Fair to slightly high. Fair value Rs 120.99; buy at up to Rs 102.84; strong buy under Rs 90.74. Category 2 (watch list).\n\n**What the company is.** Lanka IOC imports and sells petroleum products in Sri Lanka. Auto fuel (petrol and diesel through 273 stations) was Rs 213.5bn of the Rs 280.7bn revenue in 2025/26; bunker fuel for ships Rs 52.9bn; lubricants Rs 11.2bn; petrochemicals Rs 2.5bn; bitumen Rs 0.5bn. It owns 33⅓% of Ceylon Petroleum Storage Terminals and 49% of Trinco Petroleum Terminal, both carried at fair value because the state's CPC controls them. Indian Oil Corporation owns 75.12%.\n\n**Latest results.** Revenue up 43% to Rs 189.4bn as fuel prices rose, but gross profit fell 41% to Rs 6.26bn (margin 3.3% against 7.9%), because import costs rose faster than regulated pump prices. Operating profit Rs 0.80bn against Rs 4.37bn; finance income rose to Rs 2.82bn and carried profit, which fell 53% to Rs 2.49bn (EPS Rs 4.68 against Rs 9.92). The September quarter alone: operating loss Rs 0.30bn, EPS Rs 1.81 against Rs 5.55. Revenue Rs 280.7bn (+2%) on record auto fuel sales of 873 thousand kilolitres (petrol +16%, diesel +14%); gross profit Rs 22.1bn (+5%), but selling costs rose 20% and operating profit fell 8% to Rs 8.57bn. Finance income Rs 5.33bn; profit Rs 10.56bn (−5%), EPS Rs 19.84. Dividend Rs 5.00 (25% of profit).\n\n**The treasury.** Long-term deposits and bonds Rs 36.1bn and short-term investments Rs 18.7bn at September 2026, plus the 33⅓% stake in Ceylon Petroleum Storage Terminals (Rs 7.5bn at fair value): together about Rs 117 a share, against a share price of Rs 130.50. It earned Rs 5.3bn in 2025/26, taxed at 30%. Cash and bank were Rs 4.91bn against borrowings of Rs 5.90bn and leases of Rs 0.46bn, so net debt is Rs 1.46bn before the investments.\n\n**Cash flow.** Operating cash was Rs 18.1bn in 2025/26 (inventories down Rs 6.1bn, payables up Rs 5.4bn) after −Rs 2.9bn in 2024/25; it was −Rs 5.4bn in April–September 2026 as receivables rose Rs 8.0bn. Borrowings rose to Rs 5.9bn from Rs 1.5bn and short-term investments were drawn down by Rs 8.6bn. Capex is small: Rs 0.77bn in 2025/26, against depreciation of Rs 0.62bn.\n\n**Business tests (3 of 4, good).**\n- Return on equity of 15% or more: fail, 11% (2025/26); 8.8% (12 months to Sep 2026). Company ROE 20% (2021/22), 62% (2022/23, a windfall year), 19%, 13%, 11% (2025/26) (p. 16). About Rs 62bn of the Rs 92bn equity is in deposits, bonds, unit trusts and the CPSTL stake, earning roughly 9% before 30% tax; the fuel business alone earned about 29% on its Rs 25bn of operating capital in 2025/26, but the shareholder gets the blend.\n- Net debt no more than equity: pass, Net debt Rs 1.46bn incl. leases (30 Sep 2026). Borrowings Rs 5.90bn (short-term dollar loans) + leases Rs 0.46bn − cash Rs 4.91bn, against equity Rs 91.87bn; treasury investments of Rs 54.78bn more than cover it. Borrowings rose from Rs 1.52bn in March as working capital grew.\n- Steady profit: no loss in five years, no one-offs: pass, Profit every year. Profit after tax Rs 4.82bn (2021/22), 37.70bn (2022/23 windfall from the crisis-era price formula), 13.95bn, 11.15bn, 10.56bn (2025/26) (p. 16). Passes on the test's terms, but it is volatile: about 40% of 2025/26 pre-tax profit was finance income, and H1 FY2027 profit fell 53%, with an operating loss in the September quarter.\n- Profit turns into cash and dividends: pass, 1.17× over two years (with interest received). Operating cash −Rs 2.92bn (2024/25) and Rs 18.11bn (2025/26) as oil-price-driven inventory swung; interest received (Rs 5.02bn and Rs 5.33bn) is shown under investing. Together Rs 25.54bn against profit of Rs 21.71bn. H1 FY2027 operating cash was −Rs 5.40bn (receivables up Rs 7.97bn). Dividends (Rs 2.66bn a year) are paid in cash and covered many times.\n\n**Health checks.** Piotroski F-score 6 of 9 (amber), Altman Z″ 7.6 (safe), Beneish M −2.78 (no warning), on 2025/26 against 2024/25. No figures missing.\n\n**Required return.** Cost of equity = 8.24% + 0.48 × (4.2% + 6.08%) = 13.2%; bear +1.5, bull −1.5 points. WACC weights equity 97.9% and after-tax debt 2.1% at Rs 130.50. Provisional. Damodaran's Oil/Gas Distribution unlevered, cash-corrected beta 0.47 (January 2026, US; global 0.46; web-search extract, his emerging-markets file couldn't be opened), relevered at net debt 2.1% of market value: 0.48. Local 5-year betas (StockAnalysis −0.03, Simply Wall St −0.08) are near zero and fewer than three, so not used.\n\n**Valuation methods (bear / base / bull, Rs a share).**\n- DCF of the fuel business + treasury investments: 151.22 / 211.82 / 293.74, weighted 210.02. The fuel business valued by DCF (finance income left out), plus the treasury at book. After-tax operating profit Rs 4.25 / 5.77 / 7.29bn (operating profit for the twelve months to Sep 2026, halfway, and 2025/26, taxed at the 15% business rate); start cash the same plus depreciation Rs 0.62bn less maintenance capex Rs 0.80 / 0.62 / 0.62bn; growth 2% / 4% / 6% for five years, then 3% / 4% / 5%; return on new capital 12% / 18% / 25%; at WACC 14.5% / 13.0% / 11.6%; less net debt Rs 1.46bn: Rs 48 / 95 / 177 a share. About 56% / 66% / 75% of that comes after year 5 (bull just over the 75% mark). Plus treasury: Rs 102.88 (bear, deposits, bonds and unit trusts only) / Rs 117.19 (base and bull, with the CPSTL and Trinco terminal stakes).\n- P/E method: 48.43 / 76.09 / 124.0, weighted 77.37. EPS to March 2027 Rs 8.50 / 11.00 / 13.50 (H1 Rs 4.68, then Rs 1.91 / 3.16 / 4.41 a quarter) × justified P/E 5.7 / 6.9 / 9.2 (payout 1 − growth ÷ ROE at long-run ROE 9% / 11% / 13%, growth 3% / 4% / 5%, cost of equity 14.7% / 13.2% / 11.7%). Base is 25% below the Rs 14.60 run-rate because that includes October 2025–March 2026, before war-driven import premiums squeezed regulated pump margins; the September quarter earned Rs 1.81.\n- Justified price to book: 88.48 / 131.27 / 206.01, weighted 133.38. NAV Rs 172.53 (30 Sep 2026) × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 9% / 11% / 13%, growth 3% / 4% / 5%. Justified P/B 0.51 / 0.76 / 1.19, against 0.76 today.\n- Residual income: 67.43 / 108.14 / 187.71, weighted 111.84. Book Rs 172.53; ROE moving from 8.8% (twelve months to Sep 2026) to 9% / 11% / 13% over ten years; 25% payout; then excess returns grow at 3% / 4% / 5%. Below book in the bear and base cases because ROE stays under the cost of equity.\n- Dividend model: 42.51 / 70.85 / 120.78, weighted 72.33. Next dividend Rs 4.00 / 5.00 / 5.50 (Rs 5.00 for 2025/26), growing 3% / 5% / 7% for five years, then the stable payout 1 − growth ÷ ROE at long-run ROE 9% / 11% / 13% and growth 3% / 4% / 5%, at the cost of equity. The lowest method, because today's 25% payout leaves most of the cash with the company.\n\n**Notes on the methods.** Five methods are averaged in each scenario: the sum of the parts (DCF of the fuel business plus treasury), P/E, justified price to book, residual income and the dividend model. They split in two: the sum of the parts counts the Rs 117 a share of treasury in full (Rs 210), while the earnings and dividend methods value it only through the interest it earns after 30% tax and a 25% payout (Rs 72–133). At Rs 130.50 the market values the fuel business at only about Rs 16 a share once the cash is counted in full, which is another way of saying it doesn't count the cash in full. Growth check: 2% / 4% / 6% against −13.0% supported by 2025/26 reinvestment (a Rs 11.7bn working-capital release as oil prices fell, on a 7.5% return on all capital including treasury); all three exceed it because that figure reflects one year's inventory swing, not the business, which earned about 29% on its own operating capital; the DCF still takes off growth ÷ return on new capital. Maintenance capex: no company split; bear uses the two-year average capex booked (Rs 0.80bn), base and bull PPE depreciation (Rs 0.62bn); the report calls 2025/26's Rs 0.77bn mostly retail network expansion, so it's largely growth spending. Ratio notes: beta 0.48 is low but in range (a regulated retailer; local betas near zero); the cost of debt (6.8%) is below the house range because the loans are dollar loans at SOFR + margin, with a 2% weight; ROE 8.8% is below the 15% test because of the treasury. Warnings: operating cash was negative in 2024/25 and H1 FY2027 (working capital), with borrowings up to Rs 5.9bn; dividends were then paid from treasury, which easily covers them; no capex cut or debt-funded capex.\n\n**Assumptions.**\n- Cost of equity (beta 0.48): 14.7% / 13.2% / 11.7%\n- WACC (debt weight 2.1%): 14.5% / 13.0% / 11.6%\n- After-tax operating profit (start): Rs 4.25bn / Rs 5.77bn / Rs 7.29bn\n- Maintenance capex: Rs 0.80bn / Rs 0.62bn / Rs 0.62bn\n- Growth: five years, then long-term: 2%, then 3% / 4%, then 4% / 6%, then 5%\n- Return on new capital: 12% / 18% / 25%\n- Treasury added (a share): Rs 102.88 / Rs 117.19 / Rs 117.19\n- EPS to March 2027: Rs 8.50 / Rs 11.00 / Rs 13.50\n- Long-run ROE: 9% / 11% / 13%\n- Next dividend, growth: Rs 4.00, 3% / Rs 5.00, 5% / Rs 5.50, 7%\nRequired return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.48. Weights bear 30 / base 50 / bull 20. Net debt Rs 1.46bn (leases included) and NAV Rs 172.53 at 30 Sep 2026; 532.47mn shares. Business profit taxed at 15%, interest income at 30%.\n\n**Scenario averages.** Bear Rs 79.61, base Rs 119.63, bull Rs 186.45; weighted 30/50/20 by method, fair value Rs 120.99.\n\n**Sensitivity.** The sum of the parts moves little with the discount rate because over half of it is treasury at book. What matters more is how much credit the cash deserves: valuing it at the price the market implies (about half) would cut this method to about Rs 150.\n\n**Management and plans.** Management is broadening beyond regulated fuel (bunkering, lubricants, petrochemicals, EV charging) and keeping a very large treasury, but says the war-driven squeeze on regulated fuel margins will make 2026/27 difficult.\n- Automate all retail stations with digital, IoT-based monitoring. (p. 29)\n- EV charging with LOLC's Ishara Trading: about 75 outlets within six months and 175 within eighteen months, aiming at all 273. (p. 29)\n- Build up bunkering capability at Colombo Port and other locations. (p. 29)\n- Grow the PROPEL petrochemicals range and lubricants into meaningful profit contributors. (p. 29)\n- Strengthen downstream fuel infrastructure for supply resilience. (p. 26)\nPromises against delivery so far: the half-year shows the squeeze the MD warned of (operating profit Rs 0.80bn against Rs 4.37bn, a loss in the September quarter); finance income held up.\n\n**Shareholders.** Indian Oil Corporation controls 75.12% (unchanged); the public holds 24.88% across 17,553 holders. The biggest move: the Employees' Provident Fund almost quadrupled its holding to 9.0mn shares (1.69%), now the second-largest holder; J.B. Cocoshell sold 1.1mn.\n\n**Buy plan (500 shares).**\n- 200 shares at up to Rs 120.99\n- 150 shares at up to Rs 102.84\n- 150 shares at up to Rs 90.74\nAverage about Rs 106.47, total about Rs 53,235. Possible but not near. The buy price Rs 102.84 is 21% below Rs 130.50; July–September 2026 traded at Rs 129.50–143.00 and 2025/26 at Rs 121.00–158.00. The share was last near it in 2024/25 (low Rs 100.00 on 11 September 2024) and closed 2023/24 at Rs 116.75. Another quarter of operating losses, or a broad market fall, could bring it back.\n\n**What would change my view.**\nHigher: Fuel margins recovering in the December quarter, or a pricing formula that compensates for import costs.; A higher payout or a special dividend from the Rs 55bn treasury.; Bunkering and petrochemicals adding clearly to profit (segment results published).; A lower country risk premium.\nLower: Operating losses continuing beyond the September 2026 quarter.; The treasury being spent on low-return projects, or lent to the parent.; Falling deposit and bond rates cutting finance income (about 40% of pre-tax profit).; Adverse NBT rulings (Rs 549mn contingent) or a new windfall tax on fuel companies.; A local 5-year beta from three sources well above 0.48.\n\n**Uncertain or missing.** The price is the 30 September 2026 last trade (no newer close was available to this run). The beta is a provisional sector figure. Segment profit and half-year volumes aren't published. These are estimates from the 2025/26 annual report and the interim reports to 30 June and 30 September 2026 (unaudited), with 2021/22–2023/24 from the annual report's five-year summary. This is analysis, not personal financial advice."
+}
