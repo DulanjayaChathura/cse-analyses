@@ -1,546 +1,928 @@
 {
-  "schemaVersion": 1,
-  "ticker": "LOLC.N0000",
-  "company": {
-    "name": "LOLC Holdings PLC",
-    "sector": "Diversified financials (holding company)",
-    "fiscalYearEnd": "03-31"
+ "schemaVersion": 1,
+ "ticker": "LOLC.N0000",
+ "analysisDate": "2026-12-04",
+ "company": {
+  "name": "LOLC Holdings PLC",
+  "sector": "Diversified financials (holding company)",
+  "fiscalYearEnd": "03-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "LOLC.N0000",
+   "label": "Voting"
+  }
+ ],
+ "resultsCovered": {
+  "label": "Six months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025/26 (audited, year to 31 March 2026)",
+   "Interim financial statements to 30 September 2026 (unaudited)"
+  ]
+ },
+ "price": {
+  "value": 410.0,
+  "date": "2026-12-04",
+  "source": "CSE closing price (generated/prices.json)",
+  "note": "Previous close Rs 409.25. July–September 2026 range Rs 435.00–523.50 (Interim p. 15); closed March 2026 at Rs 529.75 (2025/26 range Rs 504.00–640.00, Annual Report p. 385)."
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "A big, borrowed, low-return group at Rs 410; fair value Rs 261, buy at Rs 221.88 or lower",
+  "text": "LOLC Holdings is a Sri Lankan group with lending in 22 countries (LOLC Finance at home, microfinance across Asia and Africa), plus the world's largest tea-growing business, Browns trading and manufacturing, hotels in Sri Lanka and the Maldives, and insurance. Mr Ishara Nanayakkara (Executive Chairman) and LOLC Capital hold about 80%; only 15% is public.\n\nThe lending side earns the money: financial services made Rs 51.9bn before tax in 2025/26, while plantations, leisure and manufacturing together lost Rs 20.4bn after their interest bills. Shareholders' profit was Rs 31.67bn (EPS Rs 66.64) and Rs 15.06bn in the six months to September 2026 (EPS Rs 31.70, up 19%), but bad-loan charges more than doubled to Rs 16.79bn and minorities absorbed Rs 3.26bn of losses. Return on equity has been 8.6–10.8% in three of the last four years, about half the 19% a shareholder should demand, and no dividend has been paid in ten years.\n\nAt Rs 410 the share trades at 0.46x NAV (Rs 886.62) and 5.7x trailing earnings. That looks cheap, but at a 9–10% return on equity the methods put fair value at Rs 261.03 (scenario averages: bear Rs 180.82 / base Rs 256.29 / bull Rs 393.22). Buy at Rs 221.88 or lower; strong buy Rs 195.77. It fails all four business tests, so it stays in category 3 (avoid for now)."
+ },
+ "quality": {
+  "rating": "weak",
+  "passed": 0,
+  "outOf": 4,
+  "reason": "Returns well below the cost of equity, heavy holding-company borrowing, profit leaning on one-off gains, and no dividend in ten years.",
+  "assessed": "2026-12-04",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "About 9%",
+    "note": "Owners' ROE 8.96% (2022/23), 10.82%, 15.50% (2024/25, lifted by a Rs 54.5bn bargain-purchase gain), 8.62% (2025/26); 8.68% for the twelve months to September 2026 (calculated). 31.89% in 2021/22 included large investment gains."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity (finance group: capital comfortably above the minimum)",
+    "pass": false,
+    "value": "Holding company debt 0.88x equity; interest cover 1.86x",
+    "note": "The holding company itself owes Rs 374.9bn plus Rs 16.3bn of overdrafts (Sep 2026) against Rs 421.3bn of shareholders' equity, and its interest cover was 1.86x in 2025/26 (2.39x a year earlier; AR p. 3). Group borrowings excluding deposits Rs 755.1bn + overdrafts Rs 53.9bn − cash Rs 110.4bn = Rs 698.6bn, above shareholders' equity of Rs 421.3bn (calculated). Not comfortable for a holding company."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit: no loss in five years, no one-offs",
+    "pass": false,
+    "value": "Profit every year, but one-offs large",
+    "note": "No loss to shareholders in five years, but 2024/25 relied on a Rs 54.5bn bargain-purchase gain (more than that year's Rs 49.7bn shareholders' profit) and 2021/22 on investment gains; profit before tax swung from Rs 83.6bn to Rs 30.1bn to Rs 54.3bn to Rs 29.1bn. Q2 2026/27 group profit before tax fell 38%."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash and dividends",
+    "pass": false,
+    "value": "No dividend in ten years",
+    "note": "No dividend in any year of the ten-year table (AR p. 3). Operating cash flow was −Rs 73.5bn in 2025/26 and −Rs 10.1bn in H1 2026/27 as loans grew faster than deposits; normal for a lender, but none of the profit reaches shareholders as cash."
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 1.05,
+  "betaBasis": "Provisional. Segments weighted by net assets at 31 March 2026: financial services and insurance at Damodaran's Financial Svcs. (Non-bank & Insurance) levered 0.97; plantations (farming 0.49), leisure (hotels 0.66) and manufacturing/trading (0.90 stand-in) relevered with segment liabilities ÷ net assets at book. Weighted 1.05. Only one local 5-year beta found (StockAnalysis 1.53, unverified), fewer than three, so 1.05 is used. Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 20.5,
+   "base": 19.0,
+   "bull": 17.5
   },
-  "shareClasses": [
-    {
-      "symbol": "LOLC.N0000",
-      "label": "Voting"
-    }
+  "costOfDebt": null,
+  "wacc": null,
+  "debtWeight": null,
+  "asOf": "2026-12-04",
+  "sources": [
+   "10-year rupee bond 12.24%: research/market-inputs.json",
+   "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Beta: Damodaran's January 2026 sector betas (stand-ins used across this site) weighted by segment net assets, Annual Report 2025/26 p. 339"
   ],
-  "analysisDate": "2026-11-13",
-  "resultsCovered": {
-    "label": "Six months to 30 September 2026",
-    "periodEnd": "2026-09-30",
-    "audited": false,
-    "sources": [
-      "Annual Report 2025/26 (audited, year to 31 March 2026)",
-      "Interim financial statements to 30 September 2026 (unaudited)"
-    ]
+  "note": "Cost of equity = 8.24% + 1.05 × (4.2% + 6.08%) = 19.0%; bear +1.5, bull −1.5 points. No WACC: valued as a financial group on its equity."
+ },
+ "valuation": {
+  "fairValue": 261.03,
+  "buyPrice": 221.88,
+  "strongBuyPrice": 195.77,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
   },
-  "price": {
-    "value": 405.0,
-    "date": "2026-11-13",
-    "source": "CSE closing price (cse.lk)",
-    "note": "Previous close Rs 414.00. July–September 2026 range Rs 435.00–523.50. Closed March 2026 at Rs 529.75 (2025/26 range Rs 504.00–640.00)."
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
   },
-  "summary": {
-    "verdict": "overpriced",
-    "headline": "Cheap against book, but low returns, one-off profits and no dividends justify the discount",
-    "text": "LOLC Holdings (LOLC.N0000) is a Sri Lankan conglomerate whose value sits mainly in LOLC Finance (96%), the country's largest finance company, alongside plantations (tea in Sri Lanka and East Africa), Browns trading and manufacturing, hotels, insurance and microfinance in about 20 countries. The share looks cheap: at Rs 405.00 (CSE close, 13 November 2026) it trades at 0.46x its group NAV of Rs 886.62 and about 5.7x trailing earnings (EPS Rs 71.63). But the discount is earned. Recurring return on equity is only about 9% (8.6% in 2025/26, 8.7% over the last 12 months), the big profit years (2021/22, 2024/25) came from one-off gains such as a Rs 54.5bn bargain-purchase gain on African tea estates, it has paid no dividend in ten years, and outside shareholders own only about 15%. Four methods put fair value at about Rs 337, so the price is about 20% above it. I'd buy only at Rs 286.20 or lower and treat Rs 252.50 as a strong buy. Both are well below anything the share has traded at in the past year (it is now near its 12-month low), so this is a wait-and-watch share. It fails all four business tests, so it is in category 3: avoid for now."
+  "nav": 886.62,
+  "note": "Fair value weights each method's bear/base/bull 30/50/20 and averages four methods: justified P/B, justified P/E and residual income (computed by scripts/valuation.py at a 19% cost of equity) and price to NAV on the share's own history (by hand). No dividend model (no dividends) and no DCF (valued as a finance group). Fair value is 0.29x NAV."
+ },
+ "dividend": {
+  "perShare": 0,
+  "label": "none for 2025/26",
+  "source": "Annual Report 2025/26, p. 3 (ten-year table: no dividend)",
+  "note": "No dividend in any of the last ten years, and none declared for 2026/27 in the reports to 30 September 2026."
+ },
+ "keyMetrics": [
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": 886.62,
+   "unit": "Rs",
+   "note": "30 Sep 2026 (Rs 824.79 in March); includes revalued land, buildings and investment property"
   },
-  "quality": {
-    "rating": "weak",
-    "passed": 0,
-    "outOf": 4,
-    "reason": "Recurring return on equity about 9%, heavily borrowed, profits swing on one-off gains, and no dividend in ten years.",
-    "assessed": "2026-11-13",
-    "tests": [
-      {
-        "id": "returns",
-        "label": "Return on equity of 15% or more",
-        "pass": false,
-        "value": "About 9%",
-        "note": "8.62% in 2025/26 and about 8.7% for the 12 months to Sep 2026. The 15.5% in 2024/25 and 31.9% in 2021/22 came from one-off gains."
-      },
-      {
-        "id": "debt",
-        "label": "Net debt no more than equity",
-        "pass": false,
-        "value": "Group 1.02x; company interest cover 1.86x",
-        "note": "Group borrowings and overdrafts less cash Rs 698.7bn against total equity Rs 683.7bn (Sep 2026), before Rs 783.8bn of customer deposits. Holding company borrowings Rs 374.9bn; debt to equity 0.88x and interest cover 1.86x in 2025/26."
-      },
-      {
-        "id": "steady",
-        "label": "Steady profit: no loss in five years, no one-offs",
-        "pass": false,
-        "value": "Profit every year, but one-offs",
-        "note": "No loss to shareholders in ten years, but EPS swung Rs 128.71 → 47.08 → 62.95 → 104.61 → 66.64 on acquisition gains (Rs 54.5bn bargain purchase in 2024/25) and fair-value gains."
-      },
-      {
-        "id": "cash",
-        "label": "Profit turns into cash and dividends",
-        "pass": false,
-        "value": "No dividend in ten years",
-        "note": "Group operating cash flow −Rs 73.5bn in 2025/26 and −Rs 10.1bn in the half year (lending growth); the holding company's own operating cash flow was also negative."
-      }
-    ]
+  {
+   "id": "pnav",
+   "label": "Price to NAV",
+   "value": 0.46,
+   "unit": "x",
+   "note": "At Rs 410.00"
   },
-  "valuation": {
-    "fairValue": 336.7,
-    "buyPrice": 286.2,
-    "strongBuyPrice": 252.5,
-    "marginOfSafety": {
-      "buy": 15,
-      "strongBuy": 25
-    },
-    "scenarioWeights": {
-      "bear": 30,
-      "base": 50,
-      "bull": 20
-    },
-    "nav": 886.62,
-    "note": "Fair value weights the bear/base/bull averages of four methods 30/50/20 (about 0.38x group NAV). No dividend model (no dividends) and no DCF (a lender's cash flow isn't meaningful)."
+  {
+   "id": "pe",
+   "label": "P/E (trailing)",
+   "value": 5.72,
+   "unit": "x",
+   "note": "EPS Rs 71.63, twelve months to Sep 2026 (calculated)"
   },
-  "dividend": {
-    "perShare": 0,
-    "label": "none for 2025/26",
-    "source": "Annual Report 2025/26, financial highlights (p. 3)",
-    "note": "No dividend paid in any of the ten years 2016/17–2025/26."
+  {
+   "id": "roe",
+   "label": "Return on equity",
+   "value": 8.68,
+   "unit": "%",
+   "note": "Twelve months to Sep 2026 (calculated); 8.62% in 2025/26"
   },
-  "keyMetrics": [
-    {
-      "id": "nav",
-      "label": "NAV per share (group)",
-      "value": 886.62,
-      "unit": "Rs",
-      "note": "30 Sep 2026"
-    },
-    {
-      "id": "pnav",
-      "label": "Price to NAV",
-      "value": 0.46,
-      "unit": "x"
-    },
-    {
-      "id": "pe",
-      "label": "P/E (trailing)",
-      "value": 5.7,
-      "unit": "x",
-      "note": "EPS Rs 71.63, 12 months to Sep 2026"
-    },
-    {
-      "id": "roe",
-      "label": "Return on equity",
-      "value": 8.7,
-      "unit": "%",
-      "note": "12 months to Sep 2026; 8.62% in 2025/26"
-    },
-    {
-      "id": "dividendYield",
-      "label": "Dividend yield",
-      "value": 0,
-      "unit": "%",
-      "note": "No dividend in ten years"
-    },
-    {
-      "id": "marketCap",
-      "label": "Market value",
-      "value": 192.5,
-      "unit": "Rs bn",
-      "note": "475.2m shares at Rs 405.00"
-    },
-    {
-      "id": "float",
-      "label": "Public shareholding",
-      "value": 15.09,
-      "unit": "%",
-      "note": "31 Mar 2026; chairman and related holdings about 85%"
-    },
-    {
-      "id": "lofcNpl",
-      "label": "LOLC Finance gross NPL",
-      "value": 5.02,
-      "unit": "%",
-      "note": "31 Mar 2026"
-    },
-    {
-      "id": "netDebt",
-      "label": "Group net borrowings to equity",
-      "value": 1.02,
-      "unit": "x",
-      "note": "Sep 2026, excluding customer deposits"
-    }
+  {
+   "id": "eps",
+   "label": "EPS, six months",
+   "value": 31.7,
+   "unit": "Rs",
+   "note": "To Sep 2026; Rs 26.71 a year earlier"
+  },
+  {
+   "id": "impairment",
+   "label": "Bad-loan charges, six months",
+   "value": 16.79,
+   "unit": "Rs bn",
+   "note": "Rs 7.96bn a year earlier"
+  },
+  {
+   "id": "loans",
+   "label": "Loans and advances",
+   "value": 1093.91,
+   "unit": "Rs bn",
+   "note": "Sep 2026; up 11% in six months"
+  },
+  {
+   "id": "hcdebt",
+   "label": "Holding-company borrowings",
+   "value": 374.88,
+   "unit": "Rs bn",
+   "note": "Sep 2026, plus Rs 16.30bn overdrafts; Rs 344.86bn in March"
+  },
+  {
+   "id": "coe",
+   "label": "Cost of equity",
+   "value": 19.0,
+   "unit": "%",
+   "note": "Beta 1.05"
+  },
+  {
+   "id": "dps",
+   "label": "Dividend per share",
+   "value": 0,
+   "unit": "Rs",
+   "note": "None in ten years"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Six months to September 2026 (unaudited)",
+   "text": "Shareholders' profit up 19% to Rs 15.06bn, EPS Rs 31.70 (Rs 26.71). Q2 EPS Rs 18.69 (Rs 16.97). But group profit before tax fell 4% to Rs 14.06bn, and 38% in Q2 to Rs 6.48bn; minorities took a Rs 3.26bn loss, which is why owners' profit rose."
+  },
+  {
+   "title": "Bad loans",
+   "text": "Impairment charges more than doubled to Rs 16.79bn (Rs 7.96bn), Rs 8.14bn in Q2 alone; almost all in financial services (Rs 16.54bn), whose operating result fell 5% to Rs 24.43bn despite 20% higher net interest income (Rs 70.28bn)."
+  },
+  {
+   "title": "Non-lending businesses improving",
+   "text": "Operating results: plantations Rs 3.95bn (Rs 1.21bn), leisure and real estate Rs 2.04bn (−Rs 0.08bn); manufacturing and trading fell to Rs 4.45bn (Rs 6.36bn). Net finance cost rose 16% to Rs 26.64bn."
+  },
+  {
+   "title": "2025/26 full year (audited)",
+   "text": "Results from operating activities up 53% to Rs 70.34bn, but shareholders' profit fell to Rs 31.67bn (EPS Rs 66.64) from Rs 49.71bn because 2024/25 had a Rs 54.49bn bargain-purchase gain. LOLC Finance made a record Rs 27.4bn; gross NPL 5.02%."
+  },
+  {
+   "title": "Balance sheet",
+   "text": "NAV per share Rs 886.62 (Rs 824.79 in March), helped by Rs 18.69bn of currency translation gains in the half. Loans Rs 1,093.9bn, deposits Rs 783.8bn, borrowings Rs 755.1bn; holding-company borrowings up to Rs 374.9bn from Rs 344.9bn."
+  }
+ ],
+ "history": {
+  "periods": [
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25",
+   "2025/26",
+   "Last 12 months"
   ],
-  "highlights": [
-    {
-      "title": "Six months to September 2026 (unaudited)",
-      "text": "Profit to shareholders up 19% to Rs 15.06bn (EPS Rs 31.70 against Rs 26.71); the September quarter alone Rs 18.69 (Rs 16.97). Gross income rose 24% to Rs 250.9bn and gross profit 40%, but impairment charges more than doubled to Rs 16.79bn and finance costs rose. Including minority shareholders, group profit fell 3% to Rs 11.81bn: the minorities' share was a Rs 3.26bn loss."
-    },
-    {
-      "title": "Segments, half year",
-      "text": "Results from operating activities: financial services Rs 24.43bn (Rs 25.78bn), plantation and agriculture Rs 3.95bn (Rs 1.21bn), manufacturing and trading Rs 4.45bn (Rs 6.36bn), leisure Rs 2.04bn (a small loss), insurance Rs 0.24bn (Rs 0.91bn)."
-    },
-    {
-      "title": "Balance sheet growing fast",
-      "text": "Loans and advances up 11% in six months to Rs 1,093.9bn, deposits up 13% to Rs 783.8bn, borrowings up 12% to Rs 755.1bn. NAV per share Rs 886.62, up 7.5% since March, partly from currency translation gains."
-    },
-    {
-      "title": "2025/26 (audited)",
-      "text": "Profit to shareholders Rs 31.67bn, EPS Rs 66.64 (Rs 104.61 the year before, which included a Rs 54.5bn bargain-purchase gain on African tea estates). Results from operating activities up 53% to Rs 70.3bn. LOLC Finance earned a record Rs 27.4bn. The Barceló Whale Lagoon resort in the Maldives was sold for USD 57.5m in December 2025."
-    }
-  ],
-  "history": {
-    "periods": [
-      "2021/22",
-      "2022/23",
-      "2023/24",
-      "2024/25",
-      "2025/26",
-      "Last 12 months"
-    ],
-    "series": [
-      {
-        "id": "eps",
-        "label": "EPS (group, to shareholders)",
-        "unit": "Rs",
-        "values": [
-          128.71,
-          47.08,
-          62.95,
-          104.61,
-          66.64,
-          71.63
-        ],
-        "notes": [
-          "Includes large investment gains",
-          null,
-          null,
-          "Includes Rs 54.5bn bargain-purchase gain (group)",
-          null,
-          "To Sep 2026"
-        ]
-      },
-      {
-        "id": "roe",
-        "label": "Return on equity",
-        "unit": "%",
-        "values": [
-          31.89,
-          8.96,
-          10.82,
-          15.5,
-          8.62,
-          8.7
-        ],
-        "notes": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Worked out"
-        ]
-      },
-      {
-        "id": "pe",
-        "label": "P/E (year-end)",
-        "unit": "x",
-        "values": [
-          4.64,
-          7.97,
-          6.31,
-          5.69,
-          7.95,
-          5.65
-        ],
-        "notes": [
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "At Rs 405.00"
-        ]
-      },
-      {
-        "id": "nav",
-        "label": "NAV per share",
-        "unit": "Rs",
-        "values": [
-          515.81,
-          535.5,
-          628.39,
-          721.16,
-          824.79,
-          886.62
-        ],
-        "notes": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Sep 2026"
-        ]
-      },
-      {
-        "id": "pb",
-        "label": "Price to NAV (year-end)",
-        "unit": "x",
-        "values": [
-          1.16,
-          0.7,
-          0.63,
-          0.82,
-          0.64,
-          0.46
-        ],
-        "notes": [
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "At Rs 405.00"
-        ]
-      },
-      {
-        "id": "dps",
-        "label": "Dividend per share",
-        "unit": "Rs",
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "notes": [
-          "None paid",
-          "None paid",
-          "None paid",
-          "None paid",
-          "None paid",
-          "None paid"
-        ]
-      }
-    ]
-  },
-  "methodReadings": [
-    {
-      "method": "NAV",
-      "value": "Rs 886.62",
-      "reading": "0.46x group NAV, the lowest year-end level in the last five years (0.63–1.16x). NAV has grown about 12% a year since 2021/22, partly from currency and revaluation gains."
-    },
-    {
-      "method": "Return on equity",
-      "value": "About 9%",
-      "reading": "Well below the 19% I require, so the shares should trade well below book. Only one-off gains lifted ROE above 15%."
-    },
-    {
-      "method": "P/E",
-      "value": "5.7x",
-      "reading": "On trailing EPS of Rs 71.63. Ten-year average year-end P/E about 5.3x, five-year about 6.5x."
-    },
-    {
-      "method": "Dividends",
-      "value": "None",
-      "reading": "No dividend in ten years, so a dividend model can't be used; shareholders rely entirely on the share price."
-    },
-    {
-      "method": "DCF",
-      "value": "Not used",
-      "reading": "Group operating cash flow is negative because deposits and borrowings are lent out, so residual income replaces a DCF."
-    },
-    {
-      "method": "Look-through (LOLC Finance)",
-      "value": "About Rs 311",
-      "reading": "The 96.29% stake in LOLC Finance was worth about Rs 148bn at March 2026 prices (directors' disclosure, p. 242). Other listed stakes add more, but the holding company carries Rs 374.9bn of borrowings, so this is a reading only."
-    }
-  ],
-  "models": [
-    {
-      "id": "pb",
-      "name": "Justified price to book",
-      "bear": 171.6,
-      "base": 306.9,
-      "bull": 506.6,
-      "weighted": 306.2,
-      "comment": "Group NAV Rs 886.62 × (ROE − growth) ÷ (cost of equity − growth): ROE 8% / 10.5% / 13%."
-    },
-    {
-      "id": "ri",
-      "name": "Residual income",
-      "bear": 59.8,
-      "base": 137.6,
-      "bull": 291.8,
-      "weighted": 145.1,
-      "comment": "ROE moving from about 9% today to 8% / 10.5% / 13% over ten years; no dividends, so all profit is kept."
-    },
-    {
-      "id": "pe",
-      "name": "P/E method",
-      "bear": 300.0,
-      "base": 408.0,
-      "bull": 570.0,
-      "weighted": 408.0,
-      "comment": "2026/27 EPS of Rs 60 / 68 / 76 at 5 / 6 / 7.5 times (ten-year average year-end P/E about 5.3x, five-year about 6.5x)."
-    },
-    {
-      "id": "nav",
-      "name": "NAV at a holding-company discount",
-      "bear": 399.0,
-      "base": 487.6,
-      "bull": 620.6,
-      "weighted": 487.6,
-      "comment": "0.45x / 0.55x / 0.70x group NAV (year-end P/B 0.63–0.82x in 2023–2026; 0.46x now)."
-    }
-  ],
-  "modelsNote": "A financial holding company, so I used justified price to book, residual income, P/E and NAV at a discount instead of a DCF. With no dividends and ROE below the cost of equity, residual income is the harshest method: kept profits earn less than shareholders require.",
-  "scenarios": {
-    "assumptions": [
-      {
-        "label": "Cost of equity",
-        "bear": "20.5%",
-        "base": "19%",
-        "bull": "17.5%"
-      },
-      {
-        "label": "Long-run ROE",
-        "bear": "8%",
-        "base": "10.5%",
-        "bull": "13%"
-      },
-      {
-        "label": "Long-term growth",
-        "bear": "5%",
-        "base": "6%",
-        "bull": "7%"
-      },
-      {
-        "label": "2026/27 EPS × P/E",
-        "bear": "60 × 5",
-        "base": "68 × 6",
-        "bull": "76 × 7.5"
-      },
-      {
-        "label": "Price to NAV",
-        "bear": "0.45x",
-        "base": "0.55x",
-        "bull": "0.70x"
-      }
-    ],
-    "averages": {
-      "bear": 232.6,
-      "base": 335.0,
-      "bull": 497.2
-    },
-    "common": "10-year government bond about 12.4% (November 2026) plus about 6.5 points for a leveraged, frontier-market conglomerate with no dividend and a 15% free float. Base 2026/27 EPS assumes the second half roughly matches last year's (Rs 39.93) after a first half of Rs 31.70, less some one-off gains."
-  },
-  "sensitivity": {
-    "title": "Residual income base case, Rs per share",
-    "rowLabel": "Cost of equity",
-    "columnLabel": "Long-run ROE",
-    "rows": [
-      "17.5%",
-      "19%",
-      "20.5%"
-    ],
-    "columns": [
-      "8%",
-      "10.5%",
-      "13%"
-    ],
+  "series": [
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
     "values": [
-      [
-        69.2,
-        176.5,
-        310.9
-      ],
-      [
-        53.9,
-        137.6,
-        242.2
-      ],
-      [
-        42.6,
-        108.8,
-        191.6
-      ]
+     31.89,
+     8.96,
+     10.82,
+     15.5,
+     8.62,
+     8.68
     ],
-    "base": {
-      "row": 1,
-      "column": 1
-    },
-    "note": "Today's Rs 405.00 needs a long-run ROE of about 16% at a 19% cost of equity, which LOLC has reached only in years with one-off gains."
-  },
-  "buyPlan": {
-    "totalShares": 500,
-    "tiers": [
-      {
-        "shares": 200,
-        "maxPrice": 336.7
-      },
-      {
-        "shares": 150,
-        "maxPrice": 286.2
-      },
-      {
-        "shares": 150,
-        "maxPrice": 252.5
-      }
-    ],
-    "averagePrice": 296.29,
-    "totalCost": 148145.0,
-    "note": "About Rs 148,145 in total, against Rs 202,500 at Rs 405.00.",
-    "realism": "Rs 286.2 is about 29% below the 13 November 2026 close, which is already near the 12-month low. The share hasn't traded this low in at least two years (2024/25 low Rs 350), so the buy price is unlikely to be reached without a sharp market fall."
-  },
-  "changeMyView": {
-    "higher": [
-      "Recurring ROE above 13% without acquisition or fair-value gains.",
-      "Starting a regular dividend.",
-      "Simplifying the group (selling or listing non-core businesses) or a buy-back at the holding company.",
-      "A higher public float and better liquidity."
-    ],
-    "lower": [
-      "Bad loans rising at LOLC Finance (gross NPL 5.0%) or the overseas microfinance businesses; impairments already doubled in the half year.",
-      "A stronger rupee reversing the currency translation gains that have lifted NAV.",
-      "More acquisitions funded with holding-company debt.",
-      "Losses returning in plantations or leisure."
+    "notes": [
+     "Large investment gains",
+     null,
+     null,
+     "Rs 54.5bn bargain-purchase gain",
+     null,
+     "To Sep 2026 (calculated)"
     ]
+   },
+   {
+    "id": "eps",
+    "label": "EPS (group, to shareholders)",
+    "unit": "Rs",
+    "values": [
+     128.71,
+     47.08,
+     62.95,
+     104.61,
+     66.64,
+     71.63
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     "Continuing Rs 67.52",
+     "To Sep 2026 (calculated)"
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E (year-end)",
+    "unit": "x",
+    "values": [
+     4.64,
+     7.97,
+     6.31,
+     5.69,
+     7.95,
+     5.72
+    ],
+    "notes": [
+     "Rs 597.00",
+     "Rs 375.00",
+     "Rs 397.50",
+     "Rs 594.75",
+     "Rs 529.75",
+     "Rs 410.00 (calculated)"
+    ]
+   },
+   {
+    "id": "pb",
+    "label": "Price to NAV (year-end)",
+    "unit": "x",
+    "values": [
+     1.16,
+     0.7,
+     0.63,
+     0.82,
+     0.64,
+     0.46
+    ],
+    "notes": [
+     "NAV Rs 515.81",
+     "Rs 535.50",
+     "Rs 628.39",
+     "Rs 721.16",
+     "Rs 824.79",
+     "Rs 886.62 (Sep 2026)"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV",
+   "value": "Rs 886.62",
+   "reading": "Shareholders' equity at 30 September 2026, including revalued property and currency gains. The price is 0.46x NAV, the lowest in at least five year-ends, but NAV only earns about 9% a year."
   },
-  "notes": {
-    "disclaimer": "These are estimates from the audited annual report to March 2026 and the unaudited interim report to September 2026. This is analysis, not personal financial advice."
+  {
+   "method": "Return on equity",
+   "value": "About 9%",
+   "reading": "8.6–10.8% in three of the last four years; well below the 19% cost of equity, so each rupee of book is worth less than a rupee."
   },
-  "Decision box": {
-    "Verdict": "Overpriced: about 20% above fair value of Rs 337, even though it trades at half of book.",
-    "Expected yearly return at Rs 405.00": "About 6–7% a year: no dividend, book growth about 9% from profit, less about 2–3% a year if the price drifted towards fair value.",
-    "Compared with": "One-year T-bill about 9%; 10-year bond about 12.4%; LOLC's own 2031 debenture yields 13.15%.",
-    "Downside / upside": "Bear case -43% (Rs 232.6); bull case +23% (Rs 497.2).",
-    "Confidence": "Low to medium: a complex group in 27 countries, with profits shaped by acquisition accounting, fair-value gains and currency moves.",
-    "Margin of safety": "Buy 15% below fair value (Rs 286.2), strong buy 25% below (Rs 252.5)."
+  {
+   "method": "Justified P/B",
+   "value": "Rs 246.69",
+   "reading": "(ROE − growth) ÷ (cost of equity − growth): 0.16x / 0.27x / 0.48x book."
   },
-  "Business and moat": {
-    "What it does": "Holding company for LOLC Finance (leasing, loans and deposits in Sri Lanka), microfinance in about 20 countries, LOLC General and Life insurance, Browns trading and manufacturing, tea and other plantations (Sri Lanka, Kenya, Tanzania, Rwanda, China), hotels in Sri Lanka and the Maldives, and newer ventures (graphene, extraction, mining).",
-    "Moat": "Moderate in finance: LOLC Finance is the largest finance company in Sri Lanka with a large deposit base. The other businesses are mostly commodity-like (tea, trading, hotels).",
-    "Growth": "Loans grew about 31% in 2025/26 and 11% in the half year; growth by acquisition (African tea estates in 2024/25, FLMC Plantations and Tea Smallholder Factories in 2025/26)."
+  {
+   "method": "Justified P/E",
+   "value": "Rs 199.51",
+   "reading": "2.2x / 2.8x / 4.0x next year's EPS; a low-return business can't justify more without destroying value as it grows."
   },
-  "Management and governance": {
-    "Ownership": "Mr I.C. Nanayakkara (chairman) about 49% directly and LOLC Capital (Pvt) Ltd 31%; Mrs K.U. Amarasinghe 5%; EPF 2.4%. Public holding 15.09% (31 Mar 2026).",
-    "Record": "Built a large international group, but has paid no dividend in ten years and relies on acquisition gains and complex structures; many related-party balances between group companies.",
-    "Rating": "Caution"
+  {
+   "method": "Residual income",
+   "value": "Rs 110.29",
+   "reading": "Book plus the (negative) excess return: at 9.5% ROE against 19%, growth subtracts value each year."
   },
-  "Sri Lanka checks": {
-    "Interest rates": "Watch: group finance costs rose in the half year as borrowings grew.",
-    "Currency": "Watch: a large share of assets is abroad; translation gains added Rs 18.7bn to group equity in the half year and can reverse.",
-    "Credit quality": "Watch: impairment charges doubled to Rs 16.79bn in the half year.",
-    "Liquidity": "OK for 500 shares (about Rs 202,500), but only 15% of shares are freely traded."
+  {
+   "method": "Price to NAV (history)",
+   "value": "Rs 487.64",
+   "reading": "0.45x / 0.55x / 0.70x NAV, the range the market has paid since 2023. The only method above the price; it assumes the market keeps valuing this group as it has."
   },
-  "Investment case and sell rules": {
-    "Why own it": "A deep discount to book and a large, growing finance franchise; worth owning only at a price that pays for the low returns and governance risk.",
-    "Sell triggers": "Price more than 30% above fair value (above Rs 437.7); ROE staying below 8%; or holding-company borrowings growing faster than NAV."
+  {
+   "method": "Dividends",
+   "value": "Not used",
+   "reading": "No dividend in ten years."
   },
-  "Suggested Telegram alerts (not set; needs your approval)": {
-    "Buy": "Rs 286.2 or lower",
-    "Strong buy": "Rs 252.5 or lower"
+  {
+   "method": "DCF",
+   "value": "Not used",
+   "reading": "Valued as a finance group: residual income instead."
+  }
+ ],
+ "models": [
+  {
+   "id": "pb",
+   "name": "Justified price to book",
+   "bear": 143.0,
+   "base": 238.71,
+   "bull": 422.2,
+   "weighted": 246.69,
+   "comment": "Book Rs 886.62 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 7.5% / 9.5% / 12%, growth 5% / 6% / 7%, cost of equity 20.5% / 19% / 17.5% (0.16x / 0.27x / 0.48x book)."
   },
-  "Key ratios (five-year trend)": {
-    "EPS": "2021/22 Rs 128.71 · 2022/23 Rs 47.08 · 2023/24 Rs 62.95 · 2024/25 Rs 104.61 · 2025/26 Rs 66.64 · H1 2026/27 Rs 31.70",
-    "NAV per share": "Rs 515.81 · Rs 535.50 · Rs 628.39 · Rs 721.16 · Rs 824.79 · Sep 2026 Rs 886.62",
-    "ROE": "31.89% · 8.96% · 10.82% · 15.50% · 8.62%",
-    "Year-end price": "Rs 597.00 · Rs 375.00 · Rs 397.50 · Rs 594.75 · Rs 529.75",
-    "Group loans and advances": "Mar 2025 Rs 751.4bn · Mar 2026 Rs 981.8bn · Sep 2026 Rs 1,093.9bn"
+  {
+   "id": "pe",
+   "name": "Justified P/E",
+   "bear": 133.33,
+   "base": 198.38,
+   "bull": 301.59,
+   "weighted": 199.51,
+   "comment": "2026/27 EPS Rs 62 / 70 / 76 at the justified forward P/E (1 − g ÷ ROE) ÷ (cost of equity − g): 2.2x / 2.8x / 4.0x. Base 6.4% below the Rs 74.76 run-rate (Q2 × 4); bear 17% below because H1 bad-loan charges doubled, Q2 group profit before tax fell 38% and minorities' losses may not keep shielding owners. The 6x P/E used on 13 Nov is above what a 9.5% ROE justifies at any growth rate, so it's replaced."
   },
-  "What this analysis doesn't cover": [
-    "The separate reports of LOLC Finance, Browns Investments and the other listed subsidiaries.",
-    "LOLC Finance's capital ratios.",
-    "The holding company's debt net of amounts owed by group companies."
+  {
+   "id": "ri",
+   "name": "Residual income",
+   "bear": 47.96,
+   "base": 100.42,
+   "bull": 228.46,
+   "weighted": 110.29,
+   "comment": "Used instead of a DCF: book Rs 886.62 plus profit above the 19% required return; ROE moves from the twelve-month 8.7% to 7.5% / 9.5% / 12% over ten years, nothing paid out, then excess returns grow at 5% / 6% / 7%. Negative excess returns pull it far below book."
+  },
+  {
+   "id": "nav",
+   "name": "Price to NAV (history)",
+   "bear": 398.98,
+   "base": 487.64,
+   "bull": 620.63,
+   "weighted": 487.64,
+   "comment": "By hand: NAV Rs 886.62 × 0.45x / 0.55x / 0.70x, the range of year-end price to NAV since 2023 (0.63–0.82x) and September 2026 (0.49x). A market-relative check, not a value from the business's returns."
+  }
+ ],
+ "modelsNote": "Three equity methods computed by scripts/valuation.py from modelInputs at the 19% cost of equity, plus price to NAV on the share's own history by hand. No dividend model (no dividends) and no whole-company DCF: the profit comes almost all from lending, so the group is valued on its equity. Growth check: all profit kept × 8.6% ROE supports 8.6% growth; the 5% / 6% / 7% long-run growth is below it, below the 12.24% bond yield and below the cost of equity. Ratio check (docs/ratio-ranges.md): beta 1.05 and cost of equity 19.0% in range; ROE below 15% explained in the Long-run ROE input; the justified P/E and P/B are used as they stand. Base EPS is 6.4% below the run-rate, within the 10% rule.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Cost of equity",
+    "bear": "20.5%",
+    "base": "19.0%",
+    "bull": "17.5%"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "7.5%",
+    "base": "9.5%",
+    "bull": "12%"
+   },
+   {
+    "label": "Long-run growth",
+    "bear": "5%",
+    "base": "6%",
+    "bull": "7%"
+   },
+   {
+    "label": "2026/27 EPS × justified P/E",
+    "bear": "Rs 62 × 2.2",
+    "base": "Rs 70 × 2.8",
+    "bull": "Rs 76 × 4.0"
+   },
+   {
+    "label": "ROE path (residual income)",
+    "bear": "8.7% to 7.5% in 10 years",
+    "base": "8.7% to 9.5%",
+    "bull": "8.7% to 12%"
+   },
+   {
+    "label": "Price to NAV (history)",
+    "bear": "0.45x",
+    "base": "0.55x",
+    "bull": "0.70x"
+   }
   ],
-  "fullText": "Summary: LOLC Holdings (LOLC.N0000) is a Sri Lankan conglomerate whose value sits mainly in LOLC Finance (96%), the country's largest finance company, alongside plantations (tea in Sri Lanka and East Africa), Browns trading and manufacturing, hotels, insurance and microfinance in about 20 countries. The share looks cheap: at Rs 405.00 (CSE close, 13 November 2026) it trades at 0.46x its group NAV of Rs 886.62 and about 5.7x trailing earnings (EPS Rs 71.63). But the discount is earned. Recurring return on equity is only about 9% (8.6% in 2025/26, 8.7% over the last 12 months), the big profit years (2021/22, 2024/25) came from one-off gains such as a Rs 54.5bn bargain-purchase gain on African tea estates, it has paid no dividend in ten years, and outside shareholders own only about 15%. Four methods put fair value at about Rs 337, so the price is about 20% above it. I'd buy only at Rs 286.20 or lower and treat Rs 252.50 as a strong buy. Both are well below anything the share has traded at in the past year (it is now near its 12-month low), so this is a wait-and-watch share. It fails all four business tests, so it is in category 3: avoid for now.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 171.6 | 306.9 | 506.6 | 306.2\nResidual income | 59.8 | 137.6 | 291.8 | 145.1\nP/E method | 300.0 | 408.0 | 570.0 | 408.0\nNAV at a holding-company discount | 399.0 | 487.6 | 620.6 | 487.6\nAverage | 232.6 | 335.0 | 497.2 | 336.7\n\nFair value Rs 336.7 (bear 30 / base 50 / bull 20). Buy price Rs 286.2 (15% below), strong buy Rs 252.5 (25% below). Price Rs 405.00 (CSE close, 13 November 2026; Rs 435.50 at 30 September): about 20% above fair value.\n\nWhy these methods\nLOLC is mainly a finance group (financial services are about 60% of assets and most of the profit), so a cash-flow DCF doesn't fit: group operating cash flow is negative because deposits and borrowings are lent out (Rs −73.5bn in 2025/26). I used the methods for lenders and holding companies: justified price to book and residual income (what the equity is worth given the return it earns), P/E, and NAV at a holding-company discount. A dividend model isn't possible because LOLC Holdings has paid no dividend in ten years.\n\nKey figures\n- 2025/26 (audited): profit to shareholders Rs 31.67bn, EPS Rs 66.64 (2024/25: Rs 104.61, boosted by a Rs 54.5bn bargain-purchase gain). Group profit including minorities Rs 23.38bn; minority shareholders' share was a loss of Rs 8.28bn. Results from operating activities up 53% to Rs 70.3bn. ROE 8.62%.\n- Six months to 30 September 2026 (unaudited): profit to shareholders Rs 15.06bn (+19%), EPS Rs 31.70 (Rs 26.71). Impairment charges more than doubled to Rs 16.79bn. Group profit including minorities fell 3% to Rs 11.81bn.\n- NAV per share Rs 886.62 (30 Sep 2026), Rs 824.79 (Mar 2026), Rs 515.81 (Mar 2022): about 12% a year, helped by currency translation gains and revaluations as well as profit.\n- Loans and advances Rs 1,093.9bn, deposits Rs 783.8bn, interest-bearing borrowings Rs 755.1bn (group, Sep 2026).\n- LOLC Finance: record profit after tax Rs 27.4bn in 2025/26, gross NPL 5.02%. The group's 96.29% stake was worth about Rs 148bn at March 2026 market prices (about Rs 311 per LOLC share), before the holding company's own debt.\n\nAssumptions\nCost of equity 20.5% / 19% / 17.5% (10-year bond about 12.4% plus about 6.5 points for a leveraged, frontier-market conglomerate with no dividend and a 15% free float); long-run ROE 8% / 10.5% / 13%; growth 5% / 6% / 7%; 2026/27 EPS Rs 60 / 68 / 76 at 5 / 6 / 7.5 times; NAV discount 0.45x / 0.55x / 0.70x.\n\nBusiness tests: 0 of 4 passed. Returns about 9% (fail); group net borrowings about 1.02x total equity and holding-company interest cover 1.86x (fail); profit swings on one-off gains (fail); no dividends and negative operating cash flow (fail). Category 3: avoid for now.\n\n500-share plan\n200 shares up to Rs 336.7, 150 up to Rs 286.2, 150 up to Rs 252.5: about Rs 148,145 in total (average Rs 296.29), against Rs 202,500 at Rs 405.00. The buy price is about 29% below the latest price, which is itself near the 12-month low; it hasn't traded that low in at least two years (2024/25 low Rs 350). Realistic only in a sharp market fall.\n\nWhat would change my view\nHigher: recurring ROE moving above 13% without one-off gains; a regular dividend; simplification (selling or listing non-core businesses) or a buy-back at the holding company; a higher public float.\nLower: rising bad loans at LOLC Finance or the overseas microfinance banks; a weaker rupee reversing translation gains; more acquisitions funded by holding-company debt; losses in plantations or leisure.\n\nUncertain: LOLC Finance's capital ratios and the holding company's net debt after intra-group balances were not extracted. The listed-subsidiary values are directors' disclosures at 31 March 2026 prices and some holdings are indirect, so the look-through figure is only a reading, not a model."
+  "averages": {
+   "bear": 180.82,
+   "base": 256.29,
+   "bull": 393.22
+  },
+  "common": "Cost of equity from the house formula: risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 1.05 × (4.2% + 6.08% country premium). Book Rs 886.62 (30 Sep 2026); 475.2m shares; no dividends assumed. Group figures attributable to shareholders throughout."
+ },
+ "sensitivity": {
+  "title": "Residual income base case, Rs per share",
+  "rowLabel": "Cost of equity",
+  "columnLabel": "Long-run ROE",
+  "rows": [
+   "17.5%",
+   "19.0%",
+   "20.5%"
+  ],
+  "columns": [
+   "7.5%",
+   "9.5%",
+   "12%"
+  ],
+  "values": [
+   [
+    49.9,
+    128.9,
+    250.3
+   ],
+   [
+    38.9,
+    100.4,
+    195.1
+   ],
+   [
+    30.8,
+    79.4,
+    154.3
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 1
+  },
+  "note": "At a 19% cost of equity, residual income only reaches the Rs 410 price if long-run ROE settles near 16.3%, almost double the 8.6–8.7% of the last year and a half."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 150,
+    "maxPrice": 261.03
+   },
+   {
+    "shares": 200,
+    "maxPrice": 221.88
+   },
+   {
+    "shares": 150,
+    "maxPrice": 195.77
+   }
+  ],
+  "averagePrice": 225.79,
+  "totalCost": 112896,
+  "note": "About Rs 112,900 in total, against Rs 205,000 for 500 shares at today's Rs 410. The first tier is at fair value, 36% below the price; don't buy above it.",
+  "realism": "Unlikely soon. The share traded at Rs 435–523.50 in July–September 2026 and Rs 504–640 in 2025/26, and is Rs 410 now, a little below that range. Rs 221.88 is 46% lower; the share hasn't closed a year that low since March 2021 (Rs 292; low of 2024/25 Rs 350). It would take a market sell-off or a bad-loan shock; a sustained rise in ROE toward 12–13% would raise the prices instead."
+ },
+ "changeMyView": {
+  "higher": [
+   "Return on equity rising above 12% without one-off gains (plantations and leisure staying profitable after their interest bills).",
+   "Bad-loan charges falling back toward Rs 8bn a half year.",
+   "Holding-company borrowings coming down (asset sales, such as the USD 57.5m Maldives resort) or a first dividend.",
+   "Three verified local 5-year betas well below 1.05."
+  ],
+  "lower": [
+   "Impairments keep rising (Rs 8.14bn in Q2 2026/27 alone) or LOLC Finance's gross NPL above 5%.",
+   "Holding-company interest cover below 1.5x (1.86x in 2025/26) or further borrowing to fund new ventures.",
+   "Minorities stop absorbing losses, so owners' profit falls toward group profit (Rs 11.81bn in H1 against Rs 15.06bn to owners).",
+   "A stronger rupee reversing the currency translation gains that lifted NAV (Rs 18.69bn in H1; a Rs 10.29bn loss in Q2).",
+   "A confirmed beta near 1.53 (cost of equity about 24%), which would cut fair value by roughly a third."
+  ]
+ },
+ "management": {
+  "asOf": "2026-12-04",
+  "source": "Annual Report 2025/26: Executive Chairman's message (pp. 4–5), Group Managing Director's review (pp. 6–8) and financial review (pp. 12–13); progress from the interim to 30 September 2026",
+  "takeaway": "Management points to a 53% jump in operating results and a plantation turnaround, but the gains are being eaten by interest and bad-loan costs, and no money is coming back to shareholders.",
+  "said": [
+   {
+    "text": "Operating results up 53% to Rs 70.3bn and gross income up 27.6% to Rs 429.1bn; lower profit only because 2024/25 had a Rs 54.5bn bargain-purchase gain",
+    "ref": "pp. 6, 12"
+   },
+   {
+    "text": "Financial services the main earner: LOLC Finance record profit Rs 27.4bn, gross loans up about Rs 118bn (39%); most overseas lenders now profitable",
+    "ref": "pp. 6–7, 16"
+   },
+   {
+    "text": "Plantations turned an Rs 5.0bn operating loss into a profit; the group calls itself the world's largest tea producer (100m+ kg)",
+    "ref": "pp. 4, 7, 13"
+   },
+   {
+    "text": "Sold the Maldives Whale Lagoon resort to recycle capital; Nasandhura (Maldives) started operating",
+    "ref": "p. 6"
+   },
+   {
+    "text": "Started a group-wide artificial-intelligence programme to raise productivity",
+    "ref": "p. 7"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Consolidate the plantation turnaround with focus on efficiency",
+    "ref": "p. 13"
+   },
+   {
+    "text": "Keep LOLC Finance's strong loan growth going with the economic recovery",
+    "ref": "p. 13"
+   },
+   {
+    "text": "Turn leisure and real-estate income growth into profit as recent investments mature",
+    "ref": "p. 13"
+   },
+   {
+    "text": "Scale iPay and digital finance, including selected overseas markets in Asia and Africa",
+    "ref": "p. 13"
+   },
+   {
+    "text": "Consolidate existing businesses and expand selectively into new markets and 'economies of the future'",
+    "ref": "p. 5"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Lending growth at LOLC Finance (gross loan book)",
+    "amount": "About Rs 118bn added in 2025/26",
+    "ref": "p. 16"
+   },
+   {
+    "text": "Property, plant and equipment across the group",
+    "amount": "Rs 25.7bn paid in 2025/26; Rs 9.5bn in H1 2026/27",
+    "ref": "p. 135; Interim p. 13"
+   },
+   {
+    "text": "Sun Yield bio-ingredient extraction plant commissioned (plantation value-addition)",
+    "amount": null,
+    "ref": "pp. 4, 7"
+   },
+   {
+    "text": "Maldives resort sold (capital recycled)",
+    "amount": "USD 57.5m (December 2025)",
+    "ref": "p. 6; Interim p. 16"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Consolidate the plantation turnaround",
+    "result": "H1 2026/27 plantation operating result Rs 3.95bn against Rs 1.21bn",
+    "status": "on-track",
+    "ref": "Interim p. 17"
+   },
+   {
+    "promise": "Sustain financial services loan growth",
+    "result": "Loans Rs 1,093.9bn in Sep 2026, up 11% from March; but the segment's operating result fell 5% to Rs 24.43bn as impairments rose to Rs 16.54bn from Rs 7.72bn",
+    "status": "on-track",
+    "ref": "Interim pp. 2, 17–18"
+   },
+   {
+    "promise": "Leisure and real estate to turn income into profit",
+    "result": "H1 operating result Rs 2.04bn against a Rs 0.08bn loss",
+    "status": "on-track",
+    "ref": "Interim p. 17"
+   },
+   {
+    "promise": "Underlying earnings strong enough to keep growing",
+    "result": "H1 group profit before tax Rs 14.06bn, down 4% (Q2 down 38%); owners' profit up 19% only because minorities took Rs 3.26bn of losses",
+    "status": "missed",
+    "ref": "Interim p. 3"
+   },
+   {
+    "promise": "Scale iPay and digital finance overseas",
+    "result": "No figures in the interim",
+    "status": "too-early",
+    "ref": "Interim"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-03-31",
+  "source": "Interim to 30 Sep 2026, p. 20 (top 20, directors' holdings, public holding) against the Annual Report 2025/26 list at 31 March 2026 (p. 386).",
+  "takeaway": "Executive Chairman Mr I C Nanayakkara holds 48.90% in his own name (five accounts) and LOLC Capital (Private) Limited 30.99%; with director Mrs K U Amarasinghe (5.00%) insiders hold about 85%, leaving a 15% public float. Only small moves in the half: Kashyapa Capital bought about 1.94m shares and the EPF sold 0.49m.",
+  "groups": [
+   {
+    "name": "Mr I C Nanayakkara",
+    "pct": 48.9
+   },
+   {
+    "name": "LOLC Capital (Private) Limited",
+    "pct": 30.99
+   },
+   {
+    "name": "Mrs K U Amarasinghe",
+    "pct": 5.0
+   },
+   {
+    "name": "Other non-public holders",
+    "pct": 0.11
+   },
+   {
+    "name": "Public",
+    "pct": 15.0
+   }
+  ],
+  "publicFloat": 15.0,
+  "publicHolders": 8607,
+  "publicHoldersPrev": 8482,
+  "directors": [
+   {
+    "name": "Mr I C Nanayakkara (Executive Chairman)",
+    "shares": 232387792
+   },
+   {
+    "name": "Mr W D K Jayawardena (Group Managing Director/CEO)",
+    "shares": 0
+   },
+   {
+    "name": "Mrs K U Amarasinghe",
+    "shares": 23760000
+   },
+   {
+    "name": "Mr F K C P N Dias",
+    "shares": 0
+   },
+   {
+    "name": "Mr K Sundararaj",
+    "shares": 0
+   },
+   {
+    "name": "Mr K Sivanesan",
+    "shares": 0
+   },
+   {
+    "name": "Mr G S Kalidasa",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "LOLC Capital (Private) Limited (incl. Sampath Bank PLC/LOLC Capital 1,500,000)",
+    "shares": 147265983,
+    "pct": 30.99,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "Mr I C Nanayakkara (own name 75,306,213; Commercial Bank 79,000,000; Sampath Bank 72,124,000; Nations Trust Bank 4,057,579; DFCC Bank 1,900,000)",
+    "shares": 232387792,
+    "pct": 48.9,
+    "change": 0,
+    "new": false,
+    "note": "1,900,000 shares moved from the Nations Trust Bank account to a DFCC Bank account (transfer from 7 Aug 2026); total unchanged."
+   },
+   {
+    "name": "Mrs K U Amarasinghe (incl. Seylan Bank PLC/K U Amarasinghe 4,438,000)",
+    "shares": 23760000,
+    "pct": 5.0,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "Kashyapa Capital (Pvt) Ltd",
+    "shares": 13380020,
+    "pct": 2.82,
+    "change": 1937718,
+    "new": false
+   },
+   {
+    "name": "Employees Provident Fund",
+    "shares": 11040840,
+    "pct": 2.32,
+    "change": -489000,
+    "new": false
+   },
+   {
+    "name": "Mrs I Nanayakkara",
+    "shares": 2827948,
+    "pct": 0.6,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "GF Capital Global Limited",
+    "shares": 2178778,
+    "pct": 0.46,
+    "change": 20000,
+    "new": false
+   },
+   {
+    "name": "People's Leasing & Finance PLC / Capital Trust Holdings Limited (two accounts: 2,156,148 and 1,643,837)",
+    "shares": 3799985,
+    "pct": 0.8,
+    "change": 1582,
+    "new": false
+   },
+   {
+    "name": "Synamon Global Pvt LTD",
+    "shares": 1370499,
+    "pct": 0.29,
+    "change": 213632,
+    "new": false
+   },
+   {
+    "name": "Finco Holdings (Private) Limited",
+    "shares": 872654,
+    "pct": 0.18,
+    "change": 54000,
+    "new": false
+   },
+   {
+    "name": "People's Leasing & Finance PLC / Capital Trust Properties (Pvt) Ltd",
+    "shares": 864793,
+    "pct": 0.18,
+    "change": 18363,
+    "new": false
+   },
+   {
+    "name": "Dr. M Ponnambalam",
+    "shares": 722616,
+    "pct": 0.15,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "Mr. S.V. Somasunderam",
+    "shares": 711573,
+    "pct": 0.15,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "Nuwara Eliya Property Developers (Pvt) Ltd",
+    "shares": 686053,
+    "pct": 0.14,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "JN Lanka Holdings Company (Pvt) Ltd",
+    "shares": 626567,
+    "pct": 0.13,
+    "change": -128101,
+    "new": false
+   },
+   {
+    "name": "Sri Lanka Insurance Corporation General Limited",
+    "shares": 623523,
+    "pct": 0.13,
+    "change": -1,
+    "new": false,
+    "note": "Taken as the same holder as 'Sri Lanka Insurance Corporation Ltd-General Fund' (623,524 shares in March), renamed; the one-share gap is as printed."
+   },
+   {
+    "name": "Sri Lanka Insurance Corporation Life LTD Other Liability Portfolio A/C 04",
+    "shares": 574743,
+    "pct": 0.12,
+    "change": null,
+    "new": true,
+    "note": "Possibly the March 'Sri Lanka Insurance Corporation Ltd-Life Fund' (624,129) under a new name, but not clearly the same account, so shown as new."
+   },
+   {
+    "name": "Mrs. T.T.A. De Silva Weerasooria",
+    "shares": 531449,
+    "pct": 0.11,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "Commercial Bank of Ceylon PLC/ Phantom Investments (Pvt) Ltd",
+    "shares": 506913,
+    "pct": 0.11,
+    "change": 0,
+    "new": false
+   },
+   {
+    "name": "Miss. A Radhakrishnan",
+    "shares": 500000,
+    "pct": 0.11,
+    "change": 0,
+    "new": false
+   }
+  ],
+  "gone": [
+   {
+    "name": "Sri Lanka Insurance Corporation Ltd-Life Fund",
+    "prevShares": 624129
+   },
+   {
+    "name": "Est. of Late R. Maheswaran",
+    "prevShares": 500000
+   },
+   {
+    "name": "Miss M. P. Radhakrishnan",
+    "prevShares": 500000
+   },
+   {
+    "name": "Mr. R. C. D. De Silva",
+    "prevShares": 500000
+   },
+   {
+    "name": "Mr. R. P. Weerasooriya",
+    "prevShares": 500000
+   }
+  ],
+  "note": "The March list printed 25 holders (five tied at 500,000 shares); four of those tied holders fall outside the September top 20 without necessarily having sold."
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the audited 2025/26 annual report and the unaudited interim report to 30 September 2026, at the CSE close of 4 December 2026 (the site shows the latest close). This is analysis, not personal financial advice."
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 20.5,
+   "base": 19.0,
+   "bull": 17.5
+  },
+  "wacc": null,
+  "debtWeight": null,
+  "shares": 475.2,
+  "netDebt": null,
+  "pb": {
+   "book": 886.62,
+   "bear": {
+    "roe": 7.5,
+    "longRun": 5
+   },
+   "base": {
+    "roe": 9.5,
+    "longRun": 6
+   },
+   "bull": {
+    "roe": 12,
+    "longRun": 7
+   },
+   "basis": {
+    "book": "periods: H1 2026/27.navPerShare",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": 62,
+    "roe": 7.5,
+    "longRun": 5
+   },
+   "base": {
+    "eps": 70,
+    "roe": 9.5,
+    "longRun": 6
+   },
+   "bull": {
+    "eps": 76,
+    "roe": 12,
+    "longRun": 7
+   },
+   "basis": {
+    "eps": "valuationInputs: EPS to March 2027",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "ri": {
+   "years": 10,
+   "book": 886.62,
+   "payout": 0,
+   "roeStart": 8.678,
+   "bear": {
+    "roe": 7.5,
+    "longRun": 5
+   },
+   "base": {
+    "roe": 9.5,
+    "longRun": 6
+   },
+   "bull": {
+    "roe": 12,
+    "longRun": 7
+   },
+   "basis": {
+    "book": "periods: H1 2026/27.navPerShare",
+    "roeStart": "valuationInputs: Residual income path",
+    "payout": "valuationInputs: Residual income path",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "derive": {
+   "shares": "latest.sharesOutstanding",
+   "pb.book": "latest.navPerShare",
+   "ri.book": "latest.navPerShare",
+   "ri.roeStart": "ttm.roe"
+  }
+ },
+ "fullText": "**LOLC Holdings PLC (LOLC.N0000): analysis of 4 December 2026**\n\n**Summary.** At Rs 410.00 (CSE close, 4 Dec 2026) LOLC Holdings is overpriced against a fair value of Rs 261.03. Buy at Rs 221.88 or lower; strong buy at Rs 195.77. It fails all four business tests (category 3, avoid for now). The share looks cheap at 0.46x NAV and 5.7x earnings, but the group earns only about 9% on its equity against a 19% required return, pays no dividend and carries heavy holding-company debt.\n\n**What the business is.** A Sri Lankan group with lenders in 22 countries (LOLC Finance at home; microfinance in Cambodia, Myanmar, Central Asia, Africa and elsewhere), plantations (tea in Sri Lanka, Kenya, Tanzania, Rwanda and China; the group calls itself the largest tea producer in the world), Browns trading and manufacturing (batteries, tractors, veterinary products), hotels and property in Sri Lanka and the Maldives, and insurance. In 2025/26 financial services made Rs 51.9bn before tax; manufacturing (−Rs 1.2bn), leisure (−Rs 13.7bn) and plantations (−Rs 5.5bn) lost money after their interest bills (AR p. 337).\n\n**Latest results.** Six months to September 2026 (unaudited): shareholders' profit Rs 15.06bn (+19%), EPS Rs 31.70 (Rs 26.71). Group profit before tax fell 4% to Rs 14.06bn and 38% in Q2; minorities absorbed Rs 3.26bn of losses. Net interest income +20% to Rs 70.28bn, but impairments more than doubled to Rs 16.79bn. Plantations (Rs 3.95bn operating result vs Rs 1.21bn) and leisure (Rs 2.04bn vs −Rs 0.08bn) improved. NAV per share Rs 886.62, helped by Rs 18.69bn of currency translation gains. Full year 2025/26 (audited): shareholders' profit Rs 31.67bn (EPS Rs 66.64) against Rs 49.71bn, which included a Rs 54.49bn bargain-purchase gain; LOLC Finance profit Rs 27.4bn, gross NPL 5.02%.\n\n**Business tests (0 of 4).**\n- Return on equity: about 9% (8.62% in 2025/26, 8.68% for the last twelve months). Fail.\n- Debt: holding-company borrowings Rs 374.9bn plus Rs 16.3bn overdrafts against Rs 421.3bn equity; interest cover 1.86x. Fail.\n- Steady profit: no loss, but profit swings with one-off gains (Rs 54.5bn in 2024/25). Fail.\n- Cash and dividends: no dividend in ten years. Fail.\n\n**Required return.** Beta 1.05 (segments weighted by net assets; finance at the sector's levered 0.97, plantations, hotels and manufacturing relevered at book). Cost of equity 8.24% + 1.05 × (4.2% + 6.08%) = 19.0% (bear 20.5%, bull 17.5%). One local 5-year beta (StockAnalysis 1.53) was found but couldn't be checked and three sources are needed; at 1.53 the cost of equity would be about 24% and fair value about a third lower.\n\n**Valuation (Rs per share, bear / base / bull → weighted 30/50/20).**\n- Justified P/B: 143.00 / 238.71 / 422.20 → 246.69. Book Rs 886.62 × (ROE − g) ÷ (r − g), ROE 7.5 / 9.5 / 12%, growth 5 / 6 / 7%.\n- Justified P/E: 133.33 / 198.38 / 301.59 → 199.51. EPS Rs 62 / 70 / 76 for 2026/27 at 2.2x / 2.8x / 4.0x.\n- Residual income: 47.96 / 100.42 / 228.46 → 110.29. ROE from 8.7% to 7.5 / 9.5 / 12% over ten years, nothing paid out.\n- Price to NAV (history): 398.98 / 487.64 / 620.63 → 487.64. 0.45x / 0.55x / 0.70x NAV, the market's range since 2023.\n- Fair value: average of the four, Rs 261.03 (0.29x NAV). Buy Rs 221.88 (−15%), strong buy Rs 195.77 (−25%).\n\nNo dividend model (no dividends) and no whole-company DCF (a finance group: residual income instead). Growth check: all profit kept × 8.6% ROE supports 8.6% growth; the assumed 5–7% is below it and below the 12.24% bond yield. Base EPS Rs 70 is 6.4% below the Rs 74.76 run-rate (Q2 × 4); bear Rs 62 allows for impairments staying high.\n\n**Why the value is below book.** A business that earns 9.5% on equity when shareholders need 19% destroys value as it grows; the methods built on returns (P/B, P/E, residual income) therefore value it at 0.1–0.5x book. Only the market-history method sits above the price. The price of Rs 410 would need a long-run ROE of about 16% at a 19% cost of equity (sensitivity table).\n\n**What changed since 13 November 2026.** Fair value Rs 336.70 → Rs 261.03; buy Rs 286.20 → Rs 221.88; strong buy Rs 252.50 → Rs 195.77. The redo moves P/B, P/E and residual income into the site's code; the P/E is now the justified one (the 6x used before is more than a 9.5% ROE can support), long-run ROE is trimmed to 7.5 / 9.5 / 12% (from 8 / 10.5 / 13%) because H1 impairments doubled, and the cost of equity comes from the beta formula (19.0%, the same as the hand-set figure). Category unchanged (3).\n\n**Buy plan (500 shares).** 150 at up to Rs 261.03, 200 at up to Rs 221.88, 150 at up to Rs 195.77: average Rs 225.79, about Rs 112,900. Realism: unlikely soon; the share traded at Rs 435–523.50 in July–September 2026 and hasn't ended a year below Rs 300 since 2021.\n\n**What would change the view.** Higher: ROE above 12% without one-offs, impairments back near Rs 8bn a half year, holding-company debt falling or a dividend. Lower: impairments rising further, interest cover under 1.5x, minorities no longer absorbing losses, currency gains reversing, or a confirmed beta near 1.53.\n\n**Management and owners.** Management's plans for 2026/27 are to consolidate the plantation turnaround, keep LOLC Finance growing, make leisure profitable and scale iPay overseas (AR p. 13); the first half shows the plantation and leisure plans on track but underlying group profit lower. Mr I C Nanayakkara holds 48.90% and LOLC Capital 30.99%; the public float is 15%.\n"
 }
