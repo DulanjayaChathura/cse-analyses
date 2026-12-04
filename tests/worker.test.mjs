@@ -16,17 +16,20 @@ const env = {
   ROUTINE_URL: "https://api.anthropic.com/v1/claude_code/routines/trig_x/fire", ROUTINE_TOKEN: "old",
 };
 
-let calls, githubAnswer;
+let calls, githubAnswer, memberStatus;
 globalThis.fetch = async (url, opts = {}) => {
   calls.push({ url: String(url), body: opts.body ? JSON.parse(opts.body) : null });
   if (String(url).includes("api.github.com")) {
     if (githubAnswer === "down") throw new Error("network");
     return new Response(null, { status: githubAnswer });
   }
+  if (String(url).endsWith("/getChatMember")) {
+    return new Response(JSON.stringify({ ok: true, result: { status: memberStatus } }), { status: 200 });
+  }
   return new Response(JSON.stringify({ ok: true, result: {} }), { status: 200 });
 };
 
-beforeEach(() => { calls = []; githubAnswer = 204; });
+beforeEach(() => { calls = []; githubAnswer = 204; memberStatus = "administrator"; });
 
 const channelPost = (text, id = 600) => new Request("https://worker.example/telegram", {
   method: "POST",
@@ -106,7 +109,7 @@ test("a post from another chat is ignored", async () => {
 });
 
 // ---- the "yes" reply to the gate's "failed to download" question ----
-const ASK = "⚠️ These failed to download after 3 tries (4 Dec, 6 posts):\n• post 612: 📄 AR.pdf: larger than 20 MB\nReply yes to build the summary without them.";
+const ASK = "⚠️ Couldn't download these (4 Dec, 6 posts):\n• 📄 AR.pdf: too big for Telegram bots (over 20 MB)\nReply yes to build the summary without them.";
 const replyTo = (text, original, id = 650) => new Request("https://worker.example/telegram", {
   method: "POST",
   headers: { "X-Telegram-Bot-Api-Secret-Token": env.WEBHOOK_SECRET, "Content-Type": "application/json" },
@@ -150,5 +153,75 @@ test("the yes reply when GitHub can't be reached: the channel is told to send ye
 
 test("the help list mentions the yes reply", async () => {
   const { telegram } = await send(channelPost("/command", 652));
-  assert.match(telegram[0].body.text, /Reply yes to a <i>failed to download<\/i> message/);
+  assert.match(telegram[0].body.text, /Build summary without them<\/i> \(or reply yes\)/);
+});
+
+// ---- the "Build summary without them" button ----
+const QUESTION = "⚠️ Couldn't download these (4 Dec, 6 posts):\n• 📄 AR.pdf: too big for Telegram bots (over 20 MB)";
+const tap = ({ data = "summary:go", text = QUESTION, chat = -100 } = {}) => new Request("https://worker.example/telegram", {
+  method: "POST",
+  headers: { "X-Telegram-Bot-Api-Secret-Token": env.WEBHOOK_SECRET, "Content-Type": "application/json" },
+  body: JSON.stringify({ update_id: 7, callback_query: { id: "cb1", from: { id: 42 }, data,
+    message: { message_id: 660, date: 1764850000, chat: { id: chat, type: "channel" }, text } } }),
+});
+const tg = (list, method) => list.filter((c) => c.url.endsWith("/" + method));
+
+test("an admin's tap starts the summary (action go), confirms, and removes the button", async () => {
+  const { github, telegram, claude } = await send(tap());
+  assert.equal(claude.length, 0);
+  assert.equal(github.length, 1);
+  assert.deepEqual(github[0].body, { ref: "main", inputs: { summary: "660", action: "go" } });
+  assert.deepEqual(tg(telegram, "getChatMember")[0].body, { chat_id: -100, user_id: 42 });
+  assert.equal(tg(telegram, "answerCallbackQuery")[0].body.text, "Starting the summary…");
+  const [edit] = tg(telegram, "editMessageText");
+  assert.equal(edit.body.message_id, 660);
+  assert.ok(edit.body.text.endsWith("✅ Starting the summary without them"));
+  assert.equal(edit.body.reply_markup, undefined, "the button is gone");
+});
+
+test("the channel's creator can tap it too", async () => {
+  memberStatus = "creator";
+  const { github } = await send(tap());
+  assert.equal(github.length, 1);
+});
+
+test("someone who isn't an admin is refused and nothing starts", async () => {
+  memberStatus = "member";
+  const { github, telegram } = await send(tap());
+  assert.equal(github.length, 0);
+  const [answer] = tg(telegram, "answerCallbackQuery");
+  assert.match(answer.body.text, /Only the channel's admins/);
+  assert.equal(answer.body.show_alert, true);
+  assert.equal(tg(telegram, "editMessageText").length, 0);
+});
+
+test("GitHub unreachable: the button comes back with the reason, so it can be tapped again", async () => {
+  githubAnswer = "down";
+  const { telegram } = await send(tap());
+  const edits = tg(telegram, "editMessageText");
+  assert.equal(edits.length, 2);
+  assert.match(edits[1].body.text, /Couldn't start it \(GitHub couldn't be reached\)\. Tap again/);
+  assert.deepEqual(edits[1].body.reply_markup, { inline_keyboard: [[{ text: "Build summary without them", callback_data: "summary:go" }]] });
+  assert.equal(tg(telegram, "sendMessage").length, 0, "no separate message: the question itself says so");
+});
+
+test("a tap with other data, or on another message, only closes the spinner", async () => {
+  for (const req of [tap({ data: "something:else" }), tap({ text: "HNB Stockbrokers : Market update" })]) {
+    calls = [];
+    const { github, telegram } = await send(req);
+    assert.equal(github.length, 0);
+    assert.deepEqual(telegram.map((c) => c.url.split("/").pop()), ["answerCallbackQuery"]);
+  }
+});
+
+test("a tap from another chat is ignored", async () => {
+  await send(tap({ chat: -999 }));
+  assert.equal(calls.length, 0);
+});
+
+test("the webhook setup asks Telegram for button taps as well as posts", async () => {
+  const res = await worker.fetch(new Request(`https://worker.example/setup?key=${env.WEBHOOK_SECRET}`), env, { waitUntil: () => {} });
+  assert.equal(res.status, 200);
+  const [setWebhook] = calls.filter((c) => c.url.endsWith("/setWebhook"));
+  assert.deepEqual(setWebhook.body.allowed_updates, ["channel_post", "callback_query"]);
 });

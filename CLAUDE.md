@@ -141,7 +141,7 @@ To handle the requests:
 ## Broker summary (on demand, with /summary)
 Broker messages (HNB Stockbrokers, forwarded from WhatsApp) are posted to the Telegram channel. The "Collect broker messages" workflow (`broker.yml`) saves new posts to `inbox/<date>/messages.json` (the date it collected them, Sri Lanka time), with full-size images in `inbox/<date>/files/`. It runs every day at 15:45 Saudi time so no post is lost (Telegram keeps them only about 24 hours), and also whenever a summary is requested. Every photo, document and link gets 3 tries; what still fails is recorded on its post (`attachments` for files, `links` for links, with the reason), and videos, voice notes, audio and GIFs are recorded as `not-saved`. The workflow is also the gate for the summary (`scripts/broker_gate.py`), and it only acts when the owner asked (`/summary` or a "yes" reply; the daily run just collects):
 - everything downloaded: it starts the "broker summary" Claude task, so the run begins with everything already collected; things that can never be read (videos, social media links) are listed in the "started" reply;
-- a file or link failed after its 3 tries: it asks in the channel first ("Reply yes to build the summary without them"); the owner's "yes" starts it anyway;
+- a file or link failed after its 3 tries: it asks in the channel first ("⚠️ Couldn't download these…", posted by the listener's bot with a **Build summary without them** button; `LISTENER_BOT_TOKEN`). The owner's tap (admins only) or a "yes" reply starts it anyway;
 - a command with no posts is recorded as handled and the channel told "nothing new";
 - if the collection itself fails, Claude isn't started and the channel is told.
 

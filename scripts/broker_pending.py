@@ -95,11 +95,11 @@ def missed_of(post):
         if a.get("status") == "saved":
             continue
         out.append({"post": post["id"], "what": a.get("kind") or "file", "label": a.get("name") or a.get("kind") or "file",
-                    "reason": a.get("reason") or "not saved", "failed": a.get("status") == "failed"})
+                    "reason": a.get("reason") or "not saved", "failed": a.get("status") == "failed", "tries": a.get("tries")})
     for l in post.get("links") or []:
         if l.get("status") in ("failed", "skipped"):
             out.append({"post": post["id"], "what": "link", "label": link_label(l["url"]),
-                        "reason": l.get("error") or l["status"], "failed": l["status"] == "failed"})
+                        "reason": l.get("error") or l["status"], "failed": l["status"] == "failed", "tries": l.get("tries")})
     return out
 
 

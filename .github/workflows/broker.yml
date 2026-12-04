@@ -78,6 +78,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BROKER_ROUTINE_URL: ${{ secrets.BROKER_ROUTINE_URL }}
           BROKER_ROUTINE_TOKEN: ${{ secrets.BROKER_ROUTINE_TOKEN }}
+          LISTENER_BOT_TOKEN: ${{ secrets.LISTENER_BOT_TOKEN }}   # posts the "Build summary without them" button
           ACTION: ${{ inputs.action || 'summary' }}
           REPLY_TO: ${{ inputs.summary }}
         run: |
