@@ -3,6 +3,10 @@
 # Runs every day at 15:45 Saudi time (18:15 Sri Lanka) so no post is lost (Telegram keeps
 # them for about 24 hours), whenever /summary is posted in the channel, and whenever
 # you press "Run workflow" on the Actions tab.
+#
+# The gate: Claude's summary task is started here, only after the posts are collected
+# and pushed (scripts/broker_gate.py), never by the listener directly. A failed
+# collection or a /summary with nothing new doesn't start Claude; the channel is told.
 name: Collect broker messages
 
 on:
@@ -13,6 +17,10 @@ on:
     inputs:
       links_since:
         description: "Also fetch links again for posts saved from this day on (YYYY-MM-DD), e.g. to catch up"
+        required: false
+        default: ""
+      summary:
+        description: "Started by a /summary command (the listener sets this): also restart a summary that was started before but never finished"
         required: false
         default: ""
 
@@ -52,5 +60,36 @@ jobs:
           git add inbox
           if ! git diff --cached --quiet; then
             git commit -m "Collect broker messages [skip ci]"
+            for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+            echo "::error::Couldn't push the collected posts."; exit 1
+          fi
+
+      # Only reached when the collection above worked (and was pushed).
+      - name: Start the summary if one is waiting (the gate)
+        id: gate
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BROKER_ROUTINE_URL: ${{ secrets.BROKER_ROUTINE_URL }}
+          BROKER_ROUTINE_TOKEN: ${{ secrets.BROKER_ROUTINE_TOKEN }}
+        run: |
+          rc=0
+          python scripts/broker_gate.py ${{ (github.event_name == 'workflow_dispatch' && inputs.summary != '') && '--retry-started' || '' }} || rc=$?
+          git add inbox
+          if ! git diff --cached --quiet; then
+            git commit -m "Broker summary gate [skip ci]"
             for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           fi
+          exit $rc
+
+      - name: Tell the channel the collection failed
+        if: failure() && steps.gate.outcome == 'skipped'   # the collection failed (the gate replies itself)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          msg="⚠️ Collecting the broker posts failed, so no summary was started. Telegram keeps the posts for about a day: send /summary again to retry. Details: ${RUN_URL}"
+          curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=${msg}" \
+            --data-urlencode "disable_notification=true"

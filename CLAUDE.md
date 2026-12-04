@@ -138,7 +138,7 @@ To handle the requests:
 6. The site build announces the new analysis in Telegram, so there's no need to post anything else.
 
 ## Broker summary (on demand, with /summary)
-Broker messages (HNB Stockbrokers, forwarded from WhatsApp) are posted to the Telegram channel. The "Collect broker messages" workflow (`broker.yml`) saves new posts to `inbox/<date>/messages.json` (the date it collected them, Sri Lanka time), with full-size images in `inbox/<date>/files/`. It runs every day at 15:45 Saudi time so no post is lost (Telegram keeps them only about 24 hours), and also whenever a summary is requested.
+Broker messages (HNB Stockbrokers, forwarded from WhatsApp) are posted to the Telegram channel. The "Collect broker messages" workflow (`broker.yml`) saves new posts to `inbox/<date>/messages.json` (the date it collected them, Sri Lanka time), with full-size images in `inbox/<date>/files/`. It runs every day at 15:45 Saudi time so no post is lost (Telegram keeps them only about 24 hours), and also whenever a summary is requested. It is also the gate for the summary: once the posts are collected and pushed, `scripts/broker_gate.py` starts the "broker summary" Claude task (only if a `/summary` command has posts waiting; a command with none is recorded as handled and the channel told "nothing new"), so the Claude run starts with everything already collected. If the collection fails, Claude isn't started and the channel is told.
 
 The owner asks for a summary by posting a command in the channel:
 - `/summary`: summarise every post since the previous summary command; file it under the trading day they're about: the command's own date, or the day before when it's sent between midnight and 08:00 Sri Lanka time (`broker_pending.py` works this out).
@@ -148,7 +148,7 @@ The owner asks for a summary by posting a command in the channel:
 The collector saves these commands with a `"command"` mark. They divide the posts: each command covers the posts after the previous command and before itself. Never treat a command as broker content.
 
 To write the summaries:
-1. Make sure the latest posts are collected (run `broker.yml` and wait for it), then `git pull`.
+1. `git pull`. The posts are already collected: `broker.yml` starts this run only after collecting and pushing them. (When asked for a summary outside that flow, run `broker.yml` and wait for it first.)
 2. Run `python scripts/broker_pending.py --text` (or without `--text` for JSON). It lists every command not yet handled, oldest first, with its target date and the exact message ids it covers. Use only those ids; don't pick posts yourself.
 3. For each pending command, in order:
    - If it covers no posts, run `python scripts/broker_pending.py --done <commandId> none 0` and move on.
