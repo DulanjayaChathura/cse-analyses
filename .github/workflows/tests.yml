@@ -53,7 +53,7 @@ jobs:
       - name: Python tests (with coverage)
         run: |
           python -m coverage run --source=scripts -m unittest discover -s tests -v
-          python -m coverage xml -o coverage-python.xml
+          python -m coverage lcov -o coverage-python.lcov
           python -m coverage report --skip-empty | tail -n 20
 
       - name: Node tests (with coverage)
@@ -66,11 +66,10 @@ jobs:
       - name: New code must be at least ${{ env.MIN_NEW_CODE_COVERAGE }}% covered
         if: github.event_name == 'pull_request'
         run: |
-          set -o pipefail
-          diff-cover coverage-python.xml coverage-node.lcov \
+          rc=0
+          diff-cover coverage-python.lcov coverage-node.lcov \
             --compare-branch="origin/${{ github.base_ref }}" \
             --fail-under="$MIN_NEW_CODE_COVERAGE" \
-            --markdown-report diff-coverage.md
-          rc=$?
+            --format "markdown:diff-coverage.md" || rc=$?
           { echo "## New-code coverage (must be ≥ ${MIN_NEW_CODE_COVERAGE}%)"; cat diff-coverage.md; } >> "$GITHUB_STEP_SUMMARY"
           exit $rc
