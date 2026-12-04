@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "MCPL.N0000",
   "localFolder": null,
-  "updated": "2026-11-13",
+  "updated": "2026-12-04",
   "reportsRead": [
     {
       "file": "reports/MCPL.N0000/2026-08-31_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-13",
-      "note": "Key highlights (p. 8), chairman and CEO messages (pp. 9–11), crop data (pp. 13–17), financial capital (pp. 23–26), risk register incl. lease expiry (p. 46), financial statements (pp. 94–97), lease note (p. 110), tax (p. 121), share information (p. 129), ten-year summary (p. 131), AGM notice (p. 138). Printed page numbers (PDF page = printed + 2)."
+      "readOn": "2026-12-04",
+      "note": "Re-read for the full redo (first read 2026-11-13). Key highlights (p. 8), Chairman (p. 9), MD/CEO (pp. 10-11), crop data (pp. 13-17), financial capital (pp. 23-25), risk register incl. lease expiry (p. 46), statements (pp. 94-97), notes 5-17 (pp. 110-116), shareholders (p. 129), value added statement (p. 130), ten-year summary (p. 131). Printed page numbers (PDF page = printed + 2)."
     },
     {
       "file": "reports/MCPL.N0000/2026-11-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Read in full (9 pages)."
+      "readOn": "2026-12-04",
+      "note": "Re-read in full for the full redo (first read 2026-11-13). Printed page numbers (PDF page = printed + 2)."
     }
   ],
   "periods": [
@@ -391,6 +391,12 @@
           "value": 17,
           "unit": "%",
           "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
+        },
+        "totalEquity": {
+          "value": 786.701265,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 96 (statement of changes in equity)",
+          "note": "Balance at 1 April 2024"
         }
       }
     },
@@ -400,80 +406,189 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Comparative column of the 2025/26 annual report",
       "figures": {
         "revenue": {
-          "value": 415.692,
+          "value": 415.692479,
           "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "netProfit": {
-          "value": 140.39,
-          "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)",
-          "note": "Profit after tax"
-        },
-        "eps": {
-          "value": 4.01,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "dividendPerShare": {
-          "value": 2.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)",
-          "note": "DPS row of the ten-year summary; matches dividends paid in the year for 2024/25 and 2025/26"
-        },
-        "navPerShare": {
-          "value": 24.91,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "operatingCashFlow": {
-          "value": 182.698,
-          "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "roe": {
-          "value": 16,
-          "unit": "%",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
+          "source": "Annual Report 2025/26, p. 95"
         },
         "grossProfit": {
-          "value": 201.899,
+          "value": 201.898642,
           "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 95"
         },
         "grossMarginPct": {
           "value": 48.57,
           "unit": "%",
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "As printed by the company"
+        },
+        "operatingProfit": {
+          "value": 175.539004,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95",
+          "note": "Results from operating activities; includes a Rs 19.74m teak fair-value gain"
+        },
+        "teakFairValueGain": {
+          "value": 19.74,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "financeCosts": {
+          "value": 3.769569,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "financeIncome": {
+          "value": 29.665184,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "profitBeforeTax": {
+          "value": 201.434619,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "incomeTax": {
+          "value": 61.044411,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "netProfit": {
+          "value": 140.390208,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "eps": {
+          "value": 4.01,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "dividendPerShare": {
+          "value": 2.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 95 and p. 131",
+          "note": "Dividend paid in the year (final for 2023/24); the ten-year summary DPS row is dividends paid in the year"
+        },
+        "dividendDeclaredForYear": {
+          "value": 3.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 96",
+          "note": "Final for 2024/25 (Rs 104,988,345), paid in 2025/26"
+        },
+        "navPerShare": {
+          "value": 24.91,
+          "unit": "Rs",
           "source": "Annual Report 2025/26, p. 8"
         },
-        "capexPaid": {
-          "value": 70.694,
+        "totalEquity": {
+          "value": 855.606006,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Excludes the Rs 16.32m advance received for allotment of shares"
+        },
+        "operatingCashFlow": {
+          "value": 182.698072,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97"
+        },
+        "interestPaid": {
+          "value": 3.116798,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 116 (note 17)",
+          "note": "No interest-paid line in the cash flow statement: the only interest is on the Mahaweli land lease (note 17 interest expense), paid inside \"Payment to Mahaweli Authority\" in financing",
+          "section": "financing"
+        },
+        "purchasePPE": {
+          "value": 69.82805,
           "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 97",
-          "note": "PPE 41.65 + bearer 0.87 + work in progress 28.18"
+          "note": "Printed lines: acquisition of PPE 41,650,414 + capital work in progress 28,177,636"
         },
-        "freeCashFlow": {
-          "value": 112.004,
+        "purchaseIntangibles": {
+          "value": 0,
           "unit": "Rs mn",
-          "source": "Worked out: operating cash flow less capex (before interest received Rs 34.5m)"
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "No intangible purchase line in the cash flow statement"
+        },
+        "purchaseBiological": {
+          "value": 0.866236,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Additions to immature bearer biological assets"
+        },
+        "depreciation": {
+          "value": 41.323803,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 130 (value added statement)",
+          "note": "Depreciation and amortisation as printed: PPE 14.83m, bearer coconut palms 25.24m, land right-of-use 0.94m, substation 0.27m, intangibles 0.04m (p. 97)"
+        },
+        "leasePrincipal": {
+          "value": 6.586793,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Payment to Mahaweli Authority as printed (lease rent, includes the interest)"
+        },
+        "dividendsPaid": {
+          "value": 69.99223,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97"
+        },
+        "workingCapitalChange": {
+          "value": 9.541181,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Printed lines: inventories (13,130,867), receivables (2,021,664), payables +5,611,350; positive = cash tied up"
+        },
+        "acquisitions": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "None in the cash flow statement"
+        },
+        "borrowings": {
+          "value": 5.771406,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Bank overdraft only (a book overdraft, no finance cost, note 15); no loans"
+        },
+        "leaseLiabilities": {
+          "value": 24.881387,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Printed lines: non-current 17,880,522 + current 7,000,865"
+        },
+        "cash": {
+          "value": 448.76097,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Printed lines: cash at bank and in hand 83,625,770 + short-term investments (fixed deposits) 365,135,200"
+        },
+        "sharesOutstanding": {
+          "value": 34.996115,
+          "unit": "m",
+          "source": "Annual Report 2025/26, p. 116 (note 16)"
         },
         "yearEndPrice": {
           "value": 37.2,
           "unit": "Rs",
           "source": "Annual Report 2025/26, p. 129"
         },
-        "peYearEnd": {
-          "value": 9.28,
-          "unit": "x",
-          "source": "Worked out"
-        },
-        "dividendDeclaredForYear": {
-          "value": 3.0,
+        "priceHighYear": {
+          "value": 45.5,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 96 and p. 86 (directors' report)",
-          "note": "Final for 2024/25, paid in 2025/26"
+          "source": "Annual Report 2025/26, p. 129"
+        },
+        "priceLowYear": {
+          "value": 25.1,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 129"
+        },
+        "taxPaid": {
+          "value": 7.049429,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97"
         },
         "coconutCrop": {
           "value": 3.757,
@@ -484,6 +599,18 @@
           "value": 112.22,
           "unit": "Rs",
           "source": "Annual Report 2025/26, p. 13"
+        },
+        "teakValue": {
+          "value": 233.04,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Consumable biological assets (teak) at fair value"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26",
+          "note": "Not disclosed"
         }
       }
     },
@@ -495,104 +622,219 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 456.885,
+          "value": 456.884847,
           "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "netProfit": {
-          "value": 120.971,
-          "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)",
-          "note": "Profit after tax"
-        },
-        "eps": {
-          "value": 3.46,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "dividendPerShare": {
-          "value": 3.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)",
-          "note": "DPS row of the ten-year summary; matches dividends paid in the year for 2024/25 and 2025/26"
-        },
-        "navPerShare": {
-          "value": 25.29,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "operatingCashFlow": {
-          "value": 89.149,
-          "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 131 (ten-year summary)"
-        },
-        "roe": {
-          "value": 13.92,
-          "unit": "%",
-          "source": "Annual Report 2025/26, p. 8",
-          "note": "14% in the ten-year summary"
+          "source": "Annual Report 2025/26, p. 95"
         },
         "grossProfit": {
-          "value": 165.842,
+          "value": 165.841606,
           "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 95"
         },
         "grossMarginPct": {
           "value": 36.3,
           "unit": "%",
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "As printed by the company"
+        },
+        "operatingProfit": {
+          "value": 132.614673,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95",
+          "note": "Results from operating activities; includes a Rs 7.59m teak fair-value gain and other income of Rs 28.88m (with a Rs 9.05m unclaimed-dividend write-back and a Rs 3.26m interest reversal, p. 97)"
+        },
+        "teakFairValueGain": {
+          "value": 7.593995,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "otherIncome": {
+          "value": 28.8771,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "financeCosts": {
+          "value": 2.391256,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "financeIncome": {
+          "value": 33.837888,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "profitBeforeTax": {
+          "value": 164.061305,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "incomeTax": {
+          "value": 43.08988,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "netProfit": {
+          "value": 120.971425,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "eps": {
+          "value": 3.46,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 95"
+        },
+        "dividendPerShare": {
+          "value": 3.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 95 and p. 131",
+          "note": "Dividend paid in the year (final for 2024/25)"
+        },
+        "dividendDeclaredForYear": {
+          "value": 3.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, pp. 9, 11 and 138",
+          "note": "Final for 2025/26, approved at the AGM on 30 September 2026"
+        },
+        "navPerShare": {
+          "value": 25.29,
+          "unit": "Rs",
           "source": "Annual Report 2025/26, p. 8"
         },
-        "capexPaid": {
-          "value": 37.429,
-          "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 97",
-          "note": "PPE 34.52 + bearer 1.06 + work in progress 1.85"
-        },
-        "freeCashFlow": {
-          "value": 51.719,
-          "unit": "Rs mn",
-          "source": "Worked out: operating cash flow less capex (before interest received Rs 32.8m)"
-        },
-        "netDebt": {
-          "value": -420.0,
-          "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 94",
-          "note": "Net cash: cash 69.6 + deposits 377.7 less overdraft 9.4 and lease liabilities 18.0"
+        "roe": {
+          "value": 13.92,
+          "unit": "%",
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "As printed by the company (14% in the ten-year summary, p. 131)"
         },
         "totalEquity": {
-          "value": 868.783,
+          "value": 868.782551,
           "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 94",
-          "note": "Excludes Rs 16.3m advance for share allotment"
+          "note": "Excludes the Rs 16.32m advance received for allotment of shares"
+        },
+        "operatingCashFlow": {
+          "value": 89.148516,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "After Rs 84.98m of tax paid, including the previous year's"
+        },
+        "interestPaid": {
+          "value": 2.391256,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 116 (note 17)",
+          "note": "No interest-paid line in the cash flow statement: the only interest is on the Mahaweli land lease (note 17 interest expense; \"lease interest\" Rs 2,391,256 in the value added statement, p. 130), paid inside \"Payment to Mahaweli Authority\" in financing",
+          "section": "financing"
+        },
+        "purchasePPE": {
+          "value": 36.370197,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Printed lines: acquisition of PPE 34,521,641 + capital work in progress 1,848,556"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "No intangible purchase line in the cash flow statement"
+        },
+        "purchaseBiological": {
+          "value": 1.059006,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Additions to immature bearer biological assets (cinnamon, pepper, areca nut)"
+        },
+        "capexBooked": {
+          "value": 37.429204,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, pp. 111-112 (notes 6 and 9)",
+          "note": "Printed lines: PPE additions 36,370,198 (motor vehicles 29.19m, machinery 4.61m, buildings 0.52m, furniture 0.20m, work in progress 1.85m) + bearer additions 1,059,006"
+        },
+        "depreciation": {
+          "value": 47.503341,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 130 (value added statement)",
+          "note": "Depreciation and amortisation as printed: PPE 21.01m, bearer coconut palms 25.24m, land right-of-use 0.94m, substation 0.27m, intangibles 0.04m (p. 97)"
+        },
+        "depreciationBearer": {
+          "value": 25.244254,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112 (note 9)",
+          "note": "Depreciation of mature coconut palms; their net book value is Rs 61.86m at March 2026"
+        },
+        "leasePrincipal": {
+          "value": 9.262903,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Payment to Mahaweli Authority as printed (lease rent, includes the interest)"
+        },
+        "dividendsPaid": {
+          "value": 104.988345,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97"
+        },
+        "workingCapitalChange": {
+          "value": -14.748065,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "Printed lines: inventories +8,344,545, receivables (1,621,705), payables +8,025,225; negative = cash released"
+        },
+        "acquisitions": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97",
+          "note": "None in the cash flow statement"
+        },
+        "borrowings": {
+          "value": 9.355756,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Bank overdraft only (a book overdraft, no finance cost, note 15, p. 116); no loans"
+        },
+        "leaseLiabilities": {
+          "value": 18.00974,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Printed lines: non-current 10,631,869 + current 7,377,871"
+        },
+        "cash": {
+          "value": 447.287814,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Printed lines: cash at bank and in hand 69,575,672 + short-term investments (fixed deposits, 7.9% average yield) 377,712,142"
         },
         "sharesOutstanding": {
           "value": 34.996115,
           "unit": "m",
-          "source": "Annual Report 2025/26, p. 94 / p. 8"
+          "source": "Annual Report 2025/26, p. 116 (note 16)"
         },
         "yearEndPrice": {
           "value": 49.3,
           "unit": "Rs",
           "source": "Annual Report 2025/26, p. 129"
         },
-        "peYearEnd": {
-          "value": 14.25,
-          "unit": "x",
-          "source": "Worked out"
-        },
-        "dividendDeclaredForYear": {
-          "value": 3.0,
+        "priceHighYear": {
+          "value": 63.0,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, pp. 9, 11 and 138",
-          "note": "Final for 2025/26, ex-dividend 1 October 2026"
+          "source": "Annual Report 2025/26, p. 129"
+        },
+        "priceLowYear": {
+          "value": 32.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 129"
+        },
+        "taxPaid": {
+          "value": 84.979976,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 97"
         },
         "coconutCrop": {
           "value": 3.762,
           "unit": "m nuts",
-          "source": "Annual Report 2025/26, p. 16"
+          "source": "Annual Report 2025/26, p. 16",
+          "note": "3,761,981 nuts (p. 10); 51 nuts a palm"
         },
         "nutsSold": {
-          "value": 3.183,
+          "value": 3.18254,
           "unit": "m nuts",
           "source": "Annual Report 2025/26, p. 23"
         },
@@ -604,13 +846,20 @@
         "teakValue": {
           "value": 234.083,
           "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 94"
+          "source": "Annual Report 2025/26, p. 94",
+          "note": "Consumable biological assets (teak) at fair value, KPMG valuation (p. 113)"
         },
-        "taxPaid": {
-          "value": 84.98,
+        "impairment": {
+          "value": null,
           "unit": "Rs mn",
-          "source": "Annual Report 2025/26, p. 97",
-          "note": "Rs 7.0m in 2024/25"
+          "source": "Annual Report 2025/26",
+          "note": "None reported"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26",
+          "note": "Not disclosed"
         }
       }
     },
@@ -622,37 +871,178 @@
       "audited": false,
       "figures": {
         "revenue": {
-          "value": 195.739,
+          "value": 195.738941,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 2",
-          "note": "Six months"
+          "source": "Interim to 30 Sep 2026, p. 2"
         },
         "grossProfit": {
-          "value": 67.902,
+          "value": 67.902386,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 2"
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 47.761338,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "financeCosts": {
+          "value": 1.195628,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "financeIncome": {
+          "value": 9.972968,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 56.538678,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 17.48472,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
         },
         "netProfit": {
-          "value": 39.054,
+          "value": 39.053958,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 2"
+          "source": "Interim to 30 Sep 2026, p. 2"
         },
         "eps": {
           "value": 1.12,
           "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 2"
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "operatingCashFlow": {
+          "value": 129.56613,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Includes a Rs 105.51m rise in payables: the 2024/25 dividend is shown as paid in financing but was payable after the period"
+        },
+        "purchasePPE": {
+          "value": 29.822423,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Printed lines: acquisition of PPE 29,339,182 + capital work in progress 483,241"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "No line"
+        },
+        "purchaseBiological": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "No line"
+        },
+        "leasePrincipal": {
+          "value": 7.000865,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Payment to Mahaweli Authority as printed"
+        },
+        "dividendsPaid": {
+          "value": 104.988345,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "depreciation": {
+          "value": 22.745818,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Printed lines: PPE 9,500,705 + intangibles 18,036 + land right-of-use 471,038 + substation 133,909 + bearer 12,622,130"
+        },
+        "totalEquity": {
+          "value": 789.671619,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1"
         },
         "navPerShare": {
           "value": 23.03,
           "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 1"
+          "source": "Interim to 30 Sep 2026, p. 1"
         },
-        "totalEquity": {
-          "value": 789.672,
+        "borrowings": {
+          "value": 0,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 1"
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "No overdraft or loans"
+        },
+        "leaseLiabilities": {
+          "value": 19.07615,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "Printed lines: non-current 12,075,285 + current 7,000,865"
+        },
+        "cash": {
+          "value": 462.989029,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "Printed lines: cash at bank and in hand 150,733,787 + short-term investments 312,255,242"
+        },
+        "lastTradedPrice": {
+          "value": 47.6,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 8"
+        },
+        "interestPaid": {
+          "value": 1.195628,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "Finance costs (land lease interest), paid inside the Mahaweli lease payment in financing",
+          "section": "financing"
         }
-      }
+      },
+      "note": "Comparative column"
+    },
+    {
+      "period": "Q2 2025/26",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 93.699981,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "grossProfit": {
+          "value": 46.796987,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 35.953144,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 41.190979,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 13.135064,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "netProfit": {
+          "value": 28.055915,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "eps": {
+          "value": 0.8,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        }
+      },
+      "note": "Comparative column"
     },
     {
       "period": "H1 2026/27",
@@ -662,145 +1052,358 @@
       "audited": false,
       "figures": {
         "revenue": {
-          "value": 189.608,
+          "value": 189.608122,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 2",
-          "note": "Six months; Q2 alone Rs 96.5m"
+          "source": "Interim to 30 Sep 2026, p. 2"
         },
         "grossProfit": {
-          "value": -17.538,
+          "value": -17.537931,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 2",
-          "note": "Cost of sales up 62% to Rs 207.1m"
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "Gross loss: cost of sales up 62% to Rs 207.15m"
+        },
+        "operatingProfit": {
+          "value": -33.124062,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "otherIncome": {
+          "value": 22.521703,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "Includes a Rs 3.36m unclaimed-dividend write-back (p. 4)"
+        },
+        "financeCosts": {
+          "value": 1.195628,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "financeIncome": {
+          "value": 15.56847,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": -18.75122,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": -5.554942,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "A tax credit"
         },
         "netProfit": {
-          "value": -13.196,
+          "value": -13.196278,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 2",
-          "note": "Q2 alone profit Rs 4.5m"
+          "source": "Interim to 30 Sep 2026, p. 2"
         },
         "eps": {
           "value": -0.38,
           "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 2",
-          "note": "Q2 alone Rs 0.13"
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "operatingCashFlow": {
+          "value": 113.080813,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Includes a Rs 109.53m rise in payables: the Rs 104.99m 2025/26 dividend is shown as paid in financing but was paid after the period (ex-dividend after the 30 September AGM)"
+        },
+        "purchasePPE": {
+          "value": 32.881545,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Printed lines: acquisition of PPE 28,725,139 + capital work in progress 4,156,406"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "No line"
+        },
+        "purchaseBiological": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "No line"
+        },
+        "leasePrincipal": {
+          "value": 2.484432,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Payment to Mahaweli Authority as printed"
+        },
+        "dividendsPaid": {
+          "value": 104.988345,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "As printed; see the operating cash flow note"
+        },
+        "depreciation": {
+          "value": 25.257427,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Printed lines: PPE 12,012,336 + intangibles 18,013 + land right-of-use 471,042 + substation 133,908 + bearer 12,622,128"
+        },
+        "workingCapitalChange": {
+          "value": -150.963424,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Printed lines: inventories +24,677,312, receivables +16,754,724, payables +109,531,388 (mostly the dividend payable); negative = cash released"
+        },
+        "totalEquity": {
+          "value": 750.597928,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1"
         },
         "navPerShare": {
           "value": 21.91,
           "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 1",
+          "source": "Interim to 30 Sep 2026, p. 1",
           "note": "After the Rs 3.00 dividend for 2025/26"
         },
-        "totalEquity": {
-          "value": 750.598,
+        "borrowings": {
+          "value": 0,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 1"
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "No overdraft or loans"
         },
-        "operatingCashFlow": {
-          "value": 113.081,
+        "leaseLiabilities": {
+          "value": 16.720936,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 4",
-          "note": "Inflated by a Rs 109.5m rise in payables, apparently the dividend payable"
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "Printed lines: non-current 9,343,065 + current 7,377,871"
         },
-        "capexPaid": {
-          "value": 32.882,
+        "cash": {
+          "value": 427.400368,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 4"
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "Printed lines: cash at bank and in hand 10,544,644 + short-term investments 416,855,724; the Rs 104.99m dividend was still to be paid"
         },
-        "netDebt": {
-          "value": -410.7,
+        "tradePayables": {
+          "value": 147.413555,
           "unit": "Rs mn",
-          "source": "Interim Q2 2026/27, p. 1",
-          "note": "Net cash: cash 10.5 + deposits 416.9 less lease liabilities 16.7; before paying the Rs 105m dividend"
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "Trade and other payables, including the dividend payable"
+        },
+        "inventory": {
+          "value": 39.666439,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1"
+        },
+        "tradeReceivables": {
+          "value": 29.636838,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1"
+        },
+        "taxRefundDue": {
+          "value": 21.469434,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1"
+        },
+        "teakValue": {
+          "value": 234.083,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 1",
+          "note": "Revalued only at year end (note 9, p. 6)"
         },
         "sharesOutstanding": {
           "value": 34.996115,
           "unit": "m",
-          "source": "Interim Q2 2026/27, p. 8"
+          "source": "Interim to 30 Sep 2026, p. 8"
         },
         "lastTradedPrice": {
           "value": 52.5,
           "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 8",
-          "note": "30 September 2026; range Apr–Sep 2026 Rs 46.00–55.00"
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "30 September 2026"
         },
-        "eps12m": {
-          "value": 1.96,
+        "priceHighHalf": {
+          "value": 55.0,
           "unit": "Rs",
-          "source": "Worked out: 3.46 − 1.12 − 0.38"
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "10 April 2026"
         },
-        "roe12m": {
-          "value": 8.9,
+        "priceLowHalf": {
+          "value": 46.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "9 June 2026"
+        },
+        "publicFloatPct": {
+          "value": 90.83,
           "unit": "%",
-          "source": "Worked out: Rs 68.7m on average of September 2025 and 2026 equity"
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "1,310 public shareholders (1,199 at March 2026)"
+        },
+        "interestPaid": {
+          "value": 1.195628,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "Finance costs (land lease interest), paid inside the Mahaweli lease payment in financing",
+          "section": "financing"
+        }
+      }
+    },
+    {
+      "period": "Q2 2026/27",
+      "periodEnd": "2026-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 96.501178,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "grossProfit": {
+          "value": 3.531056,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": -0.305563,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 4.648313,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 0.142671,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "netProfit": {
+          "value": 4.505642,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 2"
+        },
+        "eps": {
+          "value": 0.13,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 2"
         }
       }
     }
   ],
   "valuationInputs": [
     {
+      "name": "Beta",
+      "value": "0.49 (provisional)",
+      "since": "2026-12-04",
+      "reason": "8 steps, 4 Dec 2026. (1) Business: one business, a single coconut estate of 551 ha on land leased from the Mahaweli Authority at Pimburettewa (coconuts about 92% of 2025/26 revenue, plus copra, coir, coco peat, teak and small cinnamon, areca nut and pepper plots; Annual Report 2025/26, pp. 10-11, 23), so one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: pages.stern.nyu.edu is blocked by this run's network settings. Stand-in, as used for Elpitiya Plantations on this site: his global unlevered Farming/Agriculture beta corrected for cash, 0.49 (January 2026, web-search extract). (3) Relevered with net debt at 30 Sep 2026: borrowings 0 + land lease 16.7m - cash and deposits 427.4m = net cash Rs 410.7m (Interim to 30 Sep 2026, p. 1); net cash counts as zero debt, so D/E = 0 and the beta stays 0.49. (4) Local 5-year betas: none could be opened from this run (CSE and data-vendor sites blocked); the share trades on the Diri Savi board with 4.06m shares traded in 2025/26 (11.6% of the shares, Annual Report p. 129), so a local beta would be unreliable anyway. Step 4 can't be completed. (5) 0.49. (6) Within 0.3-2, though low: the risks that matter here (weather, coconut prices, the land leases ending 2028-29) are company risks that CAPM doesn't price, so they are handled in the scenarios instead. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with the emerging-markets file."
+    },
+    {
       "name": "Cost of equity",
-      "value": "17% / 16% / 15%",
-      "reason": "10-year bond about 12% plus 3–5 points: small, illiquid, single crop, weather and lease risk.",
-      "since": "2026-11-13"
+      "value": "Bear 14.8% / Base 13.3% / Bull 11.8%",
+      "reason": "From scripts/reinvestment.py on 4 Dec 2026: risk-free 8.24% (12.24% bond − 4.0% default spread) + beta 0.49 × (4.2% + 6.08%) = 13.3%; bear +1.5, bull −1.5 points. Replaces the hand-set 17% / 16% / 15% of the first analysis; the company-specific risks (weather, coconut prices, the land leases) are now in the scenarios, not the discount rate.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "WACC",
+      "value": "Bear 14.8% / Base 13.3% / Bull 11.8%",
+      "reason": "From scripts/reinvestment.py at Rs 45.10 (CSE close 4 Dec 2026): net cash of Rs 0.411bn at 30 Sep 2026, so the debt weight is 0% and WACC equals the cost of equity. Cost of debt 8.24% (land lease interest Rs 2.39m ÷ average overdraft and lease liabilities, FY 2025/26) is shown but carries no weight.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Maintenance capex basis",
+      "value": "Calculator range Rs 0.048 / 0.042 / 0.037bn",
+      "reason": "No company split. Bear = depreciation and amortisation as reported, Rs 47.5m (PPE 21.0m, coconut palms 25.2m, other 1.2m; Annual Report 2025/26, pp. 97, 130); base = middle of the range; bull = capex booked in 2025/26, Rs 37.4m (PPE additions 36.4m, mostly vehicles Rs 29.2m, plus bearer additions 1.1m; notes 6 and 9). Capex has been below depreciation: the palms planted in the late 1990s are being written down at Rs 25m a year (net book value Rs 61.9m at March 2026) with little replanting booked, so maintenance is taken at or near depreciation.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Normal operating cash",
+      "value": "Bear: last 12 months; Base: average of the last 12 months and 2025/26 with tax paid as charged; Bull: 2025/26 with tax paid as charged",
+      "reason": "Operating cash was Rs 89.1m in 2025/26 after paying Rs 85.0m of tax, of which the Rs 41.3m fall in tax payable (Rs 50.0m at March 2025 to Rs 8.7m at March 2026, note 14, p. 115) was 2024/25's tax paid late; adding it back gives Rs 130.4m for a year at record nut prices (Rs 128.52). The 12 months to Sep 2026 gave Rs 72.7m in a drought with a first-half loss. Base takes the average of the two (formula divides by 2), i.e. a partial recovery after the drought.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Dividend payable at September 2026",
+      "value": "Rs 0.104988bn added to net debt",
+      "reason": "The Rs 3.00 final dividend for 2025/26 (Rs 104,988,345) was approved at the AGM on 30 September 2026 and shown as paid in the half-year cash flow, but cash and deposits of Rs 427.4m at 30 Sep 2026 still held it (payables rose Rs 109.5m; Interim to 30 Sep 2026, pp. 1, 4). Today's price is after the dividend, so it comes off the net cash.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Growth",
+      "value": "Bear 0% / Base 2% / Bull 3% for five years; long run 3% / 4% / 5%",
+      "reason": "A fixed 551 ha estate: volume can't grow, so growth is nut prices and costs. Revenue rose from Rs 279m (2023/24) to Rs 457m (2025/26) on record prices (Rs 128.52 a nut), then fell 3% in April–September 2026 with a gross loss. Long run below the 12.24% bond yield and WACC, and assumes the leases are renewed.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Return on new capital",
+      "value": "Bear 12% / Base 16% / Bull 20%",
+      "reason": "Return on opening capital 22.4% in 2025/26 (calculator: after-tax operating profit on March 2025 equity plus net debt, net cash counted as zero), at record prices; the 12 months to Sep 2026 earned about half of 2025/26's operating profit. Replanting, wells and irrigation earn less than the old fully grown palms.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Growth check",
+      "value": "Assumed 0% / 2% / 3%; supported −5.7% (profit kept × ROE 1.9%)",
+      "reason": "Supported growth = reinvestment rate −25.4% × return on capital 22.4% (FY 2025/26, calculator), negative because capex (Rs 37m) was below depreciation (Rs 48m, of which Rs 25m is the write-down of palms planted in the late 1990s) and working capital released Rs 15m. All three scenarios are more than 2 points above it. Reason: the figure measures under-replanting, not a shrinking business; the DCF charges reinvestment of growth ÷ return on capital on every point of growth, so the growth is paid for in the model, and 0–3% is below Sri Lanka's inflation on a fixed estate. Dividend growth is capped at the 1.9% equity rate (profit kept × ROE).",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "EPS next 12 months",
+      "value": "Bear Rs 1.20 / Base Rs 2.20 / Bull Rs 3.00",
+      "reason": "Run-rate Rs 1.96 (12 months to Sep 2026, code; Q2 × 4 = Rs 0.52). 2025/26 EPS Rs 3.46 at record prices, 2024/25 Rs 4.01; ten-year average about Rs 3.25 (ten-year summary, p. 131). The six months to Sep 2026 lost Rs 0.38 a share in the drought (cost of sales +62%) and the Chairman expects a lower 2026/27 crop (p. 9). Base +12% on the run-rate as the drought eases; bear repeats a weak year with the water tax; bull returns to 2025/26-like prices.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Long-run ROE",
+      "value": "Bear 10% / Base 13% / Bull 16%",
+      "reason": "Company ROE 27% (2021/22), 10%, 17%, 16%, 14% (2025/26) (p. 131); 8.9% over the 12 months to Sep 2026 (code). Equity includes about Rs 0.3bn of deposits earning about 8%, which pulls ROE down; bear assumes higher costs (labour, diesel irrigation, security, the coming water tax) persist.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Payout",
+      "value": "85%",
+      "reason": "The Board's policy is the 'highest possible dividend'; Rs 3.00 was about 87% of 2025/26 profit (p. 8, dividend payout 86.79%) and the MD/CEO says almost 90% of profit after tax (p. 11).",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Dividend next year",
+      "value": "Bear Rs 1.00 / Base Rs 1.75 / Bull Rs 2.50",
+      "reason": "Rs 3.00 paid for each of 2024/25 and 2025/26, but cash after maintenance capex covered only 0.45× the dividend in 2025/26 (calculator) and April–September 2026 made a loss. The dividend for 2026/27 (paid around October 2027) is assumed at roughly 80–85% of next year's EPS. Growth 0% / 0% / 1.5% for five years (capped at the 1.9% profit kept × ROE).",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Land leases",
+      "value": "Base and bull: renewed on similar terms; bear (NAV method): not renewed",
+      "reason": "Three Mahaweli Authority leases: 129 ha deemed to expire 31 March 2028 (the lease is still unsigned by the Authority), 292 ha on 30 November 2028 and 130 ha on 31 August 2029 (note 5, p. 110). The company says leases are generally extended and will start renewal talks in the expiry year (risk register, p. 46). The code methods can't value a business with a fixed end date, so non-renewal is valued only in the NAV method's bear case.",
+      "since": "2026-12-04"
+    },
+    {
+      "name": "Lease-end value (NAV bear)",
+      "value": "Rs 14.23 a share",
+      "reason": "If the leases are not renewed: net cash after the dividend Rs 305.7m (cash and deposits 427.4 − lease 16.7 − dividend 105.0) + teak Rs 234.1m less 30% tax = 163.9m + working capital 28.4m (inventory 39.7 + receivables 29.6 + tax refund 21.5 − payables other than the dividend 42.4 − gratuity 20.0), all at 30 Sep 2026 (Interim, p. 1) = Rs 497.9m ÷ 34.996m shares. Palms, buildings, wells and machinery on leased land are taken at nil; cash earned before the leases end is left out.",
+      "since": "2026-12-04"
     },
     {
       "name": "Scenario weights",
       "value": "Bear 30 / Base 50 / Bull 20",
       "reason": "Standard brief.",
-      "since": "2026-11-13"
+      "since": "2026-12-04"
     },
     {
-      "name": "Normal profit after tax",
-      "value": "Rs 70m / 110m / 140m (EPS 2.00 / 3.14 / 4.00)",
-      "reason": "Ten-year average Rs 111m, five-year Rs 132m at high coconut prices; last 12 months Rs 69m.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "P/E on normal EPS",
-      "value": "6x / 8x / 10x",
-      "reason": "Justified P/E for 90% payout, 3% growth, 16% return about 7x; lease risk.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Operating free cash flow (before interest)",
-      "value": "Rs 45m / 75m / 95m; growth 0% / 3% / 4%",
-      "reason": "Rs 112m (2024/25, little tax paid) and Rs 52m (2025/26, catch-up tax); about Rs 80m on average.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Net cash",
-      "value": "Rs 305m (about Rs 8.7 a share)",
-      "reason": "Rs 410.7m at September 2026 less the Rs 105m dividend paid in October 2026.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Land leases",
-      "value": "Bear: not renewed (cash for three years, teak sold after 30% tax, cash returned); base/bull: renewed",
-      "reason": "Leases end March 2028, November 2028 and August 2029.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Dividend per share",
-      "value": "Rs 1.50 / 2.75 / 3.25",
-      "reason": "Rs 3.00 for 2024/25 and 2025/26; first-half loss in 2026/27.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Residual income",
-      "value": "NAV Rs 21.91; excess growth 1% / 3% / 4%",
-      "reason": "Book value at September 2026 after the dividend.",
-      "since": "2026-11-13"
+      "name": "Margins of safety",
+      "value": "Buy 15% / strong buy 25%",
+      "reason": "Standard brief.",
+      "since": "2026-12-04"
     }
   ],
   "openQuestions": [
-    "Second-half 2026/27 results: does the drought loss continue, and what caused the 62% rise in cost of sales?",
-    "2026/27 coconut crop and average nut price.",
-    "Any start of renewal talks for the land leases (first expiry 31 March 2028) and the unsigned 129-hectare lease.",
-    "Size of the Mahaweli Authority water tax.",
-    "Dividend for 2026/27 (Rs 3.00 for each of the last two years).",
+    "Second-half 2026/27 results: does the drought loss continue, and what drove the 62% rise in cost of sales (crop, wages, diesel, security)?",
+    "2026/27 crop and average nut price (annual report).",
+    "Any start of lease renewal talks (first expiry 31 March 2028) and the unsigned 129-hectare lease.",
+    "The size of the Mahaweli Authority water tax.",
+    "Dividend for 2026/27 (Rs 1.75 assumed in the base case; Rs 3.00 for each of the last two years).",
+    "Replanting: bearer additions and capex against the Rs 47.5m depreciation; cost and progress of the deep wells.",
     "Teak sales and the year-end teak revaluation.",
-    "Year-end share prices before March 2025 (not in the reports read)."
+    "Local 5-year betas and Damodaran's emerging-markets farming beta (January 2027 refresh)."
   ],
   "changeLog": [
     {
@@ -812,6 +1415,16 @@
       "strongBuyPrice": 16.25,
       "priceAtTime": 45.1,
       "archive": null
+    },
+    {
+      "date": "2026-12-04",
+      "basedOn": "Interim to 30 Sep 2026 and Annual Report 2025/26",
+      "summary": "Requested from Telegram (/redo MCPL.N0000 full). The workflow's commit of the request hit a rebase conflict and was lost, although Claude was started; this run re-queued it and restored the same two reports from the repository history (same files and sizes as on the CSE). Full rebuild: the record now keeps only printed report lines (income statement, cash flow, balance sheet lines for 2024/25, 2025/26, H1 2025/26, H1 2026/27 and both September quarters), replacing the worked-out free cash flow, P/E, net debt, 12-month EPS and ROE entries with the lines they come from. Interest paid is the land lease interest (note 17), in financing. New: beta 0.49 (Damodaran global farming stand-in, net cash), cost of equity 13.3% (was a hand-set 16%), whole-company DCF with upkeep capex Rs 48m / 42m / 37m, growth check (supported −5.7%: capex below depreciation as old palms are written down), NAV method with a lease-end bear case (Rs 14.23), management and shareholders sections. Fair value Rs 21.67 → Rs 18.97 (buy Rs 16.12, strong buy Rs 14.23): lower next-12-months EPS and dividend after the drought-hit half, and the lease-end NAV case, outweigh the lower required return. Business tests 3 of 4 (steady profit fails), category 2 (watch list), unchanged. Dividend flagged at risk (cash after upkeep covered 0.45x). Not found: the reason for the 62% rise in cost of sales; year-end prices before March 2025; local betas.",
+      "fairValue": 18.97,
+      "buyPrice": 16.12,
+      "strongBuyPrice": 14.23,
+      "priceAtTime": 45.1,
+      "archive": "research/MCPL.N0000/history/2026-11-13.json"
     }
   ]
 }
