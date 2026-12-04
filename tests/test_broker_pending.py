@@ -148,3 +148,89 @@ class ChecklistTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RedoTest(unittest.TestCase):
+    """/summaryN redo: rewrite day N, from new posts if any, otherwise from the posts its
+    summary already covers."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / "broker").mkdir()
+        self._saved = (broker_pending.ROOT, broker_pending.DONE, list(sys.argv))
+        broker_pending.ROOT = self.root
+        broker_pending.DONE = self.root / "inbox" / "summary_commands.json"
+
+    def tearDown(self):
+        broker_pending.ROOT, broker_pending.DONE, argv = self._saved
+        sys.argv[:] = argv
+        self.tmp.cleanup()
+
+    def day(self, date, messages):
+        folder = self.root / "inbox" / date
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "messages.json").write_text(json.dumps({"date": date, "messages": messages}))
+
+    def cmd(self, mid, time, text="/summary", day=None, redo=False):
+        c = {"id": mid, "time": time, "text": text, "command": {"day": day}}
+        if redo:
+            c["command"]["redo"] = True
+        return c
+
+    def the_4_dec_case(self):
+        """What happened on 4–5 Dec: posts 553, 574–576 summarised by 577; two empty /summary
+        (579, 583) handled; then '/summary4 redo' (592) the next night."""
+        self.day("2026-12-04", [post(553), post(574), post(575), post(576),
+                                self.cmd(577, "2026-12-04T17:28"), self.cmd(579, "2026-12-04T19:55"),
+                                self.cmd(583, "2026-12-04T20:07")])
+        self.day("2026-12-05", [self.cmd(592, "2026-12-05T03:52", "/summary4 redo", day=4, redo=True)])
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps(
+            {"date": "2026-12-04", "messageIds": [553, 574, 575, 576], "commands": [577]}))
+        (self.root / "inbox" / "summary_commands.json").write_text(json.dumps({"done": {
+            "577": {"date": "2026-12-04", "posts": 4}, "579": {"date": None, "posts": 0},
+            "583": {"date": None, "posts": 0}}}))
+
+    def test_redo_with_nothing_new_rewrites_from_the_days_posts(self):
+        self.the_4_dec_case()
+        [c] = broker_pending.pending()
+        self.assertEqual(c["commandId"], 592)
+        self.assertEqual(c["date"], "2026-12-04")
+        self.assertTrue(c["redo"])
+        self.assertEqual(c["redoFrom"], "summary")
+        self.assertFalse(c["noSummary"])
+        self.assertEqual(c["messageIds"], [553, 574, 575, 576])
+
+    def test_redo_text_says_it_rewrites_the_same_posts(self):
+        self.the_4_dec_case()
+        sys.argv = ["broker_pending.py", "--text"]
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            broker_pending.main()
+        self.assertIn("they're the posts it already covers", out.getvalue())
+
+    def test_redo_with_new_posts_uses_the_new_posts(self):
+        self.day("2026-12-04", [post(553), self.cmd(577, "2026-12-04T17:28"), post(600),
+                                self.cmd(601, "2026-12-04T21:00", "/summary4 redo", day=4, redo=True)])
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps(
+            {"date": "2026-12-04", "messageIds": [553], "commands": [577]}))
+        (self.root / "inbox" / "summary_commands.json").write_text(json.dumps({"done": {"577": {"date": "2026-12-04"}}}))
+        [c] = broker_pending.pending()
+        self.assertEqual(c["messageIds"], [600])
+        self.assertIsNone(c["redoFrom"])
+
+    def test_redo_of_a_day_with_no_summary(self):
+        self.day("2026-12-05", [self.cmd(592, "2026-12-05T10:00", "/summary4 redo", day=4, redo=True)])
+        [c] = broker_pending.pending()
+        self.assertEqual(c["messageIds"], [])
+        self.assertTrue(c["noSummary"])
+
+    def test_plain_summary_with_nothing_new_is_unchanged(self):
+        self.day("2026-12-04", [post(553), self.cmd(577, "2026-12-04T17:28"), self.cmd(579, "2026-12-04T19:55")])
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps(
+            {"date": "2026-12-04", "messageIds": [553], "commands": [577]}))
+        (self.root / "inbox" / "summary_commands.json").write_text(json.dumps({"done": {"577": {"date": "2026-12-04"}}}))
+        [c] = broker_pending.pending()
+        self.assertEqual(c["messageIds"], [])
+        self.assertFalse(c["redo"])
+        self.assertFalse(c["noSummary"])
