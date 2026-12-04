@@ -160,3 +160,12 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+def untested_example(x):
+    """Throwaway: exists only to prove the 80% rule fails on untested code."""
+    if x > 10:
+        return "big"
+    if x > 5:
+        return "medium"
+    return "small"
