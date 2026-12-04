@@ -1,0 +1,75 @@
+# The automated tests in tests/, with a coverage rule for new code.
+#   Python: tests/test_*.py   (unittest, measured with coverage.py over scripts/)
+#   Node:   tests/*.test.mjs  (node --test, measured with Node's built-in coverage)
+# Nothing real is contacted: Telegram, GitHub and Claude are replaced by stand-ins.
+#
+# Runs:
+#   - on every pull request: the tests, plus "new code must be at least 80% covered"
+#     (diff-cover: only the lines the pull request adds or changes are measured);
+#   - on pushes to main that change code, and by hand;
+#   - from "Build and publish site" (site.yml) before the site is published: if a test
+#     fails there, the site isn't published until it's fixed.
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "listener/**"
+      - "assets/js/**"
+      - "tests/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+env:
+  MIN_NEW_CODE_COVERAGE: 80
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # diff-cover compares the pull request with main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install the coverage tools
+        run: python -m pip install --quiet coverage diff-cover
+
+      - name: Python tests (with coverage)
+        run: |
+          python -m coverage run --source=scripts -m unittest discover -s tests -v
+          python -m coverage lcov -o coverage-python.lcov
+          python -m coverage report --skip-empty | tail -n 20
+
+      - name: Node tests (with coverage)
+        run: |
+          node --test --experimental-test-coverage \
+            --test-reporter=spec --test-reporter-destination=stdout \
+            --test-reporter=lcov --test-reporter-destination=coverage-node.lcov \
+            tests/*.test.mjs
+
+      - name: New code must be at least ${{ env.MIN_NEW_CODE_COVERAGE }}% covered
+        if: github.event_name == 'pull_request'
+        run: |
+          rc=0
+          diff-cover coverage-python.lcov coverage-node.lcov \
+            --compare-branch="origin/${{ github.base_ref }}" \
+            --fail-under="$MIN_NEW_CODE_COVERAGE" \
+            --format "markdown:diff-coverage.md" || rc=$?
+          { echo "## New-code coverage (must be ≥ ${MIN_NEW_CODE_COVERAGE}%)"; cat diff-coverage.md; } >> "$GITHUB_STEP_SUMMARY"
+          exit $rc
