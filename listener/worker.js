@@ -3,10 +3,11 @@
  *
  * A second Telegram bot ("helper bot") is an admin of the channel and sends every
  * new channel post here (a Telegram webhook). When the post is a summary command
- * ("/summary", "/summary12", "/summary-12", "/summary 12"), this worker:
- *   1. starts the "Collect broker messages" workflow on GitHub (broker.yml),
- *   2. starts the "Broker summary on demand" Claude task (its API trigger),
- *   3. replies in the channel that the summary has started.
+ * ("/summary", "/summary12", "/summary-12", "/summary 12"), this worker starts the
+ * "Collect broker messages" workflow on GitHub (broker.yml). That workflow is the gate:
+ * once the posts are collected and pushed it starts the Claude summary task itself
+ * (scripts/broker_gate.py) and replies in the channel, or says the collection failed or
+ * there was nothing new. This worker replies only if GitHub can't be reached.
  * For "/update CODE", "/add CODE" and "/redo CODE" it starts the "Research request"
  * workflow on GitHub (research-request.yml), which checks the command, downloads the
  * reports and starts the "Research on request" Claude task; that workflow replies in
@@ -32,8 +33,9 @@
  *                           only be in your channel anyway)
  *   WEBHOOK_SECRET  secret  any long random text you make up
  *   GITHUB_TOKEN    secret  GitHub fine-grained token: cse-analyses only, Actions read and write
- *   ROUTINE_URL     secret  the Claude task's Fire URL
- *   ROUTINE_TOKEN   secret  the Claude task's API token (sk-ant-oat01-…)
+ *   (ROUTINE_URL and ROUTINE_TOKEN are no longer used: the broker summary task is started
+ *    by broker.yml with the GitHub secrets BROKER_ROUTINE_URL and BROKER_ROUTINE_TOKEN.
+ *    They can be deleted here.)
  *   REPO            text    optional, default DulanjayaChathura/cse-analyses
  *   STARS           KV      binding to a KV namespace (e.g. "cse-stars") for the starred companies
  *   SITE_ORIGIN     text    optional, default https://dulanjayachathura.github.io
@@ -156,9 +158,10 @@ export default {
 
 async function start(env, post, text, day, redo) {
   const repo = env.REPO || "DulanjayaChathura/cse-analyses";
-  const results = [];
-
-  // 1. Collect the latest posts (including this command).
+  // Only collect. broker.yml starts Claude itself once the posts are safely collected
+  // ("summary" tells it this came from a /summary, so it may restart an unfinished one),
+  // and replies in the channel.
+  let problem = null;
   try {
     const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/broker.yml/dispatches`, {
       method: "POST",
@@ -168,49 +171,19 @@ async function start(env, post, text, day, redo) {
         "User-Agent": "cse-summary-listener",
         "X-GitHub-Api-Version": "2022-11-28",
       },
-      body: JSON.stringify({ ref: "main" }),
+      body: JSON.stringify({ ref: "main", inputs: { summary: String(post.message_id) } }),
     });
-    results.push(r.ok ? "collection started" : `collection failed (GitHub ${r.status})`);
+    if (!r.ok) problem = `GitHub answered ${r.status}`;
   } catch (e) {
-    results.push("collection failed (GitHub unreachable)");
+    problem = "GitHub couldn't be reached";
   }
-
-  // 2. Start the Claude task.
-  let session = null;
-  try {
-    const r = await fetch(env.ROUTINE_URL, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${env.ROUTINE_TOKEN}`,
-        "anthropic-beta": "experimental-cc-routine-2026-04-01",
-        "anthropic-version": "2023-06-01",
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ text: `Command ${text} (message ${post.message_id}).` }),
-    });
-    if (r.ok) {
-      const body = await r.json().catch(() => ({}));
-      session = body.claude_code_session_url || null;
-      results.push("Claude started");
-    } else {
-      results.push(`Claude failed to start (${r.status})`);
-    }
-  } catch (e) {
-    results.push("Claude failed to start (unreachable)");
-  }
-
-  // 3. Tell the channel.
-  const target = day ? `for the ${ordinal(day)}` : "for today";
-  const ok = results.every((x) => !x.includes("failed"));
-  const msg = ok
-    ? `${REPLY_PREFIX} Summary ${redo ? "rewrite" : ""} started ${target}`.replace("  ", " ") + `. It will appear on the site and here in about 10–30 minutes.`
-    : `${REPLY_PREFIX} Summary ${target}: ${results.join("; ")}.`;
+  if (!problem) return;
+  const target = day ? `for the ${ordinal(day)}` : "";
   await telegram(env, "sendMessage", {
     chat_id: post.chat.id,
-    text: msg,
+    text: `${REPLY_PREFIX} Summary ${redo ? "rewrite " : ""}${target} not started: the collection couldn't be started (${problem}). Send the command again in a few minutes.`.replace("  ", " "),
     reply_to_message_id: post.message_id,
     disable_notification: true,
-    ...(session ? { reply_markup: { inline_keyboard: [[{ text: "Watch the run", url: session }]] } } : {}),
   });
 }
 
