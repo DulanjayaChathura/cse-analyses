@@ -148,7 +148,7 @@ Broker messages (HNB Stockbrokers, forwarded from WhatsApp) are posted to the Te
 The owner asks for a summary by posting a command in the channel:
 - `/summary`: summarise every post since the previous summary command; file it under the trading day they're about: the command's own date, or the day before when it's sent between midnight and 08:00 Sri Lanka time (`broker_pending.py` works this out).
 - `/summary12` (also `/summary-12`, `/summary 12`): the same posts, filed under the 12th of the command's month (the previous month if the 12th hasn't come yet).
-- `/summary12 redo` (or `/summary redo`): the same posts (since the previous summary command), but they replace that day's summary instead of being added to it. `broker_pending.py` marks it `REDO`.
+- `/summary12 redo` (or `/summary redo`): rewrite that day's summary, replacing it instead of adding to it. It uses the posts since the previous summary command; when there are none (the usual case, the day was already summarised) it rewrites the day from the posts its summary already covers (`broker/<date>.json` `messageIds`). `broker_pending.py` marks it `REDO` and lists the posts either way; if the day has no summary yet, the channel is told there's nothing to rewrite.
 
 The collector saves these commands with a `"command"` mark. They divide the posts: each command covers the posts after the previous command and before itself. Never treat a command as broker content.
 

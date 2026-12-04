@@ -12,8 +12,11 @@ Each command covers the posts between the previous summary command and itself:
   /summary12    → summary filed under the 12th of the command's month
                   (or of the previous month, if the 12th is still to come)
 
-"/summary12 redo" (or "/summary redo") covers the same posts (those since the previous summary
-command) but replaces that day's summary instead of adding to it ("redo": true in the output).
+"/summary12 redo" (or "/summary redo") replaces that day's summary instead of adding to it
+("redo": true in the output). It covers the posts since the previous summary command; when
+there are none (the usual case: the day was already summarised), it rewrites the day from the
+posts its summary already covers (broker/<date>.json "messageIds"; "redoFrom": "summary").
+When that day has no summary yet either, "noSummary": true and there's nothing to rewrite.
 
 A command is done once it is recorded in inbox/summary_commands.json (written by
 --done below; also accepted: its id in the "commands" list of a broker/<date>.json file).
@@ -127,6 +130,15 @@ def pending():
         window = [p for p in posts if start < p["id"] < cmd["id"] and p["id"] not in summarised]
         date, note = target_date(cmd)
         redo = bool((cmd.get("command") or {}).get("redo"))
+        redo_from, no_summary = None, False
+        if redo and not window and date:
+            # Nothing new: rewrite the day from the posts its summary already covers.
+            ids = set((read_json(ROOT / "broker" / f"{date}.json", {}) or {}).get("messageIds") or [])
+            window = [p for p in posts if p["id"] in ids]
+            if window:
+                redo_from = "summary"
+            else:
+                no_summary = True
         out.append({
             "commandId": cmd["id"],
             "command": cmd["text"].strip(),
@@ -135,6 +147,8 @@ def pending():
             "dateNote": note,
             "afterCommandId": commands[i - 1]["id"] if i > 0 else None,
             "redo": redo,
+            "redoFrom": redo_from,
+            "noSummary": no_summary,
             "messageIds": [p["id"] for p in window],
             "posts": [{"id": p["id"], "folder": p["folder"], "time": p["time"],
                        "files": [f"inbox/{p['folder']}/{f}" for f in p.get("files") or []],
@@ -168,7 +182,9 @@ def main():
         if not result:
             print("No pending /summary commands.")
         for r in result:
-            print(("REDO (replace the day's summary with one made from these posts only) " if r["redo"] else "") +
+            print(("REDO (replace the day's summary with one made from these posts only; they're the posts it "
+                   "already covers, rewritten) " if r.get("redoFrom") == "summary" else
+                   "REDO (replace the day's summary with one made from these posts only) " if r["redo"] else "") +
                   f"{r['command']} (message {r['commandId']}, {r['commandTime']}) → broker/{r['date']}.json: "
                   f"{len(r['messageIds'])} post(s) {r['messageIds']}" + (f"  NOTE: {r['dateNote']}" if r["dateNote"] else ""))
             for post in r["posts"]:

@@ -206,7 +206,11 @@ def main():
     todo = [c for c in pending if c["messageIds"]]
     for cmd in empty:
         broker_pending.mark_done(cmd["commandId"], "none", 0)
-        say("ℹ️ Nothing new to summarise: no broker posts since the previous summary.", reply_to=cmd["commandId"])
+        if cmd.get("noSummary"):
+            say(f"ℹ️ No summary for {day_label(cmd['date'])} to rewrite, and no new broker posts since the previous "
+                "summary.", reply_to=cmd["commandId"])
+        else:
+            say("ℹ️ Nothing new to summarise: no broker posts since the previous summary.", reply_to=cmd["commandId"])
     if not todo:
         return 0
 
@@ -222,7 +226,9 @@ def main():
         print(f"Asked with a {ask(msg, last)}.")
         return 0
 
-    covers = "; ".join(f"{day_label(c['date'])}{' (rewrite)' if c.get('redo') else ''}: {what(c)}" for c in todo)
+    covers = "; ".join(f"{day_label(c['date'])}"
+                       f"{' (rewrite of its summary)' if c.get('redoFrom') == 'summary' else ' (rewrite)' if c.get('redo') else ''}"
+                       f": {what(c)}" for c in todo)
     ids = ", ".join(str(c["commandId"]) for c in todo)
     ok, session, status = start_claude(f"Summary commands {ids} are collected and ready ({covers}).")
     if not ok:

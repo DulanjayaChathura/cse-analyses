@@ -341,6 +341,29 @@ class GateTest(unittest.TestCase):
         self.assertEqual(self.gate("--action", "summary"), 0)
         self.assertEqual(len(FakeClaude.requests), 1)
 
+    # ---- /summaryN redo ----
+    def test_redo_of_a_summarised_day_starts_a_rewrite_of_its_posts(self):
+        self.inbox([post(553, "Market update", files=["files/553.jpg"]), post(574, "News"),
+                    command(577, time="2026-12-04T17:28"), command(579, time="2026-12-04T19:55")])
+        self.inbox([command(592, text="/summary4 redo", time="2026-12-05T03:52", day=4, redo=True)], day="2026-12-05")
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps(
+            {"date": "2026-12-04", "messageIds": [553, 574], "commands": [577]}))
+        (self.root / "inbox" / "summary_commands.json").write_text(json.dumps({"done": {
+            "577": {"date": "2026-12-04", "posts": 2}, "579": {"date": None, "posts": 0}}}))
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "592"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)
+        self.assertEqual(self.handled(), ["577", "579"])          # not recorded as "nothing new"
+        text = self.texts()[0]
+        self.assertIn("4 Dec (rewrite of its summary): 2 posts", text)
+        self.assertNotIn("Nothing new", text)
+
+    def test_redo_of_a_day_with_no_summary_says_so(self):
+        self.inbox([command(592, text="/summary4 redo", time="2026-12-05T10:00", day=4, redo=True)], day="2026-12-05")
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "592"), 0)
+        self.assertEqual(FakeClaude.requests, [])
+        self.assertEqual(self.handled(), ["592"])
+        self.assertEqual(self.texts(), ["ℹ️ No summary for 4 Dec to rewrite, and no new broker posts since the previous summary."])
+
 
 if __name__ == "__main__":
     unittest.main()
