@@ -51,7 +51,7 @@ test("/summary starts only the collection (broker.yml), with the command's id, a
   const { github, telegram, claude } = await send(channelPost("/summary", 600));
   assert.equal(github.length, 1);
   assert.ok(github[0].url.endsWith("/actions/workflows/broker.yml/dispatches"));
-  assert.deepEqual(github[0].body, { ref: "main", inputs: { summary: "600" } });
+  assert.deepEqual(github[0].body, { ref: "main", inputs: { summary: "600", action: "summary" } });
   assert.equal(claude.length, 0, "the worker must not start Claude: broker.yml's gate does");
   assert.equal(telegram.length, 0, "no reply when the collection started: the gate replies");
 });
@@ -103,4 +103,52 @@ test("a post from another chat is ignored", async () => {
   });
   await send(request);
   assert.equal(calls.length, 0);
+});
+
+// ---- the "yes" reply to the gate's "failed to download" question ----
+const ASK = "⚠️ These failed to download after 3 tries (4 Dec, 6 posts):\n• post 612: 📄 AR.pdf: larger than 20 MB\nReply yes to build the summary without them.";
+const replyTo = (text, original, id = 650) => new Request("https://worker.example/telegram", {
+  method: "POST",
+  headers: { "X-Telegram-Bot-Api-Secret-Token": env.WEBHOOK_SECRET, "Content-Type": "application/json" },
+  body: JSON.stringify({ update_id: 3, channel_post: { message_id: id, date: 1764850000, chat: { id: -100, type: "channel" }, text,
+    reply_to_message: { message_id: 640, date: 1764849000, chat: { id: -100, type: "channel" }, text: original } } }),
+});
+
+for (const answer of ["yes", "Yes", "go", "ok", "Go ahead", "yes!"]) {
+  test(`"${answer}" in reply to the question starts the summary anyway (action go), never Claude directly`, async () => {
+    const { github, claude, telegram } = await send(replyTo(answer, ASK));
+    assert.equal(github.length, 1);
+    assert.ok(github[0].url.endsWith("/actions/workflows/broker.yml/dispatches"));
+    assert.deepEqual(github[0].body, { ref: "main", inputs: { summary: "650", action: "go" } });
+    assert.equal(claude.length, 0);
+    assert.equal(telegram.length, 0);
+  });
+}
+
+test("any other reply to the question starts nothing", async () => {
+  await send(replyTo("why did it fail?", ASK));
+  assert.equal(calls.length, 0);
+});
+
+test(`"yes" in reply to some other message starts nothing`, async () => {
+  await send(replyTo("yes", "HNB Stockbrokers : Market update"));
+  assert.equal(calls.length, 0);
+});
+
+test(`a plain "yes" that isn't a reply starts nothing`, async () => {
+  await send(channelPost("yes", 651));
+  assert.equal(calls.length, 0);
+});
+
+test("the yes reply when GitHub can't be reached: the channel is told to send yes again", async () => {
+  githubAnswer = "down";
+  const { telegram, claude } = await send(replyTo("yes", ASK));
+  assert.equal(claude.length, 0);
+  assert.equal(telegram.length, 1);
+  assert.match(telegram[0].body.text, /Send yes again/);
+});
+
+test("the help list mentions the yes reply", async () => {
+  const { telegram } = await send(channelPost("/command", 652));
+  assert.match(telegram[0].body.text, /Reply yes to a <i>failed to download<\/i> message/);
 });

@@ -20,7 +20,11 @@ on:
         required: false
         default: ""
       summary:
-        description: "Started by a /summary command (the listener sets this): also restart a summary that was started before but never finished"
+        description: "The message that asked (the listener sets this): a /summary command, or the owner's yes reply"
+        required: false
+        default: ""
+      action:
+        description: "summary (after /summary) or go (the owner's yes: summarise without what failed to download). Empty: just collect"
         required: false
         default: ""
 
@@ -64,17 +68,21 @@ jobs:
             echo "::error::Couldn't push the collected posts."; exit 1
           fi
 
-      # Only reached when the collection above worked (and was pushed).
+      # Only reached when the collection above worked (and was pushed), and only when the owner
+      # asked (/summary or a yes reply): the daily collection never starts a summary.
       - name: Start the summary if one is waiting (the gate)
         id: gate
+        if: ${{ github.event_name == 'workflow_dispatch' && (inputs.action != '' || inputs.summary != '') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BROKER_ROUTINE_URL: ${{ secrets.BROKER_ROUTINE_URL }}
           BROKER_ROUTINE_TOKEN: ${{ secrets.BROKER_ROUTINE_TOKEN }}
+          ACTION: ${{ inputs.action || 'summary' }}
+          REPLY_TO: ${{ inputs.summary }}
         run: |
           rc=0
-          python scripts/broker_gate.py ${{ (github.event_name == 'workflow_dispatch' && inputs.summary != '') && '--retry-started' || '' }} || rc=$?
+          python scripts/broker_gate.py --action "$ACTION" ${REPLY_TO:+--reply-to "$REPLY_TO"} || rc=$?
           git add inbox
           if ! git diff --cached --quiet; then
             git commit -m "Broker summary gate [skip ci]"

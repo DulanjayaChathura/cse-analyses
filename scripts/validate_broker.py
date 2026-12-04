@@ -6,12 +6,19 @@ post it summarises, listing each section, table and chart in it, each marked `in
 `approx` (read from a chart) or `left-out` with a reason. A summary that fails isn't
 published (build_site.py skips it, announce.py doesn't post it).
 
+Posts collected with an `attachments` record (broker_collect.py) are checked for what the
+summary couldn't read: each photo, document or link that failed to download, and each video,
+voice note or social media link, must be in that post's coverage as `left-out`, named by its
+file name (or kind, e.g. "photo") or the link's site. Older posts aren't checked for this.
+
     python scripts/validate_broker.py broker/2026-11-19.json [more files]
 """
 import json
 import re
 import sys
 from pathlib import Path
+
+import broker_pending
 
 STATUSES = ("included", "approx", "left-out")
 PLOTS = ("hbar", "vbar", "line", "waterfall", "heatmap", "range", "riskgrid", "scatter", "radar", "none")
@@ -73,7 +80,36 @@ def is_num(x):
     return isinstance(x, (int, float)) and not isinstance(x, bool)
 
 
-def problems(day):
+_POSTS = None
+
+
+def inbox_posts():
+    """Saved posts by message id (inbox/*/messages.json), read once."""
+    global _POSTS
+    if _POSTS is None:
+        _POSTS = {m["id"]: m for m in broker_pending.load_messages()}
+    return _POSTS
+
+
+def missed_problems(day, cov, posts):
+    """Each thing a post's summary couldn't read must be in its coverage as left-out, by name."""
+    p = []
+    for pid in day.get("messageIds") or []:
+        post = posts.get(pid)
+        if not post or "attachments" not in post:
+            continue                       # collected before attachments were recorded
+        left = " ".join(f"{i.get('item', '')} {i.get('reason', '')}".lower()
+                        for c in cov if c.get("post") == pid for i in c.get("items") or []
+                        if isinstance(i, dict) and i.get("status") == "left-out")
+        for x in broker_pending.missed_of(post):
+            name = x["label"].split("/…/")[0].split("/")[0] if x["what"] == "link" else x["label"]
+            if name.lower() not in left:
+                p.append(f"post {pid}: {x['what']} '{x['label']}' wasn't read ({x['reason']}): "
+                         f"add it to coverage as left-out, naming '{name}'")
+    return p
+
+
+def problems(day, posts=None):
     p = []
     if not isinstance(day, dict) or not isinstance(day.get("date"), str):
         return ["not a broker summary (no date)"]
@@ -101,6 +137,7 @@ def problems(day):
     missing = [i for i in ids if i not in covered]
     if missing:
         p.append(f"posts with no coverage entry: {missing}")
+    p += missed_problems(day, cov, inbox_posts() if posts is None else posts)
     for r in day.get("research") or []:
         if not isinstance(r, dict) or not isinstance(r.get("company"), str):
             p.append("each research entry needs `company`")

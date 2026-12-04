@@ -7,7 +7,9 @@
  * "Collect broker messages" workflow on GitHub (broker.yml). That workflow is the gate:
  * once the posts are collected and pushed it starts the Claude summary task itself
  * (scripts/broker_gate.py) and replies in the channel, or says the collection failed or
- * there was nothing new. This worker replies only if GitHub can't be reached.
+ * there was nothing new. If a file or link failed to download it asks first; the owner's
+ * "yes" reply to that question comes back here and starts it anyway. This worker replies
+ * only if GitHub can't be reached.
  * For "/update CODE", "/add CODE" and "/redo CODE" it starts the "Research request"
  * workflow on GitHub (research-request.yml), which checks the command, downloads the
  * reports and starts the "Research on request" Claude task; that workflow replies in
@@ -61,6 +63,7 @@ const COMMAND_LIST = [
   "/summary: summarise the broker posts since the last summary",
   "/summary12: the same, filed under the 12th (any day number)",
   "/summary redo: rewrite that day's summary from the same posts",
+  "Reply yes to a <i>failed to download</i> message to build the summary without those files",
   "",
   "<b>Company research</b> (uses Claude; several codes at once is still one run)",
   "/update DIAL: update from a new report (reports downloaded from the CSE)",
@@ -138,6 +141,12 @@ export default {
       return new Response("ok");
     }
 
+    // "yes" (go, ok, start…) in reply to the gate's "failed to download" question: summarise
+    // without what failed (broker_gate.py --action go).
+    if (isSummaryYes(post)) {
+      ctx.waitUntil(collect(env, post, "go"));
+      return new Response("ok");
+    }
     const replyText = replyCommand(post);
     if (replyText) {
       ctx.waitUntil(research(env, post, replyText));
@@ -151,16 +160,26 @@ export default {
     if (!m) return new Response("ignored");
 
     // Answer Telegram at once; do the work in the background.
-    ctx.waitUntil(start(env, post, text, m[1] ? Number(m[1]) : null, Boolean(m[2])));
+    ctx.waitUntil(collect(env, post, "summary", m[1] ? Number(m[1]) : null, Boolean(m[2])));
     return new Response("ok");
   },
 };
 
-async function start(env, post, text, day, redo) {
+// The last line of broker_gate.py's question when a download failed (ASK_LAST_LINE there).
+const SUMMARY_ASK = "Reply yes to build the summary without them.";
+const YES = /^(yes|y|yeah|yep|go|go ahead|ok|okay|k|start|build( it)?|do it)[.!]?$/i;
+
+function isSummaryYes(post) {
+  const orig = post.reply_to_message;
+  return Boolean(orig && (orig.text || "").includes(SUMMARY_ASK) && YES.test((post.text || "").trim()));
+}
+
+// Start the "Collect broker messages" workflow (broker.yml). That workflow is the gate: once
+// the posts are collected and pushed it starts the Claude summary task itself
+// (scripts/broker_gate.py), or asks first when a download failed, and replies in the channel.
+// action: "summary" after /summary, "go" after the owner's yes.
+async function collect(env, post, action, day = null, redo = false) {
   const repo = env.REPO || "DulanjayaChathura/cse-analyses";
-  // Only collect. broker.yml starts Claude itself once the posts are safely collected
-  // ("summary" tells it this came from a /summary, so it may restart an unfinished one),
-  // and replies in the channel.
   let problem = null;
   try {
     const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/broker.yml/dispatches`, {
@@ -171,7 +190,7 @@ async function start(env, post, text, day, redo) {
         "User-Agent": "cse-summary-listener",
         "X-GitHub-Api-Version": "2022-11-28",
       },
-      body: JSON.stringify({ ref: "main", inputs: { summary: String(post.message_id) } }),
+      body: JSON.stringify({ ref: "main", inputs: { summary: String(post.message_id), action } }),
     });
     if (!r.ok) problem = `GitHub answered ${r.status}`;
   } catch (e) {
@@ -181,7 +200,7 @@ async function start(env, post, text, day, redo) {
   const target = day ? `for the ${ordinal(day)}` : "";
   await telegram(env, "sendMessage", {
     chat_id: post.chat.id,
-    text: `${REPLY_PREFIX} Summary ${redo ? "rewrite " : ""}${target} not started: the collection couldn't be started (${problem}). Send the command again in a few minutes.`.replace("  ", " "),
+    text: `${REPLY_PREFIX} Summary ${redo ? "rewrite " : ""}${target} not started: the collection couldn't be started (${problem}). Send ${action === "go" ? "yes" : "the command"} again in a few minutes.`.replace("  ", " "),
     reply_to_message_id: post.message_id,
     disable_notification: true,
   });

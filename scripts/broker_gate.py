@@ -1,24 +1,23 @@
 """The gate between collecting broker posts and starting the Claude summary.
 
 broker.yml runs this after the posts are collected and pushed, so Claude only starts when
-the collection worked and there is something to summarise. (Before, the listener started
-the collection and Claude at the same time, and Claude waited for the collection; if the
-collection failed, Claude summarised whatever was there.)
+the collection worked. It only acts when the owner asked: the daily collection just collects.
+
+  python scripts/broker_gate.py --action summary [--reply-to ID]   after a /summary command
+  python scripts/broker_gate.py --action go      [--reply-to ID]   after the owner's "yes"
+  python scripts/broker_gate.py                                    (daily run) does nothing
 
 For each /summary command not yet handled (broker_pending.py):
-  - no posts since the previous summary command: recorded as handled (broker_pending --done
-    <id> none 0) and the channel is told there's nothing new; Claude isn't started;
-  - posts: Claude's "broker summary" task is started once for all of them, and the channel
-    gets a reply with what it covers and a "Watch the run" button.
-
-A command Claude was started for is noted in inbox/summary_started.json, so the daily
-collection and a /summary run never start Claude twice for the same command. A command
-that was started but never finished (the Claude run failed) is started again only when the
-owner sends /summary again (--retry-started), never by the daily run on its own.
-
-  python scripts/broker_gate.py                   start Claude for commands never started
-  python scripts/broker_gate.py --retry-started   also restart commands started before
-                                                  (the run came from a /summary command)
+  - no posts since the previous summary command: recorded as handled and the channel is
+    told there's nothing new; Claude isn't started;
+  - posts, all downloaded: Claude's "broker summary" task is started once for all of them,
+    and the channel gets a reply with what it covers and a "Watch the run" button;
+  - posts, but a photo, document or link failed to download after its 3 tries
+    (broker_collect.py): with --action summary the channel is asked first ("Reply yes to
+    build the summary without them"); the owner's "yes" comes back as --action go, which
+    starts Claude anyway and says what was left out.
+Things the summary can never read (videos, voice notes, social media links) don't hold it up:
+they're listed in the "started" reply. A started command is noted in inbox/summary_started.json.
 
 Environment: BROKER_ROUTINE_URL, BROKER_ROUTINE_TOKEN (the Claude task's API trigger),
 TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID. Exit code 1 if Claude should have started but didn't.
@@ -36,6 +35,9 @@ import telegram
 from common import ROOT, read_json, write_json
 
 STARTED = ROOT / "inbox" / "summary_started.json"
+ASK_LAST_LINE = "Reply yes to build the summary without them."   # listener/worker.js looks for this line
+ICONS = {"photo": "🖼", "document": "📄", "link": "🔗", "video": "🎬", "video_note": "🎬", "animation": "🎞",
+         "voice": "🎙", "audio": "🎵"}
 BETA = "experimental-cc-routine-2026-04-01"
 WAITS = (0, 20, 60, 120)          # seconds between tries: the service sometimes answers 429/5xx briefly
 
@@ -86,6 +88,26 @@ def start_claude(text):
     return False, None, status
 
 
+def option(name):
+    """The value after --name on the command line, or None."""
+    args = sys.argv[1:]
+    return args[args.index(name) + 1] if name in args and args.index(name) + 1 < len(args) else None
+
+
+def item(x):
+    return f"• post {x['post']}: {ICONS.get(x['what'], '📎')} {x['label']}: {x['reason']}"
+
+
+def not_readable(items):
+    """'1 video, 2 social media links' for things the summary can never read."""
+    counts = {}
+    for x in items:
+        key = "social media link" if x["what"] == "link" else {"video_note": "video", "animation": "GIF",
+                                                              "voice": "voice note"}.get(x["what"], x["what"])
+        counts[key] = counts.get(key, 0) + 1
+    return ", ".join(f"{n} {k}{'s' if n != 1 else ''}" for k, n in counts.items())
+
+
 def what(cmd):
     """'7 posts · 3 images or files · 1 link' for a pending command."""
     posts = cmd["posts"]
@@ -108,32 +130,45 @@ def day_label(date):
 
 
 def main():
-    retry = "--retry-started" in sys.argv[1:]
-    started = read_json(STARTED, {})
+    action = option("--action")
+    reply_to = option("--reply-to")
+    if action not in ("summary", "go"):
+        print("No /summary or yes reply: the daily collection only collects, no summary is started.")
+        return 0
+
     pending = broker_pending.pending()
     if not pending:
         print("No pending /summary commands.")
+        if action == "go":
+            say("ℹ️ Nothing is waiting to be summarised.", reply_to=reply_to)
         return 0
 
-    empty, todo = [], []
-    for cmd in pending:
-        cid = str(cmd["commandId"])
-        if cid in started and not retry:
-            print(f"/summary {cid}: Claude was already started at {started[cid]}; not starting it again.")
-            continue
-        (todo if cmd["messageIds"] else empty).append(cmd)
-
+    empty = [c for c in pending if not c["messageIds"]]
+    todo = [c for c in pending if c["messageIds"]]
     for cmd in empty:
         broker_pending.mark_done(cmd["commandId"], "none", 0)
         say("ℹ️ Nothing new to summarise: no broker posts since the previous summary.", reply_to=cmd["commandId"])
-
     if not todo:
+        return 0
+
+    missed = [x for c in todo for x in c["missed"]]
+    failed = [x for x in missed if x["failed"]]
+    never = [x for x in missed if not x["failed"]]
+    last = reply_to or todo[-1]["commandId"]
+    if failed and action != "go":
+        lines = [f"⚠️ These failed to download after 3 tries ({', '.join(day_label(c['date']) for c in todo)}, "
+                 f"{sum(len(c['messageIds']) for c in todo)} posts):"] + [item(x) for x in failed]
+        if never:
+            lines.append(f"Not readable anyway: {not_readable(never)}.")
+        lines.append(ASK_LAST_LINE)
+        msg = "\n".join(lines)
+        print(msg)
+        say(msg, reply_to=last)
         return 0
 
     covers = "; ".join(f"{day_label(c['date'])}{' (rewrite)' if c.get('redo') else ''}: {what(c)}" for c in todo)
     ids = ", ".join(str(c["commandId"]) for c in todo)
     ok, session, status = start_claude(f"Summary commands {ids} are collected and ready ({covers}).")
-    last = todo[-1]["commandId"]
     if not ok:
         if status == "not set up":
             msg = ("⚠️ The posts are collected, but Claude can't be started: add BROKER_ROUTINE_URL and "
@@ -148,11 +183,17 @@ def main():
         say(msg, reply_to=last)
         return 1
 
+    started = read_json(STARTED, {})
     stamp = now()
     for c in todo:
         started[str(c["commandId"])] = stamp
     write_json(STARTED, started)
-    msg = f"⏳ Summary started. {covers}. It will appear on the site and here in about 10–30 minutes."
+    msg = f"⏳ Summary started. {covers}."
+    if failed:
+        msg += f" Left out: {len(failed)} that failed to download."
+    if never:
+        msg += f" Not readable: {not_readable(never)}."
+    msg += " It will appear on the site and here in about 10–30 minutes."
     print(msg)
     say(msg, reply_to=last, button=("Watch the run", session) if session else None)
     return 0
