@@ -1,0 +1,980 @@
+{
+  "schemaVersion": 1,
+  "ticker": "CARS.N0000",
+  "analysisDate": "2026-12-05",
+  "company": {
+    "name": "Carson Cumberbatch PLC",
+    "sector": "Diversified holding company (oil palm plantations, oils and fats, beer, investments)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "CARS.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (CSE download)",
+      "Interim financial statements to 30 June 2026 (CSE download)",
+      "Interim financial statements to 30 September 2026 (CSE download)"
+    ]
+  },
+  "price": {
+    "value": 729.5,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 September 2026, interim report p. 22",
+    "note": "CARS isn't yet in the site's CSE price file and the CSE site couldn't be reached from this run; web quotes found were from 2025. The daily CSE close will replace this figure. July–September 2026 range Rs 648.00–779.75; April–June Rs 650.00–864.00; 2025/26 range Rs 385.00–980.00."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A cash-rich group earning well again after a one-off Indonesian fine, but at Rs 729.50 the price is above a fair value of about Rs 635",
+    "text": "Carson Cumberbatch PLC (CARS.N0000) is a holding company controlled by Bukit Darah PLC (45.68%). It owns 53.33% of Goodhope Asia (oil palm plantations in Indonesia and oils and fats refining in Malaysia), 75.62% of Ceylon Beverage Holdings, which with a direct stake gives it 60.57% of Lion Brewery, 68.26% of Ceylon Guardian (listed share portfolio), plus a hotel and office property.\n\n2025/26 was hit by a Rs 28.3bn administrative fine in Indonesia over plantation land re-classed as forest, and Rs 5.6bn of write-offs on that land. EPS fell to Rs 46.35 (Rs 88.84), but the company's core profit before tax rose 21% to Rs 59.2bn. The first half of 2026/27 is back to normal: EPS Rs 55.89 (Rs 60.97), the September quarter Rs 30.96 (+14%), NAV Rs 579.81.\n\nAt Rs 729.50 (30 September last trade) the share is 1.26x NAV and about 6.5x this year's likely EPS. That looks cheap, but plantation profits follow palm oil prices (now high), a drought is expected to cut crop, Indonesian land rules are a live risk, and minorities own almost half the group. On five methods the fair value is about **Rs 635**; buy at up to **Rs 540**, strong buy under **Rs 476**. The business passes all 4 tests, so it's on the **watch list (category 2)**."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 4,
+    "outOf": 4,
+    "reason": "Returns average 15% over five years and about 20% now, net debt is small against equity, it has made a profit every year, and operating cash is strong; but profit swings with palm oil prices and Indonesian regulation.",
+    "assessed": "2026-12-05",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": true,
+        "value": "15.2% (5-yr avg)",
+        "note": "Company figures 12.90% / 20.03% / 14.99% / 19.25% / 8.68% for 2021/22–2025/26 (AR p. 84). 2025/26 was cut by the one-off fine; the first half of 2026/27 annualises to about 20%. Trailing 12 months 7.3% (still includes the fine)."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.18x",
+        "note": "Net debt Rs 21.06bn at 30 Sep 2026 (borrowings 87.20 + leases 0.56 − cash 66.71) against owners' equity Rs 113.87bn; under 0.5x EBITDA. Counting Rs 8.79bn of fixed deposits it's about Rs 12bn. Most debt is in Goodhope (Rs 60.5bn)."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit",
+        "pass": true,
+        "value": "Profit every year",
+        "note": "No loss in five years (owners' profit Rs 7.35bn to Rs 17.45bn). Pass, but earnings swing with palm oil prices: EPS 37.45, 69.91, 54.84, 88.84, 46.35. The 2025/26 dip came from a one-off cost, not a one-off gain."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": true,
+        "value": "2.3x",
+        "note": "Operating cash Rs 42.73bn against group profit Rs 18.36bn in 2025/26 (Rs 49.21bn vs 34.48bn in 2024/25), after paying the fine. First half 2026/27 only Rs 14.57bn as working capital took Rs 18.85bn. Dividends (Rs 2.27bn) are a small share of cash."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.6,
+    "betaBasis": "Provisional. Weighted by first-half 2026/27 profit before tax: plantations 59% (farming beta 0.49), beer 31% (alcoholic beverages 0.63), oils and fats 9% (food processing 0.56), other 2% (0.94) = 0.55 unlevered; relevered at net debt/market value 0.147 and 35.5% tax = 0.60. Web-search stand-ins (Damodaran's emerging-markets file couldn't be opened); no local 5-year beta could be checked. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 15.9,
+      "base": 14.4,
+      "bull": 12.9
+    },
+    "costOfDebt": 4.44,
+    "wacc": {
+      "bear": 14.2,
+      "base": 12.9,
+      "bull": 11.6
+    },
+    "debtWeight": 12.8,
+    "asOf": "2026-12-05",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (research/market-inputs.json, 14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, July 2026",
+      "Beta: research/CARS.N0000/record.json, valuationInputs 'Beta'"
+    ],
+    "note": "Cost of debt is low (4.44%) because most borrowing is Goodhope's dollar and Indonesian loans. WACC is for reference only: no whole-company DCF."
+  },
+  "valuation": {
+    "fairValue": 635.22,
+    "buyPrice": 539.94,
+    "strongBuyPrice": 476.42,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 579.81,
+    "note": "Fair value averages five methods (sum of the parts, P/E, justified P/B, residual income, dividend model), each weighted bear/base/bull 30/50/20: scenario averages Rs 392.7 / 626.4 / 1,021.1. Cost of equity 14.4% from a beta of 0.60. P/E, P/B, residual income and the dividend model are calculated by scripts/valuation.py from modelInputs; the sum of the parts is worked by hand."
+  },
+  "dividend": {
+    "perShare": 11.66,
+    "label": "paid in 2025/26",
+    "source": "Annual Report 2025/26, pp. 80–81",
+    "note": "Second interim for 2024/25 Rs 6.39 plus first interim for 2025/26 Rs 5.27. No dividend for 2026/27 declared by 30 September 2026.",
+    "latest": {
+      "perShare": 7.4,
+      "label": "second interim for 2025/26 (paid July 2026)",
+      "source": "Annual Report 2025/26, p. 85; Interim to 30 Sep 2026, p. 3"
+    }
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 579.81,
+      "unit": "Rs",
+      "note": "Group, 30 Sep 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.26,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (run-rate)",
+      "value": 6.5,
+      "unit": "x",
+      "note": "On base EPS Rs 112 for 2026/27; 17.7x trailing Rs 41.27, which includes the fine"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 15.2,
+      "unit": "%",
+      "note": "Five-year average; about 20% annualised in H1 2026/27"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 1.7,
+      "unit": "%",
+      "note": "Rs 12.67 declared for 2025/26 (Rs 5.27 + 7.40)"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt",
+      "value": 21.06,
+      "unit": "Rs bn",
+      "note": "0.18x owners' equity, 30 Sep 2026; before Rs 8.79bn of fixed deposits"
+    },
+    {
+      "id": "corePbt",
+      "label": "Core profit before tax",
+      "value": 59.16,
+      "unit": "Rs bn",
+      "note": "Company's figure for 2025/26, before the fine (+21%)"
+    },
+    {
+      "id": "minorities",
+      "label": "Minorities' share of equity",
+      "value": 48,
+      "unit": "%",
+      "note": "Rs 106.0bn of Rs 219.9bn, Sep 2026"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Six months to 30 September 2026 (group, unaudited)",
+      "text": "Revenue Rs 192.99bn (+10%), gross profit Rs 56.68bn (+15%), profit from operations Rs 35.03bn (+6%). Fair value gains on shares fell from Rs 3.08bn to Rs 0.03bn, so profit before tax was Rs 32.54bn (−4%). Profit to owners Rs 10.98bn, EPS Rs 55.89 (Rs 60.97). NAV Rs 579.81 (Rs 533.94 in March)."
+    },
+    {
+      "title": "September quarter",
+      "text": "EPS Rs 30.96 against Rs 27.26 (+14%); revenue +14%, profit from operations +30% to Rs 19.60bn. The June quarter had been weaker (EPS Rs 24.93 vs Rs 33.71)."
+    },
+    {
+      "title": "By business, first half",
+      "text": "Plantations PBT Rs 19.09bn (Rs 18.29bn): CPO prices +11%, sales volume −8%, own crop −4% in a drought. Oils and fats Rs 2.77bn (+52%). Beer Rs 10.03bn (+3%) on revenue +13%. Portfolio Rs 0.58bn (Rs 4.05bn) as share-price gains dried up."
+    },
+    {
+      "title": "2025/26: the Indonesian fine",
+      "text": "A Rs 28.28bn administrative fine under Indonesia's forest-land rules (paid in full) and Rs 5.6bn of write-offs on repossessed land cut EPS to Rs 46.35 (Rs 88.84). The company's core profit before tax was Rs 59.2bn (+21%)."
+    },
+    {
+      "title": "Cash and new investments",
+      "text": "Operating cash Rs 14.57bn in the half (Rs 28.28bn) as stock and receivables rose Rs 14.4bn and tax paid was Rs 10.37bn. The group spent Rs 20.05bn on stakes in Cargills (Ceylon) and C T Holdings; current borrowings rose from Rs 24.4bn to Rs 34.2bn."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          37.45,
+          69.91,
+          54.84,
+          88.84,
+          46.35,
+          41.27
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          "After the Rs 28.3bn Indonesian fine",
+          "Trailing 12 months (includes the fine)"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          12.9,
+          20.03,
+          14.99,
+          19.25,
+          8.68,
+          7.25
+        ],
+        "notes": [
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Owners, last 12 months (derived.py)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          7.21,
+          3.89,
+          4.72,
+          5.12,
+          14.26,
+          17.68
+        ],
+        "notes": [
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "At Rs 729.50 on trailing EPS"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          1.5,
+          1.5,
+          6.8,
+          3.84,
+          11.66,
+          null
+        ],
+        "notes": [
+          "Paid in the year",
+          null,
+          null,
+          null,
+          "Rs 6.39 + 5.27 paid in the year",
+          "None declared yet for 2026/27"
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          290.39,
+          349.05,
+          365.76,
+          461.49,
+          533.94,
+          579.81
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "30 Sep 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 579.81",
+      "reading": "The price is 1.26x group NAV. NAV holds Goodhope's plantations at book and the listed subsidiaries at their book values, not their market prices."
+    },
+    {
+      "method": "Sum of the parts",
+      "value": "Rs 610 (base)",
+      "reading": "Listed stakes at March 2026 market prices (Rs 345 a share), Goodhope at 1.1x its book (Rs 259), the company's shares (Rs 97), less debt, less a 10% holding discount. Before the discount the parts are about Rs 678."
+    },
+    {
+      "method": "Return on equity",
+      "value": "15.2% avg",
+      "reading": "Five-year average, about 20% now: above the 14.4% cost of equity, so the book-based methods come in near or above book in the base case."
+    },
+    {
+      "method": "P/E",
+      "value": "6.5x",
+      "reading": "On base 2026/27 EPS of Rs 112. Cheap if that EPS lasts; but it rests on high palm oil prices, and the justified forward P/E at 14.4% with 14% long-run ROE is about 6.8x."
+    },
+    {
+      "method": "Dividends",
+      "value": "1.7% yield",
+      "reading": "Rs 12.67 declared for 2025/26, only about 11% of base EPS: the company pays out what it receives from Lion, Ceylon Beverage and Guardian, while Goodhope keeps its cash."
+    }
+  ],
+  "models": [
+    {
+      "id": "sotp",
+      "name": "Sum of the parts (listed stakes at market, Goodhope at book multiples)",
+      "bear": 432.95,
+      "base": 610.47,
+      "bull": 783.57,
+      "weighted": 591.83,
+      "comment": "Listed subsidiaries at 31 Mar 2026 CSE prices × 0.85/1.0/1.1; Goodhope's Rs 46.29bn owners' book × 0.8/1.1/1.4; company FVOCI shares (mostly the parent, Bukit Darah); less Rs 4.65bn company debt; holding discount 20/10/0%."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "comment": "Next year's EPS Rs 95 / 112 / 125 × justified P/E (payout 1 − g ÷ ROE). Base EPS 9.6% below the Rs 123.84 run-rate (Q2 × 4): Q2 is the seasonal crop peak and the company warns the drought will cut crop.",
+      "bear": 508.02,
+      "base": 765.96,
+      "bull": 1172.21,
+      "weighted": 769.83
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "comment": "NAV Rs 579.81 × (ROE − g) ÷ (r − g), long-run ROE 11 / 14 / 17%.",
+      "bear": 341.06,
+      "base": 555.14,
+      "bull": 924.33,
+      "weighted": 564.75
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "comment": "Starts at 19% ROE, fading to 11 / 14 / 17% over ten years; payout 12%.",
+      "bear": 343.6,
+      "base": 651.54,
+      "bull": 1311.15,
+      "weighted": 691.08
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "comment": "Rs 12.00 / 13.50 / 15.00 growing 4 / 5 / 6% for five years, then the stable payout 1 − g ÷ ROE.",
+      "bear": 337.73,
+      "base": 548.98,
+      "bull": 913.99,
+      "weighted": 558.61
+    }
+  ],
+  "modelsNote": "A holding company, so the main method is a sum of the parts, alongside P/E, justified P/B, residual income and a dividend model on owners' figures, all at the 14.4% cost of equity. No whole-company DCF: minorities own about 48% of group equity. Growth check: assumed 4% / 5% / 6% against −1.7% supported by 2025/26 reinvestment (distorted by Rs 7.7bn of working capital released, reversed in the first half) and 6.5% on the retention route (74.8% of profit kept × 8.7% ROE), so all three scenarios are within 2 points of the retention-based rate. The bull values of P/E and residual income are high because a 17% ROE on a 12.9% cost of equity compounds for a long time; the 30/50/20 weights keep them in proportion.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.60)",
+        "bear": "15.9%",
+        "base": "14.4%",
+        "bull": "12.9%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 95",
+        "base": "Rs 112",
+        "bull": "Rs 125"
+      },
+      {
+        "label": "Long-run ROE / growth",
+        "bear": "11% / 4%",
+        "base": "14% / 5%",
+        "bull": "17% / 6%"
+      },
+      {
+        "label": "Dividend next year",
+        "bear": "Rs 12.00",
+        "base": "Rs 13.50",
+        "bull": "Rs 15.00"
+      },
+      {
+        "label": "Listed subsidiaries vs March 2026 price",
+        "bear": "−15%",
+        "base": "Same",
+        "bull": "+10%"
+      },
+      {
+        "label": "Goodhope at times its book",
+        "bear": "0.8x",
+        "base": "1.1x",
+        "bull": "1.4x"
+      },
+      {
+        "label": "Holding-company discount",
+        "bear": "20%",
+        "base": "10%",
+        "bull": "0%"
+      }
+    ],
+    "averages": {
+      "bear": 392.67,
+      "base": 626.42,
+      "bull": 1021.05
+    },
+    "common": "Five methods, weighted bear 30 / base 50 / bull 20. Shares 196.39mn; NAV Rs 579.81 (30 Sep 2026). Palm oil prices and Indonesian land rules are the biggest swing factors."
+  },
+  "sensitivity": {
+    "title": "Sum of the parts, base case, Rs per share",
+    "rowLabel": "Holding-company discount",
+    "columnLabel": "Goodhope valued at (times its book)",
+    "rows": [
+      "0%",
+      "10%",
+      "20%"
+    ],
+    "columns": [
+      "0.8x",
+      "1.1x",
+      "1.4x"
+    ],
+    "values": [
+      [
+        607.6,
+        678.3,
+        749.0
+      ],
+      [
+        546.8,
+        610.5,
+        674.1
+      ],
+      [
+        486.1,
+        542.6,
+        599.2
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Listed stakes at their 31 March 2026 prices in every cell. Each 0.1x on Goodhope's multiple moves Carsons by about Rs 21–24 a share. Even with no discount and Goodhope at 1.4x, the parts are about Rs 749, close to the Rs 729.50 price."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 540.0
+      },
+      {
+        "shares": 150,
+        "maxPrice": 505.0
+      },
+      {
+        "shares": 150,
+        "maxPrice": 476.0
+      }
+    ],
+    "averagePrice": 510.3,
+    "totalCost": 255150,
+    "note": "About Rs 255,150 in total, against Rs 364,750 at Rs 729.50.",
+    "realism": "Not realistic soon. Rs 540 needs a 26% fall; the share traded Rs 648.00–864.00 between April and September 2026. It was last below Rs 540 in mid-2025 (2025/26 low Rs 385, before the plantation profits rose). A fall in palm oil prices, a drought-hit crop or more Indonesian land action could bring it there."
+  },
+  "changeMyView": {
+    "higher": [
+      "Palm oil prices staying high and the drought passing without a big crop loss: base EPS of Rs 125+ would lift every earnings method.",
+      "Lion Brewery and Ceylon Beverage prices well above their March 2026 levels (they're Rs 345 a share of the parts).",
+      "A clear end to Indonesia's forest-land actions, which would justify Goodhope above 1.4x its book.",
+      "A higher payout from the holding company.",
+      "A lower beta once Damodaran's file and local 5-year betas can be checked; lower bond yields."
+    ],
+    "lower": [
+      "More land repossessed or new fines in Indonesia (the 2025/26 fine was about Rs 72 a share to owners).",
+      "A fall in CPO prices or a big drought-driven crop drop in the next two quarters.",
+      "Another excise increase that Lion can't pass on.",
+      "Poor returns on the Rs 20bn Cargills and C T Holdings stakes, or more borrowing to fund such deals.",
+      "A fall in Bukit Darah's price (the company's largest share holding is in its own parent)."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the annual report to March 2026 and the interim reports to June and September 2026. The interim figures are unaudited, the price is the 30 September last trade, the listed subsidiaries are at March 2026 prices and the beta is provisional, so check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-05",
+    "source": "Annual Report 2025/26: Chairman's reflections (pp. 4–7) and financial review (pp. 28–33); progress from the interim to 30 September 2026 (pp. 1–2). Page numbers are the printed ones. There is no separate CEO's review, and no earlier annual report was read, so the track record checks this year's plans against the half-year figures.",
+    "takeaway": "Management says the core businesses earned more (core profit +21%) despite the Rs 28.3bn Indonesian fine, and is now putting cash into long-term stakes in other Sri Lankan companies (Rs 20bn in Cargills and C T Holdings) rather than paying it out.",
+    "said": [
+      {
+        "text": "Core profit before tax Rs 59.2bn, up 21%, before the Indonesian fine, write-offs and fair value items; reported EPS Rs 46.35.",
+        "ref": "AR pp. 5, 32"
+      },
+      {
+        "text": "Indonesian regulators repossessed some plantation land and imposed an administrative fine; the fine has been paid in full and the land written off (Rs 4.4bn).",
+        "ref": "AR pp. 5, 156"
+      },
+      {
+        "text": "Beer taxes have risen 74% in two years, weighing on local demand; exports to Africa and South Asia helped (export revenue +57%).",
+        "ref": "AR pp. 5, 29"
+      },
+      {
+        "text": "The group moved from net debt of Rs 8.5bn to net cash of Rs 11.7bn (counting deposits), led by beer cash.",
+        "ref": "AR p. 31"
+      },
+      {
+        "text": "Dividends of Rs 5.27 and Rs 7.40 for 2025/26, a payout of 148% of the company's own profit.",
+        "ref": "AR p. 5"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Plantations: secure and develop plantable land in existing concessions and grow external crop through smallholder partnerships.",
+        "ref": "AR p. 5"
+      },
+      {
+        "text": "Oils and fats: move further into higher-value specialty fats, dairy, confectionery and bakery, and expand manufacturing.",
+        "ref": "AR pp. 5, 29"
+      },
+      {
+        "text": "Beer: growth through the core brands, adjacent categories and international expansion.",
+        "ref": "AR p. 6"
+      },
+      {
+        "text": "Investments: look for meaningful long-term stakes in quality businesses.",
+        "ref": "AR p. 6"
+      },
+      {
+        "text": "Pegasus Reef Hotel: finish repositioning as a city beach resort.",
+        "ref": "AR p. 6"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capital expenditure, 72.3% in plantations (replanting 4,094 ha, 1,700 ha of new smallholder planting).",
+        "amount": "Rs 17.7bn in 2025/26",
+        "ref": "AR pp. 29, 32"
+      },
+      {
+        "text": "Stakes in Cargills (Ceylon) PLC and C T Holdings PLC, held at fair value through other comprehensive income.",
+        "amount": "Rs 20.05bn in H1 2026/27",
+        "ref": "Interim p. 1"
+      },
+      {
+        "text": "Capital expenditure contracted but not yet spent.",
+        "amount": "Rs 6.96bn at 30 Sep 2026",
+        "ref": "Interim p. 20"
+      },
+      {
+        "text": "Beer capex fell about 23% after major brewing projects were completed.",
+        "amount": null,
+        "ref": "AR p. 32"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Grow external crop through smallholder partnerships",
+        "result": "Behind so far: externally purchased crop and own crop (−4%) both fell in a drought; CPO sales volume −8% in H1 2026/27",
+        "status": "too-early",
+        "ref": "Interim p. 1"
+      },
+      {
+        "promise": "Oils and fats: grow higher-value segments",
+        "result": "H1 revenue +13% to Rs 48.6bn, PBT +52% to Rs 2.77bn",
+        "status": "on-track",
+        "ref": "Interim pp. 1, 16"
+      },
+      {
+        "promise": "Beer: growth through exports and innovation",
+        "result": "H1 revenue +13% to Rs 74.2bn but PBT only +3% to Rs 10.03bn",
+        "status": "on-track",
+        "ref": "Interim pp. 1, 17"
+      },
+      {
+        "promise": "Acquire meaningful long-term stakes in quality businesses",
+        "result": "Rs 20.05bn invested in Cargills and C T Holdings in H1",
+        "status": "done",
+        "ref": "Interim p. 1"
+      },
+      {
+        "promise": "Pegasus Reef Hotel repositioning",
+        "result": "Occupancy 61% (51%), revenue +27% to Rs 508mn, loss before tax cut to Rs 13.6mn",
+        "status": "on-track",
+        "ref": "Interim p. 2"
+      },
+      {
+        "promise": "Preserve financial strength",
+        "result": "Net debt (cash only) rose from Rs 10.1bn in March to Rs 21.1bn in September as current borrowings rose to Rs 34.2bn to fund the new stakes",
+        "status": "too-early",
+        "ref": "Interim p. 9"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 21–22 (top 20, directors, public holding); compared with the interim to 30 June 2026, p. 18. The annual report's text has no top-20 list.",
+    "takeaway": "Bukit Darah PLC (45.68%) controls the company; with Tower Investments, Fulcrum, Portelet, Newgreens, Mr V. Nataraj and other related holders, only 13.93% is public. No top-20 holder bought or sold between June and September 2026.",
+    "groups": [
+      {
+        "name": "Bukit Darah PLC (parent)",
+        "pct": 45.68
+      },
+      {
+        "name": "Other holders not counted as public (100 − 45.68 − 13.93)",
+        "pct": 40.39
+      },
+      {
+        "name": "Public",
+        "pct": 13.93
+      }
+    ],
+    "publicFloat": 13.93,
+    "publicHolders": 2319,
+    "publicHoldersPrev": 2286,
+    "directors": [
+      {
+        "name": "Mr. W. M. R. S. Dias (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "Mr. H. Selvanathan (Deputy Chairman)",
+        "shares": 76852
+      },
+      {
+        "name": "Mr. M. Selvanathan",
+        "shares": 1805146
+      },
+      {
+        "name": "Mr. S. K. Shah",
+        "shares": 0
+      },
+      {
+        "name": "Mr. A. S. Amaratunga",
+        "shares": 0
+      },
+      {
+        "name": "Ms. S. Selvanathan",
+        "shares": 0
+      },
+      {
+        "name": "Mr. M. M. Murugappan",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Y. H. Ong",
+        "shares": 0
+      },
+      {
+        "name": "Mr. G.C. Jayaweera",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Bukit Darah PLC A/C No. 2",
+        "shares": 89706431,
+        "pct": 45.68,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Tower Investments (Pvt) Ltd",
+        "shares": 21076622,
+        "pct": 10.73,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Fulcrum (Private) Limited",
+        "shares": 19231059,
+        "pct": 9.79,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Portelet Limited",
+        "shares": 14747670,
+        "pct": 7.51,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Newgreens Limited",
+        "shares": 14747670,
+        "pct": 7.51,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. V. Nataraj",
+        "shares": 10890332,
+        "pct": 5.55,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Employees Provident Fund",
+        "shares": 5602586,
+        "pct": 2.85,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Goodhope Holdings (Pvt) Limited",
+        "shares": 2265665,
+        "pct": 1.15,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "GF Capital Global Limited",
+        "shares": 1885341,
+        "pct": 0.96,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. M. Selvanathan",
+        "shares": 1805146,
+        "pct": 0.92,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Ceylon Securities and Investments (Private) Limited",
+        "shares": 1606251,
+        "pct": 0.82,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Skan Investments (Pvt) Limited",
+        "shares": 1561015,
+        "pct": 0.79,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mrs. M.N.C. Pellizzari",
+        "shares": 939801,
+        "pct": 0.48,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Auerbach Grayson and Company LLC",
+        "shares": 808035,
+        "pct": 0.41,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Satish Selvanathan",
+        "shares": 703348,
+        "pct": 0.36,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Interkrish Investment Company (Pvt) Limited",
+        "shares": 603685,
+        "pct": 0.31,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Krish Investments Company (Pvt) Ltd",
+        "shares": 492242,
+        "pct": 0.25,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mrs. M.L. De Silva",
+        "shares": 298809,
+        "pct": 0.15,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sisira Investors Limited",
+        "shares": 298809,
+        "pct": 0.15,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Hatton National Bank PLC - Senfin Growth Fund",
+        "shares": 295777,
+        "pct": 0.15,
+        "change": 0,
+        "new": false,
+        "note": null
+      }
+    ],
+    "gone": []
+  },
+  "fullText": "**Summary**\n\nCarson Cumberbatch PLC (CARS.N0000) is a holding company, 45.68% owned by its parent Bukit Darah PLC. Its value sits in four places: 53.33% of Goodhope Asia Holdings (unlisted: oil palm plantations in Indonesia and an oils and fats refiner in Malaysia), 75.62% of Ceylon Beverage Holdings plus a direct stake that together give it 60.57% of Lion Brewery, 68.26% of Ceylon Guardian Investment Trust (a listed share portfolio), and smaller stakes in Pegasus Reef Hotel and office property. The company also holds shares in its own parent, Bukit Darah.\n\n2025/26 was distorted by a Rs 28.28bn administrative fine in Indonesia, imposed under new rules on plantation land classed as forest (paid in full), and Rs 5.6bn of write-offs on the land taken back. Reported EPS fell to Rs 46.35 (Rs 88.84), but the company's own core profit before tax rose 21% to Rs 59.2bn. The first half of 2026/27 looks normal again: EPS Rs 55.89 (Rs 60.97, which had larger share-price gains), and the September quarter Rs 30.96 (+14%). NAV is Rs 579.81.\n\nAt Rs 729.50 (last trade, 30 September 2026) the share is 1.26x NAV and about 6.5x the Rs 112 EPS this year looks likely to bring. That is cheap on the face of it, but three things hold the value down: plantation profits follow palm oil prices, which are high now, and the company warns a drought will cut crop; Indonesian land rules have already cost about Rs 72 a share; and minorities own nearly half of the group, so only part of its cash reaches Carsons' shareholders (dividends are about 11% of earnings). On five methods the fair value is about **Rs 635**; buy at up to **Rs 540**, strong buy under **Rs 476**. The business passes all four tests, so it's on the **watch list (category 2)**.\n\n**Valuation table**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Sum of the parts | 432.95 | 610.47 | 783.57 | 591.83 |\n| P/E | 508.02 | 765.96 | 1,172.21 | 769.83 |\n| Justified P/B | 341.06 | 555.14 | 924.33 | 564.75 |\n| Residual income | 343.60 | 651.54 | 1,311.15 | 691.08 |\n| Dividend model | 337.73 | 548.98 | 913.99 | 558.61 |\n| **Fair value** | | | | **635.22** |\n\nBuy price (fair value less 15%): Rs 539.94. Strong buy (less 25%): Rs 476.42.\n\n**The results**\n\n- Six months to 30 September 2026: revenue Rs 192.99bn (+10%), profit from operations Rs 35.03bn (+6%), profit before tax Rs 32.54bn (−4%, because fair value gains on shares fell from Rs 3.08bn to Rs 0.03bn), profit to owners Rs 10.98bn, EPS Rs 55.89.\n- By business (profit before tax, half year): plantations Rs 19.09bn (Rs 18.29bn) with CPO prices up 11% but sales volume down 8%; oils and fats Rs 2.77bn (+52%); beer Rs 10.03bn (+3%) on revenue +13%; portfolio Rs 0.58bn (Rs 4.05bn).\n- 2025/26: revenue Rs 349.1bn (+8%), profit from operations Rs 29.1bn (−45%) after the fine; EBITDA Rs 46.2bn; owners' profit Rs 9.10bn.\n- Cash: operating cash Rs 42.73bn in 2025/26 even after paying the fine, but only Rs 14.57bn in the first half of 2026/27 as stock and receivables rose Rs 14.4bn and tax paid was Rs 10.37bn. The group then spent Rs 20.05bn on stakes in Cargills (Ceylon) and C T Holdings, and current borrowings rose from Rs 24.4bn to Rs 34.2bn. Net debt (cash only) is Rs 21.06bn, 0.18x owners' equity.\n\n**Assumptions and why**\n\n- **Cost of equity 14.4%** (bear 15.9%, bull 12.9%): 8.24% risk-free + beta 0.60 × 10.28%. The beta weights the businesses by first-half profit (plantations 59%, beer 31%, oils and fats 9%) using Damodaran-type sector betas found by web search, relevered for the group's modest debt. It is provisional: Damodaran's own file and local betas couldn't be reached.\n- **EPS to March 2027 Rs 95 / 112 / 125.** The first half gave Rs 55.89. The run-rate (September quarter × 4) is Rs 123.84, but that quarter is the seasonal crop peak, and the company says the July–September drought (rainfall about half of last year's) will cut crop in the coming months. Base Rs 112 is 9.6% below the run-rate.\n- **Long-run ROE 11% / 14% / 17%, growth 4% / 5% / 6%.** Return on equity averaged 15.2% over five years (12.9% to 20.0%), about 20% now. Growth check: 2025/26 reinvestment supports −1.7% (a year when Rs 7.7bn of working capital was released) and retained profit supports 6.5% even on that year's 8.7% ROE, so all three scenarios are within 2 points of the retention route. All growth rates are below the 12.24% bond yield.\n- **Sum of the parts**: the company's direct listed stakes at their 31 March 2026 market values (Rs 67.85bn, Rs 345 a share: Ceylon Beverage 42.36, Ceylon Guardian 12.64, Lion 11.37, Pegasus 1.48), Goodhope at 0.8 / 1.1 / 1.4 times Carsons' Rs 46.29bn share of its book value (Rs 236 a share), the company's other shares at Rs 19.10bn (mostly Bukit Darah), less Rs 4.65bn of company debt and a 20% / 10% / 0% holding discount. Newer prices for the listed subsidiaries couldn't be fetched.\n- **Dividends** Rs 12.00 / 13.50 / 15.00 next year (Rs 12.67 declared for 2025/26), growing 4 / 5 / 6%.\n\n**Reinvestment and capex**\n\nCapex booked was Rs 17.67bn in 2025/26 against depreciation of Rs 11.99bn; 72% went into plantations, mostly replanting old palms (4,094 ha) and new smallholder planting (1,700 ha). That is mainly spending to keep and renew the estates rather than to expand them. Beer capex fell by about 23% after the big brewing projects were finished. Rs 6.96bn of capex was contracted at September 2026. There is no whole-company DCF: minorities own about 48% of the group's equity, so the earnings methods use owners' EPS and NAV.\n\n**Business tests (4 of 4)**\n\n- Return on equity: pass on the five-year average of 15.2%, and about 20% now. 2025/26 was 8.68% because of the fine.\n- Debt: pass. Net debt is 0.18x owners' equity and under 0.5x EBITDA.\n- Steady profit: pass. There's been a profit every year, but EPS has swung between Rs 37 and Rs 89 with palm oil prices.\n- Cash: pass. Operating cash has been well above profit (Rs 42.7bn against Rs 18.4bn in 2025/26).\n\n**Health checks**\n\nWorked out by scripts/scores.py for 2025/26 against 2024/25: Piotroski F-score 6 of 9 (amber; profit and returns fell because of the one-off fine), Altman Z″ 3.27 (green), Beneish M −2.88 (green). None is in the red zone.\n\n**Buy plan for 500 shares**\n\n200 shares up to Rs 540, 150 up to Rs 505, 150 up to Rs 476: about Rs 255,150 in total (average Rs 510), against Rs 364,750 at today's Rs 729.50. This isn't realistic soon. Rs 540 is 26% below the price, and the share traded between Rs 648 and Rs 864 from April to September 2026. It was last that low in mid-2025, before plantation profits recovered.\n\n**What would change the view**\n\nHigher: palm oil prices staying high without a big drought loss; Lion and Ceylon Beverage prices well above their March levels; a clear end to Indonesia's land actions; a higher payout. Lower: more land taken back or further fines in Indonesia; a fall in CPO prices; another beer excise rise; poor returns on the Rs 20bn Cargills and C T Holdings stakes, or more debt for such deals; a fall in Bukit Darah's price, since the company's largest share holding is in its own parent.\n\n**Uncertain or missing**\n\nThe price is the 30 September last trade, and the listed subsidiaries are valued at 31 March prices: neither the CSE nor a current quote could be reached. The beta is provisional. Goodhope is unlisted and valued only from its book value. The annual report's text has no top-20 shareholder list, so the shareholder comparison is with June 2026. No report before 2025/26 was read; the earlier years come from the five-year summary.\n",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 15.9,
+      "base": 14.4,
+      "bull": 12.9
+    },
+    "wacc": {
+      "bear": 14.2,
+      "base": 12.9,
+      "bull": 11.6
+    },
+    "debtWeight": 12.8,
+    "shares": 196.386914,
+    "netDebt": 21.057,
+    "pe": {
+      "bear": {
+        "eps": 95,
+        "roe": 11,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 112,
+        "roe": 14,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 125,
+        "roe": 17,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "pb": {
+      "book": 579.81,
+      "bear": {
+        "roe": 11,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 14,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 579.81,
+      "payout": 12,
+      "roeStart": 19,
+      "bear": {
+        "roe": 11,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 14,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "payout": "valuationInputs: Payout",
+        "roeStart": "valuationInputs: ROE now",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 12.0,
+        "eps": 95,
+        "growth": 4,
+        "roe": 11,
+        "longRun": 4
+      },
+      "base": {
+        "dividend": 13.5,
+        "eps": 112,
+        "growth": 5,
+        "roe": 14,
+        "longRun": 5
+      },
+      "bull": {
+        "dividend": 15.0,
+        "eps": 125,
+        "growth": 6,
+        "roe": 17,
+        "longRun": 6
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "eps": "valuationInputs: EPS to March 2027",
+        "growth": "valuationInputs: Growth check",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "netDebt": "latest.netDebt"
+    }
+  }
+}
