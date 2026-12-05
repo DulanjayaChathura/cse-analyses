@@ -12,32 +12,31 @@
       "label": "Voting"
     }
   ],
-  "analysisDate": "2026-11-14",
+  "analysisDate": "2026-12-05",
   "resultsCovered": {
-    "label": "Six months to 30 September 2026",
+    "label": "First half of 2026/27 (six months to 30 September 2026)",
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual report 2024/25",
-      "Annual report 2025/26",
-      "Interim reports to 31 Dec 2025, 31 Mar 2026, 30 Jun 2026 and 30 Sep 2026"
+      "Annual Report 2025/26 (audited)",
+      "Interim financial statements to 30 Jun 2026 and 30 Sep 2026"
     ]
   },
   "price": {
-    "value": 236.25,
-    "date": "2026-11-13",
+    "value": 229.5,
+    "date": "2026-12-04",
     "source": "CSE closing price",
-    "note": "April–September 2026 range Rs 214.00–244.00 (July–September Rs 222.00–240.00); Rs 225.50 at 30 September."
+    "note": "Range since April 2026 Rs 214.00–244.00 (Q1 high 244.00, low 214.00; Q2 high 240.00, low 222.00); year-end prices Rs 137.00 (March 2025) and Rs 215.00 (March 2026)."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "Profit nearly doubled in the half year, but returns are still modest and debt keeps rising",
-    "text": "Hayleys PLC (HAYL.N0000) is Sri Lanka's largest diversified group, with businesses from gloves and activated carbon to Singer, shipping and plantations. Profit kept growing in the September 2026 quarter: profit attributable rose 66% to Rs 3.96bn, and for the six months it nearly doubled to Rs 7.53bn (EPS Rs 9.55 against Rs 5.19). At Rs 236.25 the share trades at 1.5x its NAV of Rs 153.11 and 10.2x trailing earnings. But the group's return on equity has averaged only about 11% over ten years (12.4% last year, about 13% annualised this half), and borrowings climbed again to about Rs 334bn as it spent Rs 43.6bn on new plant in six months. With higher profit estimates, the methods now put fair value at about Rs 151 (was Rs 138), so the price is about 56% above it. I'd buy at up to about Rs 128 and treat under Rs 113 as a strong buy."
+    "headline": "Growing fast, but on borrowed money: at Rs 229.50 the share is well above a fair value of about Rs 81; buy only at Rs 68.90 or lower",
+    "text": "Hayleys (HAYL.N0000) is one of Sri Lanka's largest groups: Singer and Singer Finance, Hayleys Advantis logistics, Haycarb activated carbon, Dipped Products gloves, agriculture, plantations, textiles, Alumex, solar and wind power, and hotels. Profit is growing: earnings per share were Rs 9.55 in the half to September 2026 against Rs 5.19 a year earlier, and Rs 23.07 over twelve months (return on equity 16.0%). But the growth is being paid for with debt. Operating cash flow was minus Rs 17.1bn in 2025/26, capital spending was Rs 43.6bn in the last six months alone, and borrowings including leases rose to Rs 334bn, against owners' equity of Rs 122bn; interest cover is 1.37x on the company's own figure. That gearing gives a high required return of 22.8% (beta 1.42), and at that rate the five methods give a fair value of about Rs 81 (Rs 81.03). Buy up to Rs 68.88, strong buy at Rs 60.77 or less. The share trades at 1.50x NAV and about 9.9x twelve-month earnings, 183% above the fair value. The fair value is down from Rs 151 mainly because the required return is now worked out the site's standard way (CAPM with a geared beta, 22.8% instead of 16% typed by hand) and the hand-picked P/E of 8–12x is replaced by the P/E these returns justify. It still passes only one of the four business tests: category 3, avoid for now (unchanged)."
   },
   "valuation": {
-    "fairValue": 151.0,
-    "buyPrice": 128.35,
-    "strongBuyPrice": 113.25,
+    "fairValue": 81.03,
+    "buyPrice": 68.88,
+    "strongBuyPrice": 60.77,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -48,13 +47,13 @@
       "bull": 20
     },
     "nav": 153.11,
-    "note": "Fair value weights the bear/base/bull averages of the three methods 30/50/20 (about 1.0x NAV). No sum of the parts was done."
+    "note": "Average of five methods, each weighted bear 30 / base 50 / bull 20: four from scripts/valuation.py (price to book, residual income, P/E, dividends) at a 22.8% cost of equity, and price to NAV on the share's own history by hand. About 0.53x NAV."
   },
   "dividend": {
     "perShare": 6.0,
     "label": "for 2025/26",
-    "source": "Annual Report 2025/26, Ten year summary (p. 488)",
-    "note": "No interim dividend was declared with the September 2026 results."
+    "source": "Annual Report 2025/26, p. 36 and p. 488 (interim dividend of Rs 6 a share)",
+    "note": "No interim dividend for 2026/27 had been declared by 30 September 2026."
   },
   "keyMetrics": [
     {
@@ -68,26 +67,27 @@
       "id": "pnav",
       "label": "Price to NAV",
       "value": 1.5,
-      "unit": "x"
+      "unit": "x",
+      "note": "At Rs 229.50"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 10.2,
+      "value": 9.9,
       "unit": "x",
-      "note": "Trailing EPS Rs 23.07"
+      "note": "Twelve-month EPS Rs 23.07"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 12.4,
+      "value": 16.0,
       "unit": "%",
-      "note": "Year to March 2026; about 13% annualised for April–September 2026; ten-year average about 11%"
+      "note": "Twelve months to Sep 2026; 12.4% in 2025/26"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield",
-      "value": 2.5,
+      "value": 2.6,
       "unit": "%",
       "note": "Rs 6.00 for 2025/26"
     },
@@ -95,50 +95,51 @@
       "id": "payout",
       "label": "Payout ratio",
       "value": 32,
-      "unit": "%"
+      "unit": "%",
+      "note": "2025/26, company figure (p. 488)"
     },
     {
       "id": "netDebtEquity",
       "label": "Net debt / equity",
-      "value": 1.5,
+      "value": 2.22,
       "unit": "x",
-      "note": "September 2026, including minority interests; part funds Singer's lending"
+      "note": "30 Sep 2026: Rs 270.7bn against owners' equity Rs 121.7bn (1.47x including minorities)"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Required return",
+      "value": 22.8,
+      "unit": "%",
+      "note": "Beta 1.42"
     },
     {
       "id": "revenueGrowth",
-      "label": "Revenue growth",
+      "label": "Revenue growth (H1)",
       "value": 33,
       "unit": "%",
-      "note": "April–September 2026 (29% in the September quarter); 19% in the year to March 2026"
-    },
-    {
-      "id": "marketCap",
-      "label": "Market cap",
-      "value": 188,
-      "unit": "Rs bn",
-      "display": "~Rs 188bn"
+      "note": "Rs 358.0bn, continuing operations"
     }
   ],
   "highlights": [
     {
-      "title": "Six months to 30 September 2026 (group, unaudited)",
-      "text": "Revenue rose 33% to Rs 358.0bn and profit attributable rose 93% to Rs 7.53bn. EPS was Rs 9.55 against Rs 5.19 (Rs 10.07 from continuing operations)."
+      "title": "First half of 2026/27 (unaudited)",
+      "text": "Revenue up 33% to Rs 358.0bn; operating profit up 54% to Rs 31.0bn; profit before tax up 49% to Rs 21.3bn. Profit to shareholders Rs 7.53bn (EPS Rs 9.55) against Rs 3.90bn (Rs 5.19). The September quarter alone earned Rs 5.02 a share (Rs 3.18)."
     },
     {
-      "title": "September 2026 quarter",
-      "text": "Revenue up 29% to Rs 178.7bn, profit attributable up 66% to Rs 3.96bn, EPS Rs 5.02 against Rs 3.18. Transport and logistics, purification (Haycarb), gloves and Singer led."
+      "title": "What drove it",
+      "text": "Transportation & Logistics segment result more than doubled to Rs 7.24bn (Rs 3.09bn); Consumer & Retail (Singer) rose to Rs 8.77bn (Rs 6.13bn); Purification (Haycarb) to Rs 4.61bn (Rs 2.41bn); Hand Protection to Rs 3.25bn (Rs 2.17bn)."
     },
     {
-      "title": "Interest costs",
-      "text": "Finance costs rose 89% to Rs 16.2bn in the half year as borrowings grew; operating profit covers them about 1.9x."
+      "title": "What held it back",
+      "text": "Finance costs rose 89% to Rs 16.2bn and took most of the gain: net finance cost Rs 9.24bn against Rs 5.63bn. Plantations fell to Rs 0.57bn (Rs 0.71bn). The Maldives hotel, sold in June 2026, still lost Rs 0.42bn."
     },
     {
-      "title": "Heavy and rising debt",
-      "text": "Borrowings about Rs 334bn (Rs 305bn in June, Rs 290bn in March) against equity of Rs 184bn; Rs 43.6bn spent on property, plant and equipment in six months."
+      "title": "Cash and debt",
+      "text": "Operating cash Rs 7.3bn after minus Rs 17.1bn for 2025/26; capital spending Rs 43.6bn in six months (Rs 10.4bn a year earlier); inventories up Rs 29.1bn. Borrowings including leases Rs 334.4bn (Rs 289.7bn in March) less cash Rs 63.7bn: net debt Rs 270.7bn. The Rs 9bn rights issue was allotted in April."
     },
     {
-      "title": "Maldives hotel sold",
-      "text": "The sale was completed in June 2026, bringing in Rs 5.4bn; its loss this half was Rs 0.42bn."
+      "title": "Health checks",
+      "text": "Altman Z″ 1.71 (grey zone: thin working capital and equity small against liabilities). Beneish −1.88 (borderline): seven of eight checks normal, but accruals are high because 2025/26 profit was not backed by operating cash. Piotroski not worked out: total assets for March 2024 is not printed in the reports read."
     }
   ],
   "history": {
@@ -164,12 +165,12 @@
           23.07
         ],
         "notes": [
+          "Split-adjusted",
+          "Split-adjusted",
+          "Split-adjusted",
           null,
-          null,
-          null,
-          null,
-          null,
-          "Trailing"
+          "Continuing operations Rs 20.34",
+          "Twelve months to Sep 2026"
         ]
       },
       {
@@ -182,7 +183,7 @@
           8.6,
           14.4,
           12.4,
-          null
+          16.0
         ],
         "notes": [
           null,
@@ -190,28 +191,28 @@
           null,
           null,
           null,
-          null
+          "Twelve months to Sep 2026"
         ]
       },
       {
-        "id": "dps",
-        "label": "Dividend per share",
-        "unit": "Rs",
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
         "values": [
-          4.0,
-          5.35,
-          5.35,
-          6.0,
-          6.0,
-          null
+          3.12,
+          3.3,
+          8.94,
+          7.65,
+          11.49,
+          9.9
         ],
         "notes": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "Year-end",
+          "Year-end",
+          "Year-end",
+          "Year-end",
+          "Year-end",
+          "At Rs 229.50"
         ]
       },
       {
@@ -241,78 +242,90 @@
     {
       "method": "NAV",
       "value": "Rs 153.11",
-      "reading": "The price is 1.5x NAV."
+      "reading": "30 Sep 2026. The price is 1.50x NAV, against 0.68–1.42x at the last five year-ends (1.42x in March 2026 after a strong year for the share)."
     },
     {
       "method": "Return on equity",
-      "value": "12.4%",
-      "reading": "Year to March 2026 (14.4% in 2024/25); about 13% annualised for April–September 2026; about 11% on average over ten years."
+      "value": "16.0%",
+      "reading": "Twelve months to Sep 2026; 12.4% in 2025/26, 14.4% in 2024/25 and 8.6% in 2023/24. Above 20% only in 2021/22 and 2022/23."
     },
     {
       "method": "P/E",
-      "value": "10.2x",
-      "reading": "On trailing EPS of Rs 23.07. Year-end P/E 11.5x (2026), 7.7x (2025)."
+      "value": "9.9x",
+      "reading": "On twelve-month EPS of Rs 23.07 (Rs 20.08 on Q2 × 4). The P/E a 14% ROE and 22.8% required return justify is about 3.4x."
     },
     {
       "method": "Dividends",
-      "value": "2.5% yield",
-      "reading": "Rs 6.00 a year for two years, about a third of profit. No interim declared yet for 2026/27."
+      "value": "2.6% yield",
+      "reading": "Rs 6.00 for 2025/26, the same as 2024/25; payout 32%. No interim declared yet for 2026/27. Dividends are not covered by cash after maintenance capex."
     },
     {
       "method": "Debt",
-      "value": "About Rs 334bn borrowings",
-      "reading": "Against Rs 184bn of equity and Rs 64bn of cash and deposits; finance costs up 89% in the half year."
+      "value": "Net debt 2.2x owners' equity",
+      "reading": "Rs 334.4bn of borrowings including leases against Rs 63.7bn of cash. Net debt about 3.7x twelve-month EBITDA (code-worked, Rs 73.3bn); interest cover 1.37x on the company's figure."
     }
   ],
   "models": [
     {
       "id": "pb",
       "name": "Justified price to book",
-      "bear": 61.2,
-      "base": 114.8,
-      "bull": 191.4,
-      "weighted": 114.0,
-      "comment": "Base-case ROE of 13.5% is below the 16% cost of equity, so value is below book."
-    },
-    {
-      "id": "pe",
-      "name": "P/E method",
-      "bear": 160.0,
-      "base": 230.0,
-      "bull": 300.0,
-      "weighted": 223.0,
-      "comment": "The most generous: EPS for the year to March 2027 (Rs 9.55 already earned in the first half) times 8 / 10 / 12."
+      "bear": 47.6,
+      "base": 72.91,
+      "bull": 107.07,
+      "weighted": 72.15,
+      "comment": "Book Rs 153.11 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 11% / 14% / 17%, growth 5% / 6% / 7%, cost of equity 24.3% / 22.8% / 21.3% (0.31x / 0.48x / 0.70x book). Harsh, because ROE stays below the required return."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 60.7,
-      "base": 113.7,
-      "bull": 204.7,
-      "weighted": 116.0,
-      "comment": "ROE of 13% / 15% / 17% moving to its long-run level over 10 years."
+      "bear": 45.89,
+      "base": 63.69,
+      "bull": 91.53,
+      "weighted": 63.92,
+      "comment": "Book Rs 153.11 plus profit above the 22.8% required return: ROE moves from the twelve-month 16.0% to 11% / 14% / 17% over ten years, 32% paid out, then excess returns grow at 5% / 6% / 7%. Negative excess returns pull it below book."
+    },
+    {
+      "id": "pe",
+      "name": "Justified P/E",
+      "bear": 56.52,
+      "base": 74.83,
+      "bull": 98.72,
+      "weighted": 74.11,
+      "comment": "2026/27 EPS Rs 20 / 22 / 24 at the justified forward P/E (1 − g ÷ ROE) ÷ (cost of equity − g): 2.8x / 3.4x / 4.1x. Base 4.6% below the Rs 23.07 twelve-month run-rate. Replaces the 8–12x picked by hand on 14 Nov, which these returns don't justify."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model (two-stage)",
+      "bear": 40.84,
+      "base": 57.71,
+      "bull": 80.35,
+      "weighted": 57.18,
+      "comment": "Dividend Rs 6.00 / 6.50 / 7.00 next year, growing 4% / 7% / 9% for five years (within the 8.4% the kept profit supports), then the stable payout 1 − g ÷ ROE on EPS growing at 5% / 6% / 7%, at the cost of equity. The dividend is at risk: it was not covered by cash after maintenance capex in 2025/26."
+    },
+    {
+      "id": "pnav",
+      "name": "Price to NAV (history)",
+      "bear": 107.18,
+      "base": 137.8,
+      "bull": 183.73,
+      "weighted": 137.8,
+      "comment": "NAV Rs 153.11 × 0.70x / 0.90x / 1.20x, from year-end price ÷ NAV of 0.86x, 0.68x, 0.77x, 1.10x and 1.42x for 2021/22–2025/26. A market-relative check by hand, not a value from returns."
     }
   ],
-  "modelsNote": "Hayleys pays out about a third of its profit, so a dividend model understates it, and working capital and Singer's lending swamp its cash flow, so a cash-flow DCF isn't reliable. No sum of the parts was done using its listed subsidiaries' market prices.",
+  "modelsNote": "Four methods computed by scripts/valuation.py from modelInputs at a 22.8% cost of equity, plus price to NAV on the share's own history by hand. No whole-company DCF: operating cash flow was negative in 2025/26 (minus Rs 17.1bn) because Singer Finance's lending and Singer's credit sales sit in working capital, so cash flow doesn't measure the business. No sum of the parts using listed subsidiaries' prices was done. Growth check: the calculator's supported growth (36.3%) is distorted by the Rs 77bn rise in working capital, most of it loans and stock; the equity route (68% of profit kept × 12.4% ROE = 8.4%) is used instead, and the 4% / 7% / 9% dividend growth is within it. Ratio check (docs/ratio-ranges.md): beta 1.42 in range; cost of equity 22.8% just above the 12–22% range because the group is heavily geared (net debt 1.1x its equity at market value with minorities); ROE below 15% explained in the Long-run ROE input; cost of debt 6.6% looks low against the 12.24% bond yield (interest paid of Rs 16.4bn against average borrowings that grew 42% in the year, plus cheaper dollar loans abroad), so WACC (11.6%) is shown for reference only; net debt to EBITDA 3.7x, above 3x. Base EPS is 4.6% below the run-rate, within the 10% rule.",
   "scenarios": {
     "assumptions": [
       {
         "label": "Cost of equity",
-        "bear": "17.5%",
-        "base": "16%",
-        "bull": "15%"
+        "bear": "24.3%",
+        "base": "22.8%",
+        "bull": "21.3%"
       },
       {
         "label": "Long-run ROE",
-        "bear": "10%",
-        "base": "13.5%",
+        "bear": "11%",
+        "base": "14%",
         "bull": "17%"
-      },
-      {
-        "label": "Return on equity path",
-        "bear": "13% falling to 10%",
-        "base": "15% falling to 13.5%",
-        "bull": "17% staying at 17%"
       },
       {
         "label": "Long-term growth",
@@ -321,132 +334,620 @@
         "bull": "7%"
       },
       {
-        "label": "EPS to March 2027 × P/E",
-        "bear": "20 × 8",
-        "base": "23 × 10",
-        "bull": "25 × 12"
+        "label": "EPS 2026/27",
+        "bear": "Rs 20",
+        "base": "Rs 22",
+        "bull": "Rs 24"
+      },
+      {
+        "label": "Dividend next year, then growth for 5 years",
+        "bear": "Rs 6.00, 4%",
+        "base": "Rs 6.50, 7%",
+        "bull": "Rs 7.00, 9%"
+      },
+      {
+        "label": "Price to NAV",
+        "bear": "0.70x",
+        "base": "0.90x",
+        "bull": "1.20x"
       }
     ],
     "averages": {
-      "bear": 94.0,
-      "base": 152.8,
-      "bull": 232.0
+      "bear": 59.61,
+      "base": 81.39,
+      "bull": 112.28
     },
-    "common": "Sri Lankan government bonds yield about 11% (the interim report quotes 10.91–11.20% for comparable government securities at September 2026). Payout 32%. Per-share figures use 795mn shares."
+    "common": "Cost of equity = 8.24% risk-free + beta 1.42 × (4.2% mature premium + 6.08% Sri Lanka premium). Residual income starts from the twelve-month ROE of 16.0% with 32% paid out. NAV Rs 153.11 at 30 September 2026."
   },
   "sensitivity": {
-    "title": "Residual income base case, Rs per share",
+    "title": "Residual income, Rs per share",
     "rowLabel": "Cost of equity",
     "columnLabel": "Long-run ROE",
     "rows": [
-      "15%",
-      "16%",
-      "17.5%"
+      "21.3%",
+      "22.8%",
+      "24.3%"
     ],
     "columns": [
-      "10%",
-      "13.5%",
-      "17%"
+      "11%",
+      "14%",
+      "17%",
+      "20%",
+      "23%"
     ],
     "values": [
       [
-        63.7,
-        121.9,
-        201.5
+        53.92,
+        71.89,
+        92.8,
+        117.04,
+        145.01
       ],
       [
-        56.8,
-        106.7,
-        174.6
+        48.67,
+        63.69,
+        81.12,
+        101.25,
+        124.43
       ],
       [
-        48.7,
-        89.3,
-        143.9
+        44.34,
+        57.03,
+        71.7,
+        88.62,
+        108.03
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Today's price needs ROE of about 19–20% for many years at a 16% cost of equity."
+    "note": "Even a 23% long-run ROE gives about Rs 124 at a 22.8% required return; today's Rs 229.50 needs both a much higher ROE and a much lower required return (less debt)."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 151.0
+        "maxPrice": 81.0
       },
       {
         "shares": 150,
-        "maxPrice": 128.35
+        "maxPrice": 68.85
       },
       {
         "shares": 150,
-        "maxPrice": 113.25
+        "maxPrice": 60.75
       }
     ],
-    "averagePrice": 132.88,
-    "totalCost": 66440,
-    "note": "About Rs 66,440 in total, against Rs 118,125 at Rs 236.25.",
-    "realism": "Rs 151 needs about a 36% fall. Since April 2026 the share has traded between Rs 214 and Rs 244, so it is not likely soon; it would take a market fall or a profit setback."
+    "averagePrice": 71.28,
+    "totalCost": 35640,
+    "note": "About Rs 35,640 in total, against Rs 114,750 for 500 shares at Rs 229.50. Start only if the price falls into the tiers or debt falls enough to lower the required return.",
+    "realism": "Not realistic on today's market: the range since April 2026 is Rs 214–244, and the last year-end price near this level was Rs 72.00 in March 2023. Rs 68.88 is 70% below today's price. A falling debt load and a lower required return are the more likely route to a higher fair value."
   },
   "changeMyView": {
     "higher": [
-      "ROE staying above 15% for a full year (the trailing 12 months is close).",
-      "Borrowings falling once the new plant is paid for.",
-      "Lower interest rates.",
-      "Selling weaker businesses, as with the Maldives hotel.",
-      "A sum of the parts showing listed subsidiaries worth well above book."
+      "Borrowings falling once the current capex (glove plant, energy storage, wind and solar) is finished, lifting interest cover well above 2x.",
+      "ROE held above 16% for a full year without one-offs.",
+      "Operating cash flow covering capex and dividends again, as before 2024/25.",
+      "Lower interest rates or a lower Sri Lanka country premium, which would lower the required return.",
+      "A sum of the parts showing the listed subsidiaries (Haycarb, Dipped Products, Singer, Alumex and others) are worth far more than their book value."
     ],
     "lower": [
-      "A global slowdown hitting gloves, carbon and textile exports.",
-      "A stronger rupee cutting export profits.",
-      "Rising interest rates, with finance costs already up 89%.",
-      "Bad debts at Singer.",
-      "More one-off losses, or the logistics surge fading."
+      "Debt keeps rising faster than equity, or interest cover falls below 1.2x.",
+      "Singer Finance loan losses or slower consumer credit sales.",
+      "Export demand weakening (gloves, carbon, textiles) or a stronger rupee.",
+      "Tourism and logistics hit by a long Middle East conflict.",
+      "Large new ventures (supermarkets, Hayleys Mobility) losing money for years."
     ]
   },
-  "notes": {
-    "disclaimer": "These are estimates from the annual reports to March 2025 and March 2026 and the interim reports to September 2026. The interim figures are unaudited, so check the price before ordering. This is analysis, not personal financial advice."
-  },
-  "fullText": "Summary: Hayleys PLC (HAYL.N0000) is Sri Lanka's largest diversified group, with businesses from gloves and activated carbon to Singer, shipping and plantations. Profit kept growing in the September 2026 quarter: profit attributable rose 66% to Rs 3.96bn, and for the six months it nearly doubled to Rs 7.53bn (EPS Rs 9.55 against Rs 5.19). At Rs 236.25 the share trades at 1.5x its NAV of Rs 153.11 and 10.2x trailing earnings. But the group's return on equity has averaged only about 11% over ten years (12.4% last year, about 13% annualised this half), and borrowings climbed again to about Rs 334bn as it spent Rs 43.6bn on new plant in six months. With higher profit estimates, the methods now put fair value at about Rs 151 (was Rs 138), so the price is about 56% above it. I'd buy at up to about Rs 128 and treat under Rs 113 as a strong buy.\n\nPrice and key figures\nPrice: Rs 236.25 (CSE closing price, 2026-11-13). Please check it live. Since April 2026 it has traded between Rs 214.00 and Rs 244.00 (Rs 222.00–240.00 in July–September); it was Rs 225.50 at 30 September, against Rs 185.75 a year earlier.\nSix months to 30 September 2026 (group, unaudited): revenue rose 33% to Rs 358.0bn and profit attributable to shareholders rose 93% to Rs 7.53bn. EPS was Rs 9.55 against Rs 5.19, or Rs 10.07 from continuing operations. The September quarter alone: revenue Rs 178.7bn (up 29%), profit attributable Rs 3.96bn (up 66%), EPS Rs 5.02 against Rs 3.18.\nWhere the profit came from (segment results, six months): transport and logistics Rs 7.24bn (Rs 3.09bn), consumer and retail (Singer) Rs 8.77bn (Rs 6.13bn), purification (Haycarb) Rs 4.61bn (Rs 2.41bn), gloves Rs 3.25bn (Rs 2.17bn) and industry inputs Rs 0.92bn (Rs 0.51bn). 'Others' was Rs 3.90bn against Rs 4.15bn a year earlier, so June's figure was not a new one-off. Plantations, leisure and tea exports earned less.\nYear to March 2026 (audited): revenue Rs 585.0bn (up 19%), profit attributable Rs 14.05bn, EPS Rs 18.71, return on average equity 12.4%, NAV Rs 150.95, dividends Rs 6.00 (32% of profit). The second half of that year earned Rs 10.15bn, much more than the first, so the year tends to be weighted to October–March.\nDebt: borrowings rose to about Rs 334bn at September 2026 (Rs 305bn in June, Rs 290bn in March) against equity of Rs 184bn (including minority interests) and Rs 64bn of cash and deposits. Finance costs rose 89% to Rs 16.2bn in the half year; operating profit covered them about 1.9x. The group spent Rs 43.6bn on property, plant and equipment in six months (Rs 10.4bn a year earlier). Part of the borrowing funds Singer's hire-purchase customers and finance company.\nOther: the Maldives hotel sale was completed in June 2026 (Rs 5.4bn received; Rs 0.42bn loss this half). Hayleys Advantis bought three Sri Lankan shipping firms and sold three Maldivian logistics firms, both small. No interim dividend was declared.\nHistory: EPS (after the 2023 10-for-1 split) was Rs 24.34 (2021/22), 21.80, 9.19, 17.91 and 18.71 (2025/26); trailing EPS is now Rs 23.07. ROE averaged about 11% over ten years and about 16% over the last five.\n\nMethods\nNAV (Rs 153.11): 1.5x.\nReturn on equity: 12.4% in 2025/26 and 14.4% in 2024/25; about 13% annualised for April–September 2026.\nP/E: 10.2x trailing EPS of Rs 23.07. Year-end P/E: 11.5x (2026), 7.7x (2025).\nDividends: Rs 6.00 a year for the last two years, a 2.5% yield, about a third of profit.\nJustified price to book: Rs 61.2 / 114.8 / 191.4, weighted Rs 114.0.\nP/E method: Rs 160.0 / 230.0 / 300.0, weighted Rs 223.0.\nResidual income: Rs 60.7 / 113.7 / 204.7, weighted Rs 116.0.\n\nHayleys pays out about a third of its profit, so a dividend model understates it, and its group cash flow is swamped by working capital, capital spending and Singer's lending, so a cash-flow DCF isn't reliable. The book-based methods are much stricter than the P/E method because the group's ROE is below the cost of equity. I haven't done a sum of the parts using the market prices of its listed subsidiaries (Dipped Products, Haycarb, Singer, Alumex and others), which could give a higher figure.\n\nAssumptions (bear / base / bull)\nCost of equity: 17.5% / 16% / 15% (a diversified but highly geared group). Unchanged.\nLong-run ROE: 10% / 13.5% / 17%. Unchanged.\nROE path (residual income): 13% falling to 10% / 15% falling to 13.5% / 17% staying at 17%. Raised from 12% / 14% / 16% for the first year, because the half-year results point to about 15% this year in the base case.\nLong-term growth: 5% / 6% / 7%. Unchanged.\nEPS for the year to March 2027 × P/E: 20 × 8 / 23 × 10 / 25 × 12. Raised from 17 / 20 / 23: Rs 9.55 is already earned, and the second half has been the stronger one (Rs 13.52 last year, or about Rs 12.75 on today's larger share count).\nAverage of the three methods: Rs 94.0 / Rs 152.8 / Rs 232.0.\nCommon: Sri Lankan government bonds yield about 11% (the interim report quotes 10.91–11.20% for comparable government securities at September 2026). Payout 32%. Per-share figures use 795mn shares.\n\nFair value and buy price\nFair value: weighting 30/50/20 gives about Rs 151 (1.0x NAV), up from Rs 138, so Rs 236.25 is about 56% above it.\nBuy price: a 15% margin of safety gives Rs 128.35, and 25% gives Rs 113.25.\nPlan for 500 shares: 200 at up to Rs 151.00, 150 at up to Rs 128.35 and 150 at up to Rs 113.25. That averages about Rs 132.88, about Rs 66,440, against Rs 118,125 at Rs 236.25.\nRealism: Rs 151 needs about a 36% fall. Since April 2026 the share has traded between Rs 214 and Rs 244, so it is not likely soon; it would take a market fall or a profit setback.\n\nSensitivity (residual income base case, Rs per share)\nCost of equity 15%: 63.7 / 121.9 / 201.5 for long-run ROE of 10% / 13.5% / 17%.\nCost of equity 16%: 56.8 / 106.7 / 174.6.\nCost of equity 17.5%: 48.7 / 89.3 / 143.9.\nToday's price needs ROE of about 19–20% for many years at a 16% cost of equity.\n\nWhat would change my view\nSupports a higher value: ROE staying above 15% for a full year (the last 12 months come close, helped by the strong second half of last year); borrowings falling once the new plant is paid for; lower interest rates, which help a group this geared; selling weaker businesses, as with the Maldives hotel; a sum of the parts showing listed subsidiaries worth well above book.\nSupports a lower value: a global slowdown hitting gloves, carbon and textiles exports; a stronger rupee cutting export profits; rising interest rates, with finance costs already up 89%; bad debts at Singer; more one-off losses, or the jump in logistics profit fading.\n\nBusiness tests: 1 of 4 passed (unchanged), so it stays in \"avoid for now\". Return on equity fails (12.4% last full year, about 11% over ten years); debt fails (net debt 1.5x equity); steady profit passes; cash fails (operating cash flow Rs 7.3bn against profit of Rs 13.2bn in the half year, after a negative year).\n\nThese are my estimates from the annual reports for the years to March 2025 and March 2026 and the interim reports to September 2026. The interim figures are unaudited, so check the price before ordering. This is analysis, not personal financial advice.",
   "quality": {
     "rating": "weak",
     "passed": 1,
     "outOf": 4,
-    "reason": "A large, diversified group with growing profit, but modest returns over the years, heavy and rising debt and weak cash flow.",
+    "reason": "A large, diversified group with growing profit, but returns have been under 15% in most recent years, debt is heavy and rising, and profit hasn't turned into cash.",
+    "assessed": "2026-12-05",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": false,
-        "value": "12.4%",
-        "note": "Last full year. About 13% annualised for April–September 2026 and roughly 15–16% over the last 12 months, but about 11% on average over ten years."
+        "value": "16.0% (12.4% last year)",
+        "note": "Twelve months to Sep 2026, helped by a strong half; but 8.6%, 14.4% and 12.4% in the three full years to March 2026. Not yet sustained."
       },
       {
         "id": "debt",
         "label": "Net debt no more than equity",
         "pass": false,
-        "value": "1.5x equity",
-        "note": "About Rs 334bn of borrowings less Rs 64bn of cash, against Rs 184bn of equity."
+        "value": "2.2x equity",
+        "note": "Net debt Rs 270.7bn including leases at 30 Sep 2026 against owners' equity of Rs 121.7bn (1.47x with minorities); company's own debt/equity 3.21x, interest cover 1.37x."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year",
-        "note": "EPS between Rs 9 and Rs 24 over five years."
+        "note": "EPS between Rs 9.19 and Rs 24.34 over five years; the Maldives hotel loss is a discontinued operation."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": false,
         "value": "Weak",
-        "note": "Operating cash flow Rs 7.3bn in the half year against profit of Rs 13.2bn, after a negative 2025/26; capital spending Rs 43.6bn."
+        "note": "Operating cash minus Rs 17.1bn in 2025/26 against profit of Rs 22.2bn, and Rs 7.3bn in H1 2026/27 against Rs 13.2bn; dividends were paid out of borrowing."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 1.42,
+    "betaBasis": "Provisional. Fourteen sectors weighted by 2025/26 segment results (Interim to 30 Sep 2026, p. 13), with the stand-in Damodaran sector betas used elsewhere on this site: unlevered 0.80, relevered at net debt ÷ equity at market value (including minorities at book) of 1.11. No local 5-year beta found; 1-year betas (1.04–1.08) ignored. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 24.3,
+      "base": 22.8,
+      "bull": 21.3
+    },
+    "costOfDebt": 6.65,
+    "wacc": {
+      "bear": 12.2,
+      "base": 11.6,
+      "bull": 11.0
+    },
+    "debtWeight": 59.7,
+    "asOf": "2026-12-05",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: stand-in Damodaran sector betas weighted by segment results, Interim to 30 Sep 2026 p. 13",
+      "Cost of debt: interest paid ÷ average borrowings and leases, Annual Report 2025/26 pp. 361, 367, 444–445"
+    ],
+    "note": "Cost of equity = 8.24% + 1.42 × (4.2% + 6.08%) = 22.8%; bear +1.5, bull −1.5 points. WACC shown for reference only; no DCF is used."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 24.3,
+      "base": 22.8,
+      "bull": 21.3
+    },
+    "wacc": {
+      "bear": 12.2,
+      "base": 11.6,
+      "bull": 11.0
+    },
+    "debtWeight": 59.7,
+    "shares": 795.0,
+    "netDebt": 270.736,
+    "pb": {
+      "book": 153.11,
+      "bear": {
+        "roe": 11,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 14,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 20,
+        "roe": 11,
+        "longRun": 5
+      },
+      "base": {
+        "eps": 22,
+        "roe": 14,
+        "longRun": 6
+      },
+      "bull": {
+        "eps": 24,
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 153.11,
+      "payout": 32,
+      "roeStart": 16.04,
+      "bear": {
+        "roe": 11,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 14,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 6.0,
+        "eps": 20,
+        "growth": 4,
+        "roe": 11,
+        "longRun": 5
+      },
+      "base": {
+        "dividend": 6.5,
+        "eps": 22,
+        "growth": 7,
+        "roe": 14,
+        "longRun": 6
+      },
+      "bull": {
+        "dividend": 7.0,
+        "eps": 24,
+        "growth": 9,
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "growth": "valuationInputs: Growth check",
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025/26 (Chairman & Chief Executive, pp. 34–43); Interims to 30 Jun and 30 Sep 2026 for the track record",
+    "takeaway": "Management is spending boldly on new businesses (supermarkets, electric vehicles, wind and solar) and more capacity; the test for shareholders is whether that spending earns enough to bring down a debt load that is still rising.",
+    "said": [
+      {
+        "text": "Revenue rose 19% to a record Rs 585.0bn; profit before tax rose 4% to Rs 38.0bn and EBITDA 8% to Rs 64.8bn.",
+        "ref": "pp. 35–36"
+      },
+      {
+        "text": "Borrowings rose to Rs 289.7bn (debt to equity 1.70x) because of Singer Finance deposits, Singer's working capital and new investments; Fitch kept the AAA (lka) rating.",
+        "ref": "p. 36"
+      },
+      {
+        "text": "Consumer & Retail was the largest contributor: revenue up 44%, profit before tax up 76% to Rs 11.46bn; Singer Finance profit up 82%.",
+        "ref": "p. 39"
+      },
+      {
+        "text": "Textiles had one of its hardest years (revenue down 13%) and plantation profit fell 24% on higher wages.",
+        "ref": "pp. 40–41"
+      },
+      {
+        "text": "The Maldives hotel lease and assets are being transferred, to focus leisure on Sri Lanka; the parent took a Rs 6.89bn impairment.",
+        "ref": "p. 42"
       }
     ],
-    "assessed": "2026-11-14"
-  }
+    "plans": [
+      {
+        "text": "Roll out a large-format supermarket chain in phases; leadership and sites already secured.",
+        "ref": "p. 36"
+      },
+      {
+        "text": "Grow Hayleys Mobility (electric and hybrid vehicles) into a meaningful contributor.",
+        "ref": "p. 36"
+      },
+      {
+        "text": "Use the Rs 9bn rights issue partly to settle debt and partly for strategic investments.",
+        "ref": "p. 36"
+      },
+      {
+        "text": "Split Construction & Engineering out of Transportation & Logistics as its own sector.",
+        "ref": "p. 39"
+      },
+      {
+        "text": "Keep refining the portfolio, moving money to businesses that best fit the long-term strategy.",
+        "ref": "p. 43"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capital expenditure committed in 2025/26.",
+        "amount": "Rs 33.37bn in 2025/26",
+        "ref": "p. 36"
+      },
+      {
+        "text": "Energy storage capacity at Haycarb (Purification).",
+        "amount": "USD 18.18mn",
+        "ref": "p. 37"
+      },
+      {
+        "text": "A sixth glove factory in Sri Lanka, new lines for sports and electrical safety gloves.",
+        "amount": null,
+        "ref": "pp. 37, 40"
+      },
+      {
+        "text": "A 50 MW wind project, 149 MW of solar under development, and stakes bought in companies with 60 MW wind and 150 MW solar.",
+        "amount": null,
+        "ref": "p. 38"
+      },
+      {
+        "text": "A larger Mabroc tea factory and a coconut water concentrate plant.",
+        "amount": null,
+        "ref": "p. 37"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Use the rights issue money partly to pay down debt",
+        "result": "Rs 9.0bn received in April 2026, but borrowings including leases rose from Rs 289.7bn to Rs 334.4bn by September and finance costs rose 89%.",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, pp. 2, 6, 10"
+      },
+      {
+        "promise": "Transfer the Maldives hotel (Luxury Resort)",
+        "result": "Completed in June 2026; Rs 5.44bn received for the assets held for sale.",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, pp. 10, 14"
+      },
+      {
+        "promise": "Carry out the capacity expansion programme",
+        "result": "Rs 43.6bn spent on property, plant and equipment in six months (Rs 10.4bn a year earlier); PPE up from Rs 169.2bn to Rs 206.6bn.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 6, 10"
+      },
+      {
+        "promise": "Report Construction & Engineering as a separate sector",
+        "result": "Not yet shown separately in the September 2026 segment notes.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, pp. 12–13"
+      },
+      {
+        "promise": "Roll out the supermarket chain and grow Hayleys Mobility",
+        "result": "No separate figures in the interims yet; Energy, Mobility & Projects revenue rose to Rs 22.2bn in H1 (Rs 11.9bn).",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 12"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, p. 20 (twenty largest, directors, public holding); Interim to 30 Jun 2026, p. 16 for the comparison",
+    "takeaway": "Mr Dhammika Perera (Co-Chairman) controls Hayleys with 51.0%, and the D.S. Jayasundera Trust holds 10.9%; 37.7% is public. In the quarter the Employees' Provident Fund entered the top 20 with 19.5mn shares (2.45%); no large holder sold heavily.",
+    "groups": [
+      {
+        "name": "Mr K.D.D. Perera",
+        "pct": 51.01
+      },
+      {
+        "name": "D.S. Jayasundera Trust",
+        "pct": 10.94
+      },
+      {
+        "name": "Public",
+        "pct": 37.73
+      }
+    ],
+    "publicFloat": 37.73,
+    "publicHolders": 17988,
+    "publicHoldersPrev": 17322,
+    "directors": [
+      {
+        "name": "A.M. Pandithage (Chairman & Chief Executive)",
+        "shares": 1403784
+      },
+      {
+        "name": "K.D.D. Perera (Co-Chairman)",
+        "shares": 405569448
+      },
+      {
+        "name": "S.C. Ganegoda",
+        "shares": 321000
+      },
+      {
+        "name": "H.S.R. Kariyawasan",
+        "shares": 99926
+      },
+      {
+        "name": "L.R.V. Waidyaratne",
+        "shares": 402058
+      },
+      {
+        "name": "J. Dharmasena",
+        "shares": 248607
+      },
+      {
+        "name": "Dr H. Cabral, PC",
+        "shares": 0
+      },
+      {
+        "name": "R.J. Karunarajah",
+        "shares": 0
+      },
+      {
+        "name": "K.D.G. Gunaratne",
+        "shares": 0
+      },
+      {
+        "name": "T.A.B. Speldewinde",
+        "shares": 5000
+      },
+      {
+        "name": "P.Y.S. Perera",
+        "shares": 3182
+      },
+      {
+        "name": "A.J. Alles",
+        "shares": 0
+      },
+      {
+        "name": "S.R. Fernando",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Mr. K.D.D. Perera",
+        "shares": 405552788,
+        "pct": 51.01,
+        "change": 0,
+        "note": "Director holding including indirect: 405,569,448"
+      },
+      {
+        "name": "Trustees of the D.S. Jayasundera Trust",
+        "shares": 86980170,
+        "pct": 10.94,
+        "change": 0
+      },
+      {
+        "name": "Hatton National Bank PLC/ Phantom Investments (Private) Limited",
+        "shares": 42957398,
+        "pct": 5.4,
+        "change": 0
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 19464484,
+        "pct": 2.45,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Hayleys Group Services (Private) Limited No. 02 A/c",
+        "shares": 14222874,
+        "pct": 1.79,
+        "change": 0
+      },
+      {
+        "name": "McLarens Holdings Ltd",
+        "shares": 11668570,
+        "pct": 1.47,
+        "change": 64369
+      },
+      {
+        "name": "Mr. D.P. Pieris",
+        "shares": 7000000,
+        "pct": 0.88,
+        "change": 0
+      },
+      {
+        "name": "GF Capital Global Limited",
+        "shares": 6561752,
+        "pct": 0.83,
+        "change": 126400
+      },
+      {
+        "name": "Mrs. R.N. Ponnambalam",
+        "shares": 6184380,
+        "pct": 0.78,
+        "change": 0
+      },
+      {
+        "name": "Mrs. R.M. Spittel",
+        "shares": 5646970,
+        "pct": 0.71,
+        "change": 0
+      },
+      {
+        "name": "Mrs. S.D. Wickremasinghe",
+        "shares": 4762558,
+        "pct": 0.6,
+        "change": 0
+      },
+      {
+        "name": "Mr. J.M. Spittel",
+        "shares": 4655610,
+        "pct": 0.59,
+        "change": 0
+      },
+      {
+        "name": "Mrs. A.K. Wikramanayake",
+        "shares": 4384490,
+        "pct": 0.55,
+        "change": 0
+      },
+      {
+        "name": "Hatton National Bank PLC - Capital Alliance Quantitative Equity Fund",
+        "shares": 4321159,
+        "pct": 0.54,
+        "change": -959332
+      },
+      {
+        "name": "Mr. S. Rameshan",
+        "shares": 4007620,
+        "pct": 0.5,
+        "change": 0
+      },
+      {
+        "name": "Mrs. S.R.D. Wikramanayake",
+        "shares": 3433679,
+        "pct": 0.43,
+        "change": 0
+      },
+      {
+        "name": "Renuka Hotels PLC",
+        "shares": 3190000,
+        "pct": 0.4,
+        "change": -25000
+      },
+      {
+        "name": "Mrs. G.V. De Silva",
+        "shares": 3122749,
+        "pct": 0.39,
+        "change": 0
+      },
+      {
+        "name": "Miss S.H. De Silva",
+        "shares": 3122749,
+        "pct": 0.39,
+        "change": 0
+      },
+      {
+        "name": "Miss. D.P. Godamunne",
+        "shares": 2846690,
+        "pct": 0.36,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "Deutsche Bank AG Trustee to Lynear Wealth Dynamic Opportunities Fund",
+        "prevShares": 4487073
+      },
+      {
+        "name": "Miss N.K.R.H. De Silva",
+        "prevShares": 2834010
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the 2026/27 interim reports. The interim figures are unaudited, and the price is the CSE close of 2026-12-04, so check it before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**Summary**\nHayleys (HAYL.N0000) is one of Sri Lanka's largest diversified groups: Singer and Singer Finance (consumer durables and credit), Hayleys Advantis (logistics), Haycarb (activated carbon), Dipped Products (gloves), agriculture, three plantation companies, textiles, Alumex, solar and wind power, tea exports and hotels. At Rs 229.50 (CSE close, 4 December 2026) the share trades at 1.50x NAV of Rs 153.11 and 9.9x twelve-month earnings of Rs 23.07.\n\nProfit is rising quickly: EPS was Rs 9.55 in the six months to September 2026 against Rs 5.19, and return on equity over twelve months is 16.0%. The problem is how the growth is paid for. Operating cash flow was minus Rs 17.1bn in 2025/26, capital spending was Rs 43.6bn in the last six months alone, and borrowings including leases rose to Rs 334.4bn against owners' equity of Rs 121.7bn. Interest cover is 1.37x on the company's own figure, and finance costs rose 89% in the half.\n\nThat gearing makes the share risky for an owner, so the required return is high: 22.8% (beta 1.42). At that rate the five methods give a fair value of about Rs 81 (Rs 81.03). Buy price Rs 68.88 (15% below), strong buy Rs 60.77 (25% below). The share is about 183% above fair value. It passes one of the four business tests (steady profit), so it stays in category 3, avoid for now.\n\nWhy the fair value fell from Rs 151 (14 November): the company figures improved slightly (twelve-month EPS Rs 23.07, NAV Rs 153.11). The change is in method. The required return is now worked out the site's standard way (CAPM with a beta relevered for Hayleys' debt: 22.8%, instead of 16% typed by hand), the P/E of 8–12x picked by hand is replaced by the P/E these returns justify (about 3.4x), and a dividend model and price-to-NAV check were added.\n\n**Valuation table**\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Justified price to book | 47.60 | 72.91 | 107.07 | 72.15 |\n| Residual income | 45.89 | 63.69 | 91.53 | 63.92 |\n| Justified P/E | 56.52 | 74.83 | 98.72 | 74.11 |\n| Dividend model | 40.84 | 57.71 | 80.35 | 57.18 |\n| Price to NAV (history) | 107.18 | 137.80 | 183.73 | 137.80 |\n| **Average** | **59.61** | **81.39** | **112.28** | **81.03** |\n\n**Latest results (six months to 30 September 2026, unaudited)**\n- Revenue Rs 358.0bn (+33%); operating profit Rs 31.0bn (+54%); profit before tax Rs 21.3bn (+49%).\n- Profit to shareholders Rs 7.53bn (Rs 3.90bn); EPS Rs 9.55 (Rs 5.19); September quarter Rs 5.02 (Rs 3.18).\n- Biggest gains: Transportation & Logistics segment result Rs 7.24bn (Rs 3.09bn), Consumer & Retail Rs 8.77bn (Rs 6.13bn), Purification Rs 4.61bn (Rs 2.41bn), Hand Protection Rs 3.25bn (Rs 2.17bn).\n- Finance costs Rs 16.2bn (+89%). The Maldives hotel, transferred in June 2026, lost Rs 0.42bn.\n- Operating cash Rs 7.3bn; capex Rs 43.6bn; borrowings including leases Rs 334.4bn; cash Rs 63.7bn; net debt Rs 270.7bn.\n\n**2025/26 (audited)**\nRevenue Rs 585.0bn (+19%), operating profit Rs 49.4bn, profit before tax Rs 38.0bn, profit to shareholders Rs 14.05bn (EPS Rs 18.71; Rs 20.34 from continuing operations). Dividend Rs 6.00. Operating cash minus Rs 17.1bn: receivables rose Rs 72.8bn (Singer Finance lending and Singer credit sales) and inventories Rs 26.5bn. Capex paid Rs 33.4bn (PPE Rs 30.7bn and intangibles Rs 2.7bn), against depreciation and amortisation of Rs 12.2bn. A Rs 9bn rights issue (3 for 50) and Rs 12.9bn of debentures were raised.\n\n**Required return**\nCost of equity = 8.24% risk-free (12.24% bond less a 4.0% default spread) + 1.42 × (4.2% mature premium + 6.08% Sri Lanka premium) = 22.8%; bear 24.3%, bull 21.3%. The beta weights stand-in sector betas by 2025/26 segment results (unlevered 0.80) and relevers them at net debt Rs 270.7bn against equity at market value of Rs 244.4bn (Hayleys' market value Rs 182.5bn plus minorities at book Rs 62.0bn). On Hayleys' market value alone the beta would be 1.64. 22.8% is just above the usual 12–22% range because the group is heavily geared. WACC 11.6% is shown for reference only; the 6.6% cost of debt from interest paid looks low because borrowings grew 42% in the year.\n\n**Why no DCF**\nCash flow doesn't measure this business: Singer Finance's loans and deposits and Singer's credit sales run through working capital, so operating cash was negative in a record-profit year. A whole-company DCF on minus Rs 17.1bn of start cash would say little. The equity methods (book, residual income, P/E, dividends) value what shareholders earn instead.\n\n**Assumptions and what would change them**\n- Long-run ROE 11% / 14% / 17%: ROE was 27.1%, 20.7%, 8.6%, 14.4% and 12.4% in the five years to March 2026 and 16.0% over the last twelve months. All below the 22.8% required return, so the equity methods value the book at less than 1x.\n- Long-term growth 5% / 6% / 7%: below the 12.24% bond yield.\n- EPS 2026/27 Rs 20 / 22 / 24: H1 Rs 9.55; the second half of 2025/26 earned Rs 13.52 (on 750mn shares). Base 4.6% below the twelve-month run-rate of Rs 23.07.\n- Dividend Rs 6.00 / 6.50 / 7.00, growing 4% / 7% / 9%: within the 8.4% the kept profit supports (68% kept × 12.4% ROE). The dividend is at risk: it was not covered by cash after maintenance capex.\n- Price to NAV 0.70x / 0.90x / 1.20x: year-end range 0.68–1.42x over five years.\n\n**Business tests (1 of 4)**\n- Return on equity 15%+: fail. 16.0% over twelve months, but 8.6%, 14.4% and 12.4% in the last three full years.\n- Net debt no more than equity: fail. 2.2x owners' equity (1.47x with minorities).\n- Steady profit: pass. A profit every year; EPS Rs 9.19–24.34 over five years.\n- Profit into cash: fail. Operating cash minus Rs 17.1bn in 2025/26 against Rs 22.2bn of profit.\nCategory 3, avoid for now (unchanged).\n\n**Health checks**\nAltman Z″ 1.71, grey zone (thin working capital, equity small against liabilities). Beneish −1.88, borderline: high accruals because profit wasn't backed by cash; the other seven checks are normal. Piotroski not worked out: total assets for March 2024 aren't printed in the reports read.\n\n**Management and plans**\nThe Chairman describes a year of bold moves: entry into large-format supermarkets and electric vehicles (Hayleys Mobility), a 50 MW wind project and 149 MW of solar, energy storage at Haycarb (USD 18.18mn), a sixth glove factory, and Rs 33.37bn of capex committed. The rights issue money was meant partly to cut debt, but borrowings have risen by Rs 44.8bn since March. The Maldives hotel transfer was completed in June 2026.\n\n**Shareholders**\nMr Dhammika Perera (Co-Chairman) holds 51.0% and the D.S. Jayasundera Trust 10.9%; the public holds 37.7%. The Employees' Provident Fund entered the top 20 in the September quarter with 19.5mn shares (2.45%).\n\n**Buy plan (500 shares)**\n200 shares up to Rs 81.00, 150 up to Rs 68.85, 150 up to Rs 60.75: average about Rs 71.28, about Rs 35,640 in total. Not realistic soon: the share has traded between Rs 214 and Rs 244 since April 2026 and last ended a year near Rs 70 in March 2023 (Rs 72.00). What would change the view: debt falling, interest cover back above 2x, ROE held above 16%, and operating cash covering capex and dividends again.\n"
 }
