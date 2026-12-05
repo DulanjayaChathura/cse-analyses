@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "ticker": "ASIR.N0000",
+  "analysisDate": "2026-12-05",
+  "valuation": {
+    "fairValue": 21.4,
+    "buyPrice": 18.19,
+    "strongBuyPrice": 16.05,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 23.59,
+    "note": "Fair value averages five methods' weighted values (bear 30 / base 50 / bull 20): sum of the parts (hospital DCF plus related-party lending at a haircut, less minorities), P/E, justified P/B, residual income and the dividend model. Scenario averages Rs 11.36 / 20.32 / 39.16. NAV Rs 23.59 (30 Sep 2026) is shown, not averaged."
+  },
+  "models": [
+    {
+      "id": "sotp",
+      "name": "DCF of the hospitals + related-party lending",
+      "bear": 21.14,
+      "base": 39.96,
+      "bull": 77.49,
+      "weighted": 41.82,
+      "comment": "Hospitals by DCF: after-tax operating profit before the related-party impairment Rs 5.30 / 5.58 / 5.85bn (2025/26, halfway, twelve months to Sep 2026; 30% tax); start cash the same plus PPE depreciation Rs 1.82bn less maintenance capex Rs 1.82 / 1.82 / 1.47bn; growth 5% / 8% / 10% for five years, then 4% / 5% / 6%; return on new capital 12% / 15% / 18%; at WACC 13.2% / 12.3% / 11.4%; less net debt Rs 19.71bn: Rs 17.69 / 31.54 / 64.09 a share. 69% / 79% / 85% of that comes after year 5 (base and bull over the 75% mark: the value depends on growth lasting). Plus Softlogic loans and advances at 25% / 50% / 75% of their net Rs 22.63bn, other financial assets Rs 1.06bn, less minorities Rs 2.79bn at book: Rs 3.45 / 8.42 / 13.40."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "bear": 11.33,
+      "base": 17.21,
+      "bull": 34.95,
+      "weighted": 18.99,
+      "comment": "EPS to March 2027 Rs 2.70 / 3.30 / 5.20 (base assumes related-party interest is cancelled by year-end impairment, as in 2025/26) × justified forward P/E 4.2x / 5.2x / 6.7x (payout 1 − g ÷ ROE at long-run ROE 10% / 13% / 16% and growth 4% / 5% / 6%, cost of equity 18.3% / 16.8% / 15.3%). Base EPS is 48% below the September-quarter run-rate for the reason in the assumptions."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 9.9,
+      "base": 15.99,
+      "bull": 25.37,
+      "weighted": 16.04,
+      "comment": "Book Rs 23.59 (Sep 2026) × (ROE − g) ÷ (cost of equity − g): 0.42x / 0.68x / 1.08x. Book includes the related-party loans at full carrying value and land and buildings at revalued amounts."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 8.48,
+      "base": 14.36,
+      "bull": 25.45,
+      "weighted": 14.81,
+      "comment": "Book Rs 23.59 plus excess returns: ROE fades from 15.1% (twelve months) to 10% / 13% / 16% over ten years, payout 20%, then grows at 4% / 5% / 6%. Below book in bear and base because ROE sits below the 16.8% cost of equity."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "bear": 5.95,
+      "base": 14.07,
+      "bull": 32.55,
+      "weighted": 15.33,
+      "comment": "Next dividend Rs 0 / 0.75 / 1.50 (none for 2025/26), growing 4% / 8% / 10% for five years, then the stable payout 1 − g ÷ ROE on EPS Rs 2.70 / 3.30 / 5.20 grown at the same rate. Almost all the value comes from after year 5."
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.3,
+      "base": 16.8,
+      "bull": 15.3
+    },
+    "wacc": {
+      "bear": 13.2,
+      "base": 12.3,
+      "bull": 11.4
+    },
+    "debtWeight": 38.2,
+    "shares": 1137.534,
+    "netDebt": 19.714,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 5.301,
+        "nopat": 5.301,
+        "growth": 5,
+        "longRun": 4,
+        "roc": 12,
+        "maintenance": 1.823
+      },
+      "base": {
+        "start": 5.577,
+        "nopat": 5.577,
+        "growth": 8,
+        "longRun": 5,
+        "roc": 15,
+        "maintenance": 1.823
+      },
+      "bull": {
+        "start": 6.206,
+        "nopat": 5.854,
+        "growth": 10,
+        "longRun": 6,
+        "roc": 18,
+        "maintenance": 1.471
+      },
+      "addOn": {
+        "bear": 3.45,
+        "base": 8.423,
+        "bull": 13.396
+      },
+      "addOnNote": "Loans and advances to Softlogic group companies, net of the company's impairment (Rs 22.63bn at 30 Sep 2026: loans Rs 12.12bn, advances Rs 10.51bn), counted at 25% / 50% / 75%, plus other non-current financial assets at book (Rs 1.06bn), less minority interests at book (Rs 2.79bn), per share.",
+      "basis": {
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "start": "valuationInputs: After-tax operating profit (start)",
+        "growth": "valuationInputs: Growth",
+        "longRun": "valuationInputs: Long-term growth",
+        "roc": "valuationInputs: Return on new capital",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Related-party lending and minorities (add-on)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 2.7,
+        "roe": 10,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 3.3,
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 5.2,
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 23.59,
+      "bear": {
+        "roe": 10,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: H1 FY2027.navPerShare"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 23.59,
+      "payout": 20,
+      "roeStart": 15.069,
+      "bear": {
+        "roe": 10,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: H1 FY2027.navPerShare"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 0.0,
+        "eps": 2.7,
+        "growth": 4,
+        "roe": 10,
+        "longRun": 4
+      },
+      "base": {
+        "dividend": 0.75,
+        "eps": 3.3,
+        "growth": 8,
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "dividend": 1.5,
+        "eps": 5.2,
+        "growth": 10,
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "growth": "valuationInputs: Dividend growth",
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "(annual.operatingProfit + annual.relatedPartyImpairment) * (1 - 30 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.base.nopat": {
+        "calc": "(annual.operatingProfit + annual.relatedPartyImpairment + ttm.grossProfit + ttm.otherIncome - ttm.administrativeCosts - ttm.distributionCosts + ttm.relatedPartyImpairment) / 2 * (1 - 30 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bull.nopat": {
+        "calc": "(ttm.grossProfit + ttm.otherIncome - ttm.administrativeCosts - ttm.distributionCosts + ttm.relatedPartyImpairment) * (1 - 30 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bear.start": "nopat + annual.depreciation - maintenance",
+      "dcf.base.start": "nopat + annual.depreciation - maintenance",
+      "dcf.bull.start": "nopat + annual.depreciation - maintenance",
+      "dcf.addOn.bear": {
+        "calc": "((latest.relatedPartyLoansNonCurrent + latest.relatedPartyLoansCurrent + latest.relatedPartyAdvances) * 25 / 100 + latest.otherFinancialAssets - latest.nonControllingInterests) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Related-party lending and minorities (add-on)"
+      },
+      "dcf.addOn.base": {
+        "calc": "((latest.relatedPartyLoansNonCurrent + latest.relatedPartyLoansCurrent + latest.relatedPartyAdvances) * 50 / 100 + latest.otherFinancialAssets - latest.nonControllingInterests) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Related-party lending and minorities (add-on)"
+      },
+      "dcf.addOn.bull": {
+        "calc": "((latest.relatedPartyLoansNonCurrent + latest.relatedPartyLoansCurrent + latest.relatedPartyAdvances) * 75 / 100 + latest.otherFinancialAssets - latest.nonControllingInterests) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Related-party lending and minorities (add-on)"
+      }
+    }
+  },
+  "company": {
+    "name": "Asiri Hospital Holdings PLC",
+    "sector": "Healthcare: private hospitals and laboratories",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "ASIR.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (audited)",
+      "Interim report to 30 Sep 2026 (unaudited)"
+    ]
+  },
+  "price": {
+    "value": 28.0,
+    "date": "2026-09-30",
+    "source": "Interim to 30 Sep 2026, p. 10 (last traded price)",
+    "note": "No newer CSE close was available to this run (the share isn't yet in generated/prices.json and cse.lk couldn't be reached); the site's daily CSE close replaces it. July–September 2026 Rs 27.70–38.40 (Rs 31.00–41.00 a year before)."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Good, growing hospitals, but Rs 22.6bn lent to the parent's companies hangs over the value",
+    "text": "Asiri Hospital Holdings (ASIR.N0000) runs six private hospitals in Colombo, Kandy, Galle and Matara and Sri Lanka's largest private laboratory network. It is 54.83% owned by Softlogic Holdings, with TPG's fund holding 28.86%. The hospitals are doing well: revenue rose 13% to Rs 35.1bn in 2025/26 and 17% in the six months to September 2026, and operating profit before one item rose 31% to Rs 7.57bn. That item is the problem. The group has lent its parent and fellow Softlogic companies Rs 22.6bn (net of write-downs) at September 2026, up from Rs 16.8bn six months earlier, funded partly with its own borrowings (net debt Rs 19.7bn). It books interest on these loans (Rs 1.54bn in 2025/26) but received only Rs 0.07bn in cash, and wrote off Rs 1.81bn against them in the same year. No dividend was paid for 2025/26. At Rs 28.00 (30 September 2026 last trade) the share trades at 8.7 times trailing earnings and 1.19 times book. Valuing the hospitals by DCF and counting the related-party loans at half their book value, together with P/E, book-value and dividend methods at a 16.8% cost of equity, gives a fair value of Rs 21.40. I'd buy only at Rs 18.19 or less (strong buy Rs 16.05). Category 3 (avoid for now): one of four business tests passes; the loans to Softlogic and a 2023/24 loss weigh on the record."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025/26 (none declared)",
+    "source": "Annual Report 2025/26, directors' report p. 54 and five-year summary p. 165",
+    "note": "Rs 1.50 for 2024/25; nothing for 2022/23 and 2023/24; nothing declared in the first half of 2026/27 (Interim p. 1)."
+  },
+  "keyMetrics": [
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 8.7,
+      "unit": "x",
+      "note": "EPS Rs 3.23, 12 months to Sep 2026"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 15.1,
+      "unit": "%",
+      "note": "12 months to Sep 2026, average equity (12% in 2025/26)"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 23.59,
+      "unit": "Rs",
+      "note": "30 Sep 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.19,
+      "unit": "x"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 0,
+      "unit": "%",
+      "note": "No dividend for 2025/26"
+    },
+    {
+      "id": "revenue",
+      "label": "Revenue (12 months)",
+      "value": 37.98,
+      "unit": "Rs bn",
+      "note": "To Sep 2026; +13% in 2025/26, +17% in the half"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt incl. leases",
+      "value": 19.71,
+      "unit": "Rs bn",
+      "note": "30 Sep 2026; 0.73× owners' equity"
+    },
+    {
+      "id": "rpLending",
+      "label": "Lent to Softlogic companies (net)",
+      "value": 22.63,
+      "unit": "Rs bn",
+      "note": "Loans Rs 12.12bn + advances Rs 10.51bn, 30 Sep 2026 (Rs 19.89 a share)"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Cost of equity",
+      "value": 16.8,
+      "unit": "%",
+      "note": "Beta 0.83 (provisional)"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market value",
+      "value": 31.85,
+      "unit": "Rs bn",
+      "note": "At Rs 28.00"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "April–September 2026 (unaudited)",
+      "text": "Revenue up 17% to Rs 20.16bn (pre-care +13%, inpatient post-care +22%, pharmacy +17%). Operating profit (before finance items) Rs 4.52bn against Rs 3.73bn (+21%). Finance income jumped to Rs 1.11bn from Rs 0.41bn, mostly interest accrued on loans to Softlogic companies, with no impairment booked yet. Profit to shareholders Rs 3.08bn (+41%), EPS Rs 2.70 against Rs 1.91; the September quarter alone EPS Rs 1.58 against Rs 0.90."
+    },
+    {
+      "title": "2025/26 (audited)",
+      "text": "Revenue Rs 35.06bn (+13%), gross margin 51% (47%). Operating profit Rs 5.76bn after a Rs 1.81bn impairment on related-party receivables (Rs 7.57bn before it, +31%). Profit to shareholders Rs 2.77bn (+69%), EPS Rs 2.44; effective tax 43% because the impairment isn't deductible. No dividend (Rs 1.50 for 2024/25)."
+    },
+    {
+      "title": "Lending to the parent group keeps growing",
+      "text": "Net loans and advances to Softlogic Holdings and fellow subsidiaries rose from Rs 13.5bn (Mar 2025) to Rs 16.8bn (Mar 2026) and Rs 22.6bn (Sep 2026), after Rs 6.42bn of cumulative impairment. In the half the group lent a further Rs 2.04bn and advanced Rs 3.37bn while borrowing Rs 2.30bn more from banks. The loans are unsecured; the company says they will be settled over three to four years through intercompany set-off and dividends."
+    },
+    {
+      "title": "Cash",
+      "text": "Operating cash flow Rs 3.75bn in 2025/26 after Rs 3.11bn of advances to related parties shown inside working capital; capex Rs 1.36bn, below PPE depreciation of Rs 1.82bn for a second year. First-half capex jumped to Rs 1.47bn."
+    },
+    {
+      "title": "Balance sheet",
+      "text": "Current liabilities (Rs 24.0bn, incl. Rs 9.2bn short-term loans and Rs 4.4bn overdraft) exceed current assets (Rs 16.8bn) at Sep 2026; Altman Z″ 0.79 is in the red zone for that reason. Land and buildings are carried at revalued amounts (Rs 13.17bn revaluation reserve)."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25",
+      "2025/26",
+      "Last 12 months"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          3.08,
+          1.29,
+          -0.19,
+          1.44,
+          2.44,
+          3.23
+        ],
+        "notes": [
+          null,
+          null,
+          "Loss",
+          null,
+          null,
+          "To Sep 2026"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          24,
+          8,
+          -1,
+          9,
+          12,
+          15.1
+        ],
+        "notes": [
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Average equity, to Sep 2026"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          8.7
+        ],
+        "notes": [
+          "Year-end price not in the reports read",
+          null,
+          null,
+          null,
+          null,
+          "At Rs 28.00"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          2.5,
+          0,
+          0,
+          1.5,
+          0,
+          null
+        ],
+        "notes": [
+          null,
+          "None",
+          "None",
+          null,
+          "None declared",
+          "None declared for 2026/27 yet"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "P/E",
+      "value": "8.7x",
+      "reading": "Trailing EPS Rs 3.23. The justified forward P/E at 16.8% is about 5.2x, applied to base EPS of Rs 3.30, because the cost of equity is high and growth must be paid for."
+    },
+    {
+      "method": "Return on equity",
+      "value": "15.1%",
+      "reading": "Twelve months to Sep 2026, helped by unimpaired related-party interest; 9–12% in the last two full years, −1% in 2023/24."
+    },
+    {
+      "method": "NAV",
+      "value": "Rs 23.59",
+      "reading": "1.19x book. Book includes Rs 13.17bn of revaluation surplus on land and buildings and Rs 22.6bn of related-party loans at the company's carrying value."
+    },
+    {
+      "method": "Dividends",
+      "value": "0%",
+      "reading": "Nothing for 2025/26; the cash went to related-party loans instead."
+    },
+    {
+      "method": "Sum of the parts",
+      "value": "Rs 41.82",
+      "reading": "Hospitals by DCF about Rs 31.5 a share (base) plus the related-party lending at half book, less minorities: Rs 8.4. The highest method; most of its value comes after year 5."
+    },
+    {
+      "method": "Health checks",
+      "value": "Piotroski 9, Altman 0.79, Beneish −2.51",
+      "reading": "Piotroski strong; Altman Z″ in the red zone because short-term debt exceeds current assets; Beneish shows no sign of manipulation."
+    }
+  ],
+  "modelsNote": "Five methods are averaged in each scenario. The sum of the parts (Rs 41.82) values the hospitals by DCF on operating profit before the related-party impairment, adds the Softlogic loans and advances at 25% / 50% / 75% of book, and subtracts minorities; the four equity methods (Rs 14.81–18.99) start from reported EPS and book, which assume the related-party interest is cancelled by impairment as in 2025/26. Growth check: 5% / 8% / 10% against −0.4% supported (reinvestment rate −4.4% × 8.5% return on all capital, 2025/26); all three are above it because that return includes about Rs 17bn of related-party lending and capex fell below depreciation inflated by revalued buildings, while the hospitals alone earn about 16–17% after tax on their operating capital and first-half capex rose to Rs 1.47bn. Ratio checks: cost of equity 16.8% and beta 0.83 within the normal ranges; cost of debt 8.98% within range of the 12.24% bond; net debt to hospital EBITDA about 1.9x. The base EPS of Rs 3.30 is 48% below the September-quarter run-rate (Rs 6.32) because that quarter includes Rs 0.64bn of accrued related-party interest with no impairment yet.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.83)",
+        "bear": "18.3%",
+        "base": "16.8%",
+        "bull": "15.3%"
+      },
+      {
+        "label": "WACC (debt weight 38.2%)",
+        "bear": "13.2%",
+        "base": "12.3%",
+        "bull": "11.4%"
+      },
+      {
+        "label": "Hospital after-tax operating profit (start)",
+        "bear": "Rs 5.30bn",
+        "base": "Rs 5.58bn",
+        "bull": "Rs 5.85bn"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 1.82bn",
+        "base": "Rs 1.82bn",
+        "bull": "Rs 1.47bn"
+      },
+      {
+        "label": "Growth: five years, then long-term",
+        "bear": "5%, then 4%",
+        "base": "8%, then 5%",
+        "bull": "10%, then 6%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "12%",
+        "base": "15%",
+        "bull": "18%"
+      },
+      {
+        "label": "Related-party lending counted",
+        "bear": "25% of book",
+        "base": "50%",
+        "bull": "75%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 2.70",
+        "base": "Rs 3.30",
+        "bull": "Rs 5.20"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "10%",
+        "base": "13%",
+        "bull": "16%"
+      },
+      {
+        "label": "Next dividend, growth",
+        "bear": "Rs 0, 4%",
+        "base": "Rs 0.75, 8%",
+        "bull": "Rs 1.50, 10%"
+      }
+    ],
+    "averages": {
+      "bear": 11.36,
+      "base": 20.32,
+      "bull": 39.16
+    },
+    "common": "Shares 1,137.53mn; net debt Rs 19.71bn including leases (30 Sep 2026); book Rs 23.59 a share; minorities Rs 2.79bn at book; payout 20% in the residual income model; long-run growth below the 12.24% bond yield."
+  },
+  "sensitivity": {
+    "title": "Sum of the parts base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "Share of related-party lending recovered",
+    "rows": [
+      "11.3%",
+      "12.3%",
+      "13.3%"
+    ],
+    "columns": [
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "values": [
+      [
+        43.44,
+        48.42,
+        53.39
+      ],
+      [
+        34.99,
+        39.96,
+        44.93
+      ],
+      [
+        28.59,
+        33.56,
+        38.54
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Each 25 points of recovery on the Softlogic loans is worth about Rs 5 a share; each point of WACC about Rs 6–8. Writing the loans off entirely would cut the base case to about Rs 30, and the fair value by about Rs 2."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 18.19
+      },
+      {
+        "shares": 200,
+        "maxPrice": 16.05
+      },
+      {
+        "shares": 100,
+        "maxPrice": 14.0
+      }
+    ],
+    "averagePrice": 16.5,
+    "totalCost": 8248,
+    "note": "About Rs 8,248 in total, against Rs 14,000 for 500 shares at Rs 28.00. Category 3 (avoid for now): only one business test passes. Even at these prices, buy only if the related-party loans stop growing and start being repaid (watch notes 4.1–4.2 in each interim).",
+    "realism": "Unlikely soon. The buy price Rs 18.19 is 35% below Rs 28.00; July–September 2026 traded at Rs 27.70–38.40. Web snapshots show Rs 29.00–47.00 over the year to June 2026, Rs 26.00 in April 2025 and Rs 22.30 in September 2024 (not checked against the CSE), so the share hasn't been near Rs 18 in recent years. It would take a broad market fall or a shock from the Softlogic group."
+  },
+  "changeMyView": {
+    "higher": [
+      "Softlogic companies repaying the loans and advances in cash (balances falling, interest actually received).",
+      "A board policy capping related-party lending, or TPG/minority shareholders forcing one.",
+      "Dividends resuming at 30% or more of profit.",
+      "Hospital operating profit keeping its 20%+ growth into the second half (the oncology hospital and robotic surgery adding volume).",
+      "A lower country risk premium or a local 5-year beta below 0.83."
+    ],
+    "lower": [
+      "Further growth in the related-party balances, or larger impairments (a Softlogic default would wipe out most of the Rs 19.89 a share).",
+      "Banks calling short-term loans: current liabilities exceed current assets by Rs 7.2bn.",
+      "The Supreme Court ruling against Asiri Surgical on the BOI tax dispute (Rs 1.2bn including penalty, Rs 0.59bn provided).",
+      "Cost inflation the hospitals can't pass on (the Chairman flags this, p. 11).",
+      "Capex staying below depreciation (under-investing in equipment)."
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "reason": "The hospitals are profitable and growing, and net debt is below equity, but return on equity has been below 15% in four of the last five years (with a loss in 2023/24), and much of the cash the business makes is lent to the parent's companies rather than paid out.",
+    "assessed": "2026-12-05",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "12% (2025/26); 15.1% (12 months to Sep 2026)",
+        "note": "Company ROE 24% (2021/22), 8%, −1%, 9%, 12% (2025/26) (p. 165). The twelve-month 15.1% includes related-party interest not yet impaired. Equity includes Rs 13.17bn of revaluation surplus, which holds ROE down."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net debt Rs 19.71bn vs owners' equity Rs 26.83bn (0.73×), 30 Sep 2026",
+        "note": "Including leases and Rs 4.41bn of overdraft. Passes, but much of the debt funds Rs 22.6bn of loans to Softlogic companies, and short-term debt exceeds current assets (Altman Z″ in the red zone)."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit",
+        "pass": false,
+        "value": "Loss in 2023/24 (EPS −Rs 0.19)",
+        "note": "Five-year summary, p. 164: profit after tax fell from Rs 3.80bn (2021/22) to Rs 1.70bn and a Rs 0.12bn loss (2023/24) as finance costs reached Rs 5.15bn and Rs 3.59bn, before recovering to Rs 3.06bn. Profit also depends on related-party interest and impairments."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": false,
+        "value": "Operating cash Rs 3.75bn vs profit Rs 3.06bn (2025/26); no dividend",
+        "note": "Cash from the hospitals is good, but Rs 3.11bn (2025/26) and Rs 3.37bn (first half 2026/27) went out as advances to Softlogic companies, plus Rs 2.04bn of new loans in the half, while only Rs 0.07bn of the Rs 1.54bn interest booked in 2025/26 was received in cash. Shareholders got no dividend for 2025/26."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.83,
+    "betaBasis": "Provisional. Damodaran's global Hospitals/Healthcare Facilities unlevered, cash-corrected beta 0.58 (web-search extract; his emerging-markets file couldn't be opened), relevered at net debt 62% of market value and 30% tax: 0.83. No local 5-year betas could be fetched.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 18.3,
+      "base": 16.8,
+      "bull": 15.3
+    },
+    "costOfDebt": 8.98,
+    "wacc": {
+      "bear": 13.2,
+      "base": 12.3,
+      "bull": 11.4
+    },
+    "debtWeight": 38.2,
+    "asOf": "2026-12-05",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: interest paid Rs 1.69bn ÷ average borrowings, overdraft and leases (Annual Report 2025/26, pp. 88, 134, 165)",
+      "Beta: Damodaran global Hospitals/Healthcare Facilities unlevered beta 0.58 (web-search extract)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.83 × (4.2% + 6.08%) = 16.8%; bear +1.5, bull −1.5 points. WACC weights equity 61.8% and after-tax debt 38.2% at Rs 28.00; debt is taxed at the 43.4% effective rate of 2025/26 (inflated by the non-deductible impairment)."
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025/26 (Chairman's message pp. 10–12, management discussion pp. 13–21, notes 19–21 pp. 128–132); Interim to 30 Sep 2026 for the track record",
+    "takeaway": "Management is adding specialist services and plans a standalone cancer hospital by mid-2029, but says nothing in its messages about the Rs 22.6bn lent to Softlogic companies, which is growing faster than the hospitals.",
+    "said": [
+      {
+        "text": "Revenue reached Rs 35bn, EBITDA Rs 7.5bn and profit after tax Rs 3.1bn in 2025/26.",
+        "ref": "p. 11"
+      },
+      {
+        "text": "Sri Lanka's first robotic surgery programme was launched at Asiri Surgical Hospital; liver transplants and a hair transplant unit were added.",
+        "ref": "pp. 11, 14"
+      },
+      {
+        "text": "A weaker rupee raised the cost of imported drugs, consumables and equipment, and hospitals can pass only part of rising costs to patients.",
+        "ref": "p. 11"
+      },
+      {
+        "text": "About 4,700 international patients brought in close to Rs 1bn of revenue over the last 12 months.",
+        "ref": "p. 21"
+      },
+      {
+        "text": "Matara opened the district's first cardiac catheterisation lab, with strong use since.",
+        "ref": "p. 18"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Build a purpose-built standalone oncology hospital, due for completion in Q2 2029.",
+        "ref": "p. 12"
+      },
+      {
+        "text": "Grow medical tourism, with Bangladesh, the Maldives and Seychelles as priority markets and a new group-level International Patient Centre.",
+        "ref": "pp. 12, 21"
+      },
+      {
+        "text": "Extend robotic surgery across more surgical specialties.",
+        "ref": "p. 14"
+      },
+      {
+        "text": "Add two operating theatre suites at Asiri Medical as part of a room refurbishment programme.",
+        "ref": "p. 15"
+      },
+      {
+        "text": "Expand neurosurgery and other specialist surgery at Asiri Hospital Galle.",
+        "ref": "p. 17"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Property, plant and equipment bought in 2025/26 (Rs 1.58bn the year before).",
+        "amount": "Rs 1.36bn in 2025/26",
+        "ref": "p. 106"
+      },
+      {
+        "text": "Capex stepped up in the first half of 2026/27.",
+        "amount": "Rs 1.47bn in six months to Sep 2026",
+        "ref": "Interim p. 7"
+      },
+      {
+        "text": "Standalone oncology hospital; no cost given, and capital commitments were only Rs 22mn at March 2026.",
+        "amount": null,
+        "ref": "pp. 12, 152"
+      },
+      {
+        "text": "New loans and advances to Softlogic group companies.",
+        "amount": "Rs 2.04bn loans + Rs 3.37bn advances in six months to Sep 2026",
+        "ref": "Interim pp. 7, 8"
+      },
+      {
+        "text": "Shares bought (not named in the interim).",
+        "amount": "Rs 1.0bn in six months to Sep 2026",
+        "ref": "Interim p. 7"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Related-party balances to be settled over three to four years (note 20.4).",
+        "result": "Going the other way: net loans and advances rose from Rs 16.79bn (Mar 2026) to Rs 22.63bn (Sep 2026).",
+        "status": "missed",
+        "ref": "AR p. 132; Interim pp. 5, 8"
+      },
+      {
+        "promise": "Keep the growth trajectory.",
+        "result": "Revenue +17% and operating profit +21% in the six months to Sep 2026.",
+        "status": "on-track",
+        "ref": "Interim p. 1"
+      },
+      {
+        "promise": "Standalone oncology hospital by Q2 2029.",
+        "result": "No material capital commitments at Sep 2026; no cost disclosed.",
+        "status": "too-early",
+        "ref": "AR p. 12; Interim p. 8"
+      },
+      {
+        "promise": "Expand robotic surgery and medical tourism.",
+        "result": "Post-care (inpatient) revenue +22% in the half; no separate figures for robotics or foreign patients.",
+        "status": "too-early",
+        "ref": "Interim p. 9"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, p. 10; Annual Report 2025/26, p. 163 for March 2026. The annual report lists Softlogic Holdings' stake across eight accounts (seven held through banks) totalling 627,025,050 shares; the interim shows it as one line.",
+    "takeaway": "Softlogic Holdings controls 54.83% (most of it held through bank accounts, which suggests the shares are pledged), and TPG's growth fund holds 28.86%; the public holds 14.97%. Softlogic trimmed its stake by 3.3mn shares in the half; J.B. Cocoshell and the Employees' Trust Fund sold.",
+    "groups": [
+      {
+        "name": "Softlogic Holdings",
+        "pct": 54.83
+      },
+      {
+        "name": "TPG Growth III (via Merrill Lynch)",
+        "pct": 28.86
+      },
+      {
+        "name": "Softlogic Life funds",
+        "pct": 1.31
+      },
+      {
+        "name": "Public",
+        "pct": 14.97
+      }
+    ],
+    "publicFloat": 14.97,
+    "publicHolders": 7233,
+    "publicHoldersPrev": 5761,
+    "directors": [
+      {
+        "name": "Mr. A. K. Pathirage (Chairman/MD)",
+        "shares": 371664
+      },
+      {
+        "name": "Mr. Rajaratnam Selvaskandan",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Vishal Bali",
+        "shares": 0
+      },
+      {
+        "name": "Mr. A. N. Thadani",
+        "shares": 0
+      },
+      {
+        "name": "Mr. H K Kaimal",
+        "shares": 0
+      },
+      {
+        "name": "Mr. G. W. D. H. U. Gunawardena",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Saar Shapira",
+        "shares": 0
+      },
+      {
+        "name": "Mr. M. I. Furkan",
+        "shares": 0
+      },
+      {
+        "name": "Mr. G. D. K. L. De Silva",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Softlogic Holdings PLC",
+        "shares": 623709098,
+        "pct": 54.83,
+        "change": -3315952,
+        "new": false,
+        "note": "March 2026 figure is the total of its eight accounts in the annual report (627,025,050)"
+      },
+      {
+        "name": "Merrill Lynch Pierce Fenner & Smith-Tpg Growth Iii Sf Pte Ltd",
+        "shares": 328258328,
+        "pct": 28.86,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "BBH-Tundra Sustainable Frontier Fund",
+        "shares": 30000000,
+        "pct": 2.64,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Softlogic Life Insurance Plc-A/C No. 04 (Participating Fund)",
+        "shares": 9000000,
+        "pct": 0.79,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Ltd-Life Fund",
+        "shares": 7851792,
+        "pct": 0.69,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Pujitha Punsiri Subasinghe",
+        "shares": 7420340,
+        "pct": 0.65,
+        "change": -90000,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Softlogic Life Insurance Plc-A/C No. 05 (Non-Participating Fund)",
+        "shares": 5956877,
+        "pct": 0.52,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Deutsche Bank Ag As Trustee For Jb Vantage Value Equity Fund",
+        "shares": 3865099,
+        "pct": 0.34,
+        "change": -212506,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Jafferjee Brothers Exports (Private)Limited",
+        "shares": 3616000,
+        "pct": 0.32,
+        "change": null,
+        "new": true,
+        "note": "Not in the March list, which had only 13 places outside Softlogic's eight accounts"
+      },
+      {
+        "name": "Dr. Welagedara Mudiyanselage Swarnamali Welagedara",
+        "shares": 3375000,
+        "pct": 0.3,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "J.B. Cocoshell (Pvt) Ltd",
+        "shares": 2907958,
+        "pct": 0.26,
+        "change": -4566531,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Hewa Komanage Jayantha Dharmadasa",
+        "shares": 2826650,
+        "pct": 0.25,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Dr. Luhubanduwaduge Don Abo Claudius Luvis",
+        "shares": 2557423,
+        "pct": 0.22,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 2337161,
+        "pct": 0.21,
+        "change": -1908532,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Mohamed Faizer Hashim",
+        "shares": 2087160,
+        "pct": 0.18,
+        "change": null,
+        "new": true,
+        "note": null
+      },
+      {
+        "name": "Miss Theja Thushari Weerasinghe",
+        "shares": 1746630,
+        "pct": 0.15,
+        "change": null,
+        "new": true,
+        "note": null
+      },
+      {
+        "name": "Commercial Bank of Ceylon PLC",
+        "shares": 1646186,
+        "pct": 0.14,
+        "change": null,
+        "new": true,
+        "note": null
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Ltd-General Fund",
+        "shares": 1557417,
+        "pct": 0.14,
+        "change": null,
+        "new": true,
+        "note": null
+      },
+      {
+        "name": "Mr. Vigneswaramoorthy Sunilgavasker",
+        "shares": 1511460,
+        "pct": 0.13,
+        "change": null,
+        "new": true,
+        "note": null
+      },
+      {
+        "name": "Mr. Uditha Harilal Palihakkara",
+        "shares": 1505825,
+        "pct": 0.13,
+        "change": null,
+        "new": true,
+        "note": null
+      }
+    ],
+    "gone": []
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim report to 30 September 2026 (unaudited), with 2021/22–2023/24 from the annual report's five-year summary. This is analysis, not personal financial advice."
+  },
+  "Decision box": {
+    "Verdict": "Overpriced: Rs 28.00 is 31% above fair value of Rs 21.40.",
+    "Expected yearly return at Rs 28.00": "Around 8–12%: no dividend and 8% growth in the hospitals, less the drag of the related-party loans, against a 16.8% cost of equity.",
+    "Compared with": "10-year government bond 12.24%; cost of equity 16.8%.",
+    "Downside / upside": "Bear case −59% (Rs 11.36); bull case +40% (Rs 39.16).",
+    "What the price assumes": "Little for the Softlogic loans: Rs 28.00 is a little below the base hospital DCF after minorities and other investments (about Rs 30), so the loans get roughly no credit; but the earnings methods, at a 16.8% cost of equity, say even the hospitals are worth less than that.",
+    "Confidence": "Low to medium: the hospitals are easy to value; the Rs 22.6bn owed by the parent group is not.",
+    "Margin of safety": "Buy 15% below fair value (Rs 18.19); strong buy 25% below (Rs 16.05)."
+  },
+  "Business and moat": {
+    "What it does": "Six private hospitals (Asiri Central, Surgical and Medical in Colombo, Kandy, Galle, Matara), Sri Lanka's largest private lab network (94 collection centres, 17 satellite labs), an academy of health sciences and an AOI cancer centre; 800+ beds, 1.2mn+ patient visits a year (p. 5).",
+    "Moat": "Good: a trusted brand, JCI and ACHSI accreditations, scarce specialist services (transplants, robotic surgery, cardiac) and consultant networks that take years to build."
+  },
+  "Management and governance": {
+    "Ownership": "Softlogic Holdings 54.83%, TPG 28.86%, public 14.97% (7,233 holders).",
+    "Chairman": "Mr. Ashok Pathirage is Chairman and Managing Director of Asiri and also heads the Softlogic group, the borrower of the related-party loans.",
+    "Auditor": "Ernst & Young.",
+    "Rating": "Weak: Rs 22.6bn of unsecured lending to the controlling shareholder's companies, growing each half-year, with interest booked but rarely received."
+  },
+  "Sri Lanka checks": {
+    "Currency": "Imported drugs, consumables and equipment cost more when the rupee weakens (p. 11).",
+    "Tax": "30% (Central Hospital 15%); BOI tax dispute at Asiri Surgical (Rs 1.2bn, Rs 0.59bn provided).",
+    "Liquidity": "Thin: public float 14.97%."
+  },
+  "Investment case and sell rules": {
+    "Why own it": "Sri Lanka's leading private hospital group, growing revenue at double digits with good specialist franchises.",
+    "Sell triggers": "Price more than 30% above fair value (above Rs 27.82, already the case at Rs 28.00); related-party balances rising again in the next interim; an impairment large enough to cause a loss."
+  },
+  "Suggested Telegram alerts (not set; needs your approval)": {
+    "Buy": "Rs 18.19 or lower",
+    "Strong buy": "Rs 16.05 or lower",
+    "Sell trigger": "Rs 27.82 or higher"
+  },
+  "What this analysis doesn't cover": [
+    "The June 2026 interim (not downloaded); the September quarter is taken from the six-month report.",
+    "A current CSE closing price (Rs 28.00 is the 30 September 2026 last trade).",
+    "Softlogic Holdings' own ability to repay (its accounts weren't read).",
+    "Local 5-year betas and Damodaran's emerging-markets beta file (sites blocked).",
+    "What the Rs 1.0bn of shares bought in the half are.",
+    "Hospital-by-hospital profit (not published)."
+  ],
+  "fullText": "Summary\n\nAsiri Hospital Holdings (ASIR.N0000) runs six private hospitals in Colombo, Kandy, Galle and Matara and Sri Lanka's largest private laboratory network. It is 54.83% owned by Softlogic Holdings, with TPG's fund holding 28.86%. The hospitals are doing well: revenue rose 13% to Rs 35.1bn in 2025/26 and 17% in the six months to September 2026, and operating profit before one item rose 31% to Rs 7.57bn. That item is the problem. The group has lent its parent and fellow Softlogic companies Rs 22.6bn (net of write-downs) at September 2026, up from Rs 16.8bn six months earlier, funded partly with its own borrowings (net debt Rs 19.7bn). It books interest on these loans (Rs 1.54bn in 2025/26) but received only Rs 0.07bn in cash, and wrote off Rs 1.81bn against them in the same year. No dividend was paid for 2025/26. At Rs 28.00 (30 September 2026 last trade) the share trades at 8.7 times trailing earnings and 1.19 times book. Valuing the hospitals by DCF and counting the related-party loans at half their book value, together with P/E, book-value and dividend methods at a 16.8% cost of equity, gives a fair value of Rs 21.40. I'd buy only at Rs 18.19 or less (strong buy Rs 16.05). Category 3 (avoid for now): one of four business tests passes; the loans to Softlogic and a 2023/24 loss weigh on the record.\n\nThe business\n\nAsiri runs six hospitals: Asiri Central, Asiri Surgical and Asiri Medical in Colombo, and Asiri Hospital Kandy, Galle and Matara, plus Asiri Laboratories (94 collection centres and 17 satellite labs), an academy of health sciences and a cancer centre. Healthcare services were 93% of 2025/26 revenue and pharmacy 7%. Inpatient (post-care) revenue grew fastest: +19% in 2025/26 and +22% in the six months to September 2026. The group added Sri Lanka's first robotic surgery programme, liver transplants, a cardiac catheterisation lab in Matara and an international patient centre (about 4,700 foreign patients and close to Rs 1bn of revenue a year).\n\nThe figures\n\n- 2025/26: revenue Rs 35.06bn (+13%); gross profit Rs 17.90bn (51% margin, up from 47%); operating profit Rs 5.76bn after a Rs 1.81bn impairment on related-party receivables (Rs 7.57bn before it, +31%); finance cost Rs 2.01bn; finance income Rs 1.65bn (Rs 1.54bn from loans to Softlogic companies); profit before tax Rs 5.40bn; tax Rs 2.34bn (43%, as the impairment isn't deductible); profit to shareholders Rs 2.77bn; EPS Rs 2.44 (Rs 1.44). No dividend.\n- Six months to September 2026: revenue Rs 20.16bn (+17%); operating profit Rs 4.52bn (+21%); finance income Rs 1.11bn (Rs 0.41bn); profit to shareholders Rs 3.08bn; EPS Rs 2.70 (Rs 1.91). No impairment booked in the half.\n- Five years: EPS Rs 3.08, 1.29, −0.19, 1.44, 2.44; ROE 24%, 8%, −1%, 9%, 12%. The 2023/24 loss came from finance costs of Rs 3.59bn when rates were high.\n- Balance sheet, 30 September 2026: owners' equity Rs 26.83bn (NAV Rs 23.59), of which Rs 13.17bn is revaluation surplus; borrowings and overdraft Rs 20.71bn including leases; cash Rs 0.99bn; net debt Rs 19.71bn. Current liabilities Rs 23.97bn against current assets Rs 16.76bn.\n\nThe related-party lending\n\nThis is the heart of the analysis. Asiri lends to its parent Softlogic Holdings and to fellow Softlogic companies (Softlogic Supermarkets, Retail, Brands, Communications, ODEL and others): term loans (Rs 12.12bn at September 2026) and 'advances' shown in other current assets (Rs 10.51bn), Rs 22.63bn in all after Rs 6.42bn of cumulative impairment (March 2026). That is Rs 19.89 a share, 71% of the share price and 84% of owners' equity. It was Rs 13.5bn in March 2025 and Rs 16.8bn in March 2026.\n\nThe loans are unsecured and settled through intercompany set-off and dividends; the company expects them to be settled over three to four years (note 20.4). Interest is booked at borrowing cost plus a margin, but in 2025/26 only Rs 0.07bn of interest was received in cash against Rs 1.54bn booked, and the year's impairment (Rs 1.81bn) more than cancelled it. Meanwhile Asiri borrows from banks at AWPLR plus a margin (Rs 2.30bn more in the half) to fund itself.\n\nFor the valuation I separate the two. The hospitals are valued on operating profit before the impairment and before finance income. The loans are added at 25% (bear), 50% (base) and 75% (bull) of their net book value. Writing them off entirely would cost about Rs 10 a share in the base sum of the parts.\n\nValuation\n\nRequired return: beta 0.83 (provisional: Damodaran's global hospital unlevered beta 0.58 relevered at a 0.62 debt-to-equity ratio), so cost of equity 8.24% + 0.83 × 10.28% = 16.8%; WACC 12.3% with debt at 38% of value.\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Sum of the parts (hospital DCF + loans − minorities) | 21.14 | 39.96 | 77.49 | 41.82 |\n| P/E | 11.33 | 17.21 | 34.95 | 18.99 |\n| Justified P/B | 9.90 | 15.99 | 25.37 | 16.04 |\n| Residual income | 8.48 | 14.36 | 25.45 | 14.81 |\n| Dividend model | 5.95 | 14.07 | 32.55 | 15.33 |\n| Average | 11.36 | 20.32 | 39.16 | 21.40 |\n\nFair value Rs 21.40; buy at Rs 18.19 (15% below); strong buy at Rs 16.05 (25% below).\n\nThe sum of the parts is far above the other methods because it counts the hospitals' growth and the loans at half book, whereas the earnings methods start from reported profit, which carries the full interest bill on the debt that funds the loans, and a 16.8% cost of equity that is above the company's ROE. In the base DCF, 79% of the value comes after year 5 (85% in bull), so it leans heavily on growth lasting.\n\nGrowth check: the calculator supports only −0.4% growth (a −4.4% reinvestment rate on an 8.5% return on all capital in 2025/26), because capex fell below depreciation and capital includes the related-party loans. The hospitals themselves earn about 16–17% after tax on about Rs 33bn of operating capital, and first-half capex of Rs 1.47bn already exceeds last year's full-year figure, so 5% / 8% / 10% growth is assumed with the reinvestment it needs taken off. Warning: capex below depreciation for two years (partly because depreciation is on revalued buildings).\n\nEPS run-rate: the September quarter × 4 is Rs 6.32, but it includes Rs 0.64bn of related-party interest with no impairment yet; base EPS of Rs 3.30 assumes the year-end impairment again cancels that interest, as it did in 2025/26.\n\nHealth checks\n\nPiotroski F-score 9 of 9 (green): every sign improved in 2025/26. Altman Z″ 0.79 (red): working capital is negative (current liabilities Rs 21.3bn against current assets Rs 12.7bn at March 2026, with Rs 12.4bn of short-term loans and overdraft), so the group relies on banks rolling over its short-term debt. Beneish M −2.51 (green): no sign of earnings manipulation; overheads rose slightly faster than sales.\n\nBusiness tests and category\n\nOne of four passes. Return on equity: fail (below 15% in four of five years). Debt: pass (net debt 0.73× owners' equity). Steady profit: fail (a loss in 2023/24). Cash: fail (cash goes to the Softlogic group, not to shareholders as dividends). Category 3: avoid for now.\n\nBuy plan for 500 shares\n\n- 200 shares at up to Rs 18.19\n- 200 shares at up to Rs 16.05\n- 100 shares at up to Rs 14.00\n\nAverage about Rs 16.50, about Rs 8,248 in total. At Rs 28.00 the price is 31% above fair value and 35% above the buy price; web snapshots back to September 2024 (Rs 22.30) show nothing as low. Only buy if the next interim shows the related-party balances falling.\n\nWhat would change my view\n\nHigher: cash repayment of the Softlogic loans; a cap on related-party lending; dividends resuming; continued 20% profit growth from the hospitals. Lower: the loans growing again or bigger impairments; banks tightening short-term credit; losing the BOI tax case (Rs 1.2bn); cost inflation that can't be passed on.\n\nUncertain: the price is the 30 September 2026 last trade; the beta is provisional; the June 2026 interim wasn't read; what the Rs 1.0bn of shares bought in the half are isn't disclosed."
+}

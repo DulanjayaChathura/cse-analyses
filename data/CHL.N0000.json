@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "ticker": "CHL.N0000",
+  "analysisDate": "2026-12-05",
   "company": {
     "name": "Ceylon Hospitals PLC",
-    "sector": "Private hospital (Durdans)",
+    "sector": "Private hospitals and laboratories (Durdans)",
     "fiscalYearEnd": "03-31"
   },
   "shareClasses": [
@@ -16,31 +17,95 @@
       "label": "Non-voting"
     }
   ],
-  "analysisDate": "2026-11-09",
   "resultsCovered": {
-    "label": "Three months to 30 June 2026",
-    "periodEnd": "2026-06-30",
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual reports 2023/24, 2024/25 and 2025/26",
-      "Interim reports to 31 Dec 2025, 31 Mar 2026 and 30 Jun 2026"
+      "Annual Report 2025/26 (CSE download)",
+      "Interim financial statements to 30 June 2026 (CSE download)",
+      "Interim financial statements to 30 September 2026 (CSE download)"
     ]
   },
   "price": {
-    "value": 59.4,
-    "date": "2026-11-06",
-    "source": "CSE closing price",
-    "note": "Non-voting Rs 50.00. April–June 2026 range (voting): Rs 57.60–69.00. Per-share figures are after the 1-for-4 split of March 2026."
+    "value": 63.2,
+    "date": "2026-12-04",
+    "source": "CSE closing price (generated/prices.json)",
+    "note": "Non-voting Rs 51.00 the same day. July–September 2026 range (voting) Rs 59.60–67.70; April–June Rs 57.60–69.00. Per-share figures are after the 1-for-4 subdivision of March 2026."
   },
   "summary": {
-    "verdict": "fair",
-    "headline": "A steady, growing hospital with net cash, but a low return on its revalued property",
-    "text": "Ceylon Hospitals PLC (CHL.N0000), owner of Durdans Hospital in Colombo, is a steady, profitable business: revenue grew 17% to Rs 11.0bn and profit 46% in the year to March 2026, and the June 2026 quarter was up another 6%. At Rs 59.40 the voting share trades at 0.8x its NAV of Rs 71.56 and 10.3x trailing earnings. That looks cheap against NAV, but the NAV is mostly revalued hospital property and the return on equity is only about 8%. Weighing NAV, earnings and cash flow, the methods put fair value at about Rs 57.50, so the voting share is about 3% above it. I'd buy at up to about Rs 49 and treat under Rs 43 as a strong buy. The non-voting shares (CHL.X0000) get the same profits and dividends and cost Rs 50.00, which is about 13% below fair value; they usually trade 20–25% below the voting shares and may stay there."
+    "verdict": "overpriced",
+    "headline": "Durdans had its best year and a strong first half, but at Rs 63.20 the voting share is about a third above a fair value near Rs 48",
+    "text": "Ceylon Hospitals PLC runs Durdans Hospital in Colombo 3, a 269-bed private hospital with heart, neuro and surgical specialties, and a network of 133 own laboratory centres. Durdans Management Services owns 67.93% of the voting shares.\n\n2025/26 was its best year: revenue Rs 10.98bn (+17%), operating profit Rs 1.56bn (+35%) and EPS Rs 5.68 (+46%), as more patients used the same beds, theatres and labs. The first half of 2026/27 kept the pace: revenue +17.6%, EPS Rs 3.73 (Rs 3.00). Debt keeps falling and the group holds Rs 2.56bn of shares, unit trusts and deposits, more than its Rs 1.38bn of net debt.\n\nThe catch is the return on all that property: book value (Rs 73.57 a share) is mostly land and buildings revalued in 2024/25, and the company earns only about 9–10% on it, well under the 15% a shareholder should ask for. On four methods (DCF with the investments, P/E, residual income and NAV) the fair value is about **Rs 47.63**; buy at up to **Rs 40.48**, strong buy under **Rs 35.72**. The voting share at Rs 63.20 is 33% above that; the non-voting at Rs 51.00 (same dividends, no vote) is only 7% above. The business passes 3 of 4 tests, so it stays on the **watch list (category 2)**."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 3,
+    "outOf": 4,
+    "reason": "Little debt, profit every year and strong cash conversion; but return on equity has been under 15% for four years, mainly because the book carries revalued land and buildings.",
+    "assessed": "2026-12-05",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "8.1% (5-yr avg)",
+        "note": "Company figures 13.40% / 7.67% / 5.15% / 6.07% / 8.22% for 2021/22–2025/26 (AR p. 14); trailing 12 months 9.0% (derived.py), about 10% on the first half annualised. Rising, but far below 15%: equity includes a Rs 4.0bn revaluation reserve."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.11x",
+        "note": "Net debt Rs 1.38bn at 30 Sep 2026 (loans and overdraft 1.30 + leases 0.39 − cash 0.31) against owners' equity Rs 12.33bn; 0.57x 2025/26 EBITDA. Counting Rs 2.56bn of investments and deposits it is net cash. Loans down from Rs 1.47bn to Rs 0.80bn in 18 months."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit",
+        "pass": true,
+        "value": "Profit every year",
+        "note": "No loss in five years (group profit after tax Rs 0.45bn–1.11bn). EPS swung 7.25, 4.22, 2.90, 3.89, 5.68: 2021/22 was a peak, and 2023/24 the low, with finance costs up 65% that year (decade summary, p. 217). No reliance on one-off gains now."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": true,
+        "value": "1.6x",
+        "note": "Operating cash Rs 1.67bn against profit after tax Rs 1.05bn in 2025/26 (Rs 1.39bn vs 0.73bn in 2024/25); Rs 1.33bn in the first half of 2026/27. Capex Rs 0.76bn and dividends Rs 0.20bn were covered."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.66,
+    "betaBasis": "Provisional. Hospitals stand-in unlevered beta 0.60 (Damodaran's emerging-markets file couldn't be opened from this run), relevered at net debt/market value 0.137 and 25.0% tax = 0.66. No local 5-year beta could be checked, and the share trades thinly. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "costOfDebt": 8.29,
+    "wacc": {
+      "bear": 15.3,
+      "base": 14.0,
+      "bull": 12.7
+    },
+    "debtWeight": 11.5,
+    "asOf": "2026-12-05",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (research/market-inputs.json, 14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, July 2026",
+      "Beta: research/CHL.N0000/record.json, valuationInputs 'Beta'"
+    ],
+    "note": "Cost of debt 8.29% is interest paid (Rs 193mn, including lease interest) over average loans, overdraft and leases in 2025/26. The DCF discounts at WACC; P/E and residual income use the cost of equity."
   },
   "valuation": {
-    "fairValue": 57.5,
-    "buyPrice": 48.9,
-    "strongBuyPrice": 43.1,
+    "fairValue": 47.63,
+    "buyPrice": 40.48,
+    "strongBuyPrice": 35.72,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -50,98 +115,103 @@
       "base": 50,
       "bull": 20
     },
-    "nav": 71.56,
-    "note": "Fair value (for a voting share) weights the bear/base/bull averages of the three methods 30/50/20 (about 0.8x NAV). Non-voting shares have the same claim on profits and dividends."
+    "nav": 73.57,
+    "note": "Fair value averages four methods (DCF plus investments less minorities, P/E, residual income, NAV), each weighted bear/base/bull 30/50/20: scenario averages Rs 32.9 / 47.1 / 71.1. Cost of equity 15.0% from a beta of 0.66. The DCF, P/E and residual income are calculated by scripts/valuation.py from modelInputs; NAV is worked by hand. The same value applies to the non-voting share (CHL.X0000), which gets the same dividends."
   },
   "dividend": {
     "perShare": 1.1,
-    "label": "paid June 2026",
-    "source": "Interim to 30 Jun 2026, p. 4",
-    "note": "Rs 1.00 was paid during 2025/26 (Annual Report 2025/26, p. 217)"
+    "label": "final for 2025/26 (paid June 2026)",
+    "source": "Annual Report 2025/26, p. 214; Interim to 30 Sep 2026, p. 5",
+    "note": "Rs 1.00 was paid during 2025/26 (final for 2024/25, after the subdivision). No interim for 2026/27 declared by 30 September 2026."
   },
   "keyMetrics": [
     {
       "id": "nav",
       "label": "NAV per share",
-      "value": 71.56,
+      "value": 73.57,
       "unit": "Rs",
-      "note": "30 Jun 2026; mostly revalued property"
+      "note": "Group, 30 Sep 2026; mostly revalued land and buildings"
     },
     {
       "id": "pnav",
       "label": "Price to NAV",
-      "value": 0.83,
+      "value": 0.86,
       "unit": "x",
-      "note": "Non-voting 0.70x"
+      "note": "Non-voting 0.69x"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 10.3,
+      "value": 9.9,
       "unit": "x",
-      "note": "Trailing EPS Rs 5.78"
+      "note": "Trailing EPS Rs 6.41 (12 months to Sep 2026); non-voting 8.0x"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 8.2,
+      "value": 9.0,
       "unit": "%",
-      "note": "Year to March 2026; about 8% on average"
+      "note": "Trailing 12 months; 8.1% five-year average"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield",
-      "value": 1.9,
+      "value": 1.7,
       "unit": "%",
-      "note": "Rs 1.10 paid in June 2026"
+      "note": "Rs 1.10; non-voting 2.2%"
     },
     {
       "id": "payout",
       "label": "Payout ratio",
-      "value": 32,
+      "value": 19,
       "unit": "%",
-      "note": "Company, 2025/26"
+      "note": "Rs 1.10 on 2025/26 EPS Rs 5.68"
     },
     {
       "id": "netDebtEquity",
       "label": "Net debt / equity",
-      "value": -0.1,
+      "value": 0.11,
       "unit": "x",
-      "display": "Net cash",
-      "note": "About Rs 1.2bn net cash and investments"
+      "note": "Rs 1.38bn; net cash of about Rs 1.18bn counting Rs 2.56bn of investments"
     },
     {
       "id": "revenueGrowth",
       "label": "Revenue growth",
-      "value": 17,
+      "value": 17.6,
       "unit": "%",
-      "note": "Year to March 2026; 9% in April–June 2026"
+      "note": "Six months to Sep 2026; 16.7% in 2025/26"
+    },
+    {
+      "id": "operatingMargin",
+      "label": "Operating margin",
+      "value": 14.6,
+      "unit": "%",
+      "note": "Six months to Sep 2026; 14.2% in 2025/26, 12.3% in 2024/25"
     },
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 10.0,
+      "value": 10.1,
       "unit": "Rs bn",
-      "display": "~Rs 9.6bn",
-      "note": "Both share classes"
+      "note": "Both share classes at the 4 Dec 2026 close"
     }
   ],
   "highlights": [
     {
-      "title": "Three months to 30 June 2026 (group, unaudited)",
-      "text": "Revenue rose 9% to Rs 2.99bn and profit attributable rose 6% to Rs 288mn. EPS was Rs 1.72 against Rs 1.62."
+      "title": "Six months to 30 September 2026 (group, unaudited)",
+      "text": "Revenue Rs 6.41bn (+17.6%), operating profit Rs 936mn (+36.2%), profit to owners Rs 625mn (+24.6%), EPS Rs 3.73 (Rs 3.00). The September quarter alone: revenue +26.8%, EPS Rs 2.01 (Rs 1.37). Finance income fell to Rs 12.8mn in the quarter (Rs 75.4mn) as share-price gains slowed."
     },
     {
       "title": "Year to March 2026",
-      "text": "Record revenue of Rs 10.98bn (up 17%), profit after tax Rs 1.05bn (up 45%), EPS Rs 5.68, ROE 8.2%."
+      "text": "Record revenue Rs 10.98bn (+16.7%), gross margin 61.7% (58.2%), operating profit Rs 1.56bn (+34.6%), profit after tax Rs 1.05bn (+44.9%), EPS Rs 5.68. Surgical volumes up about 27%; the Revive rehabilitation centre and a vascular centre opened."
     },
     {
-      "title": "Cash and debt",
-      "text": "Free cash flow about Rs 0.92bn last year. About Rs 2.6bn of cash and investments against Rs 1.4bn of borrowings."
+      "title": "Cash, debt and investments",
+      "text": "Operating cash Rs 1.67bn in 2025/26 and Rs 1.33bn in the first half. Loans cut from Rs 1.47bn (Mar 2025) to Rs 0.80bn (Sep 2026). The group holds Rs 2.17bn of listed shares and unit trusts plus Rs 0.38bn of deposits and debt instruments."
     },
     {
       "title": "Two share classes",
-      "text": "Voting and non-voting shares get the same profits and dividends; the non-voting usually trades 20–25% cheaper."
+      "text": "Voting and non-voting shares get the same profits and dividends. The non-voting trades about 19% cheaper (Rs 51.00 against Rs 63.20)."
     }
   ],
   "history": {
@@ -164,36 +234,15 @@
           2.9,
           3.89,
           5.68,
-          5.78
+          6.41
         ],
         "notes": [
+          "Restated for the rights issue and subdivision",
           null,
           null,
           null,
           null,
-          null,
-          "Trailing"
-        ]
-      },
-      {
-        "id": "revenue",
-        "label": "Revenue",
-        "unit": "Rs bn",
-        "values": [
-          7.84,
-          7.91,
-          9.15,
-          9.41,
-          10.98,
-          null
-        ],
-        "notes": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "Trailing 12 months to Sep 2026"
         ]
       },
       {
@@ -202,19 +251,61 @@
         "unit": "%",
         "values": [
           13.4,
-          7.7,
-          5.2,
-          6.1,
-          8.2,
-          null
+          7.67,
+          5.15,
+          6.07,
+          8.22,
+          9.04
         ],
         "notes": [
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Owners, last 12 months (derived.py)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
           null,
           null,
           null,
-          null,
-          null,
-          null
+          8.19,
+          10.56,
+          9.86
+        ],
+        "notes": [
+          "Year-end price not in the reports read",
+          "Year-end price not in the reports read",
+          "Year-end price not in the reports read",
+          "Rs 127.50 before the subdivision (Rs 31.88 adjusted) on Rs 3.89",
+          "Rs 60.00 on Rs 5.68",
+          "Rs 63.20 on trailing Rs 6.41"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          0.8,
+          1.17,
+          0.58,
+          0.43,
+          1.0,
+          1.1
+        ],
+        "notes": [
+          "Company, decade summary",
+          "Company, decade summary",
+          "Company, decade summary",
+          "Paid in the year",
+          "Paid in the year",
+          "Final for 2025/26, paid June 2026"
         ]
       },
       {
@@ -227,15 +318,15 @@
           56.29,
           66.3,
           70.94,
-          71.56
+          73.57
         ],
         "notes": [
           null,
           null,
           null,
+          "After the 2024/25 revaluation",
           null,
-          null,
-          "30 Jun 2026"
+          "30 Sep 2026"
         ]
       }
     ]
@@ -243,85 +334,112 @@
   "methodReadings": [
     {
       "method": "NAV",
-      "value": "Rs 71.56",
-      "reading": "The voting share is 0.83x NAV and the non-voting 0.70x, but the NAV is mostly revalued property earning about 8%."
+      "value": "Rs 73.57",
+      "reading": "The voting share is 0.86x NAV, the non-voting 0.69x. NAV is mostly land (Rs 4.64bn) and buildings (Rs 6.97bn) at 2024/25 valuations; it would only be realised if the property were sold."
+    },
+    {
+      "method": "DCF with investments",
+      "value": "Rs 47.6 (base)",
+      "reading": "Cash before interest after maintenance about Rs 1.06bn, growing 7% for five years, at a 14.0% WACC, less net debt: Rs 38.0 a share; plus the owners' share of the investments (Rs 13.24) less the minorities' share of the business."
     },
     {
       "method": "Return on equity",
-      "value": "8.2%",
-      "reading": "Year to March 2026 (6.1% in 2024/25); between 5% and 13% over six years."
+      "value": "9.0%",
+      "reading": "Trailing 12 months, up from 5.2% two years ago but well below the 15.0% cost of equity, so the book-based methods come in under book."
     },
     {
       "method": "P/E",
-      "value": "10.3x",
-      "reading": "On trailing EPS of Rs 5.78."
+      "value": "9.9x",
+      "reading": "On trailing EPS Rs 6.41 (8.7x the base Rs 7.3 for the next 12 months). The justified forward P/E at a 15.0% cost of equity, 5% long-run growth and 12% long-run ROE is about 5.8x."
     },
     {
       "method": "Dividends",
-      "value": "1.9% yield",
-      "reading": "Rs 1.10 paid in June 2026; payout about a fifth to a third of profit."
-    },
-    {
-      "method": "Cash flow",
-      "value": "About Rs 0.92bn",
-      "reading": "Free cash flow in 2025/26 (operating cash Rs 1.67bn less capital spending Rs 0.76bn)."
+      "value": "1.7% yield",
+      "reading": "Rs 1.10 a share, 19% of EPS: the company keeps most of its profit. Cash after maintenance covered dividends 4.7 times in 2025/26. Not used as a method because the payout is so low."
     }
   ],
   "models": [
     {
-      "id": "nav",
-      "name": "NAV method",
-      "bear": 42.9,
-      "base": 57.2,
-      "bull": 71.6,
-      "weighted": 55.8,
-      "comment": "0.6x / 0.8x / 1.0x NAV, because the property earns a low return."
+      "id": "sotp",
+      "name": "DCF with investments (WACC, less net debt and minorities)",
+      "bear": 38.29,
+      "base": 47.59,
+      "bull": 71.25,
+      "weighted": 49.53,
+      "comment": "Whole-company DCF: cash before interest after maintenance capex Rs 0.98 / 1.06 / 1.15bn, growing 4% / 7% / 10% for five years, less the reinvestment growth needs at a 20/25/30% return on new capital (after-tax operating profit Rs 1.36bn), then 4% / 5% / 5.5% with returns of 15.3/14/16% (about WACC, a little above in the bull case), at WACC 15.3% / 14.0% / 12.7%, less net debt Rs 1.38bn: Rs 27.7 / 38.0 / 64.1. Plus investments to owners Rs 13.24, less the minorities' 9.57% of the DCF. Value after year 5: 57% / 63% / 73%."
     },
     {
       "id": "pe",
       "name": "P/E method",
-      "bear": 44.8,
-      "base": 63.0,
-      "bull": 81.6,
-      "weighted": 61.3,
-      "comment": "EPS for the year to March 2027 times 8 / 10 / 12."
+      "bear": 28.44,
+      "base": 42.58,
+      "bull": 63.33,
+      "weighted": 42.49,
+      "comment": "EPS for the next 12 months Rs 6.4 / 7.3 / 8.0 × justified forward P/E (payout 1 − g ÷ ROE, long-run ROE 9/12/15%, growth 4/5/5.5%, cost of equity 16.5/15.0/13.5%) = 4.4x / 5.8x / 7.9x. Base EPS is 9% below the September quarter × 4 (Rs 8.04): the second half has been the weaker one and finance income fell in the quarter."
     },
     {
-      "id": "dcf",
-      "name": "Cash-flow DCF",
-      "bear": 37.0,
-      "base": 56.0,
-      "bull": 82.1,
-      "weighted": 55.5,
-      "comment": "Free cash flow of about Rs 5 a share, growth fading over 10 years."
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 20.89,
+      "base": 39.21,
+      "bull": 76.16,
+      "weighted": 41.1,
+      "comment": "Book Rs 73.57; ROE moves from 9.0% (trailing) to 9 / 12 / 15% over 10 years with 20% paid out; excess return over the 16.5 / 15.0 / 13.5% cost of equity, then growth 4 / 5 / 5.5%. Below book in bear and base because ROE stays under the cost of equity."
+    },
+    {
+      "id": "nav",
+      "name": "NAV × multiple",
+      "bear": 44.14,
+      "base": 58.86,
+      "bull": 73.57,
+      "weighted": 57.39,
+      "comment": "NAV Rs 73.57 (30 Sep 2026) × 0.6 / 0.8 / 1.0. Worked by hand: returns below the cost of equity justify less than book, while the revalued land and buildings give a floor."
     }
   ],
-  "modelsNote": "A hospital is a steady cash business, so a cash-flow DCF suits it. Residual income and justified price to book would put it far below NAV because ROE is so low, so NAV is used directly with a discount. The payout is too low for a dividend model.",
+  "modelsNote": "Growth check: the five-year growth assumed (4% / 7% / 10%) is far above the 0.4% that 2025/26's tiny net reinvestment supports, because recent growth came from fuller use of existing hospitals and labs (revenue +17%, operating profit +35% on capex about equal to depreciation). Base 7% is close to the 6.6% that profit kept × ROE supports; the DCF charges for growth at a 20–30% return on new capital in the growth years and about WACC after. Ratios outside the usual ranges: ROE (9%) is below 15%, explained by revalued property; return on new capital of 20–30% is above the 8.8% average for the same reason.",
   "scenarios": {
     "assumptions": [
       {
-        "label": "Cost of equity",
-        "bear": "17.5%",
-        "base": "16%",
+        "label": "Cost of equity (beta 0.66) / WACC",
+        "bear": "16.5% / 15.3%",
+        "base": "15.0% / 14.0%",
+        "bull": "13.5% / 12.7%"
+      },
+      {
+        "label": "Growth, next five years",
+        "bear": "4%",
+        "base": "7%",
+        "bull": "10%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "4%",
+        "base": "5%",
+        "bull": "5.5%"
+      },
+      {
+        "label": "Return on new capital (growth years / after)",
+        "bear": "20% / 15.3%",
+        "base": "25% / 14%",
+        "bull": "30% / 16%"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 0.85bn",
+        "base": "Rs 0.76bn",
+        "bull": "Rs 0.67bn"
+      },
+      {
+        "label": "EPS, next 12 months",
+        "bear": "Rs 6.4",
+        "base": "Rs 7.3",
+        "bull": "Rs 8.0"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "12%",
         "bull": "15%"
-      },
-      {
-        "label": "Free cash flow this year (Rs a share)",
-        "bear": "4.5",
-        "base": "5.0",
-        "bull": "5.5"
-      },
-      {
-        "label": "Growth in year 1, fading over 10 years",
-        "bear": "6% → 5%",
-        "base": "10% → 6%",
-        "bull": "13% → 7%"
-      },
-      {
-        "label": "EPS to March 2027 × P/E",
-        "bear": "5.6 × 8",
-        "base": "6.3 × 10",
-        "bull": "6.8 × 12"
       },
       {
         "label": "NAV multiple",
@@ -331,123 +449,505 @@
       }
     ],
     "averages": {
-      "bear": 41.6,
-      "base": 58.7,
-      "bull": 78.4
+      "bear": 32.94,
+      "base": 47.06,
+      "bull": 71.08
     },
-    "common": "Sri Lankan 7–10-year government bonds yield about 12% (October 2026). Fair value is for a voting share; non-voting shares have the same claim on profits and dividends."
+    "common": "Four methods, weighted bear 30 / base 50 / bull 20. Shares 167.59mn (127.05mn voting + 40.54mn non-voting); NAV Rs 73.57 and net debt Rs 1.38bn at 30 Sep 2026; investments Rs 2.56bn."
   },
   "sensitivity": {
-    "title": "DCF base case, Rs per share",
-    "rowLabel": "Cost of equity",
-    "columnLabel": "Growth in year 1",
+    "title": "DCF with investments, base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "Growth, next five years",
     "rows": [
-      "15%",
-      "16%",
-      "17.5%"
+      "13%",
+      "14%",
+      "15%"
     ],
     "columns": [
-      "6%",
-      "10%",
-      "14%"
+      "5%",
+      "7%",
+      "9%"
     ],
     "values": [
       [
-        55.6,
-        62.4,
-        70.1
+        51.4,
+        52.6,
+        53.9
       ],
       [
-        50.0,
-        56.0,
-        62.7
+        46.7,
+        47.6,
+        48.4
       ],
       [
+        43.0,
         43.5,
-        48.5,
-        54.1
+        44.1
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Value is most sensitive to the cost of equity."
+    "note": "Other base inputs unchanged. Each point on WACC moves the value about Rs 4–5 a share; growth matters less because new growth has to be paid for. Even at 13% WACC and 9% growth the method stays well under the Rs 63.20 price."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 57.5
+        "maxPrice": 40.48
       },
       {
         "shares": 150,
-        "maxPrice": 48.9
+        "maxPrice": 38.0
       },
       {
         "shares": 150,
-        "maxPrice": 43.1
+        "maxPrice": 35.7
       }
     ],
-    "averagePrice": 50.6,
-    "totalCost": 25300,
-    "note": "About Rs 25,300 in total, against Rs 29,700 at Rs 59.40 (voting).",
-    "realism": "Rs 57.50 needs about a 3% fall in the voting share, which traded at Rs 57.50–57.60 in March and June 2026, so the first tier is realistic. The non-voting shares (CHL.X0000) get the same profits and dividends and cost Rs 50.00, which is about 13% below fair value; they usually trade 20–25% below the voting shares and may stay there."
+    "averagePrice": 38.3,
+    "totalCost": 19151,
+    "note": "About Rs 19,150 in total, against Rs 31,600 at Rs 63.20 (or Rs 25,500 for 500 non-voting at Rs 51.00).",
+    "realism": "Not realistic soon for the voting share. Rs 40.48 needs a 36% fall; it traded Rs 57.60–69.00 between April and September 2026 and last traded below Rs 40 in mid-2025 (split-adjusted lows Rs 27.50 in April–June and Rs 33.56 in July–September 2025), before the profit recovery. The non-voting share (Rs 51.00, low Rs 46.00 in July–September 2026) is the closer of the two: it needs a 21% fall."
   },
   "changeMyView": {
     "higher": [
-      "ROE rising above 10% as new facilities fill up.",
-      "Lower interest rates.",
-      "A higher dividend payout.",
-      "A sale of surplus property or the business at close to NAV."
+      "ROE climbing towards 15% (from about 10% annualised now) as margins keep improving: every method would rise.",
+      "Growth staying near 17% for longer without big new capex, which would show the high return on new capital is durable.",
+      "A higher payout: the company keeps about 80% of profit while earning less than its cost of equity on book.",
+      "A lower beta once Damodaran's file and local 5-year betas can be checked; lower bond yields.",
+      "The non-voting discount narrowing, or the non-voting share falling towards the buy price."
     ],
     "lower": [
-      "Profit growth slowing after last year's jump.",
-      "More competition from new private hospitals in Colombo.",
-      "Rising salary and drug costs.",
-      "Heavy spending on new buildings that earns little."
+      "The 3 Tesla MRI and other planned equipment bought with debt and earning little at first (the Chairman warns levies and the rupee have lengthened paybacks).",
+      "Pricing pressure from new private hospitals and outer-area providers, or staff shortages pushing up salaries (administration costs rose 20% in 2025/26).",
+      "A fall in the share and unit trust portfolio (Rs 2.17bn, about Rs 13 a share).",
+      "Profit falling back towards the 2023/24 level (EPS Rs 2.90).",
+      "A new revaluation lifting NAV without lifting profit, pushing ROE down."
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the annual reports to March 2024, 2025 and 2026 and the interim reports to June 2026. The interim figures are unaudited, so check the price before ordering. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the annual report to March 2026 (with its comparative and decade figures) and the interim reports to June and September 2026. The interim figures are unaudited, so check the price before ordering. This is analysis, not personal financial advice."
   },
-  "fullText": "Summary: Ceylon Hospitals PLC (CHL.N0000), owner of Durdans Hospital in Colombo, is a steady, profitable business: revenue grew 17% to Rs 11.0bn and profit 46% in the year to March 2026, and the June 2026 quarter was up another 6%. At Rs 59.40 the voting share trades at 0.8x its NAV of Rs 71.56 and 10.3x trailing earnings. That looks cheap against NAV, but the NAV is mostly revalued hospital property and the return on equity is only about 8%. Weighing NAV, earnings and cash flow, the methods put fair value at about Rs 57.50, so the voting share is about 3% above it. I'd buy at up to about Rs 49 and treat under Rs 43 as a strong buy. The non-voting shares (CHL.X0000) get the same profits and dividends and cost Rs 50.00, which is about 13% below fair value; they usually trade 20–25% below the voting shares and may stay there.\n\nPrice and key figures\nPrice: voting Rs 59.40 and non-voting Rs 50.00 (CSE closing price, 2026-11-06). Please check them live. In April–June 2026 the voting share traded between Rs 57.60 and Rs 69.00 and the non-voting between Rs 45.00 and Rs 56.00. At 31 March 2026 they closed at Rs 60.00 and Rs 47.50. All per-share figures are after the 1-for-4 share split of March 2026.\nThree months to 30 June 2026 (group, unaudited): revenue rose 9% to Rs 2.99bn and profit attributable rose 6% to Rs 288mn. EPS was Rs 1.72 against Rs 1.62. The September quarter results aren't in the folder yet (due by mid-November).\nYear to March 2026 (audited): revenue Rs 10.98bn (up 17%, a record), profit after tax Rs 1.05bn (up 45%), EPS Rs 5.68 (Rs 3.89), ROE 8.2%, NAV Rs 70.94. Dividends of Rs 1.00 were paid in the year, and Rs 1.10 more in June 2026.\nCash flow: operating cash flow Rs 1.67bn and capital spending Rs 0.76bn in 2025/26, leaving about Rs 0.92bn of free cash flow (about Rs 5 a share after minority interests).\nBalance sheet: borrowings and overdraft about Rs 1.4bn against about Rs 2.6bn of cash, deposits and investments at June 2026, so there is net cash. Most of the Rs 14.3bn of property was revalued upward in 2023–2025.\nHistory: EPS Rs 4.14 (2020/21), 7.25 (2021/22), 4.22 (2022/23), 2.90 (2023/24), 3.89 (2024/25), 5.68 (2025/26). ROE has been 5–13%, averaging about 8%.\n\nMethods\nNAV (Rs 71.56): 0.8x. Most of it is hospital land and buildings at valuers' prices, which earn only about 8% a year for shareholders.\nReturn on equity: 8.2% in 2025/26 (6.1% in 2024/25), well below a 16% cost of equity.\nP/E: 10.3x trailing EPS of Rs 5.78. Year-end P/E: 10.6x (2026).\nDividends: Rs 1.10 paid in June 2026, a 1.9% yield; the payout is low (about a fifth to a third of profit).\nNAV method (0.6x / 0.8x / 1.0x NAV): Rs 42.9 / 57.2 / 71.6, weighted Rs 55.8.\nP/E method: Rs 44.8 / 63.0 / 81.6, weighted Rs 61.3.\nCash-flow DCF: Rs 37.0 / 56.0 / 82.1, weighted Rs 55.5.\n\nA hospital is a steady cash business, so a cash-flow DCF suits it. Residual income and justified price to book would put it far below NAV because its ROE is so low, so I use NAV directly with a discount instead. The payout is too low for a dividend model.\n\nAssumptions (bear / base / bull)\nCost of equity: 17.5% / 16% / 15%.\nFree cash flow this year (Rs a share): 4.5 / 5.0 / 5.5, growing 6% / 10% / 13% at first and fading to 5% / 6% / 7% over 10 years.\nEPS for the year to March 2027 × P/E: 5.6 × 8 / 6.3 × 10 / 6.8 × 12.\nNAV multiple: 0.6x / 0.8x / 1.0x.\nAverage of the three methods: Rs 41.6 / Rs 58.7 / Rs 78.4.\nCommon: Sri Lankan 7–10-year government bonds yield about 12% (October 2026). Fair value is for a voting share; a non-voting share has the same claim on profits and dividends.\n\nFair value and buy price\nFair value: weighting 30/50/20 gives about Rs 57.50 (0.8x NAV), so the voting share at Rs 59.40 is about 3% above it.\nBuy price: a 15% margin of safety gives Rs 48.90, and 25% gives Rs 43.10.\nPlan for 500 shares: 200 at up to Rs 57.50, 150 at up to Rs 48.90 and 150 at up to Rs 43.10. That averages about Rs 50.60, about Rs 25,300, against Rs 29,700 at Rs 59.40.\nRealism: Rs 57.50 needs about a 3% fall in the voting share, which traded as low as Rs 57.50–57.60 in March and June 2026, so the first tier is realistic. The non-voting shares (CHL.X0000) get the same profits and dividends and cost Rs 50.00, which is about 13% below fair value; they usually trade 20–25% below the voting shares and may stay there.\n\nSensitivity (DCF base case, Rs per share)\nCost of equity 15%: 55.6 / 62.4 / 70.1 for first-year growth of 6% / 10% / 14%.\nCost of equity 16%: 50.0 / 56.0 / 62.7.\nCost of equity 17.5%: 43.5 / 48.5 / 54.1.\n\nWhat would change my view\nSupports a higher value: ROE rising above 10% as the new facilities fill up; lower interest rates; a higher dividend payout; a sale of surplus property or the business at close to NAV.\nSupports a lower value: profit growth slowing after last year's jump; more competition from new private hospitals in Colombo; rising salary and drug costs; heavy spending on new buildings that earns little.\n\nThese are my estimates from the annual reports for the years to March 2024, 2025 and 2026 and the interim reports to June 2026. The interim figures are unaudited, so check the price before ordering. This is analysis, not personal financial advice.",
-  "quality": {
-    "rating": "good",
-    "passed": 3,
-    "outOf": 4,
-    "reason": "A safe, steady hospital with net cash; its weakness is a low return on equity.",
-    "tests": [
+  "management": {
+    "asOf": "2026-12-05",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 20–22), CEO/DMS's message (pp. 23–26), financial capital (pp. 68–70), manufactured capital (p. 73). Printed page numbers. No earlier annual report was read, so the track checks this year's plans against the interim to 30 September 2026.",
+    "takeaway": "Management's best year came from fuller use of existing beds, theatres and labs; it now plans its largest single investment, a 3 Tesla MRI, while bringing in a new ERP system.",
+    "said": [
       {
-        "id": "returns",
-        "label": "Return on equity of 15% or more",
-        "pass": false,
-        "value": "About 8%",
-        "note": "5–13% over six years; the hospital property earns a low return."
+        "text": "The strongest year in the group's history: revenue about Rs 11bn (+17%), EBITDA Rs 2.4bn (+31%), operating profit +35%, profit after tax +45%.",
+        "ref": "AR pp. 20, 24"
       },
       {
-        "id": "debt",
-        "label": "Net debt no more than equity",
-        "pass": true,
-        "value": "Net cash",
-        "note": "More cash and investments than borrowings."
+        "text": "Growth of about 20% in volumes and revenue across surgery, medicine, laboratory, radiology and emergency; surgical volumes up about 27%; corporate clients up over 50%.",
+        "ref": "AR pp. 24–25"
       },
       {
-        "id": "steady",
-        "label": "Steady profit: no loss in five years, no one-offs",
-        "pass": true,
-        "value": "Profit every year",
-        "note": "EPS fell from Rs 7.25 to Rs 2.90 and has recovered to Rs 5.68."
+        "text": "The merger of Durdans Heart Centre into the company, done the year before, is producing savings and stronger cardiac care.",
+        "ref": "AR p. 20"
       },
       {
-        "id": "cash",
-        "label": "Profit turns into cash and dividends",
-        "pass": true,
-        "value": "Yes",
-        "note": "Free cash flow about Rs 0.9bn; a third of profit paid out."
+        "text": "Levies and the weaker rupee have made medical equipment dearer and paybacks longer; staff migration, drug shortages and price competition weigh on the sector.",
+        "ref": "AR pp. 20, 23"
+      },
+      {
+        "text": "Loans were cut 33% to Rs 985mn and interest cover rose to 8.3 times.",
+        "ref": "AR pp. 68–70"
       }
     ],
-    "assessed": "2026-11-09"
+    "plans": [
+      {
+        "text": "Buy an advanced 3 Tesla MRI, expected to be one of the group's largest single investments.",
+        "ref": "AR pp. 21, 26"
+      },
+      {
+        "text": "Invest further in gastroenterology, minimally invasive surgery and neurology.",
+        "ref": "AR p. 21"
+      },
+      {
+        "text": "Bring the Microsoft Dynamics 365 Business Central ERP online in the latter part of the first quarter of 2026/27.",
+        "ref": "AR pp. 21–22"
+      },
+      {
+        "text": "Five-year roadmap: lead in several specialties, expand elderly care, preventive health, rehabilitation and psychological support, and look at new operating models outside Colombo.",
+        "ref": "AR p. 26"
+      },
+      {
+        "text": "Lean programme: more than 50 improvement projects expected to save about Rs 50mn a year.",
+        "ref": "AR p. 25"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Revive rehabilitation and wellness centre, including building and equipment.",
+        "amount": "Over Rs 360mn",
+        "ref": "AR pp. 21, 73"
+      },
+      {
+        "text": "Infrastructure, IT and medical equipment in 2025/26.",
+        "amount": "Rs 755mn in 2025/26",
+        "ref": "AR p. 24"
+      },
+      {
+        "text": "Diagnostic equipment upgrades.",
+        "amount": "Rs 449mn",
+        "ref": "AR p. 73"
+      },
+      {
+        "text": "Laboratory network: 10 new collection centres and 2 mini laboratories.",
+        "amount": null,
+        "ref": "AR pp. 24–25"
+      },
+      {
+        "text": "3 Tesla MRI (amount not given).",
+        "amount": null,
+        "ref": "AR p. 21"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Keep the growth momentum",
+        "result": "Revenue +17.6% and operating profit +36.2% in the six months to September 2026 (Rs 6.41bn and Rs 936mn).",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Keep reducing debt",
+        "result": "Loans down from Rs 985mn (Mar 2026) to Rs 798mn, overdraft from Rs 821mn to Rs 499mn (Sep 2026).",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 4"
+      },
+      {
+        "promise": "ERP online in the latter part of Q1 2026/27",
+        "result": "Intangible assets rose from Rs 0.7mn to Rs 5.4mn by September (licences), but the interim doesn't say whether the system is live.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 4"
+      },
+      {
+        "promise": "Buy a 3 Tesla MRI",
+        "result": "No sign yet: capex in the half was Rs 283mn (Rs 472mn a year earlier) and plant and equipment edged down to Rs 14.22bn.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, pp. 4, 6"
+      },
+      {
+        "promise": "Save about Rs 50mn a year from lean projects",
+        "result": "Not reported separately; administration costs rose 14.1% in the half against revenue +17.6%.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Voting shares. Interim to 30 Sep 2026, note 9 (pp. 14–15), against the top 20 at 30 June 2026 (Interim to 30 Jun 2026, pp. 13–14). Non-voting top 20 (note 9.6): Durdans Management Services 35.41%, Employees' Provident Fund 11.39%, MJF Holdings 6.28%, E. W. Balasuriya & Co. 3.96%; in the quarter Mr. S. S. Sithambaranathan sold 12,928 and Mr. D. A. Cabraal 7,648 non-voting shares. Directors' holdings are voting shares; Mr. A. S. Tudawe also holds 4,248 non-voting.",
+    "takeaway": "Durdans Management Services controls the company with 67.93% of the voting shares (and 35.41% of the non-voting); directors hold another 5.35%. Little moved in the September quarter: the estate of the late M. J. Fernando reduced its holding by 546,700 shares, and Mr. D. C. Fernando and J.B. Cocoshell entered the top 20.",
+    "groups": [
+      {
+        "name": "Durdans Management Services Ltd",
+        "pct": 67.93
+      },
+      {
+        "name": "Directors",
+        "pct": 5.35
+      },
+      {
+        "name": "Other non-public holders",
+        "pct": 5.12
+      },
+      {
+        "name": "Public",
+        "pct": 21.6
+      }
+    ],
+    "publicFloat": 21.6,
+    "publicHolders": 3147,
+    "publicHoldersPrev": 3112,
+    "directors": [
+      {
+        "name": "Mr. Y. N. R. Piyasena",
+        "shares": 2325960
+      },
+      {
+        "name": "Mr. A. E. Tudawe (Chairman)",
+        "shares": 1820648
+      },
+      {
+        "name": "Mr. U. D. Tudawe",
+        "shares": 1540052
+      },
+      {
+        "name": "Dr. A. D. P. A. Wijegoonewardene",
+        "shares": 1107324
+      },
+      {
+        "name": "Mr. A. D. B. Talwatte",
+        "shares": 4852
+      },
+      {
+        "name": "Mr. A. S. Tudawe",
+        "shares": 3220
+      },
+      {
+        "name": "Mr. A. V. R. De Silva Jayatilleke",
+        "shares": 484
+      }
+    ],
+    "top": [
+      {
+        "name": "Durdans Management Services Ltd",
+        "shares": 86299852,
+        "pct": 67.93,
+        "change": 0
+      },
+      {
+        "name": "People's Leasing and Finance PLC/Suhada Gas Distributors (Pvt) Ltd",
+        "shares": 2938304,
+        "pct": 2.31,
+        "change": 0
+      },
+      {
+        "name": "Mr. Y. N. R. Piyasena",
+        "shares": 2325960,
+        "pct": 1.83,
+        "change": 0
+      },
+      {
+        "name": "Mr. A. E. Tudawe",
+        "shares": 1820648,
+        "pct": 1.43,
+        "change": 0
+      },
+      {
+        "name": "Assetline Finance Limited/Suhada Gas Distributors (Pvt) Ltd",
+        "shares": 1591252,
+        "pct": 1.25,
+        "change": 0
+      },
+      {
+        "name": "Mr. U. D. Tudawe",
+        "shares": 1540052,
+        "pct": 1.21,
+        "change": 0
+      },
+      {
+        "name": "The Cargo Boat Investment Company Limited",
+        "shares": 1520000,
+        "pct": 1.2,
+        "change": 0
+      },
+      {
+        "name": "Cargo Boat Development Company PLC",
+        "shares": 1399790,
+        "pct": 1.1,
+        "change": 0
+      },
+      {
+        "name": "MJF Holdings (Pvt) Ltd",
+        "shares": 1151668,
+        "pct": 0.91,
+        "change": 0
+      },
+      {
+        "name": "Mr. H. L. Tudawe",
+        "shares": 1132188,
+        "pct": 0.89,
+        "change": 0
+      },
+      {
+        "name": "Dr. A. D. P. A. Wijegoonewardene",
+        "shares": 1107324,
+        "pct": 0.87,
+        "change": 0
+      },
+      {
+        "name": "Mr. P. V. Tudawe",
+        "shares": 997360,
+        "pct": 0.79,
+        "change": 0
+      },
+      {
+        "name": "Tudawe Engineering Services (Pvt) Ltd",
+        "shares": 960000,
+        "pct": 0.76,
+        "change": 0
+      },
+      {
+        "name": "Mr. D.C. Fernando",
+        "shares": 937200,
+        "pct": 0.74,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Assetline Finance Limited/H.M.A.K.B. Herath",
+        "shares": 841676,
+        "pct": 0.66,
+        "change": 0
+      },
+      {
+        "name": "Mr. A. D. Tudawe / Mrs. C.S. Tudawe",
+        "shares": 786776,
+        "pct": 0.62,
+        "change": 0
+      },
+      {
+        "name": "Mr. A. D. Tudawe",
+        "shares": 709072,
+        "pct": 0.56,
+        "change": 0
+      },
+      {
+        "name": "J.B. Cocoshell (Pvt) Ltd",
+        "shares": 664334,
+        "pct": 0.52,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Mr. G. A. Tudawe",
+        "shares": 660144,
+        "pct": 0.52,
+        "change": 0
+      },
+      {
+        "name": "Est. of Late M. J. Fernando",
+        "shares": 624800,
+        "pct": 0.49,
+        "change": -546700
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr. E. H. Tudawe",
+        "prevShares": 554464
+      },
+      {
+        "name": "Mr. R. Y. Tudawe",
+        "prevShares": 413764
+      }
+    ]
+  },
+  "fullText": "**Summary**\n\nCeylon Hospitals PLC (CHL.N0000 voting, CHL.X0000 non-voting) owns Durdans Hospital in Colombo 3: 269 beds, 52 critical-care beds, nine theatres, with heart, neuro, orthopaedic and eye specialties, and a laboratory network of 133 own centres plus over 1,500 referral points. Durdans Management Services Ltd owns 67.93% of the voting shares. Most of the business sits in the listed company itself (Rs 8.0bn of the Rs 11.0bn revenue); its 85.87%-owned subsidiary Durdans Medical and Surgical Hospital holds most of the group's investments.\n\n2025/26 was the best year in its history: revenue Rs 10.98bn (+16.7%), operating profit Rs 1.56bn (+34.6%), profit after tax Rs 1.05bn (+44.9%), EPS Rs 5.68 (Rs 3.89). The first half of 2026/27 continued it: revenue Rs 6.41bn (+17.6%), operating profit +36.2%, EPS Rs 3.73 (Rs 3.00). Growth has come from more patients through the same beds, theatres and labs, with capex (Rs 755mn) about equal to depreciation. Loans are down to Rs 798mn, and the group holds Rs 2.56bn of listed shares, unit trusts and deposits.\n\nThe problem for a buyer is the price of all that property. Book value of Rs 73.57 a share is mostly land and buildings revalued in 2024/25, and the return on it is about 9–10%, below the 15.0% a shareholder should require (beta 0.66, provisional). On four methods the fair value is about **Rs 47.63**: buy at up to **Rs 40.48**, strong buy under **Rs 35.72**. At Rs 63.20 the voting share is 33% above fair value; the non-voting at Rs 51.00 is only 7% above. The business passes 3 of the 4 tests (fails on return on equity), so it stays on the **watch list (category 2)**, as in November.\n\n**What changed since the first analysis (9 Nov 2026)**\n\n- Fair value Rs 57.50 → Rs 47.63; buy Rs 48.90 → Rs 40.48; strong buy Rs 43.10 → Rs 35.72.\n- The research record was rebuilt from the full annual report and both interims (it had only headline figures), with cash flow, balance sheet, capex and health-check figures.\n- The cost of equity now comes from the house formula (15.0%, beta 0.66) instead of a hand-set 16%; the methods now run in code. The P/E is now the justified forward P/E from long-run ROE and growth (5.8x base) instead of an assumed 10x; this is the main reason for the lower value. A residual income method and the investments were added; the DCF now charges for the reinvestment growth needs and deducts the minorities.\n- New figures: the September 2026 half year (EPS +24%).\n\n**Results**\n\n| | 2024/25 | 2025/26 | H1 2025/26 | H1 2026/27 |\n|---|---|---|---|---|\n| Revenue (Rs bn) | 9.41 | 10.98 | 5.45 | 6.41 |\n| Gross margin | 58.2% | 61.7% | 51.1% | 50.1% |\n| Operating profit (Rs mn) | 1,157 | 1,558 | 687 | 936 |\n| Profit to owners (Rs mn) | 653 | 951 | 502 | 625 |\n| EPS (Rs) | 3.89 | 5.68 | 3.00 | 3.73 |\n| Operating cash (Rs bn) | 1.39 | 1.67 | 0.74 | 1.33 |\n\nInterim gross margins aren't comparable with the annual ones: direct costs were reclassified into cost of sales in the interims (note 08).\n\n**Health checks**: Piotroski 8 of 9, Altman Z'' 4.08, Beneish −2.80: all in the green zone.\n\n**Valuation**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| DCF with investments | 38.29 | 47.59 | 71.25 | 49.53 |\n| P/E | 28.44 | 42.58 | 63.33 | 42.49 |\n| Residual income | 20.89 | 39.21 | 76.16 | 41.10 |\n| NAV × 0.6 / 0.8 / 1.0 | 44.14 | 58.86 | 73.57 | 57.39 |\n\nScenario averages Rs 32.9 / 47.1 / 71.1; weighted 30/50/20 gives **Rs 47.63**.\n\n- **Required return.** Risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 0.66 × 10.28% = 15.0% (bear 16.5%, bull 13.5%). WACC 14.0% with an 8.29% cost of debt and 11.5% debt weight. The beta is a provisional stand-in: Damodaran's file and local 5-year betas couldn't be reached.\n- **DCF.** Cash from operations Rs 1.67bn plus after-tax interest Rs 0.15bn = Rs 1.82bn before interest, less maintenance capex Rs 0.85 / 0.76 / 0.67bn (depreciation including right-of-use assets; average capex booked) = Rs 0.98 / 1.06 / 1.15bn. Growth of 4 / 7 / 10% for five years is charged at a 20 / 25 / 30% return on new capital, then 4 / 5 / 5.5% at 15.3 / 14 / 16%. Value after year 5 is 57 / 63 / 73% of the total. Less net debt Rs 1.38bn: Rs 27.7 / 38.0 / 64.1. Add the owners' share of the investments (Rs 13.24) and take off the minorities' 9.57% of the business.\n- **Growth check.** Supported growth from reinvestment is only 0.4% (net reinvestment Rs 52mn, 4.5% of after-tax operating profit, at an 8.8% return on capital); from profit kept × ROE it is 6.6%. All three cases are above the first, because growth has come from fuller use of existing capacity and a better mix (margin 12.3% → 14.6%). Base 7% is close to the second.\n- **P/E.** Next 12 months' EPS Rs 6.4 / 7.3 / 8.0 against a trailing Rs 6.41 and a September-quarter run-rate of Rs 8.04 (base 9% below it: the second half has been the weaker one, and finance income fell). Justified forward P/E 4.4x / 5.8x / 7.9x.\n- **Residual income.** ROE from 9.0% to 9 / 12 / 15% over ten years, 20% payout.\n- **NAV.** 0.6 / 0.8 / 1.0 times Rs 73.57.\n- **Dividends.** Rs 1.10 a share (1.7% yield; 2.2% on the non-voting). Cash after maintenance (Rs 0.92bn) covers dividends (Rs 0.20bn) 4.7 times, so the dividend is safe; it's not used as a method because the payout is only 19%.\n\n**Business tests (3 of 4: good)**\n\n- Return on equity: fail, 8.1% five-year average, 9.0% trailing.\n- Debt: pass, net debt 0.11x equity (net cash counting investments).\n- Steady profit: pass, a profit every year.\n- Cash: pass, operating cash 1.6x profit.\n\n**Buy plan (500 shares)**\n\n| Shares | Up to |\n|---|---|\n| 200 | Rs 40.48 |\n| 150 | Rs 38.00 |\n| 150 | Rs 35.70 |\n\nAbout Rs 19,150 in all. Not realistic soon for the voting share (a 36% fall; 2026/27 range so far Rs 57.60–69.00). The non-voting, at Rs 51.00, would need a 21% fall and carries the same dividends; for an investor who doesn't need the vote it is the better class to watch.\n\n**What would change the view**\n\nHigher: ROE rising towards 15%, growth lasting without big capex, a higher payout, a lower beta. Lower: a debt-funded MRI that earns little at first, pricing pressure or wage costs, a fall in the investment portfolio, profit sliding back as in 2023/24.\n",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "wacc": {
+      "bear": 15.3,
+      "base": 14.0,
+      "bull": 12.7
+    },
+    "debtWeight": 11.5,
+    "shares": 167.585952,
+    "netDebt": 1.379,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.975,
+        "nopat": 1.355,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 20,
+        "stableRoc": 15.3,
+        "maintenance": 0.845
+      },
+      "base": {
+        "start": 1.062,
+        "nopat": 1.355,
+        "growth": 7,
+        "longRun": 5,
+        "roc": 25,
+        "stableRoc": 14,
+        "maintenance": 0.758
+      },
+      "bull": {
+        "start": 1.15,
+        "nopat": 1.355,
+        "growth": 10,
+        "longRun": 5.5,
+        "roc": 30,
+        "stableRoc": 16,
+        "maintenance": 0.67
+      },
+      "addOn": {
+        "bear": 10.59,
+        "base": 9.6,
+        "bull": 7.1
+      },
+      "addOnNote": "Investments and deposits at 30 Sep 2026 (Rs 2.56bn: listed shares and unit trusts Rs 2.17bn, debt instruments and fixed deposits Rs 0.38bn), less the 14.13% minority share of those held by Durdans Medical and Surgical Hospital, = Rs 13.24 a share to owners; less the minority's 9.57% share of the operating business (its share of 2025/26 group profit) on the DCF value.",
+      "basis": {
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-run growth",
+        "roc": "valuationInputs: Return on new capital",
+        "stableRoc": "valuationInputs: Return on new capital",
+        "addOn": "valuationInputs: Investments and minority interest (add-on)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 6.4,
+        "roe": 9,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 7.3,
+        "roe": 12,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 8.0,
+        "roe": 15,
+        "longRun": 5.5
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS next 12 months",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 73.57,
+      "payout": 20,
+      "roeStart": 9.039,
+      "bear": {
+        "roe": 9,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 15,
+        "longRun": 5.5
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "netDebt": "latest.netDebt",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.start": "annual.cashBeforeInterest - maintenance",
+      "dcf.base.start": "annual.cashBeforeInterest - maintenance",
+      "dcf.bull.start": "annual.cashBeforeInterest - maintenance",
+      "dcf.bear.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)"
+    }
   }
 }
