@@ -4,19 +4,21 @@ The owner posts "/summary" (or "/summary12", "/summary-12") in the Telegram chan
 when they want a summary. broker_collect.py saves those posts with a "command" mark.
 Each command covers the posts between the previous summary command and itself:
 
-  /summary      → summary filed under the command's own date (Sri Lanka time); a command
-                  sent between midnight and 08:00 Sri Lanka time files under the day before,
-                  since it's still about the previous trading day. The summary run then checks
-                  the reports' own date (e.g. "Market close as at 19 Nov") and uses that if
-                  it differs, saying so in the summary's note.
-  /summary12    → summary filed under the 12th of the command's month
-                  (or of the previous month, if the 12th is still to come)
+  /summary      → summary filed under today: the date the command was sent, in the owner's
+                  time zone (research/owner-settings.json "timeZone", e.g. Asia/Riyadh);
+                  created, or added to when it already exists
+  /summary12    → summary filed under the 12th of that month (or of the previous month, if
+                  the 12th is still to come), also in the owner's time zone
 
 "/summary12 redo" (or "/summary redo") replaces that day's summary instead of adding to it
 ("redo": true in the output). It covers the posts since the previous summary command; when
 there are none (the usual case: the day was already summarised), it rewrites the day from the
 posts its summary already covers (broker/<date>.json "messageIds"; "redoFrom": "summary").
 When that day has no summary yet either, "noSummary": true and there's nothing to rewrite.
+
+The same command twice with no posts between them (e.g. /summary, /summary; or
+/summary4 redo sent twice) does the work once: the second is marked "duplicateOf" the first,
+covers no posts, and the gate records it as handled with a short reply.
 
 A command is done once it is recorded in inbox/summary_commands.json (written by
 --done below; also accepted: its id in the "commands" list of a broker/<date>.json file).
@@ -35,6 +37,7 @@ import datetime
 import json
 import re
 import urllib.parse
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import sys
 
 from common import ROOT, read_json, write_json
@@ -63,17 +66,30 @@ def load_done():
     return summarised, commands
 
 
-EARLY_HOURS = 8   # a plain /summary sent before 08:00 Sri Lanka time is about the day before
+SAVED_OFFSET = "+05:30"          # times are saved in Sri Lanka time (broker_collect.py)
+
+
+def owner_zone():
+    """The owner's time zone (research/owner-settings.json), Asia/Riyadh if it's missing or unknown."""
+    name = (read_json(ROOT / "research" / "owner-settings.json", {}) or {}).get("timeZone") or "Asia/Riyadh"
+    try:
+        return ZoneInfo(name)
+    except (ZoneInfoNotFoundError, ValueError):
+        return ZoneInfo("Asia/Riyadh")
+
+
+def local_date(saved_time):
+    """The calendar date in the owner's time zone of a saved time ("2026-12-05T03:52+05:30")."""
+    t = saved_time if len(saved_time) > 16 else saved_time + SAVED_OFFSET
+    return datetime.datetime.fromisoformat(t).astimezone(owner_zone()).date()
 
 
 def target_date(cmd):
-    when = datetime.date.fromisoformat(cmd["time"][:10])
+    """The date a command's summary is filed under: the day it was sent where the owner is, or
+    the day number it names (this month, or last month if that day hasn't come yet)."""
+    when = local_date(cmd["time"])
     day = (cmd.get("command") or {}).get("day")
     if not day:
-        hour = int(cmd["time"][11:13]) if len(cmd["time"]) >= 13 else 12
-        if hour < EARLY_HOURS:
-            prev = when - datetime.timedelta(days=1)
-            return prev.isoformat(), f"Sent at {cmd['time'][11:16]} Sri Lanka time, so filed under the day before ({prev.isoformat()})."
         return when.isoformat(), None
     y, m = when.year, when.month
     for _ in range(2):
@@ -123,6 +139,16 @@ def pending():
     for i, cmd in enumerate(commands):
         if cmd["id"] in done:
             continue
+        prev = commands[i - 1] if i > 0 else None
+        if prev and (prev.get("command") or {}) == (cmd.get("command") or {}) and \
+                not any(prev["id"] < p["id"] < cmd["id"] for p in posts):
+            # The same command again with nothing posted in between: do the work once.
+            date, note = target_date(cmd)
+            out.append({"commandId": cmd["id"], "command": cmd["text"].strip(), "commandTime": cmd["time"],
+                        "date": date, "dateNote": note, "afterCommandId": prev["id"],
+                        "redo": bool((cmd.get("command") or {}).get("redo")), "redoFrom": None, "noSummary": False,
+                        "duplicateOf": prev["id"], "messageIds": [], "posts": [], "missed": []})
+            continue
         if i > 0:
             start = commands[i - 1]["id"]
         else:
@@ -149,6 +175,7 @@ def pending():
             "redo": redo,
             "redoFrom": redo_from,
             "noSummary": no_summary,
+            "duplicateOf": None,
             "messageIds": [p["id"] for p in window],
             "posts": [{"id": p["id"], "folder": p["folder"], "time": p["time"],
                        "files": [f"inbox/{p['folder']}/{f}" for f in p.get("files") or []],
@@ -182,6 +209,10 @@ def main():
         if not result:
             print("No pending /summary commands.")
         for r in result:
+            if r.get("duplicateOf"):
+                print(f"{r['command']} (message {r['commandId']}) repeats message {r['duplicateOf']} with no posts "
+                      "between them: nothing to do (the gate records it as handled).")
+                continue
             print(("REDO (replace the day's summary with one made from these posts only; they're the posts it "
                    "already covers, rewritten) " if r.get("redoFrom") == "summary" else
                    "REDO (replace the day's summary with one made from these posts only) " if r["redo"] else "") +

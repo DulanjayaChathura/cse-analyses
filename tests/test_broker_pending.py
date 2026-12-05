@@ -234,3 +234,100 @@ class RedoTest(unittest.TestCase):
         self.assertEqual(c["messageIds"], [])
         self.assertFalse(c["redo"])
         self.assertFalse(c["noSummary"])
+
+
+class DatesAndRepeatsTest(RedoTest):
+    """Dates follow the owner's time zone; the same command twice with nothing between counts once."""
+
+    def target(self, saved_time, text="/summary", day=None):
+        return broker_pending.target_date({"time": saved_time, "text": text, "command": {"day": day}})
+
+    def zone(self, name):
+        (self.root / "research").mkdir(exist_ok=True)
+        (self.root / "research" / "owner-settings.json").write_text(json.dumps({"timeZone": name}))
+
+    # ---- dates (saved times are Sri Lanka time, +05:30) ----
+    def test_summary_is_today_in_riyadh(self):
+        self.assertEqual(self.target("2026-12-05T15:30+05:30")[0], "2026-12-05")      # 13:00 Riyadh
+
+    def test_late_night_stays_the_same_day(self):
+        # 01:30 Riyadh on 5 Dec (04:00 in Sri Lanka): 5 Dec, not the day before.
+        self.assertEqual(self.target("2026-12-05T04:00+05:30"), ("2026-12-05", None))
+
+    def test_near_midnight_riyadh_date_wins(self):
+        # 23:30 Riyadh on 4 Dec is already 02:00 on 5 Dec in Sri Lanka: 4 Dec.
+        self.assertEqual(self.target("2026-12-05T02:00+05:30")[0], "2026-12-04")
+
+    def test_another_time_zone(self):
+        self.zone("Asia/Colombo")
+        self.assertEqual(self.target("2026-12-05T02:00+05:30")[0], "2026-12-05")
+
+    def test_unknown_time_zone_falls_back_to_riyadh(self):
+        self.zone("Mars/Olympus")
+        self.assertEqual(self.target("2026-12-05T02:00+05:30")[0], "2026-12-04")
+
+    def test_time_without_offset_is_read_as_sri_lanka_time(self):
+        self.assertEqual(self.target("2026-12-05T02:00")[0], "2026-12-04")
+
+    def test_summary4_sent_on_the_5th(self):
+        self.assertEqual(self.target("2026-12-05T15:30+05:30", "/summary4", day=4), ("2026-12-04", None))
+
+    def test_summary4_before_the_4th_is_last_month(self):
+        date, note = self.target("2026-12-02T15:30+05:30", "/summary4", day=4)
+        self.assertEqual(date, "2026-11-04")
+        self.assertIn("previous month", note)
+
+    # ---- the owner's timeline ----
+    def test_the_whole_timeline(self):
+        """A, B → /summary4; C → /summary; D → /summary4 redo; E → /summary.
+        The first two are done; the redo must take D only (replacing the 4th) and the last
+        /summary E only (added to today)."""
+        self.day("2026-12-05", [post(1), post(2), self.cmd(3, "2026-12-05T15:00+05:30", "/summary4", day=4),
+                                post(4), self.cmd(5, "2026-12-05T15:10+05:30"),
+                                post(6), self.cmd(7, "2026-12-05T15:20+05:30", "/summary4 redo", day=4, redo=True),
+                                post(8), self.cmd(9, "2026-12-05T15:30+05:30")])
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps({"messageIds": [1, 2], "commands": [3]}))
+        (self.root / "broker" / "2026-12-05.json").write_text(json.dumps({"messageIds": [4], "commands": [5]}))
+        redo, today = broker_pending.pending()
+        self.assertEqual((redo["date"], redo["redo"], redo["redoFrom"], redo["messageIds"]), ("2026-12-04", True, None, [6]))
+        self.assertEqual((today["date"], today["redo"], today["messageIds"]), ("2026-12-05", False, [8]))
+
+    # ---- the same command twice ----
+    def commands_after(self, *items):
+        self.day("2026-12-05", [post(1)] + list(items))
+        return broker_pending.pending()
+
+    def test_summary_twice_with_nothing_between_counts_once(self):
+        first, second = self.commands_after(self.cmd(10, "2026-12-05T15:00+05:30"), self.cmd(11, "2026-12-05T15:05+05:30"))
+        self.assertEqual(first["messageIds"], [1])
+        self.assertIsNone(first["duplicateOf"])
+        self.assertEqual((second["duplicateOf"], second["messageIds"]), (10, []))
+
+    def test_summary_twice_with_a_post_between_both_count(self):
+        first, second = self.commands_after(self.cmd(10, "2026-12-05T15:00+05:30"), post(11),
+                                            self.cmd(12, "2026-12-05T15:05+05:30"))
+        self.assertIsNone(second["duplicateOf"])
+        self.assertEqual(second["messageIds"], [11])
+
+    def test_redo_twice_is_one_rewrite(self):
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps({"messageIds": [1], "commands": [3]}))
+        (self.root / "inbox" / "summary_commands.json").parent.mkdir(parents=True, exist_ok=True)
+        self.day("2026-12-05", [post(1), self.cmd(3, "2026-12-05T15:00+05:30", "/summary4", day=4),
+                                self.cmd(10, "2026-12-05T15:10+05:30", "/summary4 redo", day=4, redo=True),
+                                self.cmd(11, "2026-12-05T15:11+05:30", "/summary4 redo", day=4, redo=True)])
+        first, second = broker_pending.pending()
+        self.assertEqual((first["redoFrom"], first["messageIds"]), ("summary", [1]))
+        self.assertEqual((second["duplicateOf"], second["messageIds"]), (10, []))
+
+    def test_summary4_then_redo_are_different_commands(self):
+        first, second = self.commands_after(self.cmd(10, "2026-12-05T15:00+05:30", "/summary4", day=4),
+                                            self.cmd(11, "2026-12-05T15:05+05:30", "/summary4 redo", day=4, redo=True))
+        self.assertIsNone(second["duplicateOf"])
+
+    def test_text_output_for_a_repeat(self):
+        self.commands_after(self.cmd(10, "2026-12-05T15:00+05:30"), self.cmd(11, "2026-12-05T15:05+05:30"))
+        sys.argv = ["broker_pending.py", "--text"]
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            broker_pending.main()
+        self.assertIn("repeats message 10 with no posts between them", out.getvalue())
