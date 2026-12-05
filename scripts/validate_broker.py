@@ -101,12 +101,35 @@ def missed_problems(day, cov, posts):
         left = " ".join(f"{i.get('item', '')} {i.get('reason', '')}".lower()
                         for c in cov if c.get("post") == pid for i in c.get("items") or []
                         if isinstance(i, dict) and i.get("status") == "left-out")
+        sources = {str(i.get("source")) for c in cov if c.get("post") == pid for i in c.get("items") or []
+                   if isinstance(i, dict) and i.get("source")}
+        for l in post.get("links") or []:
+            if l.get("status") == "saved" and not ({l["url"]} | {f"inbox/{post.get('folder')}/{l[k]}"
+                                                   for k in ("file", "textFile") if l.get(k)}) & sources:
+                p.append(f"post {pid}: the downloaded link {l['url']} isn't named as the `source` of any coverage "
+                         "item: say what was read from it, or leave it out with a reason, with `source` set to the link")
         for x in broker_pending.missed_of(post):
             name = x["label"].split("/…/")[0].split("/")[0] if x["what"] == "link" else x["label"]
             if name.lower() not in left:
                 p.append(f"post {pid}: {x['what']} '{x['label']}' wasn't read ({x['reason']}): "
                          f"add it to coverage as left-out, naming '{name}'")
     return p
+
+
+def given_problems(day):
+    """Every post the day's summary commands were given must be in it, unless the owner was told
+    it's still missing (broker_pending.py --still-missing). Commands still being worked on count too."""
+    date = day["date"]
+    extra = {r["commandId"]: (r["messageIds"], r["redo"]) for r in broker_pending.pending(skip=date)
+             if r["commandId"] and r["date"] == date and not r["duplicateOf"] and r["messageIds"]}
+    contains = set(day.get("messageIds") or [])
+    told = broker_pending.excused()
+    gone = sorted(pid for pid in broker_pending.given(date, extra) if pid not in contains and pid not in told)
+    if not gone:
+        return []
+    return [f"posts {gone} were given to this day's summary but aren't in it (messageIds): add them; if they still "
+            f"can't be added after 3 tries, run: python scripts/broker_pending.py --still-missing {date} "
+            + " ".join(map(str, gone))]
 
 
 def problems(day, posts=None):
@@ -138,6 +161,7 @@ def problems(day, posts=None):
     if missing:
         p.append(f"posts with no coverage entry: {missing}")
     p += missed_problems(day, cov, inbox_posts() if posts is None else posts)
+    p += given_problems(day)
     for r in day.get("research") or []:
         if not isinstance(r, dict) or not isinstance(r.get("company"), str):
             p.append("each research entry needs `company`")
