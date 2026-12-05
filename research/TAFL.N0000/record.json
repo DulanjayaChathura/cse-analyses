@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "TAFL.N0000",
   "localFolder": null,
-  "updated": "2026-11-13",
+  "updated": "2026-12-05",
   "reportsRead": [
     {
       "file": "reports/TAFL.N0000/2026-05-05_annual_Annual-Report-as-at-31st-December-2025.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-13",
-      "note": "Financial Highlights (p. 15), chairman/CEO review (pp. 22–23), outlook (p. 49), financial capital (pp. 53–56), accounts (pp. 237–279), five-year summary (p. 280), shareholders (p. 283). Printed page numbers."
+      "readOn": "2026-12-05",
+      "note": "Re-read in full for /redo full: Chairman (pp. 20–21), CEO (pp. 22–23), business model (p. 24), financial capital (pp. 52–56), accounts and notes (pp. 237–279), five-year summary (p. 280), top 20 shareholders (p. 283). Printed page numbers (PDF page − 2). First read 2026-11-13."
     },
     {
       "file": "reports/TAFL.N0000/2026-07-31_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Headline figures, balance sheet and share information."
+      "readOn": "2026-12-05",
+      "note": "Read in full (re-read for /redo full; first read 2026-11-13)."
     },
     {
       "file": "reports/TAFL.N0000/2026-11-10_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -31,8 +31,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Read in full."
+      "readOn": "2026-12-05",
+      "note": "Read in full (re-read for /redo full; first read 2026-11-13)."
     }
   ],
   "periods": [
@@ -42,71 +42,101 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Five-year summary only",
       "figures": {
         "revenue": {
-          "value": 4.87,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 4869.959,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
         "operatingProfit": {
-          "value": 0.654,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 654.428,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "netFinanceIncome": {
+          "value": 190.539,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Interest income plus net finance cost"
+        },
+        "profitBeforeTax": {
+          "value": 844.967,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "incomeTax": {
+          "value": -113.154,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Printed as 113,154 without brackets in a row where charges are bracketed: a tax credit"
+        },
+        "netProfitOwners": {
+          "value": 958.121,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Profit attributable to the group"
         },
         "netProfit": {
-          "value": 0.958,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 958.121,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "eps": {
-          "value": 40.69,
+        "statedCapital": {
+          "value": 623.604,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "retainedEarnings": {
+          "value": 4757.101,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 198.014,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "ppe": {
+          "value": 1217.55,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "biologicalAssetsNonCurrent": {
+          "value": 540.229,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "currentAssets": {
+          "value": 4514.837,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "currentLiabilities": {
+          "value": 698.66,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "companyEps": {
+          "value": 37.25,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group profit ÷ 23.545m shares (the summary shows company EPS)"
-        },
-        "totalEquity": {
-          "value": 5.381,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
-        },
-        "navPerShare": {
-          "value": 228.54,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group equity ÷ 23.545m shares"
+          "source": "Annual Report 2025, p. 280 (five-year summary, company)",
+          "note": "Company-only EPS (group EPS not printed for this year)"
         },
         "dividendPerShare": {
           "value": 10.0,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 280 (five-year summary)"
         },
-        "sharePriceYearEnd": {
+        "priceYearEnd": {
           "value": 300.25,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 280 (five-year summary)"
         },
-        "peYearEnd": {
-          "value": 7.38,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "On group EPS"
-        },
-        "sharesOutstanding": {
-          "value": 23.545,
-          "unit": "mn",
+        "sharesTraded": {
+          "value": 8501356,
+          "unit": "",
           "source": "Annual Report 2025, p. 280 (five-year summary)"
-        },
-        "companyEps": {
-          "value": 37.25,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Company-only EPS as published"
-        },
-        "taxation": {
-          "value": 0.113,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Tax credit"
         }
       }
     },
@@ -116,71 +146,101 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Five-year summary only",
       "figures": {
         "revenue": {
-          "value": 8.317,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 8317.005,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
         "operatingProfit": {
-          "value": 0.62,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 619.973,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "netFinanceIncome": {
+          "value": 287.849,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Interest income plus net finance cost"
+        },
+        "profitBeforeTax": {
+          "value": 907.822,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "incomeTax": {
+          "value": 248.775,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "netProfitOwners": {
+          "value": 659.047,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Profit attributable to the group"
         },
         "netProfit": {
-          "value": 0.659,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 659.047,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "eps": {
-          "value": 27.99,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group profit ÷ 23.545m shares (the summary shows company EPS)"
+        "statedCapital": {
+          "value": 623.604,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "totalEquity": {
-          "value": 5.809,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+        "retainedEarnings": {
+          "value": 5185.629,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "navPerShare": {
-          "value": 246.72,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group equity ÷ 23.545m shares"
+        "nonCurrentLiabilities": {
+          "value": 359.698,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "dividendPerShare": {
-          "value": 0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+        "ppe": {
+          "value": 1285.852,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "sharePriceYearEnd": {
-          "value": 124.75,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+        "biologicalAssetsNonCurrent": {
+          "value": 516.47,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "peYearEnd": {
-          "value": 4.46,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "On group EPS"
+        "currentAssets": {
+          "value": 5188.346,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "sharesOutstanding": {
-          "value": 23.545,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+        "currentLiabilities": {
+          "value": 824.118,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
         "companyEps": {
           "value": 23.44,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Company-only EPS as published"
+          "source": "Annual Report 2025, p. 280 (five-year summary, company)",
+          "note": "Company-only EPS (group EPS not printed for this year)"
         },
-        "roe": {
-          "value": 11.8,
-          "unit": "%",
+        "dividendPerShare": {
+          "value": 0,
+          "unit": "Rs",
           "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Worked out on average group equity"
+          "note": "Printed as \"-\": no dividend"
+        },
+        "priceYearEnd": {
+          "value": 124.75,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 280 (five-year summary)"
+        },
+        "sharesTraded": {
+          "value": 3096565,
+          "unit": "",
+          "source": "Annual Report 2025, p. 280 (five-year summary)"
         }
       }
     },
@@ -190,71 +250,105 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Five-year summary, plus equity from the statement of changes in equity",
       "figures": {
         "revenue": {
-          "value": 11.121,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 11120.835,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
         "operatingProfit": {
-          "value": 2.252,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 2251.897,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "netFinanceIncome": {
+          "value": 508.417,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Interest income plus net finance cost"
+        },
+        "profitBeforeTax": {
+          "value": 2760.314,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "incomeTax": {
+          "value": 256.545,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "netProfitOwners": {
+          "value": 2503.769,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)",
+          "note": "Profit attributable to the group"
         },
         "netProfit": {
-          "value": 2.504,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 2503.769,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
         },
-        "eps": {
-          "value": 106.34,
+        "statedCapital": {
+          "value": 623.604,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "retainedEarnings": {
+          "value": 7400.902,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 418.695,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "ppe": {
+          "value": 1240.217,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "biologicalAssetsNonCurrent": {
+          "value": 663.266,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "currentAssets": {
+          "value": 7512.017,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "currentLiabilities": {
+          "value": 972.299,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 280 (five-year summary, group)"
+        },
+        "companyEps": {
+          "value": 111.53,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group profit ÷ 23.545m shares (the summary shows company EPS)"
-        },
-        "totalEquity": {
-          "value": 8.025,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
-        },
-        "navPerShare": {
-          "value": 340.84,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group equity ÷ 23.545m shares"
+          "source": "Annual Report 2025, p. 280 (five-year summary, company)",
+          "note": "Company-only EPS (group EPS not printed for this year)"
         },
         "dividendPerShare": {
           "value": 28.0,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 280 (five-year summary)"
         },
-        "sharePriceYearEnd": {
+        "priceYearEnd": {
           "value": 232.0,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 280 (five-year summary)"
         },
-        "peYearEnd": {
-          "value": 2.18,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "On group EPS"
-        },
-        "sharesOutstanding": {
-          "value": 23.545,
-          "unit": "mn",
+        "sharesTraded": {
+          "value": 4544306,
+          "unit": "",
           "source": "Annual Report 2025, p. 280 (five-year summary)"
         },
-        "companyEps": {
-          "value": 111.53,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Company-only EPS as published"
-        },
-        "roe": {
-          "value": 36.2,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Worked out on average group equity"
+        "totalEquity": {
+          "value": 8024.506,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 239 (statement of changes in equity, group, balance at 1 January 2024)"
         }
       }
     },
@@ -264,89 +358,324 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Comparative column of the 2025 annual report",
       "figures": {
         "revenue": {
-          "value": 6.198,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 6197.882,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "grossProfit": {
+          "value": 1435.402,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "otherOperatingIncome": {
+          "value": 122.561,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Includes the Rs 114.5mn fair value gain on the flock (note 5, p. 253)"
+        },
+        "distributionCosts": {
+          "value": 20.733,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Selling and distribution expenses"
+        },
+        "administrativeCosts": {
+          "value": 40.741,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "operatingProfit": {
-          "value": 1.496,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 1496.489,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Before interest income and finance cost"
+        },
+        "interestIncome": {
+          "value": 831.959,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Interest on cash and deposits"
+        },
+        "netFinanceCost": {
+          "value": 8.745,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Exchange gain/loss and interest expense"
+        },
+        "profitBeforeTax": {
+          "value": 2319.703,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "incomeTax": {
+          "value": 618.441,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "netProfit": {
-          "value": 1.701,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 1701.262,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "netProfitOwners": {
+          "value": 1701.262,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "eps": {
           "value": 72.26,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group profit ÷ 23.545m shares (the summary shows company EPS)"
-        },
-        "totalEquity": {
-          "value": 8.752,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
-        },
-        "navPerShare": {
-          "value": 371.71,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group equity ÷ 23.545m shares"
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "dividendPerShare": {
           "value": 55.0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 279",
-          "note": "Rs 25 interim + Rs 30 final"
+          "source": "Annual Report 2025, pp. 237, 279 (note 29)",
+          "note": "Rs 25 interim and Rs 30 final (Rs 1,295.0mn, note 29)"
         },
-        "sharePriceYearEnd": {
-          "value": 298.25,
+        "navPerShare": {
+          "value": 371.7,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
         },
-        "peYearEnd": {
-          "value": 4.13,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "On group EPS"
+        "totalEquity": {
+          "value": 8751.759,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "statedCapital": {
+          "value": 623.604,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "retainedEarnings": {
+          "value": 8128.155,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "totalAssets": {
+          "value": 10268.954,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "currentAssets": {
+          "value": 8154.639,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "currentLiabilities": {
+          "value": 1077.767,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 439.428,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Deferred tax and employee benefits only"
+        },
+        "longTermBorrowings": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "No borrowings or lease liabilities on the statement"
+        },
+        "borrowings": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "No borrowings on the statement (Debt: zero, p. 24)"
+        },
+        "leaseLiabilities": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "None on the statement"
+        },
+        "receivables": {
+          "value": 129.662,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Trade and other receivables"
+        },
+        "ppe": {
+          "value": 1151.748,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "cash": {
+          "value": 64.459,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Cash and cash equivalents"
+        },
+        "inventory": {
+          "value": 363.105,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "biologicalAssetsNonCurrent": {
+          "value": 962.567,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Breeder flock (grandparent and parent birds), fair value"
+        },
+        "biologicalAssetsCurrent": {
+          "value": 106.927,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "dueFromRelatedCompanies": {
+          "value": 1.573,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "dueToRelatedCompanies": {
+          "value": 103.276,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "tradePayables": {
+          "value": 974.491,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Trade and other payables"
+        },
+        "operatingCashFlow": {
+          "value": 3648.41,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "After interest received, interest paid and tax paid"
+        },
+        "depreciation": {
+          "value": 110.492,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Depreciation on property, plant and equipment; the flock is charged separately as usage of biological assets"
+        },
+        "usageBiologicalAssets": {
+          "value": 763.153,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Breeder birds used up in the year, charged to cost of sales (note 12)"
+        },
+        "biologicalFairValueGain": {
+          "value": 114.526,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Change in fair value of the flock, in other operating income; non-cash"
+        },
+        "interestPaid": {
+          "value": 1.972,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "section": "operating"
+        },
+        "interestReceived": {
+          "value": 732.281,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Inside operating activities"
+        },
+        "taxPaid": {
+          "value": 460.423,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)"
+        },
+        "purchasePPE": {
+          "value": 28.791,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "No such line"
+        },
+        "purchaseBiologicalAssets": {
+          "value": 969.95,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Breeder birds bought (investing activities). Kept out of capexPaid: their use is already charged in operating profit as usage of biological assets"
+        },
+        "dividendsPaid": {
+          "value": 965.345,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)"
+        },
+        "workingCapitalChange": {
+          "value": -1112.991,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Cash released: amounts due to related companies 1,265.808, due from related companies 89.779, inventories 18.045; tied up: receivables 120.873, payables 139.768"
+        },
+        "acquisitions": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "None"
+        },
+        "capexBooked": {
+          "value": 28.791,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 257 (note 10c, PPE additions, group)"
         },
         "sharesOutstanding": {
           "value": 23.545,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "unit": "",
+          "source": "Annual Report 2025, p. 263 (note 17)",
+          "note": "Millions"
+        },
+        "priceYearEnd": {
+          "value": 298.25,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 280"
+        },
+        "impairment": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240",
+          "note": "None reported"
+        },
+        "licenceAmortisation": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 256",
+          "note": "None (no intangible assets)"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "rdCapitalised": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "longTermInvestments": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "None on the statement"
         },
         "companyEps": {
           "value": 61.92,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Company-only EPS as published"
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Company-only"
         },
-        "roe": {
-          "value": 20.3,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Worked out on average group equity; company figure 20.29%"
-        },
-        "operatingCashFlow": {
-          "value": 3.648,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240",
-          "note": "Includes Rs 1.27bn rise in amounts due to related companies"
-        },
-        "capexPaid": {
-          "value": 0.999,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240",
-          "note": "PPE Rs 0.029bn + biological assets Rs 0.970bn"
-        },
-        "freeCashFlow": {
-          "value": 2.65,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240"
+        "shortTermInvestments": {
+          "value": 7488.913,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Fixed deposits (note 15); moved into cash and cash equivalents during 2025"
         }
       }
     },
@@ -358,160 +687,787 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 6.177,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 6177.126,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "grossProfit": {
+          "value": 1653.044,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "otherOperatingIncome": {
+          "value": 264.881,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Includes the Rs 253.9mn fair value gain on the flock (note 5, p. 253)"
+        },
+        "distributionCosts": {
+          "value": 17.999,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Selling and distribution expenses"
+        },
+        "administrativeCosts": {
+          "value": 42.535,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "operatingProfit": {
-          "value": 1.857,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 1857.391,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Before interest income and finance cost"
+        },
+        "interestIncome": {
+          "value": 617.163,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Interest on cash and deposits"
+        },
+        "netFinanceCost": {
+          "value": 3.37,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Exchange gain/loss and interest expense"
+        },
+        "profitBeforeTax": {
+          "value": 2471.184,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "incomeTax": {
+          "value": 931.327,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Includes Rs 180.0mn dividend tax on the subsidiary dividend to the company and Rs 63.9mn deferred tax (note 8, p. 254)"
         },
         "netProfit": {
-          "value": 1.54,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "value": 1539.857,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
+        },
+        "netProfitOwners": {
+          "value": 1539.857,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "eps": {
           "value": 65.4,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Group profit ÷ 23.545m shares (the summary shows company EPS)"
-        },
-        "totalEquity": {
-          "value": 9.582,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
-        },
-        "navPerShare": {
-          "value": 406.97,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 15"
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)"
         },
         "dividendPerShare": {
           "value": 40.0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 279",
-          "note": "Final, paid 2026"
+          "source": "Annual Report 2025, pp. 237, 279 (note 29)",
+          "note": "Final dividend for 2025, declared 28 January 2026 and paid 26 February 2026 (Rs 941.8mn)"
         },
-        "sharePriceYearEnd": {
-          "value": 592.25,
+        "navPerShare": {
+          "value": 406.97,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
         },
-        "peYearEnd": {
-          "value": 9.06,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "On group EPS"
+        "totalEquity": {
+          "value": 9582.16,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "statedCapital": {
+          "value": 623.604,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "retainedEarnings": {
+          "value": 8958.556,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "totalAssets": {
+          "value": 11809.829,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "currentAssets": {
+          "value": 9172.915,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "currentLiabilities": {
+          "value": 1713.136,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 514.533,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Deferred tax and employee benefits only"
+        },
+        "longTermBorrowings": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "No borrowings or lease liabilities on the statement"
+        },
+        "borrowings": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "No borrowings on the statement (Debt: zero, p. 24)"
+        },
+        "leaseLiabilities": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "None on the statement"
+        },
+        "receivables": {
+          "value": 249.465,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Trade and other receivables"
+        },
+        "ppe": {
+          "value": 1375.742,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "cash": {
+          "value": 8422.155,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Cash and cash equivalents"
+        },
+        "inventory": {
+          "value": 402.145,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "biologicalAssetsNonCurrent": {
+          "value": 1261.172,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Breeder flock (grandparent and parent birds), fair value"
+        },
+        "biologicalAssetsCurrent": {
+          "value": 97.484,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "dueFromRelatedCompanies": {
+          "value": 1.666,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "dueToRelatedCompanies": {
+          "value": 254.96,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)"
+        },
+        "tradePayables": {
+          "value": 1458.176,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "Trade and other payables"
+        },
+        "operatingCashFlow": {
+          "value": 2710.008,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "After interest received, interest paid and tax paid"
+        },
+        "depreciation": {
+          "value": 122.617,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Depreciation on property, plant and equipment; the flock is charged separately as usage of biological assets"
+        },
+        "usageBiologicalAssets": {
+          "value": 925.468,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Breeder birds used up in the year, charged to cost of sales (note 12)"
+        },
+        "biologicalFairValueGain": {
+          "value": 253.881,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Change in fair value of the flock, in other operating income; non-cash"
+        },
+        "interestPaid": {
+          "value": 8.705,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "section": "operating"
+        },
+        "interestReceived": {
+          "value": 660.125,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Inside operating activities"
+        },
+        "taxPaid": {
+          "value": 460.319,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)"
+        },
+        "purchasePPE": {
+          "value": 346.634,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "No such line"
+        },
+        "purchaseBiologicalAssets": {
+          "value": 960.749,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Breeder birds bought (investing activities). Kept out of capexPaid: their use is already charged in operating profit as usage of biological assets"
+        },
+        "dividendsPaid": {
+          "value": 706.35,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)"
+        },
+        "workingCapitalChange": {
+          "value": 146.855,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "Cash tied up: receivables 515.273 (incl. Rs 174mn interest receivable), inventories 39.737, due from related companies 0.093; released: payables 256.564, due to related companies 151.684"
+        },
+        "acquisitions": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240 (statement of cash flows, group)",
+          "note": "None"
+        },
+        "capexBooked": {
+          "value": 346.634,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 256 (note 10, PPE additions, group)"
         },
         "sharesOutstanding": {
           "value": 23.545,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 280 (five-year summary)"
+          "unit": "",
+          "source": "Annual Report 2025, p. 263 (note 17)",
+          "note": "Millions"
+        },
+        "priceYearEnd": {
+          "value": 592.25,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 280"
+        },
+        "impairment": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 240",
+          "note": "None reported"
+        },
+        "licenceAmortisation": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 256",
+          "note": "None (no intangible assets)"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "rdCapitalised": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "longTermInvestments": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 238 (statement of financial position, group)",
+          "note": "None on the statement"
         },
         "companyEps": {
           "value": 107.8,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 280 (five-year summary)",
-          "note": "Company-only EPS as published"
+          "source": "Annual Report 2025, p. 237 (statement of profit or loss, group)",
+          "note": "Company-only"
         },
-        "grossProfit": {
-          "value": 1.653,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 237"
+        "priceHighYear": {
+          "value": 680.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 21 (Chairman's statement)"
         },
-        "grossMarginPct": {
-          "value": 26.8,
+        "priceLowYear": {
+          "value": 290.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 21 (Chairman's statement)"
+        },
+        "growthCapexNamed": {
+          "value": 215.0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 24 (business model)",
+          "note": "Four environmentally controlled (EC) houses at Bulathsinhala, completed in 2025 to raise production (CEO, p. 23). Solar Rs 42.0mn (efficiency) and the Halwathura cage replacement are not counted"
+        },
+        "contractedCapex": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 269 (note 23)",
+          "note": "No material capital commitments"
+        },
+        "grossProfitBreederFarming": {
+          "value": 893.0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 53 (financial capital)"
+        },
+        "grossProfitCommercialFarming": {
+          "value": 760.0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 53 (financial capital)"
+        },
+        "layerDocPrice": {
+          "value": 197.94,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 53 (financial capital)",
+          "note": "Average selling price of layer day-old chicks (Rs 429.03 in 2024)"
+        },
+        "salesToParentPct": {
+          "value": 28.2,
           "unit": "%",
-          "source": "Annual Report 2025, p. 237"
+          "source": "Annual Report 2025, p. 277 (note 25.5 b)",
+          "note": "Sale of goods to Ceylon Grain Elevators, % of group revenue; services a further 21.3%"
         },
-        "interestIncome": {
-          "value": 0.617,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 237"
-        },
-        "taxation": {
-          "value": 0.931,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 237"
-        },
-        "biologicalAssetFairValueGain": {
-          "value": 0.254,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240",
-          "note": "Non-cash, in other operating income"
-        },
-        "roe": {
-          "value": 16.8,
+        "servicesToParentPct": {
+          "value": 21.3,
           "unit": "%",
-          "source": "Worked out from Annual Report 2025, p. 280",
-          "note": "On average group equity; company text says 16.07%, Financial Highlights p. 15 says 19%"
+          "source": "Annual Report 2025, p. 277 (note 25.5 b)",
+          "note": "Rearing services sold to CGE"
         },
-        "operatingCashFlow": {
-          "value": 2.71,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240"
-        },
-        "capexPaid": {
-          "value": 1.307,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240",
-          "note": "PPE Rs 0.347bn + biological assets Rs 0.961bn"
-        },
-        "freeCashFlow": {
-          "value": 1.403,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 240"
-        },
-        "cash": {
-          "value": 8.422,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 263"
-        },
-        "netDebt": {
-          "value": -8.422,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 263",
-          "note": "No borrowings"
-        },
-        "relatedPartySalesPct": {
-          "value": 49.5,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 277",
-          "note": "Sales of goods 28.2% + services 21.3% to parent CGE"
-        },
-        "relatedPartyPurchasesPct": {
+        "purchasesFromParentPct": {
           "value": 37.3,
           "unit": "%",
-          "source": "Annual Report 2025, p. 277"
+          "source": "Annual Report 2025, p. 277 (note 25.5 b)",
+          "note": "Mainly feed"
+        },
+        "employees": {
+          "value": 711,
+          "unit": "",
+          "source": "Annual Report 2025, p. 254 (note 6a)",
+          "note": "234 full time, 477 part time"
         }
       }
     },
     {
-      "period": "Q1 2026",
-      "periodEnd": "2026-03-31",
+      "period": "H1 2025",
+      "periodEnd": "2025-06-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "note": "Comparative column: the old group (TAFL and its two subsidiaries, amalgamated into TAFL from 1 Jan 2026)",
+      "figures": {
+        "revenue": {
+          "value": 2703.344,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4",
+          "note": "Six months"
+        },
+        "grossProfit": {
+          "value": 383.969,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "operatingProfit": {
+          "value": 352.662,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "interestIncome": {
+          "value": 302.216,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "netFinanceCost": {
+          "value": 4.21,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 650.668,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 191.9,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "netProfit": {
+          "value": 458.768,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "netProfitOwners": {
+          "value": 458.768,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "eps": {
+          "value": 19.48,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "totalEquity": {
+          "value": 8504.177,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 6 (statement of changes in equity)"
+        },
+        "operatingCashFlow": {
+          "value": 460.32,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "depreciation": {
+          "value": 51.174,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "usageBiologicalAssets": {
+          "value": 394.412,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "interestPaid": {
+          "value": 6.913,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 196.02,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7",
+          "note": "No such line"
+        },
+        "purchaseBiologicalAssets": {
+          "value": 246.465,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "dividendsPaid": {
+          "value": 706.35,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "priceHighQuarter": {
+          "value": 484.75,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 9",
+          "note": "As at 30.06.2025 column"
+        },
+        "priceLowQuarter": {
+          "value": 290.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 9"
+        },
+        "priceLastTraded": {
+          "value": 474.5,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 9"
+        },
+        "publicHoldingPct": {
+          "value": 27.78,
+          "unit": "%",
+          "source": "Interim to 30 Jun 2026, p. 9"
+        },
+        "publicHolders": {
+          "value": 3068,
+          "unit": "",
+          "source": "Interim to 30 Jun 2026, p. 9"
+        }
+      }
+    },
+    {
+      "period": "Q2 2025",
+      "periodEnd": "2025-06-30",
       "months": 3,
       "type": "interim",
       "audited": false,
+      "note": "Comparative column: the old group (TAFL and its two subsidiaries, amalgamated into TAFL from 1 Jan 2026) (quarter)",
       "figures": {
         "revenue": {
-          "value": 1.658,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 2–4",
-          "note": "Quarter; worked out as half-year less Q2 (Q1 report not read)"
+          "value": 1231.498,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Three months"
+        },
+        "grossProfit": {
+          "value": 29.159,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "operatingProfit": {
+          "value": 12.003,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "interestIncome": {
+          "value": 142.708,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netFinanceCost": {
+          "value": 0.752,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 153.959,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 45.35,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
         },
         "netProfit": {
-          "value": 0.414,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 2–4",
-          "note": "Quarter; worked out as half-year less Q2"
+          "value": 108.609,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netProfitOwners": {
+          "value": 108.609,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
         },
         "eps": {
-          "value": 17.59,
+          "value": 4.61,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 3–4",
-          "note": "Quarter; worked out as half-year less Q2"
+          "source": "Interim to 30 Jun 2026, p. 3"
+        }
+      }
+    },
+    {
+      "period": "9M 2025",
+      "periodEnd": "2025-09-30",
+      "months": 9,
+      "type": "interim",
+      "audited": false,
+      "note": "Comparative column: the old group (TAFL and its two subsidiaries, amalgamated into TAFL from 1 Jan 2026)",
+      "figures": {
+        "revenue": {
+          "value": 4435.023,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Nine months"
+        },
+        "grossProfit": {
+          "value": 930.55,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "operatingProfit": {
+          "value": 886.19,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "interestIncome": {
+          "value": 452.84,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "netFinanceCost": {
+          "value": 2.94,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 1336.09,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 403.765,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "netProfit": {
+          "value": 932.325,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "netProfitOwners": {
+          "value": 932.325,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "eps": {
+          "value": 39.6,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "otherOperatingIncome": {
+          "value": 7.942,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "distributionCosts": {
+          "value": 13.745,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "administrativeCosts": {
+          "value": 38.557,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "totalEquity": {
+          "value": 8977.734,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 6 (statement of changes in equity)"
+        },
+        "operatingCashFlow": {
+          "value": 1295.519,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "depreciation": {
+          "value": 78.833,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "usageBiologicalAssets": {
+          "value": 653.624,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "interestPaid": {
+          "value": 6.929,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 258.007,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "No such line"
+        },
+        "purchaseBiologicalAssets": {
+          "value": 507.57,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "dividendsPaid": {
+          "value": 706.35,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "priceHighQuarter": {
+          "value": 680.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 9",
+          "note": "As at 30.09.2025 column"
+        },
+        "priceLowQuarter": {
+          "value": 455.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "priceLastTraded": {
+          "value": 602.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "publicHoldingPct": {
+          "value": 27.78,
+          "unit": "%",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "publicHolders": {
+          "value": 3018,
+          "unit": "",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        }
+      }
+    },
+    {
+      "period": "Q3 2025",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "note": "Comparative column: the old group (TAFL and its two subsidiaries, amalgamated into TAFL from 1 Jan 2026) (quarter)",
+      "figures": {
+        "revenue": {
+          "value": 1731.679,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Three months"
+        },
+        "grossProfit": {
+          "value": 546.581,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "operatingProfit": {
+          "value": 533.528,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "interestIncome": {
+          "value": 150.624,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netFinanceCost": {
+          "value": -1.27,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 685.422,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 211.865,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfit": {
+          "value": 473.557,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfitOwners": {
+          "value": 473.557,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "eps": {
+          "value": 20.11,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3"
         }
       }
     },
@@ -523,79 +1479,253 @@
       "audited": false,
       "figures": {
         "revenue": {
-          "value": 3.521,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 4",
-          "note": "Year-to-date"
+          "value": 3520.568,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4",
+          "note": "Six months; amalgamated company"
         },
         "grossProfit": {
-          "value": 0.993,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 4",
-          "note": "Year-to-date"
+          "value": 992.947,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "operatingProfit": {
+          "value": 973.098,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "interestIncome": {
+          "value": 375.579,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "netFinanceCost": {
+          "value": 4.259,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 1344.418,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 419.281,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
         },
         "netProfit": {
-          "value": 0.925,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 2",
-          "note": "Year-to-date"
+          "value": 925.137,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "netProfitOwners": {
+          "value": 925.137,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
         },
         "eps": {
           "value": 39.29,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 4",
-          "note": "Year-to-date"
+          "source": "Interim to 30 Jun 2026, p. 4"
         },
-        "revenueQuarter": {
-          "value": 1.862,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 3",
-          "note": "Q2 only, +51%"
+        "otherOperatingIncome": {
+          "value": 6.937,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
         },
-        "netProfitQuarter": {
-          "value": 0.511,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 2",
-          "note": "Q2 only"
+        "distributionCosts": {
+          "value": 3.067,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
         },
-        "epsQuarter": {
-          "value": 21.7,
-          "unit": "Rs",
-          "source": "Interim Q2 2026, p. 3",
-          "note": "Q2 only"
+        "administrativeCosts": {
+          "value": 23.719,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "totalEquity": {
+          "value": 9565.497,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5"
         },
         "navPerShare": {
           "value": 406.26,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 5"
+          "source": "Interim to 30 Jun 2026, p. 5"
         },
         "cash": {
-          "value": 8.461,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 5"
+          "value": 8460.664,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5"
+        },
+        "borrowings": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5",
+          "note": "None on the statement"
+        },
+        "leaseLiabilities": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5",
+          "note": "None on the statement"
+        },
+        "inventory": {
+          "value": 629.047,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5"
+        },
+        "receivables": {
+          "value": 242.392,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5"
+        },
+        "dueFromRelatedCompanies": {
+          "value": 1.809,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5"
+        },
+        "dueToRelatedCompanies": {
+          "value": 485.083,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 5"
         },
         "operatingCashFlow": {
-          "value": 1.614,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 7",
-          "note": "Year-to-date"
+          "value": 1613.871,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
         },
-        "priceHigh": {
+        "depreciation": {
+          "value": 72.074,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "usageBiologicalAssets": {
+          "value": 557.758,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "interestPaid": {
+          "value": 4.419,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 158.715,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7",
+          "note": "No such line"
+        },
+        "purchaseBiologicalAssets": {
+          "value": 474.847,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "dividendsPaid": {
+          "value": 941.8,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "priceHighQuarter": {
           "value": 695.0,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 9",
-          "note": "Quarter"
+          "source": "Interim to 30 Jun 2026, p. 9"
         },
-        "priceLow": {
+        "priceLowQuarter": {
           "value": 575.0,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 9",
-          "note": "Quarter"
+          "source": "Interim to 30 Jun 2026, p. 9"
         },
-        "priceLast": {
+        "priceLastTraded": {
           "value": 600.0,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 9"
+          "source": "Interim to 30 Jun 2026, p. 9"
+        },
+        "publicHoldingPct": {
+          "value": 27.78,
+          "unit": "%",
+          "source": "Interim to 30 Jun 2026, p. 9"
+        },
+        "publicHolders": {
+          "value": 3673,
+          "unit": "",
+          "source": "Interim to 30 Jun 2026, p. 9"
+        },
+        "sharesOutstanding": {
+          "value": 23.545,
+          "unit": "",
+          "source": "Interim to 30 Jun 2026, p. 10",
+          "note": "Millions"
+        }
+      }
+    },
+    {
+      "period": "Q2 2026",
+      "periodEnd": "2026-06-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "note": "Quarter",
+      "figures": {
+        "revenue": {
+          "value": 1862.109,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Three months"
+        },
+        "grossProfit": {
+          "value": 556.282,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "operatingProfit": {
+          "value": 547.167,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "interestIncome": {
+          "value": 207.064,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netFinanceCost": {
+          "value": -0.049,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 754.28,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 243.281,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netProfit": {
+          "value": 510.999,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netProfitOwners": {
+          "value": 510.999,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "eps": {
+          "value": 21.7,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 3"
         }
       }
     },
@@ -607,222 +1737,449 @@
       "audited": false,
       "figures": {
         "revenue": {
-          "value": 5.51,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date; +24% on the old group's Rs 4.435bn"
+          "value": 5510.218,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Nine months; amalgamated company"
         },
         "grossProfit": {
-          "value": 1.654,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date"
-        },
-        "grossMarginPct": {
-          "value": 30.0,
-          "unit": "%",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date (21.0% a year earlier)"
+          "value": 1654.495,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
         "operatingProfit": {
-          "value": 1.617,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date"
+          "value": 1617.104,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
         "interestIncome": {
-          "value": 0.603,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date"
+          "value": 603.497,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "netFinanceCost": {
+          "value": 17.631,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 2202.97,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 682.681,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
         "netProfit": {
-          "value": 1.52,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date; Rs 0.932bn a year earlier"
+          "value": 1520.289,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "netProfitOwners": {
+          "value": 1520.289,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
         "eps": {
           "value": 64.57,
           "unit": "Rs",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Year-to-date; Rs 39.60 a year earlier"
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
-        "revenueQuarter": {
-          "value": 1.99,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Q3 only, +15%"
+        "otherOperatingIncome": {
+          "value": 2.687,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "No flock fair value change in the interims"
         },
-        "netProfitQuarter": {
-          "value": 0.595,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Q3 only, +26%"
+        "distributionCosts": {
+          "value": 4.666,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
-        "epsQuarter": {
-          "value": 25.28,
-          "unit": "Rs",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Q3 only"
+        "administrativeCosts": {
+          "value": 35.412,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
         "totalEquity": {
-          "value": 10.161,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 5"
+          "value": 10160.649,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
         },
         "navPerShare": {
           "value": 431.54,
           "unit": "Rs",
-          "source": "Interim Q3 2026, p. 5"
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "statedCapital": {
+          "value": 623.604,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "retainedEarnings": {
+          "value": 9537.045,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "totalAssets": {
+          "value": 12053.492,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "currentAssets": {
+          "value": 9226.16,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "currentLiabilities": {
+          "value": 1368.25,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "nonCurrentLiabilities": {
+          "value": 524.593,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "ppe": {
+          "value": 1474.116,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "biologicalAssetsNonCurrent": {
+          "value": 1353.216,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "biologicalAssetsCurrent": {
+          "value": 55.284,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
         },
         "cash": {
-          "value": 7.958,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 5"
+          "value": 7957.518,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
         },
-        "netDebt": {
-          "value": -7.958,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 5",
-          "note": "No borrowings"
+        "borrowings": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5",
+          "note": "None on the statement"
+        },
+        "leaseLiabilities": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5",
+          "note": "None on the statement"
+        },
+        "inventory": {
+          "value": 684.04,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "receivables": {
+          "value": 195.72,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
         },
         "dueFromRelatedCompanies": {
-          "value": 0.334,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 5"
+          "value": 333.598,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "dueToRelatedCompanies": {
+          "value": 0.787,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
+        },
+        "tradePayables": {
+          "value": 1367.463,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 5"
         },
         "operatingCashFlow": {
-          "value": 1.629,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 7",
-          "note": "Year-to-date"
+          "value": 1628.888,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
         },
-        "capexPaid": {
-          "value": 1.152,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 7",
-          "note": "PPE Rs 0.256bn + biological assets Rs 0.896bn, year-to-date"
+        "depreciation": {
+          "value": 157.313,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
         },
-        "freeCashFlow": {
-          "value": 0.477,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 7",
-          "note": "Year-to-date"
+        "usageBiologicalAssets": {
+          "value": 846.194,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
         },
-        "dividendPaid": {
-          "value": 0.942,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 6",
-          "note": "Rs 40 a share final for 2025"
+        "interestPaid": {
+          "value": 16.772,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "section": "operating"
         },
-        "epsTrailing12m": {
-          "value": 90.37,
+        "interestReceived": {
+          "value": 706.108,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "taxPaid": {
+          "value": 623.174,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "purchasePPE": {
+          "value": 255.687,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "No such line"
+        },
+        "purchaseBiologicalAssets": {
+          "value": 896.038,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "dividendsPaid": {
+          "value": 941.8,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "Rs 40 final for 2025"
+        },
+        "workingCapitalChange": {
+          "value": 1067.086,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "Cash tied up: inventories 281.895, due from related companies 331.932, due to related companies 254.173, payables 150.220, receivables 48.866"
+        },
+        "priceHighQuarter": {
+          "value": 667.5,
           "unit": "Rs",
-          "source": "Worked out: FY 2025 less 9M 2025 plus 9M 2026"
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "priceLowQuarter": {
+          "value": 556.75,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "priceLastTraded": {
+          "value": 625.5,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "publicHoldingPct": {
+          "value": 27.78,
+          "unit": "%",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "publicHolders": {
+          "value": 3742,
+          "unit": "",
+          "source": "Interim to 30 Sep 2026, p. 9"
         },
         "sharesOutstanding": {
           "value": 23.545,
-          "unit": "mn",
-          "source": "Interim Q3 2026, p. 10"
-        },
-        "priceHigh": {
-          "value": 667.5,
-          "unit": "Rs",
-          "source": "Interim Q3 2026, p. 9",
-          "note": "Quarter"
-        },
-        "priceLow": {
-          "value": 556.75,
-          "unit": "Rs",
-          "source": "Interim Q3 2026, p. 9",
-          "note": "Quarter"
-        },
-        "priceLast": {
-          "value": 625.5,
-          "unit": "Rs",
-          "source": "Interim Q3 2026, p. 9",
-          "note": "30 September 2026"
+          "unit": "",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Millions"
         },
         "parentHoldingPct": {
           "value": 57.21,
           "unit": "%",
-          "source": "Interim Q3 2026, p. 9",
-          "note": "Ceylon Grain Elevators PLC; Prima Ltd Singapore a further 15.00%"
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "Ceylon Grain Elevators PLC; Prima Limited, Singapore (ultimate parent) a further 15.00% (p. 9)"
+        }
+      }
+    },
+    {
+      "period": "Q3 2026",
+      "periodEnd": "2026-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "note": "Quarter",
+      "figures": {
+        "revenue": {
+          "value": 1989.65,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Three months"
+        },
+        "grossProfit": {
+          "value": 661.548,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "operatingProfit": {
+          "value": 644.006,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "interestIncome": {
+          "value": 227.918,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netFinanceCost": {
+          "value": 13.372,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Negative = net finance income"
+        },
+        "profitBeforeTax": {
+          "value": 858.552,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 263.4,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfit": {
+          "value": 595.152,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfitOwners": {
+          "value": 595.152,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "eps": {
+          "value": 25.28,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3"
         }
       }
     }
   ],
   "valuationInputs": [
     {
+      "name": "Beta",
+      "value": "0.49 (provisional)",
+      "reason": "8 steps, 5 Dec 2026. (1) Business: one business, poultry breeding: grandparent and parent flocks, hatcheries, sale of broiler and layer day-old chicks, plus contract rearing of broilers for the parent (rearing income Rs 1.56bn of Rs 7.39bn gross sales in 2025, note 4, p. 253). No segments (note 4a). So one sector: Farming/Agriculture. (2) Damodaran's emerging-markets dataset (betaEmerg) can't be opened from this run (pages.stern.nyu.edu is refused by the network policy). Stand-in, as for Bairaha Farms (BFL) and Chemical Industries (CIC): his global Farming/Agriculture unlevered beta corrected for cash, 0.49 (January 2026, web-search extract). (3) Relevering: no borrowings or leases (statement of financial position, Interim to 30 Sep 2026, p. 5), so debt to equity is 0 and the levered beta is 0.49. The Rs 7.96bn of cash (54% of the Rs 14.76bn market value at Rs 627.00) would pull the equity beta lower still if netted; it is not netted, to stay conservative. (4) Local 5-year betas: none could be opened (CSE and data sites are refused from this run), and the share trades thinly (6.7mn shares in 2025, p. 280; 27.78% public), so step 4 can't be completed. (5) 0.49. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Refresh in January 2027 with the emerging-markets file and local betas.",
+      "since": "2026-12-05"
+    },
+    {
       "name": "Cost of equity",
-      "value": "18% / 17% / 16%",
-      "reason": "10-year bond about 12.4% plus 3.5–5.5 points: small, thinly traded, cyclical, parent-controlled.",
-      "since": "2026-11-13"
+      "value": "Bear 14.8% / Base 13.3% / Bull 11.8%",
+      "reason": "From scripts/reinvestment.py on 5 Dec 2026: risk-free 8.24% (12.24% bond − 4.0% default spread) + beta 0.49 × (4.2% + 6.08%) = 13.3%; bear +1.5, bull −1.5 points. Replaces the hand-set 18% / 17% / 16% of the first analysis (13 Nov 2026), which predates the house CAPM rule.",
+      "since": "2026-12-05"
     },
     {
-      "name": "Scenario weights",
-      "value": "Bear 30 / Base 50 / Bull 20",
-      "reason": "Standard brief.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Normal operating profit before tax (excl. interest)",
-      "value": "Rs 1.4bn / 1.9bn / 2.4bn",
-      "reason": "Rs 0.6bn (2021–22), 2.25bn (2023), 1.50bn (2024), 1.86bn (2025), 2.59bn (last 12 months); base below today's peak because chick prices are cyclical.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Multiple of after-tax operating profit",
-      "value": "6x / 7x / 8x",
-      "reason": "Cyclical small-cap; year-end P/Es 2–9x over five years.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Cash counted",
-      "value": "Rs 6.0bn / 7.0bn / 7.5bn of Rs 7.96bn",
-      "reason": "Leave some for working capital and the Rs 550m grandparent farm; bear discounts parent control of the cash.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Operating free cash flow",
-      "value": "Rs 0.85bn / 1.15bn / 1.45bn; growth 3%/6%/8% then 4%/5%/6%",
-      "reason": "FCF less after-tax interest about Rs 0.9bn in 2024 (excl. related-party inflow) and 2025.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Normal EPS × P/E",
-      "value": "56.50 × 7 / 74.30 × 8.5 / 92.60 × 9.5",
-      "reason": "Operating profit above plus interest of Rs 0.35bn / 0.42bn / 0.50bn after tax.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Long-run ROE (residual income)",
-      "value": "13% / 17% / 21%",
-      "reason": "11.8–36.2% in 2022–2025, about 21% on average.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Next dividend",
-      "value": "Rs 35 / 45 / 55",
-      "reason": "Rs 40 for 2025, Rs 55 for 2024; payout 37–89% of company EPS.",
-      "since": "2026-11-13"
+      "name": "WACC",
+      "value": "Bear 14.8% / Base 13.3% / Bull 11.8% (same as cost of equity)",
+      "reason": "From scripts/reinvestment.py at Rs 627.00 (CSE close 4 Dec 2026): no borrowings or leases (Interim to 30 Sep 2026, p. 5), net debt −Rs 7.957bn, so the debt weight is 0% and WACC equals the cost of equity. The calculator's cost of debt (12.24%, the bond yield) is unused.",
+      "since": "2026-12-05"
     },
     {
       "name": "Tax rate",
       "value": "30%",
-      "reason": "31% in January–September 2026.",
-      "since": "2026-11-13"
+      "reason": "Statutory rate for poultry farming and other income (note 8, p. 255). The 2025 effective rate of 37.7% includes a one-off Rs 180.0mn dividend tax on the subsidiary dividend paid to the company before the amalgamation (p. 254); January–September 2026 was 31.0% (Rs 682.7mn on Rs 2,203.0mn, Interim to 30 Sep 2026, p. 4).",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Maintenance capex basis",
+      "value": "Bear Rs 0.188bn / Base Rs 0.132bn / Bull Rs 0.123bn (calculator range), plus the flock through operating profit",
+      "reason": "No company split. Buildings and equipment: bear = average capex booked over 2024–2025 (Rs 0.029bn and Rs 0.347bn, note 10, pp. 256–257); base = 2025 capex booked less the four EC houses at Bulathsinhala (Rs 0.347 − 0.215bn, p. 24); bull = 2025 depreciation Rs 0.123bn (p. 240). The breeder flock is the main running cost of the business: birds bought (Rs 0.961bn in 2025, Rs 0.970bn in 2024) roughly match birds used up (Rs 0.925bn, Rs 0.763bn), and usage is already charged in operating profit (note 12, p. 260), so the flock is kept out of capex and the small net growth in the flock is not counted as reinvestment.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "After-tax operating profit (start)",
+      "value": "Bear Rs 0.980bn / Base Rs 1.307bn / Bull Rs 1.634bn (calculated)",
+      "reason": "Twelve-month operating profit to Sep 2026 (FY 2025 Rs 1.857bn + 9M 2026 Rs 1.617bn − 9M 2025 Rs 0.886bn = Rs 2.588bn) less the Rs 0.254bn non-cash fair value gain on the flock in 2025 (p. 240; none is booked in the interims), taxed at 30%: Rs 1.634bn. That is a peak: broiler chick prices were strong in 2026 and operating profit was Rs 0.62bn (2022), 2.25bn (2023), 1.50bn (2024) and 1.86bn (2025) (p. 280). Bear takes 60%, base 80%, bull 100% of it (multipliers 0.6 / 0.8 / 1.0); the base equals about Rs 1.87bn before tax, close to 2025. Start cash adds twelve-month depreciation (Rs 0.201bn) and takes off maintenance capex.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Growth",
+      "value": "Bear 2% then 4% / Base 5% then 5% / Bull 6% then 6%",
+      "reason": "Five years of growth in after-tax operating profit, then long-term. Broiler chick output in Sri Lanka rose 11.8% and chicken meat 13.0% in 2025 (CEO, p. 22), and the Rs 550mn grandparent farm at Ittapana is meant to raise parent-stock chick output (p. 23); but revenue was flat in 2025 and layer chicks are oversupplied (Interim to 30 Sep 2026, p. 2).",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Return on new capital",
+      "value": "Bear 20% / Base 30% / Bull 40%",
+      "reason": "Operating capital (equity less cash and fixed deposits) was about Rs 1.20bn at end-2024 (equity 8.752 − cash 0.064 − deposits 7.489, p. 238) and earned about Rs 1.12bn after tax in 2025 excluding the flock revaluation, near 95%, because the farms are carried at old cost. New farms bought at today's prices will earn far less, so 20–40% is assumed. The calculator's 13.3% counts the deposits as operating capital (see Growth check).",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Long-term growth",
+      "value": "4% / 5% / 6%",
+      "reason": "Below the 12.24% bond yield and the cost of equity in every case; about Sri Lankan nominal growth for a staple-protein business.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "EPS for 2027",
+      "value": "Bear Rs 65 / Base Rs 80 / Bull Rs 95",
+      "reason": "Base: after-tax operating profit Rs 1.31bn (the base DCF start) plus about Rs 0.55bn of interest after tax on the cash (twelve-month interest income Rs 0.77bn, FY 2025 Rs 0.617bn + 9M 2026 Rs 0.603bn − 9M 2025 Rs 0.453bn), ÷ 23.545mn shares. Run-rate (calculator): twelve months Rs 90.37, latest quarter × 4 Rs 101.12. Base is 21% below the quarter × 4 and 11% below twelve months, for specific reasons: Q3 is the strongest quarter of a broiler-chick price upswing (quarterly EPS Rs 4.61 in Q2 2025, Rs 21.70 in Q2 2026), the twelve months include the Rs 254mn flock revaluation gain (about Rs 7.50 a share after tax), and management expects margin pressure in 2026 from energy, feed and freight costs (CEO, p. 23). Bear is a 2024–2025 year; bull holds today's level.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Long-run ROE",
+      "value": "Bear 13% / Base 17% / Bull 21%",
+      "reason": "Group profit on average equity: 11.8% (2022), 36.2% (2023), 20.3% (2024), 16.8% (2025) (p. 280 and p. 239), 22.2% for the twelve months to Sep 2026 (calculator). About 80% of equity is cash earning 7–8% before tax, which holds ROE down; base assumes the cash stays.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Payout",
+      "value": "60%",
+      "reason": "Rs 40 dividend for 2025 on group EPS Rs 65.40 = 61% (pp. 237, 279); Rs 55 on Rs 72.26 in 2024 = 76%. Used in residual income.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Dividend next year",
+      "value": "Bear Rs 40 / Base Rs 50 / Bull Rs 60",
+      "reason": "For 2026 (declared early 2027, as the 2025 final was on 28 Jan 2026, p. 279). About 60% of EPS of Rs 65–95; bear repeats Rs 40. Cash after maintenance covered 2025 dividends 3.65× (calculator), so the dividend is not at risk.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Dividend growth",
+      "value": "Bear 2% / Base 4% / Bull 4% for five years, then 4% / 5% / 6%",
+      "reason": "Capped at the 4.3% supported growth (calculator), as the house rule requires.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Growth check",
+      "value": "Assumed 2% / 5% / 6%; supported 4.3%",
+      "reason": "Supported growth = reinvestment rate 32.0% × return on capital 13.3% (FY 2025, calculator). Base 0.7 and bull 1.7 points above, both within 2. The calculator's return on capital is understated: its opening capital includes Rs 7.49bn of fixed deposits held at end-2024 as a separate line (short-term investments, note 15, p. 263); on operating capital alone the return is near 95% and supported growth would be about 30%. The assumptions stay close to the lower figure.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Methods used",
+      "value": "Whole-company DCF, P/E, justified P/B, residual income, dividend model",
+      "reason": "The DCF values the farming business at WACC and adds the Rs 7.96bn net cash at face value; the four equity methods value the company at the cost of equity on profits that include interest on the cash, so they credit the cash only with what it earns. NAV (Rs 431.54) is shown, not averaged. The first analysis's \"business + net cash\" method is dropped: the DCF now does that job from code. No R&D disclosed.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Scenario weights",
+      "value": "Bear 30 / Base 50 / Bull 20",
+      "reason": "The owner's standard weighting.",
+      "since": "2026-12-05"
+    },
+    {
+      "name": "Margins of safety",
+      "value": "Buy 15% / Strong buy 25%",
+      "reason": "The owner's standard.",
+      "since": "2026-12-05"
     }
   ],
   "openQuestions": [
-    "Full-year 2026 profit and the Q4 fair-value change on the flock (Rs 254m gain in Q4 2025).",
-    "Final dividend for 2026 (Rs 40 for 2025) and any special dividend from the cash.",
-    "Whether broiler chick prices hold and layer chick prices recover.",
-    "Amounts due from the parent (Rs 0.33bn at September 2026) and terms of feed purchases from CGE.",
-    "Progress and cost of the Rs 550m Ittapana grandparent farm.",
-    "Interest rate earned on the cash as deposit rates move.",
-    "Q1 2026 report (not downloaded) for the January–March price range."
+    "Full-year 2026 results: Q4 profit and the year-end fair value change on the flock (Rs 254mn gain in 2025).",
+    "Final dividend for 2026 (Rs 40 for 2025) and any special payout from the Rs 7.96bn cash.",
+    "Amounts due from the parent: Rs 334mn at 30 Sep 2026 against Rs 1.7mn at December 2025; terms and whether it is repaid.",
+    "Broiler day-old chick prices into 2027, and whether the layer chick oversupply eases.",
+    "Spending on and timing of the Rs 550mn Ittapana grandparent farm (PPE purchases Rs 256mn in January–September 2026).",
+    "Interest rates on the cash (twelve-month interest income Rs 0.77bn).",
+    "Q1 2026 report (not downloaded) for the January–March price range and the Q1 shareholder list."
   ],
   "changeLog": [
     {
@@ -834,6 +2191,16 @@
       "strongBuyPrice": 420.2,
       "priceAtTime": 625.5,
       "archive": null
+    },
+    {
+      "date": "2026-12-05",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo TAFL.N0000 full). Research record rebuilt from the 2025 annual report and the June and September 2026 interims with printed lines only: the old worked-out figures (group EPS and equity from the five-year summary, ROE, free cash flow, capexPaid, net debt, trailing EPS, related-party percentages typed as totals, Q1 2026 worked out as half-year less Q2) were replaced by the printed lines, comparative columns stored as their own periods (H1, 9M and quarters of 2025), and reinvestment and health-check figures added (capex booked, depreciation, the flock's usage and purchases, working capital, interest paid in operating, balance-sheet subtotals). The breeder flock is kept out of capex (purchaseBiologicalAssets) because its use is charged in operating profit. Valuation redone with the house rules: beta 0.49 (provisional global farming stand-in), cost of equity = WACC 14.8% / 13.3% / 11.8% (was a hand-set 18% / 17% / 16%), and five code-computed methods (whole-company DCF plus net cash, P/E, justified P/B, residual income, dividend model); the hand-written 'business + net cash' method is dropped. Business tests 4 of 4; category 2 → 1 (buy now) at the CSE close of Rs 627.00 on 4 Dec 2026. Added management and shareholders sections. Not found: total assets for 2023 (Piotroski score missing), the March 2026 quarterly report (not downloaded), local 5-year betas and Damodaran's emerging-markets file (blocked from this run).",
+      "fairValue": 745.49,
+      "buyPrice": 633.67,
+      "strongBuyPrice": 559.12,
+      "priceAtTime": 627.0,
+      "archive": "research/TAFL.N0000/history/2026-11-13.json"
     }
   ]
 }
