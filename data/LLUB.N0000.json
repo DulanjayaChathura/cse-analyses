@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "ticker": "LLUB.N0000",
+  "analysisDate": "2026-12-05",
+  "company": {
+    "name": "Chevron Lubricants Lanka PLC",
+    "sector": "Lubricants: blending, distribution and export (specialty chemicals)",
+    "fiscalYearEnd": "12-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "LLUB.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Nine months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025 (audited)",
+      "Interim report to 31 Mar 2026 (unaudited)",
+      "Interim report to 30 Jun 2026 (unaudited)",
+      "Interim report to 30 Sep 2026 (unaudited)"
+    ]
+  },
+  "price": {
+    "value": 203.75,
+    "date": "2026-11-20",
+    "source": "Web search (Halo Technologies quote page, 20 Nov 2026); cse.lk couldn't be reached from this run",
+    "note": "The share wasn't yet in generated/prices.json; the site's daily CSE close replaces it. Last trade on 30 Sep 2026 was Rs 206.00 (Interim to 30 Sep 2026, note 11). Jan–Sep 2026 range Rs 172.00–207.75; 2025 Rs 128.25–188.25."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A superb, debt-free lubricant business paying out almost all its profit, but priced for a much lower required return than this site uses",
+    "text": "Chevron Lubricants Lanka (LLUB.N0000), 51% owned by Chevron, blends and sells lubricants (Caltex Havoline, Delo) in Sri Lanka and exports to Bangladesh and the Maldives. It is an excellent business: no bank debt, return on equity of 46–50% for three years, profit of Rs 3.6–4.0bn every year since 2021, and almost all of it paid out (Rs 16.00 a share for 2025, 95% of profit). The first nine months of 2026 were strong: revenue +14% to Rs 22.3bn, gross margin 36.3%, profit +18% to Rs 4.02bn (EPS Rs 16.76 against Rs 14.14). But cash didn't follow: receivables and stock rose by Rs 4.6bn, operating cash was only Rs 0.08bn, and no 2026 dividend had been paid by September.\n\nAt Rs 203.75 (20 November 2026) the share trades at 10.5 times trailing earnings (Rs 19.48) and yields 7.9% on the 2025 dividend. The house required return is high for this share: beta 0.98 (Damodaran's global specialty-chemicals figure) gives an 18.3% cost of equity, and at that rate five methods agree closely on a fair value of Rs 123.32. I'd buy at up to Rs 104.82 and treat under Rs 92.49 as a strong buy, about half today's price. The gap is almost all the discount rate: the market prices it like a 12–13% return share (local 5-year betas are about 0.4), and at a 12.4% cost of equity the same methods give about Rs 214. Category 2 (watch list): all four business tests pass, but the price is far above the buy price."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 4,
+    "outOf": 4,
+    "reason": "Very high return on equity, no bank debt, profit every year and backed by cash over the years; the 2026 build-up of receivables is the one thing to watch.",
+    "assessed": "2026-12-05",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": true,
+        "value": "47% (2025)",
+        "note": "Company ROE 86% (2021), 66%, 50%, 46%, 47% (2025) (Annual Report 2025, p. 128). Far above the range because 95% of profit is paid out, so equity stays small (Rs 8.6bn at Dec 2025); 9M 2026 profit of Rs 4.02bn on equity of Rs 10.90bn is about the same pace."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net cash Rs 0.96bn (30 Sep 2026)",
+        "note": "No bank borrowings; lease liabilities Rs 0.67bn less cash Rs 1.63bn. The cash pile fell from Rs 3.27bn at December as working capital rose; Rs 3.7mn of overdraft interest in 9M 2026 shows it borrowed briefly."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": true,
+        "value": "Profit every year",
+        "note": "Profit after tax Rs 3.93bn (2021), 3.67bn, 3.60bn, 3.86bn, 4.05bn (2025) (p. 128); profit in every year of the ten-year summary. No one-offs: other income is Rs 2–7mn."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Operating cash Rs 4.36bn vs profit Rs 4.05bn (2025)",
+        "note": "Rs 3.83bn vs Rs 3.86bn in 2024; dividends paid Rs 4.08bn and 3.60bn. Watch: in 9M 2026 operating cash was only Rs 0.08bn against profit of Rs 4.02bn, as receivables rose Rs 2.75bn and stock Rs 1.83bn."
+      }
+    ]
+  },
+  "valuation": {
+    "fairValue": 123.32,
+    "buyPrice": 104.82,
+    "strongBuyPrice": 92.49,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 45.43,
+    "note": "Fair value averages five methods' weighted values (bear 30 / base 50 / bull 20): DCF, P/E, dividend model, residual income and justified price to book, all from scripts/valuation.py at an 18.3% cost of equity. Scenario averages Rs 94.00 / 126.14 / 160.26. NAV Rs 45.43 is shown, not averaged."
+  },
+  "dividend": {
+    "perShare": 16.0,
+    "label": "for 2025 (three interims)",
+    "source": "Annual Report 2025, note 12 (p. 111)",
+    "note": "Rs 15.00 for 2024. The last part, a Rs 7.00 third interim, was paid in March 2026; no interim for 2026 had been paid by 30 Sep 2026."
+  },
+  "keyMetrics": [
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 10.5,
+      "unit": "x",
+      "note": "EPS Rs 19.48, 12 months to Sep 2026"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 47,
+      "unit": "%",
+      "note": "2025 (company figure)"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 7.9,
+      "unit": "%",
+      "note": "Rs 16.00 for 2025"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 45.43,
+      "unit": "Rs",
+      "note": "30 Sep 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 4.48,
+      "unit": "x"
+    },
+    {
+      "id": "payout",
+      "label": "Payout",
+      "value": 95,
+      "unit": "%",
+      "note": "2025 dividends ÷ EPS"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt incl. leases",
+      "value": -0.96,
+      "unit": "Rs bn",
+      "note": "Net cash, 30 Sep 2026; no bank debt"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Cost of equity",
+      "value": 18.3,
+      "unit": "%",
+      "note": "Beta 0.98; WACC 18.3%"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 48.9,
+      "unit": "Rs bn",
+      "display": "~Rs 49bn"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "January–September 2026 (unaudited)",
+      "text": "Revenue up 14% to Rs 22.28bn; gross profit up 17% to Rs 8.09bn (margin 36.3% against 35.4%); operating profit up 20% to Rs 5.67bn. Profit Rs 4.02bn (+18%), EPS Rs 16.76 against Rs 14.14. The September quarter was softer: revenue +7% but profit −5% (EPS Rs 4.28 against Rs 4.53) as costs rose faster than gross profit."
+    },
+    {
+      "title": "2025 (audited)",
+      "text": "Revenue Rs 24.39bn (+6%) on double-digit volume growth, partly offset by lower prices and Rs 5.16bn of discounts and incentives; gross margin 35%; operating profit Rs 5.62bn (+6%); record profit Rs 4.05bn (+5%), EPS Rs 16.86. Cyclone Ditwah cut December sales. Dividend Rs 16.00 (95% of profit)."
+    },
+    {
+      "title": "Cash tied up in 2026",
+      "text": "Operating cash was Rs 0.08bn in the nine months against Rs 3.44bn a year before: receivables rose to Rs 4.26bn (Rs 1.53bn at December) and stock to Rs 7.37bn (Rs 5.54bn). Cash fell to Rs 1.63bn from Rs 3.27bn after paying the Rs 1.68bn March dividend. In 2025 the company said it had to give some partners longer credit (p. 52)."
+    },
+    {
+      "title": "Little capital needed",
+      "text": "Capex is about Rs 0.18bn a year, roughly equal to depreciation; there were no capital commitments at December 2025. The business earns about 66% on its operating capital, which is why it can pay out 93–95% of profit."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "Last 12 months"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          16.36,
+          15.28,
+          15.01,
+          16.06,
+          16.86,
+          19.48
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "To Sep 2026"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          86,
+          66,
+          50,
+          46,
+          47,
+          null
+        ],
+        "notes": [
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Equity at Sep 2025 isn't printed"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year-end)",
+        "unit": "x",
+        "values": [
+          6.91,
+          6.32,
+          6.01,
+          9.96,
+          10.91,
+          10.46
+        ],
+        "notes": [
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "At Rs 203.75"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          13.0,
+          7.0,
+          6.0,
+          15.0,
+          16.0,
+          null
+        ],
+        "notes": [
+          "Paid in the year",
+          "Paid in the year",
+          "Paid in the year",
+          "For 2024",
+          "For 2025",
+          "None paid for 2026 by Sep"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "P/E",
+      "value": "10.5x",
+      "reading": "Trailing EPS Rs 19.48; year-end P/E 6.0–10.9 over five years, now at the top. The justified P/E at an 18.3% cost of equity is about 6.3x."
+    },
+    {
+      "method": "Return on equity",
+      "value": "47%",
+      "reading": "Very high and steady, because almost all profit is paid out and the business needs little capital."
+    },
+    {
+      "method": "NAV",
+      "value": "Rs 45.43",
+      "reading": "4.5x book; book matters little for a business that pays out nearly everything."
+    },
+    {
+      "method": "Dividends",
+      "value": "7.9% yield",
+      "reading": "Rs 16.00 for 2025, 95% of profit; covered by cash in 2025 but not in 9M 2026."
+    },
+    {
+      "method": "DCF",
+      "value": "Rs 131 (base)",
+      "reading": "About Rs 4.4bn of first-year free cash at 18.3%; at a 13.3% discount rate the same cash flows give about Rs 199."
+    },
+    {
+      "method": "Free cash flow",
+      "value": "Rs 4.2bn (2025)",
+      "reading": "Operating cash less capex and lease payments; Rs 0.7bn in the twelve months to Sep 2026 because of working capital."
+    }
+  ],
+  "models": [
+    {
+      "id": "dcf",
+      "name": "DCF (whole company, at WACC, plus net cash)",
+      "comment": "After-tax operating profit Rs 3.93 / 4.60 / 4.60bn (2025, then the twelve months to Sep 2026, at the 30% tax rate); start cash the same plus depreciation less maintenance capex (Rs 0.18bn, about equal); growth 2% / 4% / 6% for five years, then 3% / 4% / 5%; return on new capital 30% / 45% / 60%; at WACC 19.8% / 18.3% / 16.8% (no debt, so WACC = cost of equity); plus net cash Rs 0.96bn. About 46% / 53% / 60% of the value comes after year 5.",
+      "bear": 92.89,
+      "base": 130.93,
+      "bull": 165.24,
+      "weighted": 126.38
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "comment": "EPS for 2027 Rs 18.00 / 20.30 / 21.50 × justified P/E 5.4 / 6.3 / 7.6 (payout 1 − growth ÷ ROE at long-run ROE 35% / 42% / 47%, growth 3% / 4% / 5%, cost of equity 19.8% / 18.3% / 16.8%). Run-rate Rs 19.48 (twelve months to Sep 2026); base is 4% above it, in line with the growth assumption.",
+      "bear": 97.96,
+      "base": 128.44,
+      "bull": 162.82,
+      "weighted": 126.17
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model (two-stage)",
+      "comment": "Dividend Rs 16.00 / 18.00 / 19.50 over the next twelve months, growing 0% / 2.4% / 2.4% for five years (capped at the 2.4% the retained profit supports), then 3% / 4% / 5% with the stable payout from 1 − growth ÷ ROE.",
+      "bear": 88.95,
+      "base": 121.58,
+      "bull": 151.75,
+      "weighted": 117.83
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "comment": "Book Rs 45.43 (30 Sep 2026); ROE moves from 47% (2025) to 35% / 42% / 47% over ten years with 90% paid out, then the excess return grows at 3% / 4% / 5%.",
+      "bear": 103.69,
+      "base": 129.01,
+      "bull": 159.78,
+      "weighted": 127.57
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "comment": "Book Rs 45.43 × (ROE − growth) ÷ (cost of equity − growth) at ROE 35% / 42% / 47%: 1.9× / 2.7× / 3.6× book.",
+      "bear": 86.53,
+      "base": 120.72,
+      "bull": 161.7,
+      "weighted": 118.66
+    }
+  ],
+  "modelsNote": "Five methods, all from code, agree closely (weighted Rs 118–128) because they rest on the same three things: about Rs 4.6bn of after-tax operating profit, a payout near 90–95%, and an 18.3% cost of equity. The cost of equity is what separates this analysis from the market price: it comes from Damodaran's global specialty-chemicals beta (0.98), while the only local 5-year betas found are about 0.4 (fewer than three sources, so not used). Growth check: 2% / 4% / 6% against 0.1% supported by 2025 reinvestment (Rs 0.008bn, because stock fell that year) at a 66% return on capital; base and bull are above it because the business does reinvest in good years (working capital took Rs 0.33bn in 2024 and Rs 4.44bn in 9M 2026), and at a 45% return 4% growth costs only about 9% of operating profit, which the DCF takes off. Maintenance capex: no company split; depreciation (Rs 0.175bn) and capex booked (Rs 0.178bn) are almost equal, so capex is mostly upkeep. Ratio notes: ROE of 47% and return on capital of 66% are far above the usual range because 95% of profit is paid out and the business needs little plant; the cost of debt (13.65%) is lease interest only and carries no weight. Warnings: none of the capex warnings apply; the dividend was covered 1.02× by cash after maintenance in 2025 but not in 9M 2026.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.98)",
+        "bear": "19.8%",
+        "base": "18.3%",
+        "bull": "16.8%"
+      },
+      {
+        "label": "WACC (no debt)",
+        "bear": "19.8%",
+        "base": "18.3%",
+        "bull": "16.8%"
+      },
+      {
+        "label": "After-tax operating profit (start)",
+        "bear": "Rs 3.93bn",
+        "base": "Rs 4.60bn",
+        "bull": "Rs 4.60bn"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 0.18bn",
+        "base": "Rs 0.18bn",
+        "bull": "Rs 0.18bn"
+      },
+      {
+        "label": "Growth: five years, then long-term",
+        "bear": "2%, then 3%",
+        "base": "4%, then 4%",
+        "bull": "6%, then 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "30%",
+        "base": "45%",
+        "bull": "60%"
+      },
+      {
+        "label": "EPS for 2027",
+        "bear": "Rs 18.00",
+        "base": "Rs 20.30",
+        "bull": "Rs 21.50"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "35%",
+        "base": "42%",
+        "bull": "47%"
+      },
+      {
+        "label": "Next dividend, growth",
+        "bear": "Rs 16.00, 0%",
+        "base": "Rs 18.00, 2.4%",
+        "bull": "Rs 19.50, 2.4%"
+      }
+    ],
+    "averages": {
+      "bear": 94.0,
+      "base": 126.14,
+      "bull": 160.26
+    },
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.98. Weights bear 30 / base 50 / bull 20. Net cash Rs 0.96bn (leases included) and NAV Rs 45.43 at 30 Sep 2026; 240mn shares. Tax 30%."
+  },
+  "sensitivity": {
+    "title": "DCF base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "Long-term growth",
+    "rows": [
+      "13.3%",
+      "15.8%",
+      "18.3%"
+    ],
+    "columns": [
+      "3%",
+      "4%",
+      "5%"
+    ],
+    "values": [
+      [
+        188.5,
+        199.18,
+        212.37
+      ],
+      [
+        152.01,
+        157.83,
+        164.68
+      ],
+      [
+        127.48,
+        130.93,
+        134.87
+      ]
+    ],
+    "base": {
+      "row": 2,
+      "column": 1
+    },
+    "note": "The discount rate decides this share. At 13.3% (about what a beta of 0.5 gives) the DCF reaches today's price; at the house 18.3% it is about Rs 131. With the local 5-year beta of 0.40 (cost of equity 12.4%), all five methods would average about Rs 214."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 123.32
+      },
+      {
+        "shares": 150,
+        "maxPrice": 104.82
+      },
+      {
+        "shares": 150,
+        "maxPrice": 92.49
+      }
+    ],
+    "averagePrice": 108.52,
+    "totalCost": 54260.5,
+    "note": "About Rs 54,260 in total, against Rs 101,875 for 500 shares at Rs 203.75. Category 2 (watch list): all four business tests pass, but the price is far above the buy price. Don't chase it; set an alert and wait.",
+    "realism": "Unlikely soon. The buy price is about half of Rs 203.75; the share traded at Rs 172.00–207.75 in January–September 2026 and Rs 128.25–188.25 in 2025. It was last below Rs 105 in 2023 (range Rs 78.00–109.25, p. 131), when profit was about the same as now. It would take a broad market fall, or a profit setback, to get there."
+  },
+  "changeMyView": {
+    "higher": [
+      "Three or more local 5-year betas well below 0.98, or Damodaran's emerging-markets specialty-chemicals beta coming in much lower: each 0.1 off the beta adds roughly Rs 10–15 to fair value.",
+      "Receivables and stock coming back down at the December 2026 year end, with a 2026 dividend above Rs 16.",
+      "Gross margin holding above 36% as vehicle imports keep lifting demand.",
+      "A lower country risk premium or bond yield."
+    ],
+    "lower": [
+      "Working capital staying high, so dividends fall behind profit.",
+      "Price competition from unauthorised sellers and new brands, with no regulator in place (p. 14).",
+      "A weaker rupee raising base-oil costs (bought in dollars from Chevron companies).",
+      "Higher service fees or royalties to the Chevron group (Rs 1.23bn of services in 2025)."
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.98,
+    "betaBasis": "Provisional. Damodaran's global Chemical (Specialty) unlevered beta 0.98 (January 2026, 952 firms; web-search extract, his emerging-markets file couldn't be opened); no net debt, so not relevered. Local 5-year betas (StockAnalysis 0.40, Simply Wall St 0.37) are fewer than three, so not used.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 19.8,
+      "base": 18.3,
+      "bull": 16.8
+    },
+    "costOfDebt": 13.65,
+    "wacc": {
+      "bear": 19.8,
+      "base": 18.3,
+      "bull": 16.8
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-05",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: lease interest Rs 0.077bn ÷ average lease liabilities (Annual Report 2025, pp. 110, 113); no bank debt",
+      "Beta: Damodaran global Chemical (Specialty) unlevered beta 0.98 (web-search extract, January 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.98 × (4.2% + 6.08%) = 18.3%; bear +1.5, bull −1.5 points. Net cash, so WACC equals the cost of equity."
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to 31 March, 30 June and 30 September 2026 (unaudited), with 2021–2023 from the annual report's ten-year summary. This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025 (Chairperson's review pp. 10–12, Managing Director's review pp. 13–15, MD&A pp. 32–42, financial review pp. 50–53); interims to 31 Mar, 30 Jun and 30 Sep 2026 for the track record",
+    "takeaway": "Management is focused on keeping volume growth going through its distributor network, OEM partnerships and exports, while paying out almost all profit; it names no major investment.",
+    "said": [
+      {
+        "text": "2025 brought the highest profit in the company's 32 years (Rs 4.05bn), on double-digit volume growth in some segments.",
+        "ref": "pp. 11, 14"
+      },
+      {
+        "text": "The retail (indirect) channel led growth for a second year; power-generation demand fell as hydropower replaced thermal plants.",
+        "ref": "pp. 14–15"
+      },
+      {
+        "text": "With no lubricant regulator since Q3 2023, unauthorised sellers and adulterated oil have spread.",
+        "ref": "p. 14"
+      },
+      {
+        "text": "Cyclone Ditwah cut December 2025 sales; the company gave relief to distributors and staff.",
+        "ref": "pp. 11, 14"
+      },
+      {
+        "text": "Gave some business partners longer credit to help their cash flow in a competitive market.",
+        "ref": "p. 52"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Keep the retail channel growing and grow the other channels, especially exports.",
+        "ref": "p. 15"
+      },
+      {
+        "text": "Build on the new Bangladesh distributor and the return to Bangladesh's power-generation sector.",
+        "ref": "pp. 15, 34"
+      },
+      {
+        "text": "Repair the base-oil pipeline in 2026 after its integrity inspection, to keep it reliable for at least five years.",
+        "ref": "p. 42"
+      },
+      {
+        "text": "Expects 2026 to remain challenging but is cautiously optimistic.",
+        "ref": "pp. 12, 15"
+      }
+    ],
+    "investing": [
+      {
+        "text": "An additional pipeline from the Unity Container Terminal to the tank farm, completed in 2025, giving more flexibility in unloading base-oil tankers.",
+        "amount": null,
+        "ref": "p. 15"
+      },
+      {
+        "text": "A distributor management system bought from Accenture.",
+        "amount": "Rs 10.2mn of software additions in 2025 (plus Rs 82.8mn moved from work in progress)",
+        "ref": "p. 113"
+      },
+      {
+        "text": "Pipeline repairs planned for 2026.",
+        "amount": null,
+        "ref": "p. 42"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Keep the retail channel performing and grow the business in 2026",
+        "result": "Revenue +14% and profit +18% in January–September 2026 (channel split not given)",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Grow exports, particularly Bangladesh",
+        "result": "Export figures aren't in the interims",
+        "status": "too-early",
+        "ref": "Interims 2026"
+      },
+      {
+        "promise": "Pipeline repairs in 2026",
+        "result": "PPE purchases only Rs 0.11bn in 9M 2026 (Rs 0.13bn a year before); no separate disclosure",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 7"
+      },
+      {
+        "promise": "Consistent dividends",
+        "result": "Rs 16.00 for 2025 (Rs 15.00 for 2024); but no 2026 interim paid by September, against Rs 4.00 by June 2025",
+        "status": "too-early",
+        "ref": "Annual Report 2025, p. 111; Interim to 30 Sep 2026, p. 6"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, notes 13–15 (p. 9); Interim to 30 Jun 2026, note 13 (p. 9) for June",
+    "takeaway": "Chevron Ceylon controls 51.00% (unchanged); the public holds 49% across 12,112 holders. The Employees' Provident Fund keeps buying: 13.84mn shares (5.77%) against 13.27mn in June and 4.50mn at December 2025. J.B. Cocoshell sold 0.22mn.",
+    "groups": [
+      {
+        "name": "Chevron Ceylon (Chevron Corporation)",
+        "pct": 51.0
+      },
+      {
+        "name": "Public",
+        "pct": 49.0
+      }
+    ],
+    "publicFloat": 49.0,
+    "publicHolders": 12112,
+    "publicHoldersPrev": 11745,
+    "directors": [
+      {
+        "name": "Marc Bouchebl (Chairperson)",
+        "shares": 0
+      },
+      {
+        "name": "Bertram Paul (Managing Director/CEO)",
+        "shares": 0
+      },
+      {
+        "name": "Erande De Silva",
+        "shares": 0
+      },
+      {
+        "name": "Ching San Lim",
+        "shares": 0
+      },
+      {
+        "name": "Harsha Cabral",
+        "shares": 0
+      },
+      {
+        "name": "Averil Ludowyke",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "CHEVRON CEYLON LIMITED",
+        "shares": 122400000,
+        "pct": 51.0,
+        "change": 0
+      },
+      {
+        "name": "EMPLOYEE'S PROVIDENT FUND",
+        "shares": 13844000,
+        "pct": 5.77,
+        "change": 575893
+      },
+      {
+        "name": "J.B. COCOSHELL (PVT) LTD",
+        "shares": 5353521,
+        "pct": 2.23,
+        "change": -218464
+      },
+      {
+        "name": "RENUKA HOTELS PLC",
+        "shares": 5180000,
+        "pct": 2.16,
+        "change": 0
+      },
+      {
+        "name": "SSBTC-CHANGE GLOBAL DEVELOPING MARKETS SELECT, LP",
+        "shares": 4930007,
+        "pct": 2.05,
+        "change": 0
+      },
+      {
+        "name": "CARGO BOAT DEVELOPMENT COMPANY PLC",
+        "shares": 3400000,
+        "pct": 1.42,
+        "change": 0
+      },
+      {
+        "name": "CRESCENT LAUNDERERS AND DRY CLEANERS PVT LIMITED",
+        "shares": 2000000,
+        "pct": 0.83,
+        "change": 0
+      },
+      {
+        "name": "ODYSSEY CAPITAL PARTNERS (PRIVATE) LIMITED",
+        "shares": 1826000,
+        "pct": 0.76,
+        "change": 0
+      },
+      {
+        "name": "MR. A.P. SOMASIRI",
+        "shares": 1765000,
+        "pct": 0.74,
+        "change": 265000
+      },
+      {
+        "name": "MRS. A. SELLIAH",
+        "shares": 1700000,
+        "pct": 0.71,
+        "change": 0
+      },
+      {
+        "name": "RANAVAV HOLDINGS (PVT) LTD",
+        "shares": 1326997,
+        "pct": 0.55,
+        "change": 0
+      },
+      {
+        "name": "PERERA AND SONS BAKERS PVT LIMITED",
+        "shares": 1250000,
+        "pct": 0.52,
+        "change": 3064
+      },
+      {
+        "name": "EMPLOYEES TRUST FUND BOARD",
+        "shares": 1204864,
+        "pct": 0.5,
+        "change": -129457
+      },
+      {
+        "name": "MRS. A. KAILASAPILLAI",
+        "shares": 1150000,
+        "pct": 0.48,
+        "change": 0
+      },
+      {
+        "name": "DR. S.P. JAYAWARDENA",
+        "shares": 1079662,
+        "pct": 0.45,
+        "change": 0
+      },
+      {
+        "name": "FAIRFIRST INSURANCE LIMITED-TECHNICAL RESERVE",
+        "shares": 1000000,
+        "pct": 0.42,
+        "change": 0
+      },
+      {
+        "name": "DEUTSCHE BANK AG AS TRUSTEE FOR JB VANTAGE VALUE EQUITY FUND",
+        "shares": 923813,
+        "pct": 0.38,
+        "change": 0
+      },
+      {
+        "name": "MR. J.D. BANDARANAYAKE JOINT MISS N. BANDARANAYAKE NILUKA & DR. V. BANDARANAYAKE VASANTHA",
+        "shares": 918437,
+        "pct": 0.38,
+        "change": 22550
+      },
+      {
+        "name": "COMMERCIAL BANK OF CEYLON PLC/N.P.D.A. SAMARANAYAKE & S.V.R. SAMARANAYAKE",
+        "shares": 900000,
+        "pct": 0.38,
+        "change": 0
+      },
+      {
+        "name": "MR. J.D. BANDARANAYAKE JOINT DR. V. BANDARANAYAKE VASANTHA & MISS I. BANDARANAYAKE ISHANI",
+        "shares": 891655,
+        "pct": 0.37,
+        "change": 18653
+      }
+    ],
+    "gone": []
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 19.8,
+      "base": 18.3,
+      "bull": 16.8
+    },
+    "wacc": {
+      "bear": 19.8,
+      "base": 18.3,
+      "bull": 16.8
+    },
+    "debtWeight": 0.0,
+    "shares": 240.0,
+    "netDebt": -0.956,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 3.934,
+        "nopat": 3.935,
+        "growth": 2,
+        "longRun": 3,
+        "roc": 30,
+        "maintenance": 0.176
+      },
+      "base": {
+        "start": 4.598,
+        "nopat": 4.598,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 45,
+        "maintenance": 0.175
+      },
+      "bull": {
+        "start": 4.598,
+        "nopat": 4.598,
+        "growth": 6,
+        "longRun": 5,
+        "roc": 60,
+        "maintenance": 0.175
+      },
+      "basis": {
+        "growth": "valuationInputs: Growth",
+        "longRun": "valuationInputs: Long-term growth",
+        "roc": "valuationInputs: Return on new capital",
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "start": "valuationInputs: After-tax operating profit (start)",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 18.0,
+        "roe": 35,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 20.3,
+        "roe": 42,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 21.5,
+        "roe": 47,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS for 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 16.0,
+        "eps": 18.0,
+        "growth": 0,
+        "roe": 35,
+        "longRun": 3
+      },
+      "base": {
+        "dividend": 18.0,
+        "eps": 20.3,
+        "growth": 2.4,
+        "roe": 42,
+        "longRun": 4
+      },
+      "bull": {
+        "dividend": 19.5,
+        "eps": 21.5,
+        "growth": 2.4,
+        "roe": 47,
+        "longRun": 5
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next 12 months",
+        "growth": "valuationInputs: Dividend growth",
+        "eps": "valuationInputs: EPS for 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 45.43,
+      "payout": 90,
+      "roeStart": 47.0,
+      "bear": {
+        "roe": 35,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 42,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 47,
+        "longRun": 5
+      },
+      "basis": {
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 45.43,
+      "bear": {
+        "roe": 35,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 42,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 47,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "annual.roe",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": "annual.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": "nopat + annual.depreciation - maintenance",
+      "dcf.base.start": "nopat + annual.depreciation - maintenance",
+      "dcf.bull.start": "nopat + annual.depreciation - maintenance"
+    }
+  },
+  "Decision box": {
+    "Verdict": "Overpriced on this site's required return: Rs 203.75 is 65% above the fair value of Rs 123.32.",
+    "Expected yearly return at Rs 203.75": "About 11–12%: a 7.9% dividend yield plus 3–4% growth, against an 18.3% cost of equity (and a 12.24% government bond).",
+    "Downside / upside": "Bear case −54% (Rs 94.00); bull case −21% (Rs 160.26). Even the bull case is below the price.",
+    "What the price assumes": "A required return of about 12–13% (a beta near 0.4–0.5), or growth of about 9–10% a year for ever at 18.3%.",
+    "Confidence": "High on the business, low on the discount rate: the result moves about Rs 10–15 for each 0.1 of beta.",
+    "Margin of safety": "Buy 15% below fair value (Rs 104.82), strong buy 25% below (Rs 92.49)."
+  },
+  "Business and moat": {
+    "What it does": "Imports base oils and additives (mostly from Chevron companies), blends lubricants and greases at its plant and tank farm, and sells them under the Caltex Havoline, Delo and other brands through 17 retail distributors, direct industrial and power-plant customers, vehicle makers (OEM), and exports to Bangladesh, the Maldives and Chevron affiliates. 74 permanent staff.",
+    "Moat": "Strong: the market's leading brands, Chevron's formulations and OEM approvals, its own base-oil pipeline from the port, and a wide distributor network. Weak spots: no industry regulator since 2023, so unauthorised and adulterated products compete on price, and a reliance on Chevron for raw materials and services."
+  },
+  "Management and governance": {
+    "Ownership": "Chevron Ceylon Limited 51.00% (ultimate parent Chevron Corporation); public 49% (12,112 holders). Directors hold no shares.",
+    "Auditor": "Deloitte Partners (Interim to 30 Sep 2026, p. 10).",
+    "Rating": "Good: no debt and a consistent high payout; watch related-party flows (Rs 6.94bn of goods and Rs 1.23bn of services bought from Chevron companies in 2025)."
+  },
+  "Sri Lanka checks": {
+    "Currency": "Base oils and services are paid in dollars; a weaker rupee raises costs, though the company has passed costs on before.",
+    "Tax": "30% on business and investment income.",
+    "Regulation": "No lubricant regulator since Q3 2023; licence fees still paid to the Ministry of Energy.",
+    "Liquidity": "Good: 49% public float, 12,112 public holders."
+  },
+  "Investment case and sell rules": {
+    "Why own it": "One of the best-quality businesses on the CSE: about 47% return on equity, no debt and nearly all profit paid as dividends.",
+    "Sell triggers": "Price more than 30% above fair value (above Rs 160.32) once owned; return on equity below 30% for two years; a dividend cut not explained by a one-off."
+  },
+  "Suggested Telegram alerts (not set; needs your approval)": {
+    "Buy": "Rs 104.82 or lower",
+    "Strong buy": "Rs 92.49 or lower"
+  },
+  "What this analysis doesn't cover": [
+    "Volumes, market share and channel or export splits (not published; there is no industry regulator to track them).",
+    "A current CSE closing price (Rs 203.75 is a 20 November 2026 web quote).",
+    "Three local 5-year betas, or Damodaran's emerging-markets figure (his site couldn't be reached).",
+    "Return on equity for the twelve months to September 2026 (equity at September 2025 isn't printed).",
+    "Dividends declared after 30 September 2026."
+  ],
+  "fullText": "Summary: Chevron Lubricants Lanka (LLUB.N0000), 51% owned by Chevron, blends and sells lubricants (Caltex Havoline, Delo) in Sri Lanka and exports to Bangladesh and the Maldives. It is an excellent business: no bank debt, return on equity of 46–50% for three years, profit of Rs 3.6–4.0bn every year since 2021, and almost all of it paid out (Rs 16.00 a share for 2025, 95% of profit). The first nine months of 2026 were strong: revenue +14% to Rs 22.3bn, gross margin 36.3%, profit +18% to Rs 4.02bn (EPS Rs 16.76 against Rs 14.14). But cash didn't follow: receivables and stock rose by Rs 4.6bn, operating cash was only Rs 0.08bn, and no 2026 dividend had been paid by September.\n\nAt Rs 203.75 (20 November 2026) the share trades at 10.5 times trailing earnings (Rs 19.48) and yields 7.9% on the 2025 dividend. The house required return is high for this share: beta 0.98 (Damodaran's global specialty-chemicals figure) gives an 18.3% cost of equity, and at that rate five methods agree closely on a fair value of Rs 123.32. I'd buy at up to Rs 104.82 and treat under Rs 92.49 as a strong buy, about half today's price. The gap is almost all the discount rate: the market prices it like a 12–13% return share (local 5-year betas are about 0.4), and at a 12.4% cost of equity the same methods give about Rs 214. Category 2 (watch list): all four business tests pass, but the price is far above the buy price.\n\n**The business.** Chevron Lubricants Lanka imports base oils and additives, blends lubricants at its own plant, and sells them through 17 retail distributors, to industry and power plants, to vehicle makers, and as exports to Bangladesh, the Maldives and other Chevron companies. Chevron Ceylon owns 51%. It needs little capital: capex is about Rs 0.18bn a year, about the same as depreciation, and there were no capital commitments at December 2025. So it pays out almost everything: Rs 16.00 a share for 2025 (95% of EPS of Rs 16.86) and Rs 15.00 for 2024.\n\n**The results.** 2025 revenue was Rs 24.39bn (+6%), held back by lower prices and Rs 5.16bn of discounts and incentives despite double-digit volume growth; operating profit Rs 5.62bn and a record profit of Rs 4.05bn, even though Cyclone Ditwah cut December sales. January–September 2026 was better again: revenue Rs 22.28bn (+14%), gross margin 36.3% (35.4%), profit Rs 4.02bn (+18%), EPS Rs 16.76 against Rs 14.14. The September quarter alone was softer (EPS Rs 4.28 against Rs 4.53). Twelve-month EPS is Rs 19.48.\n\n**The warning sign.** Cash didn't keep up in 2026. Operating cash was Rs 0.08bn for the nine months against Rs 3.44bn a year before, because receivables rose to Rs 4.26bn (Rs 1.53bn at December) and stock to Rs 7.37bn (Rs 5.54bn). Cash fell to Rs 1.63bn after the Rs 1.68bn March dividend, and no 2026 interim had been paid by September (in 2025, Rs 4.00 was paid by June). The company said in its 2025 report that it had given some partners longer credit. If the December year end brings these balances back down, this is timing; if not, dividends will lag profit.\n\n**The required return.** This site works out every company's cost of equity the same way: CAPM with a country premium, risk-free 8.24%, mature premium 4.2% and country premium 6.08%. The beta comes from Damodaran's sector figure unless at least three local 5-year betas give a higher one. For LLUB that is his global specialty-chemicals beta of 0.98 (the emerging-markets file couldn't be reached), giving 18.3%. The only local 5-year betas found are about 0.4, and the share price behaves like it: at Rs 203.75 the market is asking about 12% (a 7.9% yield plus 3–4% growth).\n\n**Valuation.** Five methods from code: a whole-company DCF (Rs 92.89 / 130.93 / 165.24), P/E (Rs 97.96 / 128.44 / 162.82), the dividend model (Rs 88.95 / 121.58 / 151.75), residual income (Rs 103.69 / 129.01 / 159.78) and justified price to book (Rs 86.53 / 120.72 / 161.70). Weighted 30/50/20 and averaged, fair value is Rs 123.32; buy Rs 104.82 (15% below); strong buy Rs 92.49 (25% below). They agree because they rest on the same profit, payout and discount rate. The sensitivity table shows what decides it: at a 13.3% discount rate the DCF reaches Rs 199, and with the local beta of 0.40 the five methods would average about Rs 214.\n\n**Assumptions.** After-tax operating profit Rs 3.93bn (bear, 2025) or Rs 4.60bn (base and bull, twelve months to September 2026), at the 30% tax rate. Growth 2% / 4% / 6% for five years, then 3% / 4% / 5%. Return on new capital 30% / 45% / 60% (66% in 2025). EPS for 2027 Rs 18.00 / 20.30 / 21.50 against a run-rate of Rs 19.48. Long-run ROE 35% / 42% / 47%. Dividend Rs 16.00 / 18.00 / 19.50 over the next twelve months, growing at most 2.4% for five years (what the retained profit supports). Growth check: 2025 reinvestment supports only 0.1%, because stock fell that year; the business did reinvest Rs 0.33bn in 2024 and Rs 4.44bn in 9M 2026, and at a 45% return 4% growth costs about 9% of operating profit, which the DCF takes off.\n\n**Business tests: 4 of 4.** Return on equity 47% (2025); net cash Rs 0.96bn; profit every year; operating cash Rs 4.36bn against profit Rs 4.05bn in 2025. Rating good. With the price far above the buy price, the category is 2 (watch list).\n\n**Buy plan for 500 shares.** 200 at up to Rs 123.32, 150 at up to Rs 104.82 and 150 at up to Rs 92.49: about Rs 54,260 (average Rs 108.52), against Rs 101,875 at today's price. Realistically this won't fill soon: the share traded at Rs 172.00–207.75 in January–September 2026 and was last below Rs 105 in 2023.\n\n**What would change the view.** Higher: three or more local 5-year betas well below 0.98, or a lower emerging-markets figure; receivables and stock coming back down with a 2026 dividend above Rs 16; margins holding above 36%. Lower: working capital staying high; price competition from unauthorised sellers with no regulator; a weaker rupee; higher charges from the Chevron group.\n\n**Shareholders.** Chevron Ceylon 51.00%, unchanged. The Employees' Provident Fund has been the steady buyer: 4.50mn shares at December 2025, 13.27mn in June and 13.84mn (5.77%) in September 2026. Public holders rose to 12,112 from 11,745 in June."
+}
