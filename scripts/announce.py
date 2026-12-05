@@ -68,19 +68,44 @@ def broker_message(day):
     return "\n".join(lines)
 
 
+def blocked(state, name, date, age, probs):
+    """Tell the owner once that a recent broker summary can't be published, and why."""
+    mark = f"{name}: " + "; ".join(probs)
+    if (age is not None and age > 3) or state.get("brokerBlocked") == mark or not telegram.configured():
+        return False, False
+    lines = [f"⚠️ The broker summary for {html.escape(str(date))} isn't on the site: its checklist failed."]
+    lines += [f"• {html.escape(x)}" for x in probs[:3]]
+    if len(probs) > 3:
+        lines.append(f"…and {len(probs) - 3} more.")
+    try:
+        lines.append(f"Send /summary{datetime.date.fromisoformat(date).day} redo to rebuild it.")
+    except (TypeError, ValueError):
+        pass
+    try:
+        telegram.send("\n".join(lines))
+    except Exception as e:
+        print(f"::error::Could not tell Telegram about the unpublished broker summary: {e}")
+        return False, True
+    state["brokerBlocked"] = mark
+    return True, False
+
+
 def announce_broker(state):
     """Post the newest broker summary (from the last 3 days) once. Returns (changed, failed)."""
     files = sorted((ROOT / "broker").glob("*.json"))
     if not files:
         return False, False
     day = read_json(files[-1], {})
-    if validate_broker.problems(day):
-        print(f"::warning::{files[-1].name} isn't publishable (see validate_broker.py), so it wasn't posted.")
-        return False, False
+    probs = validate_broker.problems(day)
     date = day.get("date")
     try:
         age = (datetime.date.fromisoformat(cse.today_colombo()) - datetime.date.fromisoformat(date)).days
     except (TypeError, ValueError):
+        age = None
+    if probs:
+        print(f"::warning::{files[-1].name} isn't publishable (see validate_broker.py), so it wasn't posted.")
+        return blocked(state, files[-1].name, date, age, probs)
+    if age is None:
         return False, False
     mark = date
     if age > 3 or state.get("brokerAnnounced") == mark or not telegram.configured():
