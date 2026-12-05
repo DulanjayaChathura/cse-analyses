@@ -302,7 +302,9 @@ class GateTest(unittest.TestCase):
 
     # ---- nothing to do ----
     def test_nothing_new_records_handled_and_no_claude(self):
-        self.inbox([post(100, "Market update"), command(110), command(111, time="2026-12-04T11:30")])
+        # Two different commands (so not a repeat): the second has no posts → "Nothing new".
+        self.inbox([post(100, "Market update"), command(110, text="/summary4", day=4),
+                    command(111, time="2026-12-04T11:30")])
         (self.root / "inbox" / "summary_commands.json").write_text(
             json.dumps({"done": {"110": {"date": "2026-12-04", "posts": 1}}}))
         self.assertEqual(self.gate("--action", "summary"), 0)
@@ -322,7 +324,7 @@ class GateTest(unittest.TestCase):
 
     def test_two_commands_one_empty_one_with_posts(self):
         # The case seen live on 4 Dec: an older /summary still unhandled (posts before it)
-        # and a new /summary right after it with nothing new.
+        # and a new /summary right after it with nothing new (now: a repeat, ignored).
         self.inbox([post(574, "News highlights"), post(575, files=["files/575.jpg"]),
                     command(577, time="2026-12-04T17:28"), command(579, time="2026-12-04T19:55")])
         self.assertEqual(self.gate("--action", "summary"), 0)
@@ -330,7 +332,8 @@ class GateTest(unittest.TestCase):
         self.assertEqual(self.handled(), ["579"])
         self.assertEqual(list(self.started()), ["577"])
         replies = {m["reply_to_message_id"]: m["text"] for m in self.sent}
-        self.assertIn("Nothing new", replies["579"])
+        # 579 repeats /summary with nothing posted after 577: ignored, with a short note.
+        self.assertEqual(replies["579"], "ℹ️ Same as your previous /summary with no new posts in between, so I ignored it.")
         self.assertIn("Summary started", replies["577"])
 
     def test_telegram_failure_never_breaks_the_gate(self):
@@ -363,6 +366,30 @@ class GateTest(unittest.TestCase):
         self.assertEqual(FakeClaude.requests, [])
         self.assertEqual(self.handled(), ["592"])
         self.assertEqual(self.texts(), ["ℹ️ No summary for 4 Dec to rewrite, and no new broker posts since the previous summary."])
+
+    # ---- the same command twice; missed items counted once ----
+    def test_repeated_command_is_ignored_with_a_short_note(self):
+        self.inbox([post(100, "Market update"), command(110), command(111, time="2026-12-04T11:05")])
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "111"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)                      # once, for 110
+        self.assertIn("111", self.handled())
+        to_111 = [m["text"] for m in self.sent if m["reply_to_message_id"] == "111"]
+        self.assertIn("ℹ️ Same as your previous /summary with no new posts in between, so I ignored it.", to_111)
+        self.assertEqual(sum("Summary started" in t for t in self.texts()), 1)
+
+    def test_a_failed_link_under_two_commands_is_counted_once(self):
+        # /summary4 redo, then /summary (nothing new), then /summary4 redo again: both redos
+        # rewrite the 4th from post 553, whose link failed.
+        p553 = post(553, "News", links=[{"url": "https://tinyurl.com/x1", "status": "failed", "error": "HTTP Error 520: <none>", "tries": 3}])
+        self.inbox([p553, command(577, time="2026-12-04T17:28")])
+        self.inbox([command(590, text="/summary4 redo", time="2026-12-05T03:40", day=4, redo=True),
+                    command(591, time="2026-12-05T03:45"),
+                    command(592, text="/summary4 redo", time="2026-12-05T03:50", day=4, redo=True)], day="2026-12-05")
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps({"messageIds": [553], "commands": [577]}))
+        (self.root / "inbox" / "summary_commands.json").write_text(json.dumps({"done": {"577": {"date": "2026-12-04"}}}))
+        self.gate("--action", "go", "--reply-to", "600")
+        started = [t for t in self.texts() if "Summary started" in t][0]
+        self.assertIn("Left out: 1 that failed to download.", started)
 
 
 if __name__ == "__main__":

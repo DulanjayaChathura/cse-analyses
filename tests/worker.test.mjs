@@ -225,3 +225,12 @@ test("the webhook setup asks Telegram for button taps as well as posts", async (
   const [setWebhook] = calls.filter((c) => c.url.endsWith("/setWebhook"));
   assert.deepEqual(setWebhook.body.allowed_updates, ["channel_post", "callback_query"]);
 });
+
+test("the help list explains today, the day number, redo and repeats", async () => {
+  const { telegram } = await send(channelPost("/command", 653));
+  const text = telegram[0].body.text;
+  assert.match(text, /today's summary \(created, or added to\)\. Today = the date where you are/);
+  assert.match(text, /filed under the 12th of this month \(last month if the 12th hasn't come yet\)/);
+  assert.match(text, /replaces the 12th's summary with the posts since your last summary command; if there are none, rewrites the 12th/);
+  assert.match(text, /The same command twice with no posts in between: the second is ignored/);
+});

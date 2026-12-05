@@ -202,6 +202,11 @@ def main():
             say("ℹ️ Nothing is waiting to be summarised.", reply_to=reply_to)
         return 0
 
+    for cmd in [c for c in pending if c.get("duplicateOf")]:
+        broker_pending.mark_done(cmd["commandId"], "none", 0)
+        say(f"ℹ️ Same as your previous {cmd['command']} with no new posts in between, so I ignored it.",
+            reply_to=cmd["commandId"])
+    pending = [c for c in pending if not c.get("duplicateOf")]
     empty = [c for c in pending if not c["messageIds"]]
     todo = [c for c in pending if c["messageIds"]]
     for cmd in empty:
@@ -214,7 +219,11 @@ def main():
     if not todo:
         return 0
 
-    missed = [x for c in todo for x in c["missed"]]
+    seen, missed = set(), []
+    for x in (x for c in todo for x in c["missed"]):          # once each, even under two commands
+        if (x["post"], x["what"], x["label"]) not in seen:
+            seen.add((x["post"], x["what"], x["label"]))
+            missed.append(x)
     failed = [x for x in missed if x["failed"]]
     never = [x for x in missed if not x["failed"]]
     last = reply_to or todo[-1]["commandId"]
