@@ -100,6 +100,14 @@ def pct(x):
     return None if x is None else round(x * 100, 1)
 
 
+def usable_tax(rate):
+    """The effective tax rate if it can stand for the tax on the next rupee of profit, else None.
+    A tax charge on a loss (or a credit on a profit) gives a negative rate, and a charge above the
+    whole profit gives 100% or more; neither says anything about the tax saved on interest or paid
+    on operating profit, so the statutory rate is used instead (Damodaran: marginal tax rate)."""
+    return rate if rate is not None and 0 <= rate < 100 else None
+
+
 def sector_of(ticker):
     p = ROOT / "data" / f"{ticker}.json"
     if not p.exists():
@@ -261,10 +269,12 @@ def analyse(code, assumed=None, long_run=None):
                     if ocf - maint < divs:
                         out["warnings"].append("Dividends are more than cash after maintenance capex: dividend at risk.")
             op = bn(last, "operatingProfit")
-            tax = plain(last, "taxRate")
+            raw_tax = plain(last, "taxRate")
+            tax = usable_tax(raw_tax)
             if tax is None:
                 tax = STATUTORY_TAX
-                out["notes"].append("No tax rate recorded: Sri Lanka's standard 30% used.")
+                out["notes"].append("No tax rate recorded: Sri Lanka's standard 30% used." if raw_tax is None else
+                                    f"Effective tax rate {raw_tax:.1f}% isn't usable (tax on a loss, or a credit): standard 30% used.")
             if op is None:
                 out["missing"].append("operating profit")
             else:
@@ -422,8 +432,10 @@ def capital(o, eps_assumed=None, dcf_spec=None, price=None):
                          f"(bear +{spread:g}, bull −{spread:g})")
 
     # WACC (companies that aren't banks, finance companies or insurers).
-    tax = plain(last, "taxRate")
-    tax_basis = "effective rate" if tax is not None else "standard rate"
+    raw_tax = plain(last, "taxRate")
+    tax = usable_tax(raw_tax)
+    tax_basis = ("effective rate" if tax is not None else "standard rate" if raw_tax is None
+                 else f"standard rate; the effective {raw_tax:.1f}% isn't usable")
     tax = tax if tax is not None else (m.get("taxRate") or STATUTORY_TAX)
     if not o["financial"]:
         net_debt, nd_period = latest(periods, "netDebt")

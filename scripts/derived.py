@@ -12,7 +12,8 @@ Definitions (amounts in Rs bn unless the figure is per share or %):
   taxRate            = incomeTax ÷ profitBeforeTax × 100
   ebitda             = operatingProfit + depreciationAmortisation (else + depreciation)
   freeCashFlow       = operatingCashFlow − capexPaid − leasePrincipal
-  cashBeforeInterest = operatingCashFlow + interestPaid × (1 − tax rate of the latest annual period)
+  cashBeforeInterest = operatingCashFlow + interestPaid × (1 − tax rate of the latest annual period;
+                       the standard 30% when that rate is negative or 100% or more)
                        when interest paid sits in operating cash flow (Damodaran: cash flow to the
                        firm is before interest); otherwise operatingCashFlow
   ttm.X              = latest annual X + this year's year-to-date X − last year's same period X
@@ -45,6 +46,7 @@ RESEARCH = ROOT / "research"
 FLOWS = ("revenue", "grossProfit", "operatingProfit", "netProfit", "netProfitOwners", "eps", "operatingCashFlow",
          "interestPaid", "capexPaid", "purchasePPE", "purchaseIntangibles", "purchaseBiological", "capexBooked", "depreciationAmortisation",
          "financeCosts", "incomeTax", "profitBeforeTax", "leasePrincipal", "dividendsPaid")
+STATUTORY_TAX = 30.0   # Sri Lanka's standard rate, when the effective rate is negative or 100% or more
 WORKED_OUT = ("netDebt", "taxRate", "ebitda", "freeCashFlow", "capexPaid", "cashBeforeInterest")
 
 
@@ -196,6 +198,8 @@ class Record:
         if sec not in ("operating", "financing"):
             raise Missing([f"the section (operating or financing) of interestPaid for {a['period']}"])
         tax = self._must(a, "taxRate")
+        if not 0 <= tax < 100:      # tax on a loss (or a credit): no guide to the tax saved on interest
+            tax = STATUTORY_TAX
         return ocf + interest * (1 - tax / 100) if sec == "operating" else ocf
 
     def latest(self, key):

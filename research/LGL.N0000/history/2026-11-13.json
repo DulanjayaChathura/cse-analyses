@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "ticker": "LGL.N0000",
+  "company": {
+    "name": "LAUGFS Gas PLC",
+    "sector": "LPG distribution and shipping",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "LGL.N0000",
+      "label": "Voting"
+    },
+    {
+      "symbol": "LGL.X0000",
+      "label": "Non-voting"
+    }
+  ],
+  "analysisDate": "2026-11-13",
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual report 2023/24",
+      "Annual report 2024/25",
+      "Interim reports to 31 Dec 2025, 31 Mar 2026, 30 Jun 2026 and 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 49.4,
+    "date": "2026-11-13",
+    "source": "CSE close (voting), generated/prices.json",
+    "note": "Non-voting Rs 38.00. July–September 2026 range Rs 40.00–54.00 (voting); last traded Rs 42.60 at 30 September."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "LPG business now losing money too; deeper negative equity: the price still assumes a rescue",
+    "text": "LAUGFS Gas PLC (LGL.N0000 voting, LGL.X0000 non-voting) runs Sri Lanka's second LPG brand, plus LPG ships, a Hambantota terminal and a Dubai trading arm. The July–September 2026 quarter was much worse: the home LPG business sold below cost (a gross loss of Rs 337mn; operating loss Rs 541mn against a Rs 679mn profit a year earlier), and the group lost Rs 1.54bn (EPS minus Rs 3.99), Rs 2.12bn for the half-year. The report also restates the year to March 2026: the loss to owners is now Rs 4.90bn (EPS minus Rs 12.66), not Rs 3.34bn, and equity at March is minus Rs 2.75bn. Equity to owners has fallen to minus Rs 4.98bn (NAV minus Rs 12.88 a share), and borrowings are Rs 35.7bn (Rs 24.9bn due within a year) against Rs 3.0bn of cash. The voting share closed at Rs 49.40 on 13 November 2026, valuing the equity at about Rs 18.5bn. On a sum of the parts, after debt, the fair value falls to about Rs 5.70 (from Rs 7.90), nil in the bear case. I'd only buy at up to about Rs 4.80 (strong buy under Rs 4.30), and would avoid it until the debt is dealt with and the LPG business is profitable again."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 0,
+    "outOf": 4,
+    "reason": "Repeated and deepening losses, negative equity and Rs 35.7bn of borrowings.",
+    "assessed": "2026-11-13",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "Negative",
+        "note": "Loss to owners Rs 2.12bn in April–September 2026; equity is below zero."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": false,
+        "value": "Net debt Rs 32.6bn, equity negative",
+        "note": "Rs 24.9bn of borrowings due within a year (September 2026); finance costs Rs 789mn in the quarter against an operating loss of Rs 704mn."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses in 2021/22, 2023/24, 2024/25, 2025/26 and the first half of 2026/27",
+        "note": "Only 2022/23 was profitable in the last five years."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "No",
+        "note": "Operating cash flow minus Rs 1.26bn in April–September 2026 (after interest paid); no dividend."
+      }
+    ]
+  },
+  "valuation": {
+    "fairValue": 5.7,
+    "buyPrice": 4.8,
+    "strongBuyPrice": 4.3,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": -12.88,
+    "note": "Fair value weights the bear/base/bull averages of two methods 30/50/20. The bear case is nil because the debt is larger than the business is worth; almost all the value comes from the bull case."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2024/25 (none)",
+    "source": "Annual Report 2024/25, financial highlights (p. 13)",
+    "note": "No dividend in 2023/24, 2024/25 or so far in 2025/26 per the reports read, and none is likely while equity is negative."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": -12.88,
+      "unit": "Rs",
+      "note": "30 Sep 2026; minus Rs 7.11 at March 2026 (restated)"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": null,
+      "unit": "x",
+      "display": "n/a (negative NAV)"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": null,
+      "unit": "x",
+      "display": "Loss",
+      "note": "Trailing 12-month EPS about minus Rs 15.18"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": null,
+      "unit": "%",
+      "display": "Negative"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt",
+      "value": 32.6,
+      "unit": "Rs bn",
+      "note": "Sept 2026; Rs 24.9bn of borrowings due within a year"
+    },
+    {
+      "id": "lpgOperatingProfit",
+      "label": "LPG business operating profit",
+      "value": -0.42,
+      "unit": "Rs bn",
+      "note": "April–September 2026 (Rs 1.19bn profit a year earlier); loss of Rs 541mn in July–September"
+    },
+    {
+      "id": "revenueGrowth",
+      "label": "Revenue growth",
+      "value": -57,
+      "unit": "%",
+      "note": "July–September 2026, group; LPG business down 28%"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 18.5,
+      "unit": "Rs bn",
+      "display": "~Rs 18.5bn",
+      "note": "Both share classes at 13 Nov 2026 closes"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Three months to 30 September 2026 (unaudited)",
+      "text": "Group revenue fell 57% to Rs 5.71bn (the Dubai trading arm again had no sales) and there was a gross loss of Rs 471mn. Loss to owners Rs 1.54bn (EPS minus Rs 3.99 against minus Rs 2.14). The LPG company itself had revenue down 28% to Rs 4.62bn while cost of sales fell only 8%, giving an operating loss of Rs 541mn against a Rs 679mn profit a year earlier. The report doesn't explain why."
+    },
+    {
+      "title": "Six months to 30 September 2026",
+      "text": "Revenue Rs 11.74bn (Rs 25.22bn), loss to owners Rs 2.12bn (Rs 1.15bn), EPS minus Rs 5.48. By segment: LPG loss after tax Rs 1.26bn, shipping Rs 641mn, trading Rs 246mn; property made Rs 36mn. Shipping now has Rs 1.07bn of outside revenue."
+    },
+    {
+      "title": "Year to March 2026 restated",
+      "text": "The new report's year-to-March-2026 column shows a loss to owners of Rs 4.90bn (EPS minus Rs 12.66) and March equity of minus Rs 2.75bn (minus Rs 7.11 a share), against Rs 3.34bn, minus Rs 8.64 and minus Rs 3.06 in the fourth-quarter report. The column is still marked unaudited and the change isn't explained; the audited 2025/26 annual report hasn't been read."
+    },
+    {
+      "title": "Debt and negative equity",
+      "text": "Borrowings Rs 35.7bn at September 2026 (Rs 24.9bn short-term, up from Rs 21.6bn at March) against Rs 3.0bn of cash; the group borrowed a net Rs 1.8bn in the half-year. Equity to owners is minus Rs 4.98bn. Finance costs were Rs 1.45bn in six months."
+    },
+    {
+      "title": "The share price",
+      "text": "The voting share traded between Rs 40 and Rs 54 in July–September 2026 and closed at Rs 49.40 on 13 November. LAUGFS Holdings still owns 74% of the voting shares."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          -10.54,
+          5.74,
+          -2.52,
+          -6.56,
+          -12.66,
+          -15.18
+        ],
+        "notes": [
+          "Loss",
+          null,
+          "Loss",
+          "Loss",
+          "Loss (restated, unaudited)",
+          "Trailing 12 months"
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          null,
+          null,
+          7.59,
+          5.55,
+          -7.11,
+          -12.88
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          "Negative (restated)",
+          "Sept 2026"
+        ]
+      },
+      {
+        "id": "ocf",
+        "label": "Operating cash flow",
+        "unit": "Rs bn",
+        "values": [
+          -1.32,
+          -1.41,
+          0.54,
+          0.39,
+          -0.33,
+          -1.26
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          "Per the fourth-quarter report",
+          "April–September 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Minus Rs 12.88",
+      "reading": "Liabilities exceed assets by more each quarter, even with land, ships and cylinders at revalued amounts."
+    },
+    {
+      "method": "Return on equity",
+      "value": "Negative",
+      "reading": "Losses in five of the last six years and in the first half of this one."
+    },
+    {
+      "method": "P/E",
+      "value": "Loss",
+      "reading": "Trailing loss about Rs 15.18 a share; no earnings to value."
+    },
+    {
+      "method": "Dividends",
+      "value": "None",
+      "reading": "No dividend in recent years."
+    },
+    {
+      "method": "Debt",
+      "value": "Net debt Rs 32.6bn",
+      "reading": "The group made an operating loss in the half-year, so interest isn't covered at all; most of the debt is short-term bank loans."
+    }
+  ],
+  "models": [
+    {
+      "id": "sotp",
+      "name": "Sum of the parts less debt",
+      "bear": 0.0,
+      "base": 1.5,
+      "bull": 21.7,
+      "weighted": 5.1,
+      "comment": "LPG business at 5 / 6.5 / 7 times operating cash profit (Rs 1.5 / 2.3 / 3.0bn), property Rs 3.8 / 4.2 / 4.2bn, ships and terminal at 50% / 80% / 90% of Rs 17.6bn book, less Rs 32.6bn of net debt. The bear case is below zero, shown as nil."
+    },
+    {
+      "id": "pe",
+      "name": "Recovery earnings × P/E",
+      "bear": 0.0,
+      "base": 3.0,
+      "bull": 24.0,
+      "weighted": 6.3,
+      "comment": "EPS after a turnaround of below zero / Rs 0.30 / Rs 2.00, times 10 / 12."
+    }
+  ],
+  "modelsNote": "With negative equity, losses and no dividend, book value, ROE, dividend and residual-income methods don't work. Both methods ask what the businesses are worth if the losses stop, less the debt.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "LPG operating cash profit × multiple",
+        "bear": "Rs 1.5bn × 5",
+        "base": "Rs 2.3bn × 6.5",
+        "bull": "Rs 3.0bn × 7"
+      },
+      {
+        "label": "Ships and terminal, share of book (Rs 17.6bn)",
+        "bear": "50%",
+        "base": "80%",
+        "bull": "90%"
+      },
+      {
+        "label": "Investment property",
+        "bear": "Rs 3.8bn",
+        "base": "Rs 4.2bn",
+        "bull": "Rs 4.2bn"
+      },
+      {
+        "label": "EPS after a turnaround × P/E",
+        "bear": "Loss",
+        "base": "0.30 × 10",
+        "bull": "2.00 × 12"
+      }
+    ],
+    "averages": {
+      "bear": 0.0,
+      "base": 2.3,
+      "bull": 22.9
+    },
+    "common": "Net debt Rs 32.6bn at September 2026 (borrowings Rs 35.7bn less cash Rs 3.0bn); cylinder deposits of Rs 2.7bn are left out. 387 million shares (335 million voting, 52 million non-voting), valued the same."
+  },
+  "sensitivity": {
+    "title": "Sum of the parts, Rs per share",
+    "rowLabel": "LPG multiple",
+    "columnLabel": "Ships at % of book",
+    "rows": [
+      "5x",
+      "6.5x",
+      "8x"
+    ],
+    "columns": [
+      "60%",
+      "80%",
+      "100%"
+    ],
+    "values": [
+      [
+        0.0,
+        0.0,
+        1.7
+      ],
+      [
+        0.0,
+        1.5,
+        10.6
+      ],
+      [
+        1.3,
+        10.4,
+        19.5
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Base LPG operating cash profit Rs 2.3bn, net debt Rs 32.6bn. Rs 49.40 needs much more than the most generous case here."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 5.7
+      },
+      {
+        "shares": 150,
+        "maxPrice": 4.8
+      },
+      {
+        "shares": 150,
+        "maxPrice": 4.3
+      }
+    ],
+    "averagePrice": 5.01,
+    "totalCost": 2505,
+    "note": "About Rs 2,505 in total, against Rs 24,700 at Rs 49.40. I wouldn't buy at all until the debt is refinanced or the ships are sold, and the LPG business is profitable again.",
+    "realism": "Rs 4.80 needs a fall of about 90%. The lowest voting price in July–September 2026 was Rs 40; the share was about Rs 8 in May 2020, in a crisis. Not realistic unless the company fails or issues many new shares cheaply."
+  },
+  "changeMyView": {
+    "higher": [
+      "Selling or refinancing the ships so the group debt falls sharply.",
+      "A rights issue or parent support that fixes the negative equity.",
+      "The LPG business returning to a gross profit (it sold below cost in July–September 2026).",
+      "The shipping arm breaking even."
+    ],
+    "lower": [
+      "Banks refusing to roll over the Rs 24.9bn of short-term loans.",
+      "Another quarter of LPG losses.",
+      "More shipping or trading losses.",
+      "A going-concern warning in the audited 2025/26 accounts.",
+      "A rights issue at a low price that dilutes current shareholders."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the annual reports to March 2024 and March 2025 and the interim reports to September 2026; the audited 2025/26 annual report hasn't been read. The September 2026 interim restates the year to March 2026 (loss to owners Rs 4.90bn instead of Rs 3.34bn) without explaining why; the restated figures are used. The price is the CSE close on 13 November 2026. This is analysis, not personal financial advice."
+  },
+  "fullText": "Summary: LAUGFS Gas PLC (LGL.N0000 voting, LGL.X0000 non-voting) runs Sri Lanka's second LPG brand, plus LPG ships, a Hambantota terminal and a Dubai trading arm. The July–September 2026 quarter was much worse: the home LPG business sold below cost (a gross loss of Rs 337mn; operating loss Rs 541mn against a Rs 679mn profit a year earlier), and the group lost Rs 1.54bn (EPS minus Rs 3.99), Rs 2.12bn for the half-year. The report also restates the year to March 2026: the loss to owners is now Rs 4.90bn (EPS minus Rs 12.66), not Rs 3.34bn, and equity at March is minus Rs 2.75bn. Equity to owners has fallen to minus Rs 4.98bn (NAV minus Rs 12.88 a share), and borrowings are Rs 35.7bn (Rs 24.9bn due within a year) against Rs 3.0bn of cash. The voting share closed at Rs 49.40 on 13 November 2026, valuing the equity at about Rs 18.5bn. On a sum of the parts, after debt, the fair value falls to about Rs 5.70 (from Rs 7.90), nil in the bear case. I'd only buy at up to about Rs 4.80 (strong buy under Rs 4.30), and would avoid it until the debt is dealt with and the LPG business is profitable again.\n\nPrice and key figures\nPrice: Rs 49.40 voting, Rs 38.00 non-voting (CSE close, 13 November 2026). In July–September 2026 the voting share traded between Rs 40 and Rs 54 and ended the quarter at Rs 42.60.\nThree months to 30 September 2026 (unaudited): group revenue Rs 5.71bn (Rs 13.16bn), gross loss Rs 471mn, operating loss Rs 704mn (profit Rs 12mn), finance costs Rs 789mn, loss to owners Rs 1.54bn (Rs 827mn), EPS minus Rs 3.99 (minus Rs 2.14). The LPG company: revenue Rs 4.62bn (Rs 6.42bn), gross loss Rs 337mn, operating loss Rs 541mn (profit Rs 679mn), loss Rs 1.03bn.\nSix months to 30 September 2026: revenue Rs 11.74bn (Rs 25.22bn), loss to owners Rs 2.12bn, EPS minus Rs 5.48 (minus Rs 2.96). Segments after tax: LPG minus Rs 1.26bn, shipping minus Rs 641mn, trading minus Rs 246mn, property Rs 36mn. Operating cash flow minus Rs 1.26bn after interest.\nRestated year to March 2026: loss to owners Rs 4.90bn (was Rs 3.34bn), EPS minus Rs 12.66 (was minus Rs 8.64), NAV minus Rs 7.11 (was minus Rs 3.06). The reason isn't given.\nBalance sheet, September 2026: borrowings Rs 35.7bn (Rs 24.9bn short-term), cash Rs 3.0bn, equity to owners minus Rs 4.98bn (minus Rs 12.88 a share).\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nSum of the parts less debt | 0.0 | 1.5 | 21.7 | 5.1\nRecovery earnings × P/E | 0.0 | 3.0 | 24.0 | 6.3\nAverage | 0.0 | 2.3 | 22.9 | 5.7\nFair value about Rs 5.70 (30% bear, 50% base, 20% bull), down from Rs 7.90. Buy at up to Rs 4.80 (15% below); strong buy under Rs 4.30 (25% below).\n\nAssumptions\nLPG business worth 5 / 6.5 / 7 times operating cash profit of Rs 1.5 / 2.3 / 3.0bn (cut from Rs 2.0 / 2.8 / 3.2bn: about Rs 3.1bn in 2025/26, but only about Rs 1.6bn over the last 12 months and a cash loss in July–September). Ships and the Hambantota terminal (Rs 17.6bn of segment assets) at 50% / 80% / 90% of book. Investment property Rs 3.8 / 4.2 / 4.2bn. Net debt Rs 32.6bn. After a turnaround: EPS below zero / Rs 0.30 (was Rs 0.50) / Rs 2.00 at 10 / 12 times.\n\nWhat stands out\n- The LPG business, the one part that made money, sold below cost in July–September 2026.\n- The year to March 2026 loss was restated Rs 1.56bn worse, without explanation.\n- Interest (Rs 1.45bn in six months) is paid from new borrowing; short-term loans rose to Rs 24.9bn.\n- The market price still looks like a bet on a rescue, a sale of the ships or a big recovery; none is announced.\n\n500-share plan\n200 shares up to Rs 5.70, 150 up to Rs 4.80, 150 up to Rs 4.30: average about Rs 5.01, about Rs 2,505 in total. That needs a fall of about 90%, so it isn't realistic. I'd wait until the debt is dealt with and look again.\n\nWhat would change my view\nHigher: selling or refinancing the ships, a rights issue or parent support that fixes equity, the LPG business back to a gross profit, shipping breaking even.\nLower: banks not rolling over short-term loans, another quarter of LPG losses, more shipping or trading losses, a going-concern warning, a dilutive rights issue.\n\nBusiness tests: 0 of 4 passed: avoid for now (unchanged)."
+}

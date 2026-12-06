@@ -15,6 +15,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
+import derived  # noqa: E402
 import reinvestment  # noqa: E402
 
 
@@ -68,6 +69,47 @@ class CostOfDebt(unittest.TestCase):
         w = rr["debtWeightPct"] / 100
         ke = rr["costOfEquityPct"]["base"]
         self.assertAlmostEqual(rr["waccPct"]["base"], round((1 - w) * ke + w * 12.94 * (1 - rr["taxRatePct"] / 100), 1))
+
+
+def loss_record():
+    """A year with a tax charge on a loss: the effective rate (−10%) says nothing about the tax
+    saved on interest, so the standard 30% must be used."""
+    rec = record()
+    figs = rec["periods"][1]["figures"]
+    figs["profitBeforeTax"] = fig(-4.5)
+    figs["incomeTax"] = fig(0.45)
+    figs["netProfit"] = fig(-4.95)
+    return rec
+
+
+class UnusableTaxRate(unittest.TestCase):
+    def test_usable_tax(self):
+        self.assertEqual(reinvestment.usable_tax(25.0), 25.0)
+        self.assertEqual(reinvestment.usable_tax(0.0), 0.0)
+        self.assertIsNone(reinvestment.usable_tax(-10.0))
+        self.assertIsNone(reinvestment.usable_tax(146.0))
+        self.assertIsNone(reinvestment.usable_tax(None))
+
+    def test_wacc_uses_standard_rate_when_effective_rate_is_negative(self):
+        o = CostOfDebt.run_capital(None, loss_record())
+        rr = o["requiredReturn"]
+        self.assertEqual(rr["taxRatePct"], reinvestment.STATUTORY_TAX)
+        self.assertIn("isn't usable", rr["taxBasis"])
+        w = rr["debtWeightPct"] / 100
+        ke, kd = rr["costOfEquityPct"]["base"], rr["costOfDebtPct"]
+        self.assertAlmostEqual(rr["waccPct"]["base"], round((1 - w) * ke + w * kd * 0.7, 1))
+        self.assertAlmostEqual(o["firmCash"]["interestAddBack"], round(0.0175 * 0.7, 3))
+
+    def test_effective_rate_kept_when_usable(self):
+        o = CostOfDebt.run_capital(None, record())
+        self.assertEqual(o["requiredReturn"]["taxBasis"], "effective rate")
+        self.assertAlmostEqual(o["requiredReturn"]["taxRatePct"], 0.32 / 0.98 * 100, places=1)
+
+    def test_cash_before_interest_uses_standard_rate_on_a_loss(self):
+        rec = derived.Record(loss_record())
+        self.assertAlmostEqual(rec.name("annual.cashBeforeInterest"), 0.87 + 0.0175 * 0.7)
+        ok = derived.Record(record())
+        self.assertAlmostEqual(ok.name("annual.cashBeforeInterest"), 0.87 + 0.0175 * (1 - 0.32 / 0.98))
 
 
 if __name__ == "__main__":
