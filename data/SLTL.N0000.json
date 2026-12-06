@@ -1,0 +1,996 @@
+{
+  "schemaVersion": 1,
+  "ticker": "SLTL.N0000",
+  "analysisDate": "2026-12-06",
+  "company": {
+    "name": "Sri Lanka Telecom PLC",
+    "sector": "Telecommunications",
+    "fiscalYearEnd": "12-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "SLTL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Nine months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025 (audited; reports/SLTL.N0000/2026-05-27_annual_Annual-Report-as-at-31st-December-2025.pdf)",
+      "Interim to 30 Jun 2026 (reviewed)",
+      "Interim to 30 Sep 2026 (reviewed)",
+      "2021–2023 figures from the 2025 annual report's ten-year summary"
+    ]
+  },
+  "price": {
+    "value": 85.0,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 September 2026 (Interim to 30 Sep 2026, p. 11)",
+    "note": "The CSE and price websites couldn't be reached from this run and SLTL isn't yet in generated/prices.json; the site build will replace this with the latest CSE close. July–September 2026 range Rs 81.10–98.50; April–June Rs 79.30–90.80; 2025 range Rs 53.10–91.60."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A turnaround is under way, but at Rs 85 the share is about 55% above what it's worth",
+    "text": "Sri Lanka Telecom (SLTL.N0000) is the state-controlled fixed-line, fibre and mobile (Mobitel) group: the Treasury owns 50.2% and Global Telecommunications Holdings 45.0%, leaving only 4.8% for the public. 2025 was a clear turnaround: profit Rs 10.0bn against Rs 3.1bn (EPS Rs 5.55), debt cut, and in the nine months to September 2026 revenue rose 11% and EPS reached Rs 5.71 (Rs 3.58). But returns are still thin: ROE was 9.9% in 2025 and about 12.6% now, against a 13.3% cost of equity, and the group lost money in 2023. Profit is also flattered by low tax (Rs 20bn of tax losses), and capex has run well below depreciation, with a 5G and core-network catch-up now starting. Four methods (whole-company DCF, P/E, dividends, residual income) give a fair value of about Rs 54.80, a little below the Rs 60.94 book value per share, which is what a business earning about its cost of capital should be worth. At Rs 85.00 (last trade, 30 September 2026) the price is about 55% above that and implies a WACC of about 11.5%. I'd buy at up to about Rs 46.60 and treat under Rs 41.10 as a strong buy. Only 2 of the 4 business tests pass (low ROE, the 2023 loss), so it's category 3: avoid for now."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "Low debt and good cash generation, but returns are below 15% (and below the cost of equity) and there was a loss in 2023. Assessed 6 December 2026 for the first analysis.",
+    "assessed": "2026-12-06",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "ROE 9.9% (2025), ~12.6% now",
+        "note": "Ten-year ROE never above 12.9% (2021); 3.4% in 2024, −4.4% in 2023 (p. 284). Twelve months to Sep 2026: Rs 13.85bn ÷ Rs 110.0bn closing equity. Return on capital 7.9% (2025)."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity (and no more than 3x EBITDA)",
+        "pass": true,
+        "value": "0.56x equity, 1.34x EBITDA",
+        "note": "Net debt Rs 61.6bn including leases and vendor financing (Sep 2026) against owners' equity Rs 110.0bn and twelve months' EBITDA Rs 46.1bn. Gross debt Rs 77.3bn; Rs 15.7bn of cash plus Rs 8.3bn of short-term deposits."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Loss in 2023",
+        "note": "Rs 3.9bn loss in 2023 (high interest and rupee costs); 2024 profit only Rs 3.1bn. 2025 also benefited from a low 11.6% tax charge."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends (cash conversion 70%+ over 3 years)",
+        "pass": true,
+        "value": "8.7x",
+        "note": "Operating cash flow Rs 80.1bn against Rs 9.2bn of profit in 2023–2025 (depreciation is large and tax paid small). After maintenance capex at depreciation, 2025 cash still covered the small dividend many times."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.49,
+    "betaBasis": "Provisional. Damodaran's US Telecom Services unlevered beta 0.38 (cash-corrected, January 2026; his emerging-markets dataset couldn't be read in this run) relevered at SLT's net debt to market value of 0.40 and 30% tax: 0.49. Local betas ignored: the share is thinly traded (4.8% public holding). Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 14.8,
+      "base": 13.3,
+      "bull": 11.8
+    },
+    "costOfDebt": 9.91,
+    "wacc": {
+      "bear": 13.2,
+      "base": 12.1,
+      "bull": 11.0
+    },
+    "debtWeight": 25.9,
+    "asOf": "2026-12-06",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based (research/market-inputs.json)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: interest paid Rs 7.56bn ÷ average borrowings and leases Rs 76.3bn (Annual Report 2025, pp. 210, 252, 261)",
+      "Weights: market cap Rs 153.4bn at Rs 85.00 (last trade 30 Sep 2026), net debt Rs 53.8bn (Sep 2026, before vendor financing)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.49 × (4.2% + 6.08%) = 13.3%; bear +1.5, bull −1.5 points. WACC weights equity 74.1% and after-tax debt (9.91% × (1 − 11.6%) = 8.8%) 25.9%. The 11.6% tax rate is the 2025 effective rate, low because of tax losses."
+  },
+  "valuation": {
+    "fairValue": 54.79,
+    "buyPrice": 46.57,
+    "strongBuyPrice": 41.09,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 60.94,
+    "note": "Fair value weights the bear/base/bull averages of four methods (whole-company DCF, P/E, dividend model, residual income) 30/50/20. NAV (Rs 60.94, Sep 2026) is shown as a check, not averaged. Standard 15% / 25% margins."
+  },
+  "dividend": {
+    "perShare": 0.75,
+    "label": "first and final for 2025 (paid 26 June 2026)",
+    "source": "Annual Report 2025, ten-year progress (p. 284); Interim to 30 Sep 2026, p. 11",
+    "note": "Rs 0.25 for 2024, nil for 2023. No interim declared for 2026."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 60.94,
+      "unit": "Rs",
+      "note": "30 Sep 2026; PPE at cost, not revalued"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.39,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 11.1,
+      "unit": "x",
+      "note": "EPS Rs 7.68, 12 months to Sep 2026 (latest quarter × 4: Rs 8.20)"
+    },
+    {
+      "id": "earningsYield",
+      "label": "Earnings yield vs bond",
+      "value": 9.0,
+      "unit": "%",
+      "note": "10-year bond 12.24%"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 12.6,
+      "unit": "%",
+      "note": "12 months to Sep 2026 on closing equity; 9.9% in 2025"
+    },
+    {
+      "id": "roc",
+      "label": "Return on capital",
+      "value": 7.9,
+      "unit": "%",
+      "note": "2025 after-tax operating profit ÷ opening equity and net debt (scripts/reinvestment.py)"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Cost of equity / WACC",
+      "value": 13.3,
+      "unit": "%",
+      "display": "13.3% / 12.1%",
+      "note": "Beta 0.49 (provisional)"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 0.9,
+      "unit": "%",
+      "note": "Rs 0.75 for 2025"
+    },
+    {
+      "id": "fcfYield",
+      "label": "Cash yield after maintenance capex",
+      "value": 11.5,
+      "unit": "%",
+      "note": "Operating cash flow Rs 45.7bn (12 months to Sep 2026, after interest) less depreciation Rs 28.0bn = Rs 17.7bn; before normal tax (only Rs 0.5bn paid)"
+    },
+    {
+      "id": "netDebtEbitda",
+      "label": "Net debt / EBITDA",
+      "value": 1.34,
+      "unit": "x",
+      "note": "Including leases and vendor financing, Sep 2026"
+    },
+    {
+      "id": "supportedGrowth",
+      "label": "Growth reinvestment supports",
+      "value": -7.2,
+      "unit": "%",
+      "note": "2025: capex booked Rs 16.8bn below depreciation Rs 28.0bn. Profit kept × ROE gives 8.6%."
+    },
+    {
+      "id": "evEbitda",
+      "label": "EV / EBITDA",
+      "value": 4.7,
+      "unit": "x",
+      "note": "EV Rs 215bn; EBITDA Rs 46.1bn, 12 months to Sep 2026"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 153,
+      "unit": "Rs bn",
+      "display": "~Rs 153bn"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "First analysis (6 December 2026)",
+      "text": "Requested as /add SLTL.N0000. Read the 2025 annual report and the June and September 2026 interims. Fair value Rs 54.80, buy Rs 46.60, strong buy Rs 41.10 against a last trade of Rs 85.00. Business tests 2 of 4: category 3, avoid for now."
+    },
+    {
+      "title": "2025: the turnaround year",
+      "text": "Revenue up 2.7% to Rs 114.2bn; operating profit Rs 14.2bn (Rs 11.2bn); finance costs down 21% to Rs 7.1bn; profit Rs 10.0bn against Rs 3.1bn (EPS Rs 5.55 against Rs 1.73). Tax was only 11.6% of profit before tax, helped by tax losses and the end of Mobitel's turnover-tax option. Dividend Rs 0.75."
+    },
+    {
+      "title": "September 2026 quarter (reviewed)",
+      "text": "Revenue up 10.9% to Rs 32.7bn; operating profit Rs 5.33bn (Rs 4.24bn); profit Rs 3.71bn (Rs 2.19bn), EPS Rs 2.05 against Rs 1.21, helped by a lower tax charge (Rs 0.77bn against Rs 1.63bn) despite a Rs 0.20bn exchange loss."
+    },
+    {
+      "title": "Nine months to September 2026",
+      "text": "Revenue up 11.1% to Rs 94.0bn (mobile segment revenue +14%, fixed +11%); operating profit Rs 15.5bn (Rs 11.8bn); EPS Rs 5.71 (Rs 3.58). Operating cash flow Rs 31.6bn (Rs 25.9bn). Twelve-month EPS Rs 7.68."
+    },
+    {
+      "title": "Capex catching up after years below depreciation",
+      "text": "Capex booked was Rs 25.1bn in 2024 and Rs 16.8bn in 2025 against depreciation of Rs 29.8bn and Rs 28.0bn; the Chairman says the core network has gone almost five years without major investment. In nine months of 2026 Rs 18.6bn was paid (Rs 9.7bn a year earlier) and commitments rose to Rs 35.2bn (Rs 20.5bn contracted). Expect capex above depreciation for a while, which will hold back free cash and dividends."
+    },
+    {
+      "title": "Debt and float",
+      "text": "Debt including leases and vendor financing Rs 77.3bn at September 2026 (Rs 76.4bn in December), net Rs 61.6bn after Rs 15.7bn of cash. Public holding is only 4.79%, below the CSE's 10% minimum (the company says it isn't compliant)."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          12.94,
+          5.15,
+          -4.44,
+          3.41,
+          9.92
+        ],
+        "notes": [
+          "",
+          "",
+          "Loss year",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          5.8,
+          25.8,
+          null,
+          40.2,
+          14.9
+        ],
+        "notes": [
+          "Rs 38.80 ÷ EPS 6.73",
+          "Rs 68.00 ÷ 2.64",
+          "Loss: not meaningful",
+          "Rs 69.50 ÷ 1.73",
+          "Rs 82.50 ÷ 5.55"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 60.94",
+      "reading": "1.39x book. Equipment is at cost, so book value isn't inflated; with ROE about the cost of equity the share should trade near book."
+    },
+    {
+      "method": "Return on equity",
+      "value": "9.9% (2025), ~12.6% now",
+      "reading": "Recovering, but still below the 13.3% cost of equity and never above 13% in ten years. Part of the recent rise comes from a low tax charge."
+    },
+    {
+      "method": "Return on capital and reinvestment",
+      "value": "7.9%; −7.2% supported",
+      "reading": "After-tax operating profit Rs 9.9bn on about Rs 174bn of capital in 2025. Capex was Rs 11.2bn below depreciation, so on 2025 figures reinvestment supports no growth; the 2026 catch-up is real but has to be paid for."
+    },
+    {
+      "method": "P/E",
+      "value": "11.1x",
+      "reading": "Earnings yield 9.0% against a 12.24% bond. The forward P/E justified at a 13.3% cost of equity with growth paid for is about 7.4x (base), on EPS of Rs 7.40 after tax normalises."
+    },
+    {
+      "method": "Dividends",
+      "value": "0.9% yield",
+      "reading": "Rs 0.75 for 2025, 13.5% of profit: cash is going to debt repayment and capex. The dividend model gives the lowest values because payouts would have to rise a lot."
+    },
+    {
+      "method": "Whole-company DCF",
+      "value": "Rs 74.73 base",
+      "reading": "Cash before interest after maintenance capex Rs 20.7bn (base, after allowing for normal tax), growing 4% with the capex that needs, at a 12.1% WACC, less Rs 61.6bn net debt. The price needs a WACC of about 11.5%."
+    }
+  ],
+  "models": [
+    {
+      "id": "dcf",
+      "name": "Whole-company DCF (WACC, less net debt)",
+      "bear": 19.43,
+      "base": 74.73,
+      "bull": 130.43,
+      "weighted": 69.28,
+      "comment": "Cash before interest after maintenance capex and a normal-tax allowance Rs 14.7 / 20.7 / 22.4bn, growing 2% / 4% / 6% for five years, then 3% / 4% / 5%, less the reinvestment growth needs at a 7% / 10% / 12% return on capital (after-tax operating profit Rs 12.5 / 13.4 / 14.1bn), at WACC 13.2% / 12.1% / 11.0%, less net debt Rs 61.6bn (with vendor financing). Value after year 5: 58% / 69% / 77% (bull above the 75% flag: most of its value rests on the long run)."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "bear": 38.83,
+      "base": 55.09,
+      "bull": 80.39,
+      "weighted": 55.27,
+      "comment": "Next-year EPS Rs 6.30 / 7.40 / 8.20 times the forward P/E justified at the cost of equity (payout 1 − g ÷ ROE, long-run ROE 11 / 13 / 15%, growth 3 / 4 / 5%): about 6.2x / 7.4x / 9.8x. Base EPS is 9.8% below the Rs 8.20 run-rate because tax should rise from 21% towards 30% as tax losses run out."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "bear": 25.24,
+      "base": 42.62,
+      "bull": 72.02,
+      "weighted": 43.29,
+      "comment": "Rs 0.75 / 1.00 / 1.50 a share, growing 3% / 6% / 8% for five years, then 3% / 4% / 5% with the stable payout 1 − g ÷ ROE, at the cost of equity 14.8% / 13.3% / 11.8%."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 29.94,
+      "base": 49.42,
+      "bull": 88.18,
+      "weighted": 51.33,
+      "comment": "Book value Rs 60.94 (September 2026); ROE moving from 12.6% to 10% / 12% / 14% over ten years; 15% payout; cost of equity 14.8% / 13.3% / 11.8%; after year ten the excess return grows at the long-run rate."
+    }
+  ],
+  "modelsNote": "A steady cash generator, so the whole-company DCF carries full weight, alongside P/E, dividends and residual income; NAV is shown, not averaged. Growth check: assumed 2% / 5% / 7% against −7.2% supported by 2025 reinvestment × return on capital (8.6% on profit kept × ROE). All three are more than 2 points above, kept because revenue is already growing 11% on the existing network, capex is being caught up (Rs 35.2bn approved, Rs 20.5bn contracted), and the DCF charges reinvestment for every point of growth. The return on new capital (7–12%) is at or below WACC, so growth adds little value.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.49)",
+        "bear": "14.8%",
+        "base": "13.3%",
+        "bull": "11.8%"
+      },
+      {
+        "label": "WACC",
+        "bear": "13.2%",
+        "base": "12.1%",
+        "bull": "11.0%"
+      },
+      {
+        "label": "Cash before interest after maintenance capex and normal tax, start",
+        "bear": "Rs 14.7bn",
+        "base": "Rs 20.7bn",
+        "bull": "Rs 22.4bn"
+      },
+      {
+        "label": "Tax on operating profit",
+        "bear": "30%",
+        "base": "25%",
+        "bull": "21%"
+      },
+      {
+        "label": "Growth: five years, then long-term",
+        "bear": "2%, then 3%",
+        "base": "4%, then 4%",
+        "bull": "6%, then 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "7%",
+        "base": "10%",
+        "bull": "12%"
+      },
+      {
+        "label": "ROE path over ten years",
+        "bear": "12.6% → 10%",
+        "base": "12.6% → 12%",
+        "bull": "12.6% → 14%"
+      },
+      {
+        "label": "Next-year EPS × justified P/E",
+        "bear": "6.30 × 6.2",
+        "base": "7.40 × 7.4",
+        "bull": "8.20 × 9.8"
+      },
+      {
+        "label": "Dividend per share, growth",
+        "bear": "Rs 0.75, 3%",
+        "base": "Rs 1.00, 6%",
+        "bull": "Rs 1.50, 8%"
+      }
+    ],
+    "averages": {
+      "bear": 28.36,
+      "base": 55.47,
+      "bull": 92.76
+    },
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.49 (provisional). Cost of debt 9.91% (2025), tax 11.6% effective, debt weight 25.9%. Start cash: FY 2025 (bear) or twelve months to Sep 2026 (base, bull) operating cash plus after-tax interest (Rs 46.7bn / 51.7bn), less maintenance capex at depreciation (Rs 28.0bn; bull Rs 26.2bn without impairment and licence amortisation), less Rs 4 / 3 / 3bn for the tax the group will pay once its Rs 20.2bn of tax losses are used. Net debt includes Rs 7.8bn of vendor financing and leaves out Rs 8.3bn of short-term deposits (about Rs 4.60 a share of upside)."
+  },
+  "sensitivity": {
+    "title": "Whole-company DCF base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "Return on new capital",
+    "rows": [
+      "10.6%",
+      "12.1%",
+      "13.6%"
+    ],
+    "columns": [
+      "7%",
+      "10%",
+      "12%"
+    ],
+    "values": [
+      [
+        79.36,
+        99.46,
+        107.28
+      ],
+      [
+        58.35,
+        74.73,
+        81.1
+      ],
+      [
+        43.9,
+        57.72,
+        63.1
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Only a WACC near 10.6% with new capital earning 10% or more justifies today's price. Long-run growth matters less (Rs 71.7–78.5 for 3–5%). The price needs a WACC of about 11.5% in the base case."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 54.8
+      },
+      {
+        "shares": 150,
+        "maxPrice": 46.6
+      },
+      {
+        "shares": 150,
+        "maxPrice": 41.1
+      }
+    ],
+    "averagePrice": 48.23,
+    "totalCost": 24115,
+    "note": "About Rs 24,100 in total, against Rs 42,500 at Rs 85.00.",
+    "realism": "Rs 46.60 needs about a 45% fall. The 2026 lows were Rs 79.30 (April–June) and Rs 81.10 (July–September); the 2025 low was Rs 53.10; the share last traded below Rs 46 in 2022 (range Rs 28.70–78.90). Not realistic this year without a market sell-off; even the first tier (Rs 54.80) is below the 2025 low. Note also that very few shares trade (about 2.5 million in the September quarter), so orders can move the price."
+  },
+  "changeMyView": {
+    "higher": [
+      "ROE rising clearly above 15% after tax normalises (e.g. EPS above Rs 9 with a 30% tax charge).",
+      "5G and fibre capex earning well above WACC: revenue growth holding near 10% while capex settles near depreciation.",
+      "Lower interest rates: each point off WACC adds about Rs 15–20 a share in the base DCF.",
+      "A privatisation or sale of the 45% foreign stake at a premium, or a share placement that fixes the 4.8% public float with better governance.",
+      "A much higher dividend payout once the capex catch-up is done."
+    ],
+    "lower": [
+      "Tax losses running out sooner, taking tax to 30% (bear EPS Rs 6.30).",
+      "The capex catch-up costing more than the Rs 35bn now approved, funded by new borrowing or vendor financing.",
+      "Price competition from Dialog (64% of mobile users) and Hutch, or regulator-imposed tariff cuts.",
+      "Another rupee or interest-rate shock (2023: a Rs 3.9bn loss).",
+      "State interference: pay settlements, political appointments or a delisting/forced compliance action over the public float."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to June and September 2026. Figures for the 12 months to September 2026 are worked out from those reports. This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-06",
+    "source": "Annual Report 2025: Chairman's review (pp. 16–19), CEO's review (pp. 20–23), financial capital (pp. 43–47), infrastructure outlook (p. 57); delivery from the June and September 2026 interims",
+    "takeaway": "After a 2025 turnaround driven by cost control and lower interest, management is starting a 5G and core-network investment cycle after almost five years of little investment, so cash will go to capex before it goes to shareholders.",
+    "said": [
+      {
+        "text": "Profit rose 221% to Rs 10bn on cost control, lower interest and Mobitel's return to profit; operating costs rose only 3%.",
+        "ref": "pp. 17, 21"
+      },
+      {
+        "text": "Group debt was cut from Rs 91bn to Rs 76bn over the year, and interest costs fell 21% through early loan settlements.",
+        "ref": "pp. 17, 21"
+      },
+      {
+        "text": "Mobile connection losses of the previous 18 months were stopped: new connections exceeded disconnections for six months in a row.",
+        "ref": "p. 18"
+      },
+      {
+        "text": "Asset monetisation added about Rs 1bn (facility management) and Rs 658m (selling scrap cables, e-waste and old vehicles).",
+        "ref": "pp. 18, 21"
+      },
+      {
+        "text": "5G was launched commercially in December 2025; the mobile market is saturated and volatile.",
+        "ref": "pp. 18–19"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Defend and grow market share in 2026, targeting high-value 5G customers with new home and device equipment.",
+        "ref": "p. 23"
+      },
+      {
+        "text": "Bundle fixed, mobile and TV into converged products, and open a unified AI-assisted contact centre by the end of 2026.",
+        "ref": "p. 23"
+      },
+      {
+        "text": "Restructure the organisation, realign variable pay to performance and build agile cross-group teams.",
+        "ref": "p. 23"
+      },
+      {
+        "text": "Lobby for a unified licence, refarming of low-band spectrum for 5G and switching off 2G/3G to cut costs.",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Keep deleveraging through collections, working capital and better supplier credit terms.",
+        "ref": "p. 44"
+      }
+    ],
+    "investing": [
+      {
+        "text": "5G rollout and core-network upgrade, after almost five years without major investment.",
+        "amount": null,
+        "ref": "p. 19"
+      },
+      {
+        "text": "Fibre expansion (SLT) and wider mobile coverage (Mobitel).",
+        "amount": null,
+        "ref": "p. 44"
+      },
+      {
+        "text": "Liquid-cooled, GPU-ready capacity at the Pitipana national data centre and GPU-as-a-service on SLT Cloud.",
+        "amount": null,
+        "ref": "p. 57"
+      },
+      {
+        "text": "A Data Centre Interconnect platform linking the three data centres in 2026.",
+        "amount": null,
+        "ref": "p. 57"
+      },
+      {
+        "text": "More renewable energy (tower solarisation) towards net zero by 2045.",
+        "amount": null,
+        "ref": "pp. 19, 57"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Grow revenue and market share in 2026",
+        "result": "Nine-month revenue +11.1% (Rs 94.0bn); mobile segment revenue +14%, fixed +11%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 2, 8"
+      },
+      {
+        "promise": "Keep cutting debt",
+        "result": "Gross debt with leases and vendor financing Rs 77.3bn at Sep 2026 against Rs 76.4bn in December; net debt down to Rs 61.6bn because cash rose to Rs 15.7bn. Vendor financing rose from Rs 0.8bn to Rs 7.8bn",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Invest in 5G and the core network",
+        "result": "Rs 18.6bn of capex paid in nine months (Rs 9.7bn a year earlier); commitments Rs 35.2bn (Rs 19.7bn in December)",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 6, 9"
+      },
+      {
+        "promise": "Hold costs down",
+        "result": "Nine-month direct costs +8.2%, administration +8.7%, sales and marketing +3.5%, all below revenue growth of 11.1%; operating profit +31%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Unified omni-channel contact centre by end-2026",
+        "result": "Not reported in the interims",
+        "status": "too-early",
+        "ref": "Annual Report 2025, p. 23"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, p. 12; compared with Interim to 30 Jun 2026, p. 12. Annual Report 2025 (p. 285) for December 2025.",
+    "takeaway": "The Government (Treasury 50.23%) and Global Telecommunications Holdings (44.98%) own 95.2%; the public holds only 4.79%, below the CSE's 10% minimum. No big holder moved in the quarter: the SLIC life fund's 1% was split across three accounts, not sold.",
+    "groups": [
+      {
+        "name": "Secretary to the Treasury",
+        "pct": 50.23
+      },
+      {
+        "name": "Global Telecommunications Holdings NV",
+        "pct": 44.98
+      },
+      {
+        "name": "Public",
+        "pct": 4.79
+      }
+    ],
+    "publicFloat": 4.79,
+    "publicHolders": 14920,
+    "publicHoldersPrev": 14874,
+    "directors": [],
+    "top": [
+      {
+        "name": "Secretary to the Treasury",
+        "shares": 906564409,
+        "pct": 50.23,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Global Telecommunications Holdings NV",
+        "shares": 811757869,
+        "pct": 44.98,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 25324104,
+        "pct": 1.4,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Life Ltd Participating Portfolio A/C 01",
+        "shares": 15995700,
+        "pct": 0.89,
+        "change": null,
+        "new": true,
+        "note": "One of three accounts the SLIC life fund holding (17,713,735 shares in June) was split into; together the three still hold 17,713,735"
+      },
+      {
+        "name": "Seylan Bank PLC / K.L.G.Udayananda",
+        "shares": 4132507,
+        "pct": 0.23,
+        "change": 59758,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Bank of Ceylon A/C Ceybank Unit Trust",
+        "shares": 4001276,
+        "pct": 0.22,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 3302188,
+        "pct": 0.18,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Ltd-General Fund",
+        "shares": 1797580,
+        "pct": 0.1,
+        "change": -243958,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "People's Leasing & Finance PLC/K.L.Udayananda",
+        "shares": 1473134,
+        "pct": 0.08,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Bank of Ceylon-First Capital Equity Fund",
+        "shares": 1470898,
+        "pct": 0.08,
+        "change": 300898,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Life Ltd Other Liability Portfolio A/C 04",
+        "shares": 1417735,
+        "pct": 0.08,
+        "change": null,
+        "new": true,
+        "note": "Split from the SLIC life fund holding (see above)"
+      },
+      {
+        "name": "Bank of Ceylon A/C Ceybank Century Growth Fund",
+        "shares": 720244,
+        "pct": 0.04,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Dr. T.K.D.A.P.Samarasinghe",
+        "shares": 555000,
+        "pct": 0.03,
+        "change": -93445,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr.T.C.B.Maranthota",
+        "shares": 420639,
+        "pct": 0.02,
+        "change": 10639,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr.S.Gurusinghe",
+        "shares": 419317,
+        "pct": 0.02,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "People's Leasing & Finance PLC/U.L.B.Ariyaratna",
+        "shares": 373356,
+        "pct": 0.02,
+        "change": null,
+        "new": true,
+        "note": null
+      },
+      {
+        "name": "People's Leasing & Finance PLC/Verite Research (Pvt) Ltd",
+        "shares": 358262,
+        "pct": 0.02,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Senkadagala Finance PLC/S.Gobinath",
+        "shares": 340000,
+        "pct": 0.02,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Ltd/ Life Fund",
+        "shares": 300300,
+        "pct": 0.02,
+        "change": -17413435,
+        "new": false,
+        "note": "Same holder as 'Sri Lanka Insurance Corporation Ltd-Life Fund' in June (17,713,735); the rest moved to the two SLIC Life Ltd portfolio accounts above, so not a sale"
+      },
+      {
+        "name": "Winsland Reality (Pvt) Ltd",
+        "shares": 282959,
+        "pct": 0.02,
+        "change": 11659,
+        "new": false,
+        "note": null
+      }
+    ],
+    "gone": [
+      {
+        "name": "Sampath Bank PLC/Yaden Capital (Private) Limited",
+        "prevShares": 250000
+      },
+      {
+        "name": "Seylan Bank PLC / Anuja Chamila Jayasinghe",
+        "prevShares": 235419
+      },
+      {
+        "name": "Mr.E.L.Karannagoda",
+        "prevShares": 232000
+      }
+    ]
+  },
+  "Decision box": {
+    "Verdict": "Overpriced: about 55% above fair value of Rs 54.80.",
+    "What the price assumes": "A WACC of about 11.5% in the base DCF, below the 12.24% government bond, or ROE well above today's 12–13%.",
+    "Downside / upside": "Bear case Rs 28.40 (−67%); base Rs 55.50 (−35%); bull Rs 92.80 (+9%).",
+    "Confidence": "Medium-low: methods give Rs 43–75 in the base case; the beta is provisional; normal tax and the capex catch-up are uncertain.",
+    "Margin of safety": "Standard: buy 15% below fair value (Rs 46.60), strong buy 25% below (Rs 41.10)."
+  },
+  "Business and moat": {
+    "What it does": "Fixed ICT (SLT: fibre and copper broadband, voice, enterprise data, submarine cables, data centres) is 56% of nine-month 2026 external revenue; mobile (Mobitel) 42%; other services 2% (Interim p. 8). Broadband was Rs 55.4bn of 2025 revenue (p. 236).",
+    "Market position": "The national backbone and largest fixed/fibre operator; second in mobile behind Dialog. Competitors: Dialog, Hutch, and fixed-wireless players.",
+    "Moat": "Narrow: the backbone, ducts and submarine-cable landing stations are hard to copy, but mobile is a three-player price-competitive market and returns have been low for a decade.",
+    "Control": "State-controlled through the Treasury (50.23%); Global Telecommunications Holdings NV holds 44.98%. Pay settlements, 25 trade unions and government priorities shape costs.",
+    "Tax": "30% standard rate; Rs 20.2bn of tax losses and a Rs 12.6bn deferred tax liability mean cash tax is far below the book charge for now (notes 12 and 26, pp. 240–243)."
+  },
+  "Sri Lanka checks": {
+    "Interest rates": "Watch: all Rs 68bn of borrowings are in rupees and 82% floating-rate (note 25, p. 261); each point on rates costs about Rs 0.6bn a year.",
+    "Rupee": "Watch: equipment and vendor financing are dollar-linked; most borrowings are rupee. Foreign-currency deposits of Rs 7.7bn give some cover.",
+    "Liquidity": "Risk: only 4.79% public holding and about 2.5 million shares traded a quarter; 500 shares (about Rs 42,500) can be bought, but the price can gap.",
+    "Free float and control": "Risk: the company isn't compliant with the CSE minimum public holding rule (Interim p. 12); a remedy could mean a share sale by the big holders.",
+    "Catalysts": "Full-year 2026 results due around February 2027; 2026 dividend; any government decision on the state's stake; 5G spectrum and capex.",
+    "Going concern / audit": "OK: audited by the Auditor General, unqualified on the financial statements."
+  },
+  "Investment case and sell rules": {
+    "Why own it": "A national infrastructure owner in a recovery, with modest debt, rising revenue and a 5G cycle ahead, at the right price.",
+    "The case is broken if": "ROE stays below 12% after tax normalises; the capex catch-up is funded by much more debt; or the state uses the company for non-commercial aims.",
+    "Sell triggers": "Price more than 30% above fair value (above Rs 71.20: today's price is above this); the case breaks."
+  },
+  "Suggested Telegram alerts (not set; needs your approval)": {
+    "Buy": "Rs 46.60 or lower",
+    "Strong buy": "Rs 41.10 or lower"
+  },
+  "What this analysis doesn't cover": [
+    "A current CSE close: the CSE and price websites couldn't be reached from this run, so the Rs 85.00 last trade at 30 September 2026 is used (the site build will show the latest close).",
+    "Damodaran's emerging-markets telecom beta: his site was blocked; the US Telecom Services figure is a stand-in, as for Dialog.",
+    "Equity at 30 September 2025 (not printed in the reports read), so the twelve-month ROE uses closing equity.",
+    "The March 2026 interim (not downloaded), so the first quarter isn't recorded separately.",
+    "Subscriber numbers and market share, and how much of the Rs 35bn of approved capex is 5G.",
+    "The 2021–2023 figures come only from the ten-year summary."
+  ],
+  "fullText": "**Summary.** Sri Lanka Telecom is worth about **Rs 54.80** a share on four methods, against a last trade of **Rs 85.00** (30 September 2026). Buy price Rs 46.60, strong buy Rs 41.10. The business passes 2 of the 4 tests (debt and cash pass; ROE and steady profit fail): category 3, avoid for now.\n\n**The business.** SLT-Mobitel is Sri Lanka's state-controlled national telecom: the fixed backbone, fibre and copper broadband, enterprise data, submarine cables and data centres (SLT, 56% of revenue) and the second-largest mobile network (Mobitel, 42%). The Treasury owns 50.23% and Global Telecommunications Holdings 44.98%; the public holds just 4.79%.\n\n**Results.** 2025 was a turnaround: revenue Rs 114.2bn (+2.7%), operating profit Rs 14.2bn, finance costs down 21%, profit Rs 10.0bn (EPS Rs 5.55, from Rs 1.73), helped by a low 11.6% tax charge. In the nine months to September 2026 revenue rose 11.1% to Rs 94.0bn and EPS was Rs 5.71 (Rs 3.58); twelve-month EPS is Rs 7.68 and the September quarter × 4 is Rs 8.20. Net debt including leases and Rs 7.8bn of vendor financing is Rs 61.6bn, 0.56x equity and 1.34x EBITDA.\n\n**What holds the value back.** Returns are thin: ROE 9.9% in 2025 and about 12.6% now, never above 13% in ten years, against a 13.3% cost of equity; return on capital 7.9%. Tax is unusually low because of Rs 20.2bn of tax losses, so I expect it to rise towards 30% (base EPS Rs 7.40, 9.8% below the run-rate). Capex has run below depreciation (Rs 16.8bn booked against Rs 28.0bn in 2025) and the Chairman says the core network has gone almost five years without major investment; Rs 35.2bn of capex is now approved for the 5G cycle. So maintenance capex is taken at depreciation, and growth beyond the supported rate (−7.2% on 2025 figures) is allowed only because revenue is already growing and the DCF charges the reinvestment growth needs.\n\n**Required return.** Beta 0.49 (Damodaran's telecom unlevered beta 0.38 relevered at net debt to market value 0.40; local betas ignored because the share is thinly traded). Cost of equity 8.24% + 0.49 × 10.28% = 13.3% (bear 14.8%, bull 11.8%); cost of debt 9.9%; WACC 12.1%.\n\n**Methods (bear / base / bull, Rs a share).**\n- Whole-company DCF: 19.43 / 74.73 / 130.43. Start cash Rs 14.7 / 20.7 / 22.4bn after maintenance capex and an allowance for normal tax, growth 2 / 4 / 6% then 3 / 4 / 5%, return on new capital 7 / 10 / 12%, WACC 13.2 / 12.1 / 11.0%, less Rs 61.6bn net debt. 77% of the bull value comes after year 5.\n- P/E: 38.83 / 55.09 / 80.39. EPS Rs 6.30 / 7.40 / 8.20 × justified P/E 6.2 / 7.4 / 9.8x.\n- Dividend model: 25.24 / 42.62 / 72.02. Rs 0.75 / 1.00 / 1.50 growing 3 / 6 / 8%.\n- Residual income: 29.94 / 49.42 / 88.18. Book Rs 60.94, ROE 12.6% fading to 10 / 12 / 14%.\n- NAV Rs 60.94 (shown, not averaged).\nScenario averages Rs 28.36 / 55.47 / 92.76, weighted 30/50/20: **Rs 54.79**.\n\n**Buy plan (500 shares).** 200 up to Rs 54.80, 150 up to Rs 46.60, 150 up to Rs 41.10: average about Rs 48.20, Rs 24,100 in total. Not realistic this year: the 2026 low was Rs 79.30 and the 2025 low Rs 53.10.\n\n**Health checks.** Piotroski 9 of 9 (green), Altman Z″ 2.23 (amber: current liabilities near current assets), Beneish −3.08 (green).\n\n**What would change the view.** Higher: ROE above 15% after normal tax; 5G capex earning above WACC; lower rates; a fix for the public float on fair terms. Lower: tax rising sooner; capex funded by new debt; price competition; another rate or rupee shock; state interference.\n\nThis is analysis, not personal financial advice.",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 14.8,
+      "base": 13.3,
+      "bull": 11.8
+    },
+    "wacc": {
+      "bear": 13.2,
+      "base": 12.1,
+      "bull": 11.0
+    },
+    "debtWeight": 25.9,
+    "shares": 1804.86,
+    "netDebt": 61.566,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 14.656,
+        "nopat": 12.536,
+        "growth": 2,
+        "longRun": 3,
+        "roc": 7,
+        "maintenance": 28.001
+      },
+      "base": {
+        "start": 20.672,
+        "nopat": 13.431,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 10,
+        "maintenance": 28.001
+      },
+      "bull": {
+        "start": 22.439,
+        "nopat": 14.147,
+        "growth": 6,
+        "longRun": 5,
+        "roc": 12,
+        "maintenance": 26.234
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 6.3,
+        "roe": 11,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 7.4,
+        "roe": 13,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 8.2,
+        "roe": 15,
+        "longRun": 5
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 0.75,
+        "growth": 3,
+        "longRun": 3,
+        "eps": 6.3,
+        "roe": 11
+      },
+      "base": {
+        "dividend": 1.0,
+        "growth": 6,
+        "longRun": 4,
+        "eps": 7.4,
+        "roe": 13
+      },
+      "bull": {
+        "dividend": 1.5,
+        "growth": 8,
+        "longRun": 5,
+        "eps": 8.2,
+        "roe": 15
+      },
+      "basis": {
+        "eps": "valuationInputs: Next-year EPS × long-run ROE",
+        "roe": "valuationInputs: Next-year EPS × long-run ROE",
+        "dividend": "valuationInputs: Dividend per share, growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 60.94,
+      "payout": 15,
+      "roeStart": 12.59,
+      "bear": {
+        "roe": 10,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 14,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: ROE path",
+        "payout": "valuationInputs: ROE path"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt + latest.vendorFinancingCurrent + latest.vendorFinancingNonCurrent",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.netProfitOwners / latest.totalEquity * 100",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.bear",
+      "dcf.bull.maintenance": "maintenance.base",
+      "dcf.bear.start": {
+        "calc": "annual.cashBeforeInterest - maintenance - 4",
+        "basis": "valuationInputs: Cash after maintenance capex (start)"
+      },
+      "dcf.base.start": {
+        "calc": "ttm.cashBeforeInterest - maintenance - 3",
+        "basis": "valuationInputs: Cash after maintenance capex (start)"
+      },
+      "dcf.bull.start": {
+        "calc": "ttm.cashBeforeInterest - maintenance - 3",
+        "basis": "valuationInputs: Cash after maintenance capex (start)"
+      },
+      "dcf.bear.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 30 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.base.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 25 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bull.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 21 / 100)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      }
+    }
+  }
+}
