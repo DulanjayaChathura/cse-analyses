@@ -209,8 +209,11 @@ def main():
     pending = [c for c in pending if not c.get("duplicateOf")]
     empty = [c for c in pending if not c["messageIds"]]
     todo = [c for c in pending if c["messageIds"]]
+    earlier = [c for c in todo if c.get("missedEarlier")]     # posts an earlier summary left out
     for cmd in empty:
         broker_pending.mark_done(cmd["commandId"], "none", 0)
+        if earlier:
+            continue                                          # the started message below covers it
         if cmd.get("noSummary"):
             say(f"ℹ️ No summary for {day_label(cmd['date'])} to rewrite, and no new broker posts since the previous "
                 "summary.", reply_to=cmd["commandId"])
@@ -226,7 +229,7 @@ def main():
             missed.append(x)
     failed = [x for x in missed if x["failed"]]
     never = [x for x in missed if not x["failed"]]
-    last = reply_to or todo[-1]["commandId"]
+    last = reply_to or [c for c in pending if c["commandId"]][-1]["commandId"]
     if failed and action != "go":
         lines = [f"{ASK_HEADING} ({', '.join(day_label(c['date']) for c in todo)}, "
                  f"{sum(len(c['messageIds']) for c in todo)} posts):"] + [item(x) for x in failed]
@@ -237,8 +240,9 @@ def main():
 
     covers = "; ".join(f"{day_label(c['date'])}"
                        f"{' (rewrite of its summary)' if c.get('redoFrom') == 'summary' else ' (rewrite)' if c.get('redo') else ''}"
+                       f"{' (left out of its summary earlier, to be added)' if c.get('missedEarlier') else ''}"
                        f": {what(c)}" for c in todo)
-    ids = ", ".join(str(c["commandId"]) for c in todo)
+    ids = ", ".join(str(c["commandId"]) for c in pending if c["commandId"])
     ok, session, status = start_claude(f"Summary commands {ids} are collected and ready ({covers}).")
     if not ok:
         if status == "not set up":
@@ -257,7 +261,8 @@ def main():
     started = read_json(STARTED, {})
     stamp = now()
     for c in todo:
-        started[str(c["commandId"])] = stamp
+        if c["commandId"]:
+            started[str(c["commandId"])] = stamp
     write_json(STARTED, started)
     msg = f"⏳ Summary started. {covers}."
     if failed:

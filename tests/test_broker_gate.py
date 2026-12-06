@@ -394,3 +394,22 @@ class GateTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    # ---- posts an earlier summary left out ----
+    def test_left_out_post_starts_claude_with_the_next_summary(self):
+        """Posts an earlier summary was given but left out start a run with the next /summary,
+        even when nothing new was posted."""
+        self.inbox([post(100, "a"), post(101, "b"), post(102, "c"), command(110), command(111, time="2026-12-04T12:00")])
+        broker_pending.DONE.write_text(json.dumps({"done": {"110": {
+            "date": "2026-12-04", "posts": 3, "messageIds": [100, 101, 102]}}}))
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps(
+            {"date": "2026-12-04", "messageIds": [100, 101], "commands": [110]}))
+        self.assertEqual(self.gate("--action", "summary"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)
+        self.assertIn("Summary commands 111", json.dumps(FakeClaude.requests[0]["body"]))
+        [msg] = self.texts()
+        self.assertIn("4 Dec (left out of its summary earlier, to be added): 1 post", msg)
+        self.assertNotIn("Nothing new", msg)
+        self.assertIn("111", self.handled())
+        self.assertEqual(list(self.started()), [])          # the empty command was handled already
+        self.assertEqual(self.sent[0]["reply_to_message_id"], "111")

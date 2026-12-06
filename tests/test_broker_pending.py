@@ -96,6 +96,16 @@ class PendingTest(unittest.TestCase):
 class ChecklistTest(unittest.TestCase):
     """validate_broker.py: everything not read must be in coverage as left-out, by name."""
 
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self._saved = (broker_pending.ROOT, broker_pending.DONE)
+        broker_pending.ROOT = Path(self.tmp.name)
+        broker_pending.DONE = broker_pending.ROOT / "inbox" / "summary_commands.json"
+
+    def tearDown(self):
+        broker_pending.ROOT, broker_pending.DONE = self._saved
+        self.tmp.cleanup()
+
     def summary(self, items, ids=(5,)):
         return {"schemaVersion": 2, "date": "2026-12-04", "messageIds": list(ids),
                 "coverage": [{"post": i, "kind": "text", "title": "t", "items": items} for i in ids]}
@@ -130,7 +140,7 @@ class ChecklistTest(unittest.TestCase):
 
     def test_reads_the_inbox_when_no_posts_are_given(self):
         validate_broker._POSTS = None
-        saved = (broker_pending.ROOT,)
+        saved = (broker_pending.ROOT,)  # noqa
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "inbox" / "2026-12-04").mkdir(parents=True)
@@ -331,3 +341,213 @@ class DatesAndRepeatsTest(RedoTest):
         with contextlib.redirect_stdout(out):
             broker_pending.main()
         self.assertIn("repeats message 10 with no posts between them", out.getvalue())
+
+
+class EveryPostTest(RedoTest):
+    """Fix 5: every post a summary command was given ends up in its day's summary, or is
+    offered again with the next command; downloaded links are named in coverage."""
+
+    def done(self, cid, date, n):
+        sys.argv = ["broker_pending.py", "--done", str(cid), date, str(n)]
+        with contextlib.redirect_stdout(io.StringIO()):
+            broker_pending.main()
+
+    def summary_file(self, date, ids, commands=()):
+        (self.root / "broker" / f"{date}.json").write_text(json.dumps(
+            {"schemaVersion": 2, "date": date, "messageIds": ids, "commands": list(commands),
+             "coverage": [{"post": i, "kind": "text", "title": "t", "items": [{"item": "x", "status": "included"}]}
+                          for i in ids]}))
+
+    def given_three_summarised_two(self):
+        """Posts 1–3 given to /summary 4 on 5 Dec; the summary has only 1 and 2."""
+        self.day("2026-12-05", [post(1), post(2), post(3), self.cmd(4, "2026-12-05T15:00+05:30")])
+        self.done(4, "2026-12-05", 3)
+        self.summary_file("2026-12-05", [1, 2], [4])
+
+    def log(self):
+        return json.loads(broker_pending.DONE.read_text())
+
+    def test_done_records_the_posts_it_was_given(self):
+        self.given_three_summarised_two()
+        self.assertEqual(self.log()["done"]["4"]["messageIds"], [1, 2, 3])
+        self.assertNotIn("redo", self.log()["done"]["4"])
+
+    def test_done_records_a_redo(self):
+        self.day("2026-12-05", [post(1), self.cmd(4, "2026-12-05T15:00+05:30", "/summary4 redo", day=4, redo=True)])
+        self.done(4, "2026-12-04", 1)
+        self.assertEqual(self.log()["done"]["4"], dict(self.log()["done"]["4"], messageIds=[1], redo=True))
+
+    def test_done_for_an_unknown_command_records_no_posts(self):
+        self.day("2026-12-05", [post(1)])
+        self.done(99, "none", 0)
+        self.assertNotIn("messageIds", self.log()["done"]["99"])
+
+    def test_missed_is_given_minus_contained(self):
+        self.given_three_summarised_two()
+        self.assertEqual(broker_pending.missed_by_date(), {"2026-12-05": [3]})
+        self.assertEqual(broker_pending.pending(), [])        # nothing asked for, nothing started
+
+    def test_next_summary_with_nothing_new_picks_them_up(self):
+        self.given_three_summarised_two()
+        self.day("2026-12-05", [post(1), post(2), post(3), self.cmd(4, "2026-12-05T15:00+05:30"),
+                                self.cmd(5, "2026-12-05T15:05+05:30")])
+        earlier, again = broker_pending.pending()
+        self.assertEqual((earlier["missedEarlier"], earlier["date"], earlier["messageIds"], earlier["commandId"]),
+                         (True, "2026-12-05", [3], None))
+        self.assertIsNone(again["duplicateOf"])               # not ignored: something is missed
+        self.assertEqual(again["messageIds"], [])
+
+    def test_missed_posts_go_to_their_own_day(self):
+        self.given_three_summarised_two()
+        self.day("2026-12-06", [post(10, text="new"), self.cmd(11, "2026-12-06T15:00+05:30")])
+        earlier, today = broker_pending.pending()
+        self.assertEqual((earlier["date"], earlier["messageIds"]), ("2026-12-05", [3]))
+        self.assertEqual((today["date"], today["messageIds"]), ("2026-12-06", [10]))
+
+    def test_once_added_they_are_no_longer_missed(self):
+        self.given_three_summarised_two()
+        self.summary_file("2026-12-05", [1, 2, 3], [4])
+        self.assertEqual(broker_pending.missed_by_date(), {})
+
+    def test_a_redo_of_the_day_takes_the_missed_posts_too(self):
+        self.given_three_summarised_two()
+        self.day("2026-12-06", [self.cmd(11, "2026-12-06T15:00+05:30", "/summary5 redo", day=5, redo=True)])
+        [redo] = broker_pending.pending()                      # no separate "left out earlier" entry
+        self.assertEqual((redo["redoFrom"], redo["messageIds"]), ("summary", [1, 2, 3]))
+
+    def test_latest_redo_starts_the_day_again(self):
+        self.given_three_summarised_two()
+        self.day("2026-12-06", [post(7), self.cmd(8, "2026-12-06T15:00+05:30", "/summary5 redo", day=5, redo=True)])
+        self.done(8, "2026-12-05", 1)
+        self.summary_file("2026-12-05", [7], [8])
+        self.assertEqual(broker_pending.given("2026-12-05"), {7: 8})
+        self.assertEqual(broker_pending.missed_by_date(), {})
+
+    def test_commands_done_before_this_change_are_ignored(self):
+        self.day("2026-12-05", [post(1), self.cmd(4, "2026-12-05T15:00+05:30")])
+        broker_pending.DONE.parent.mkdir(parents=True, exist_ok=True)
+        broker_pending.DONE.write_text(json.dumps({"done": {"4": {"date": "2026-12-05", "posts": 1}}}))
+        self.assertEqual(broker_pending.missed_by_date(), {})
+
+    def test_text_output(self):
+        self.given_three_summarised_two()
+        saved = {"url": "https://broker.lk/daily.pdf", "status": "saved", "file": "files/links/1.pdf"}
+        self.day("2026-12-05", [post(1), post(2), post(3), self.cmd(4, "2026-12-05T15:00+05:30"),
+                                post(6, links=[saved]), self.cmd(7, "2026-12-05T15:05+05:30")])
+        sys.argv = ["broker_pending.py", "--text"]
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            broker_pending.main()
+        text = out.getvalue()
+        self.assertIn("LEFT OUT EARLIER → broker/2026-12-05.json: 1 post(s) [3]", text)
+        self.assertIn("name it as the `source` of a coverage item", text)
+        self.assertIn("--still-missing <date> <post ids>", text)
+
+    # ---- the checklist ----
+    def test_checklist_fails_on_a_missing_post(self):
+        self.given_three_summarised_two()
+        day = json.loads((self.root / "broker" / "2026-12-05.json").read_text())
+        [problem] = validate_broker.problems(day, {})
+        self.assertIn("posts [3] were given", problem)
+        self.assertIn("--still-missing 2026-12-05 3", problem)
+
+    def test_checklist_counts_commands_still_being_worked_on(self):
+        self.day("2026-12-05", [post(1), post(2), self.cmd(4, "2026-12-05T15:00+05:30")])
+        self.summary_file("2026-12-05", [1], [4])
+        [problem] = validate_broker.problems(json.loads((self.root / "broker" / "2026-12-05.json").read_text()), {})
+        self.assertIn("posts [2]", problem)
+
+    def test_reported_posts_pass_until_the_next_command(self):
+        self.given_three_summarised_two()
+        with contextlib.redirect_stdout(io.StringIO()):
+            broker_pending.still_missing("2026-12-05", [3])
+        day = json.loads((self.root / "broker" / "2026-12-05.json").read_text())
+        self.assertEqual(validate_broker.problems(day, {}), [])
+        self.day("2026-12-05", [post(1), post(2), post(3), self.cmd(4, "2026-12-05T15:00+05:30"),
+                                self.cmd(5, "2026-12-05T16:00+05:30")])
+        self.assertEqual(len(validate_broker.problems(day, {})), 1)   # the next command tries again
+
+    def test_downloaded_link_must_be_a_source(self):
+        link = {"url": "https://broker.lk/daily.pdf", "status": "saved", "file": "files/links/1.pdf"}
+        posts = {5: dict(post(5, [], [link]), folder="2026-12-04")}
+        day = {"schemaVersion": 2, "date": "2026-12-04", "messageIds": [5],
+               "coverage": [{"post": 5, "kind": "pdf", "title": "t", "items": [{"item": "x", "status": "included"}]}]}
+        [problem] = validate_broker.problems(day, posts)
+        self.assertIn("isn't named as the `source`", problem)
+        day["coverage"][0]["items"][0]["source"] = "https://broker.lk/daily.pdf"
+        self.assertEqual(validate_broker.problems(day, posts), [])
+        day["coverage"][0]["items"] = [{"item": "x", "status": "left-out", "reason": "only a reference",
+                                        "source": "inbox/2026-12-04/files/links/1.pdf"}]
+        self.assertEqual(validate_broker.problems(day, posts), [])
+
+    def test_social_links_need_no_source(self):
+        posts = {5: post(5, [], [SOCIAL_LINK])}
+        day = {"schemaVersion": 2, "date": "2026-12-04", "messageIds": [5],
+               "coverage": [{"post": 5, "kind": "text", "title": "t", "items": [
+                   {"item": "youtube.com clip", "status": "left-out", "reason": "social media"}]}]}
+        self.assertEqual(validate_broker.problems(day, posts), [])
+
+    # ---- the message ----
+    def test_message_lists_each_post_with_a_link(self):
+        import os
+        import telegram
+        sent = []
+        saved = (telegram.configured, telegram.send, os.environ.get("TELEGRAM_CHAT_ID"))
+        telegram.configured, telegram.send = (lambda: True), sent.append
+        os.environ["TELEGRAM_CHAT_ID"] = "-1001234"
+        try:
+            self.day("2026-12-05", [
+                dict(post(1, [{"kind": "photo", "status": "saved"}], text="HNB Daily Market Update for the CSE today " * 3),
+                     time="2026-12-05T14:12+05:30"),
+                dict(post(2, text="<b>x</b>"), files=["files/a.pdf", "files/b.jpg"]),
+                dict(post(3, links=[SAVED_LINK], text="")),
+                self.cmd(4, "2026-12-05T15:00+05:30")])
+            with contextlib.redirect_stdout(io.StringIO()):
+                broker_pending.still_missing("2026-12-05", [1, 2, 3, 99])
+        finally:
+            telegram.configured, telegram.send = saved[0], saved[1]
+            os.environ.pop("TELEGRAM_CHAT_ID") if saved[2] is None else os.environ.update(TELEGRAM_CHAT_ID=saved[2])
+        [msg] = sent
+        lines = msg.split("\n")
+        self.assertEqual(lines[0], "⚠️ The 5 Dec summary is published without 4 posts I couldn't fit in after 3 tries:")
+        self.assertTrue(lines[1].startswith("🖼 Photo, 5 Dec 11:42: “HNB Daily Market Update for the CSE…”"))
+        self.assertTrue(lines[1].endswith('<a href="https://t.me/c/1234/1">open post</a>'))
+        self.assertIn("📄 Document + 1 more", lines[2])
+        self.assertIn("&lt;b&gt;", lines[2])
+        self.assertTrue(lines[3].startswith("🔗 Link, 4 Dec"))
+        self.assertEqual(lines[4], "📎 Post 99")
+        self.assertEqual(lines[5], "They'll be added with your next /summary.")
+        self.assertEqual(broker_pending.excused(), {1, 2, 3, 99})
+
+    def test_message_without_telegram_is_printed(self):
+        import telegram
+        saved = telegram.configured
+        telegram.configured = lambda: False
+        try:
+            self.day("2026-12-05", [post(1, text=""), self.cmd(4, "2026-12-05T15:00+05:30")])
+            sys.argv = ["broker_pending.py", "--still-missing", "2026-12-05", "1"]
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(broker_pending.main(), 0)
+        finally:
+            telegram.configured = saved
+        self.assertIn("without 1 post I", out.getvalue())
+        self.assertIn("💬 Message, 4 Dec 07:30", out.getvalue())
+
+    def test_telegram_failure_is_only_printed(self):
+        import telegram
+        saved = (telegram.configured, telegram.send)
+        telegram.configured = lambda: True
+
+        def boom(text):
+            raise RuntimeError("down")
+        telegram.send = boom
+        try:
+            self.day("2026-12-05", [post(1), self.cmd(4, "2026-12-05T15:00+05:30")])
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                broker_pending.still_missing("2026-12-05", [1])
+        finally:
+            telegram.configured, telegram.send = saved
+        self.assertIn("Telegram message failed: down", out.getvalue())
+
