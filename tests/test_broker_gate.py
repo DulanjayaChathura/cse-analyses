@@ -14,6 +14,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -93,6 +94,9 @@ class GateTest(unittest.TestCase):
         self.sent = []
         telegram.call = lambda method, params: self.sent.append(params) or {}
         telegram.configured = lambda: True
+        exists = mock.patch.object(telegram, "message_exists", lambda mid: True)   # nothing deleted unless a test says so
+        exists.start()
+        self.addCleanup(exists.stop)
         os.environ.update({"TELEGRAM_CHAT_ID": "-100", "BROKER_ROUTINE_URL": self.url,
                            "BROKER_ROUTINE_TOKEN": "sk-test"})
         FakeClaude.answers, FakeClaude.requests, FakeClaude.bot, FakeClaude.bot_down = [], [], [], False
@@ -391,10 +395,6 @@ class GateTest(unittest.TestCase):
         started = [t for t in self.texts() if "Summary started" in t][0]
         self.assertIn("Left out: 1 that failed to download.", started)
 
-
-if __name__ == "__main__":
-    unittest.main()
-
     # ---- posts an earlier summary left out ----
     def test_left_out_post_starts_claude_with_the_next_summary(self):
         """Posts an earlier summary was given but left out start a run with the next /summary,
@@ -413,3 +413,55 @@ if __name__ == "__main__":
         self.assertIn("111", self.handled())
         self.assertEqual(list(self.started()), [])          # the empty command was handled already
         self.assertEqual(self.sent[0]["reply_to_message_id"], "111")
+
+    # ---- summary commands deleted in the channel ----
+    def deleted_case(self, gone=(), unknown=()):
+        """Command 110 (summarised posts 100, 101) and 111 (empty) are handled; post 115 then
+        '/summary redo' 120. `gone`: commands deleted in the channel."""
+        self.inbox([post(100, "a"), post(101, "b"), command(110), command(111, time="2026-12-04T11:30"),
+                    post(115, "c"), command(120, "/summary redo", time="2026-12-04T12:00", redo=True)])
+        broker_pending.DONE.write_text(json.dumps({"done": {
+            "110": {"date": "2026-12-04", "posts": 2, "messageIds": [100, 101]},
+            "111": {"date": None, "posts": 0}}}))
+        (self.root / "broker" / "2026-12-04.json").write_text(json.dumps(
+            {"date": "2026-12-04", "messageIds": [100, 101], "commands": [110]}))
+        self.checked = []
+
+        def exists(mid):
+            self.checked.append(mid)
+            return None if mid in unknown else mid not in gone
+        return mock.patch.object(telegram, "message_exists", exists)
+
+    def test_deleted_commands_stop_splitting_the_posts(self):
+        with self.deleted_case(gone=(110, 111)):
+            self.assertEqual(broker_gate.drop_deleted(), [111, 110])
+        self.assertEqual(self.checked, [111, 110])
+        saved = json.loads((self.root / "inbox" / "2026-12-04" / "messages.json").read_text())["messages"]
+        self.assertEqual([m["id"] for m in saved if m.get("deleted")], [110, 111])
+        [redo] = broker_pending.pending()
+        self.assertEqual(redo["messageIds"], [100, 101, 115])          # the day is rebuilt from all three
+
+    def test_stops_at_the_first_command_still_there(self):
+        with self.deleted_case(gone=(110,)):
+            self.assertEqual(broker_gate.drop_deleted(), [])
+        self.assertEqual(self.checked, [111])
+        self.assertEqual(broker_pending.pending()[0]["messageIds"], [115])
+
+    def test_cant_check_means_keep(self):
+        with self.deleted_case(gone=(110,), unknown=(111,)):
+            self.assertEqual(broker_gate.drop_deleted(), [])
+
+    def test_no_telegram_no_check(self):
+        with self.deleted_case(gone=(110, 111)):
+            telegram.configured = lambda: False
+            self.assertEqual(broker_gate.drop_deleted(), [])
+        self.assertEqual(self.checked, [])
+
+    def test_the_gate_checks_before_starting(self):
+        with self.deleted_case(gone=(110, 111)):
+            self.assertEqual(self.gate("--action", "summary"), 0)
+        self.assertIn("4 Dec (rewrite): 3 posts", self.texts()[0])
+
+
+if __name__ == "__main__":
+    unittest.main()

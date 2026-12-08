@@ -61,12 +61,26 @@ def load_messages():
     for path in sorted((ROOT / "inbox").glob("*/messages.json")):
         folder = path.parent.name
         for m in read_json(path, {}).get("messages", []):
+            if m.get("deleted"):            # deleted in the channel (broker_gate.py checks commands)
+                continue
             m = dict(m, folder=folder)
             messages[m["id"]] = m
     return [messages[k] for k in sorted(messages)]
 
 
 DONE = ROOT / "inbox" / "summary_commands.json"
+
+
+def mark_deleted(message_id):
+    """Mark a saved message as deleted in the channel, so it's ignored from now on."""
+    for path in sorted((ROOT / "inbox").glob("*/messages.json")):
+        data = read_json(path, {})
+        for m in data.get("messages", []):
+            if m.get("id") == message_id:
+                m["deleted"] = True
+                write_json(path, data)
+                return True
+    return False
 
 
 def load_done(skip=None):
@@ -260,13 +274,17 @@ def pending(skip=None):
                         "redo": bool((cmd.get("command") or {}).get("redo")), "redoFrom": None, "noSummary": False,
                         "duplicateOf": prev["id"], "messageIds": [], "posts": [], "missed": []})
             continue
+        date, note = target_date(cmd)
+        redo = bool((cmd.get("command") or {}).get("redo"))
+        # A redo replaces its day, so the day's own posts count again (they matter when the
+        # command between them was deleted); posts in other days' summaries never do.
+        own = set((read_json(ROOT / "broker" / f"{date}.json", {}) or {}).get("messageIds") or []) \
+            if redo and date and date != skip else set()
         if i > 0:
             start = commands[i - 1]["id"]
         else:
-            start = max([x for x in summarised if x < cmd["id"]], default=0)
-        window = [p for p in posts if start < p["id"] < cmd["id"] and p["id"] not in summarised]
-        date, note = target_date(cmd)
-        redo = bool((cmd.get("command") or {}).get("redo"))
+            start = max([x for x in summarised - own if x < cmd["id"]], default=0)
+        window = [p for p in posts if start < p["id"] < cmd["id"] and (p["id"] not in summarised or p["id"] in own)]
         redo_from, no_summary = None, False
         if redo and not window and date:
             # Nothing new: rewrite the day from the posts its summary already covers.

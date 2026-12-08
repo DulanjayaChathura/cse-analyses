@@ -44,6 +44,23 @@ def call(method, params=None, retries=2):
     raise RuntimeError(f"Telegram {method} failed: {str(last).replace(token, '***') if token else last}")
 
 
+def message_exists(message_id):
+    """Is this channel message still there? Telegram never tells a bot that a channel message
+    was deleted, so ask: clearing the bot's (absent) reaction on a message changes nothing you
+    can see, and fails with "not found" when the message is gone. True, False, or None when it
+    can't tell (Telegram unreachable, no rights): callers then keep the message."""
+    try:
+        call("setMessageReaction", {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "message_id": message_id,
+                                    "reaction": "[]"}, retries=1)
+        return True
+    except Exception as e:
+        text = str(e).lower()
+        if "message to react not found" in text or "message_id_invalid" in text:   # not "chat not found"
+            return False
+        print(f"Couldn't check message {message_id}: {e}")
+        return None
+
+
 def send(text):
     return call("sendMessage", {
         "chat_id": os.environ["TELEGRAM_CHAT_ID"],
@@ -51,3 +68,18 @@ def send(text):
         "parse_mode": "HTML",
         "disable_web_page_preview": "true",
     })
+
+
+def main(argv):
+    """python scripts/telegram.py --exists <message id>: prints exists / deleted / unknown."""
+    if len(argv) == 2 and argv[0] == "--exists" and argv[1].isdigit():
+        state = message_exists(int(argv[1]))
+        print({True: "exists", False: "deleted", None: "unknown"}[state])
+        return 0
+    print("Usage: python scripts/telegram.py --exists <message id>")
+    return 2
+
+
+if __name__ == "__main__":
+    import sys
+    sys.exit(main(sys.argv[1:]))

@@ -63,6 +63,7 @@ const COMMAND_LIST = [
   "/summary: the broker posts since your last summary command → today's summary (created, or added to). Today = the date where you are (your time zone)",
   "/summary12: the same posts, filed under the 12th of this month (last month if the 12th hasn't come yet)",
   "/summary12 redo: replaces the 12th's summary with the posts since your last summary command; if there are none, rewrites the 12th from the posts it already has",
+  "Deleted a summary command? It's ignored from your next summary command on, so a redo after it covers the posts before it too",
   "The same command twice with no posts in between: the second is ignored (you get a short note)",
   "Tap <i>Build summary without them</i> (or reply yes) on a <i>Couldn't download</i> message to summarise without those files",
   "",
