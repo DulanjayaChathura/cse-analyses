@@ -235,3 +235,59 @@ test("the help list explains today, the day number, redo and repeats", async () 
   assert.match(text, /The same command twice with no posts in between: the second is ignored/);
   assert.match(text, /Deleted a summary command\? It's ignored from your next summary command on/);
 });
+
+// ---- the Portfolio page's form: POST /portfolio ----
+const SITE = "https://dulanjayachathura.github.io";
+const TOKEN = "a".repeat(64);
+const sha = async (t) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+const pfEnv = async () => ({ ...env, PORTFOLIO_LINK_KEY: btoa(String.fromCharCode(...new Uint8Array(32).fill(7))), PORTFOLIO_WRITE_HASH: await sha(TOKEN) });
+const fromSite = (body, { origin = SITE, method = "POST" } = {}) => new Request("https://worker.example/portfolio", {
+  method, headers: { Origin: origin, "Content-Type": "application/json" }, body: method === "POST" ? JSON.stringify(body) : undefined,
+});
+async function site(request, e) {
+  const res = await worker.fetch(request, e || await pfEnv(), { waitUntil: () => {} });
+  return { res, body: res.status === 204 ? null : await res.json(), github: calls.filter((c) => c.url.includes("api.github.com")) };
+}
+
+test("/portfolio: the owner's token starts portfolio-command.yml with the command sealed", async () => {
+  const { res, body, github } = await site(fromSite({ token: TOKEN, command: "/buy COCR 200 95.2" }));
+  assert.equal(res.status, 200);
+  assert.deepEqual(body, { ok: true });
+  assert.equal(res.headers.get("Access-Control-Allow-Origin"), SITE);
+  assert.equal(github.length, 1);
+  assert.ok(github[0].url.endsWith("/actions/workflows/portfolio-command.yml/dispatches"));
+  assert.match(github[0].body.inputs.text, /^enc:[A-Za-z0-9+/=]+:[A-Za-z0-9+/=]+$/);
+  assert.ok(!github[0].body.inputs.text.includes("COCR"), "the command must never show in the public logs");
+  assert.equal(github[0].body.inputs.message_id, "");
+});
+
+test("/portfolio: /edit from the page is accepted too", async () => {
+  const { res, github } = await site(fromSite({ token: TOKEN, command: "/edit 2 buy DIAL 400 39.5 2026-05-05" }));
+  assert.equal(res.status, 200);
+  assert.equal(github.length, 1);
+});
+
+test("/portfolio: a wrong token, another site or a non-portfolio command is refused", async () => {
+  assert.equal((await site(fromSite({ token: "b".repeat(64), command: "/undo" }))).res.status, 403);
+  assert.equal((await site(fromSite({ token: "short", command: "/undo" }))).res.status, 403);
+  assert.equal((await site(fromSite({ token: TOKEN, command: "/undo" }, { origin: "https://evil.example" }))).res.status, 403);
+  const r = await site(fromSite({ token: TOKEN, command: "/summary" }));
+  assert.equal(r.res.status, 400);
+  assert.equal((await site(fromSite({ token: TOKEN, command: "/holdings" }))).res.status, 400);
+  assert.equal((await site(fromSite({ token: TOKEN, command: "/buy X 1 1\n/undo" }))).res.status, 400);
+  assert.equal(calls.filter((c) => c.url.includes("api.github.com")).length, 0);
+});
+
+test("/portfolio: not set up, wrong method, preflight and GitHub failing", async () => {
+  assert.equal((await site(fromSite({ token: TOKEN, command: "/undo" }), env)).res.status, 503);
+  assert.equal((await site(fromSite(null, { method: "GET" }))).res.status, 405);
+  const pre = await worker.fetch(new Request("https://worker.example/portfolio", { method: "OPTIONS", headers: { Origin: SITE } }), env, { waitUntil: () => {} });
+  assert.equal(pre.status, 204);
+  assert.equal(pre.headers.get("Access-Control-Allow-Methods"), "POST, OPTIONS");
+  githubAnswer = 500;
+  const r = await site(fromSite({ token: TOKEN, command: "/undo 12" }));
+  assert.equal(r.res.status, 502);
+  assert.match(r.body.error, /Not saved: GitHub 500/);
+  const bad = await worker.fetch(new Request("https://worker.example/portfolio", { method: "POST", headers: { Origin: SITE }, body: "{" }), await pfEnv(), { waitUntil: () => {} });
+  assert.equal(bad.status, 403);
+});

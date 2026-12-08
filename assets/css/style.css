@@ -1751,3 +1751,32 @@ img.logo.sm.wide { max-width: 84px; } img.logo.xs.wide { max-width: 64px; }
 .hc-ref { font-size: .72rem; color: var(--ink-soft); margin: 8px 0 0; }
 .badge.hc-flag { color: var(--bad); background: transparent; border: 1px solid var(--bad); }
 .hc-grid:has(details[open]) { align-items: start; }
+
+/* Portfolio: changing it from the page (assets/js/portfolio-edit.js) */
+.pfe-bar { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.6rem; }
+.pfe-bar button { font: inherit; font-size: 0.82rem; padding: 0.35rem 0.7rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink); cursor: pointer; }
+.pfe-bar .pfe-add { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.pfe-bar .pfe-setup-btn { margin-left: auto; border: 0; background: none; color: var(--ink-soft); text-decoration: underline; }
+.pfe-box:empty { display: none; }
+.pfe-box { margin: 0 0 0.8rem; padding: 0.8rem; border: 1px solid var(--rule); border-radius: 12px; background: var(--bg); }
+.pfe-kinds { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; margin-bottom: 0.7rem; }
+.pfe-kinds button { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.9rem; border: 0; background: none; color: var(--ink); cursor: pointer; }
+.pfe-kinds button.on { background: var(--accent); color: #fff; font-weight: 600; }
+.pfe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.6rem; }
+.pfe-grid label { display: grid; gap: 0.2rem; font-size: 0.78rem; color: var(--ink-soft); }
+.pfe-grid label[hidden] { display: none; }
+.pfe-grid small { font-size: 0.7rem; }
+.pfe-grid input { font: inherit; font-size: 0.9rem; padding: 0.45rem 0.55rem; border-radius: 8px; border: 1px solid var(--rule); background: var(--card, var(--bg)); color: var(--ink); min-width: 0; }
+.pfe-preview { font-size: 0.82rem; margin: 0.7rem 0 0.5rem; color: var(--ink-soft); }
+.pfe-preview.bad, .pfe-status.bad { color: #c0392b; }
+.pfe-status.good { color: #1e8449; }
+.pfe-status { font-size: 0.85rem; margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.pfe-actions { display: flex; gap: 0.5rem; align-items: center; }
+.pfe-actions .pf-go { padding: 0.5rem 1.4rem; }
+.pfe-cancel { font: inherit; font-size: 0.82rem; border: 0; background: none; color: var(--ink-soft); cursor: pointer; text-decoration: underline; }
+.pfe-yes { padding: 0.35rem 0.9rem; font-size: 0.82rem; }
+.pfe-actions .pf-go:disabled { opacity: 0.45; cursor: default; }
+.pfe-del, .pfe-edit { border: 0; background: none; cursor: pointer; font-size: 0.8rem; padding: 0 0 0 0.35rem; opacity: 0.45; }
+.pfe-del:hover, .pfe-del:focus-visible, .pfe-edit:hover, .pfe-edit:focus-visible { opacity: 1; }
+.pfe-setup p { font-size: 0.8rem; color: var(--ink-soft); margin: 0.3rem 0 0.5rem; }
+.pfe-fp { display: block; font-size: 0.75rem; word-break: break-all; padding: 0.5rem; border-radius: 8px; background: var(--card, rgba(127,127,127,.08)); user-select: all; }

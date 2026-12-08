@@ -52,7 +52,7 @@ const REPLY_ACK = /^(all|please|pls|ok(ay)?|yes|go(\s+ahead)?|do\s*it|k|full)?$/
 const REPLY_PREFIX = "⏳"; // the collector skips posts starting with this
 const ALERT = /^\/(alert|unalert|alerts)(?:@\w+)?(?:\s|$)/i;
 const COMMANDS = /^\/commands?(?:@\w+)?\s*$/i;
-const PORTFOLIO = /^\/(buy|sell|div|holdings|trades|undo)(?:@\w+)?(?:\s|$)/i;
+const PORTFOLIO = /^\/(buy|sell|div|holdings|trades|undo|edit)(?:@\w+)?(?:\s|$)/i;
 
 // The reply to /command: every command the channel understands. Keep it in step with
 // listener/README.md when a command is added or changed.
@@ -90,6 +90,7 @@ const COMMAND_LIST = [
   "/sell DIAL 100 46: a sale (add fees 52 to give your contract note's fees)",
   "/holdings: what you hold, its value and return",
   "/trades: your trades and dividends, numbered; /undo removes the last (or /undo 12)",
+  "/edit 12 buy COCR 200 95.20 11/27: change trade 12 (also on the Portfolio page: ✏️)",
   "Dividends are read from the CSE's announcements by themselves (/div COMB 6.50 2026-04-16 only for a missing one)",
   "",
   "/command: this list",
@@ -114,6 +115,7 @@ export default {
     }
 
     if (url.pathname === "/stars") return stars(request, env);
+    if (url.pathname === "/portfolio") return portfolioFromSite(request, env);
 
     if (request.method === "GET" && url.pathname === "/") {
       return new Response("CSE /summary listener is running.");
@@ -279,6 +281,15 @@ async function research(env, post, text) {
 // Starts a GitHub workflow that takes the command text; tells the channel if it can't.
 // Portfolio commands are sealed (AES-256-GCM with PORTFOLIO_LINK_KEY, the same random key as the
 // GitHub secret) before they're passed to GitHub, because a workflow's inputs show in its public logs.
+async function seal(env, text) {
+  const raw = Uint8Array.from(atob(env.PORTFOLIO_LINK_KEY), (c) => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["encrypt"]);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(text.slice(0, 400))));
+  const b64 = (u) => btoa(String.fromCharCode(...u));
+  return `enc:${b64(iv)}:${b64(ct)}`;
+}
+
 async function portfolio(env, post, text) {
   if (!env.PORTFOLIO_LINK_KEY) {
     await telegram(env, "sendMessage", {
@@ -287,17 +298,12 @@ async function portfolio(env, post, text) {
     });
     return;
   }
-  const raw = Uint8Array.from(atob(env.PORTFOLIO_LINK_KEY), (c) => c.charCodeAt(0));
-  const key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["encrypt"]);
-  const iv = crypto.getRandomValues(new Uint8Array(12));
-  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(text.slice(0, 400))));
-  const b64 = (u) => btoa(String.fromCharCode(...u));
-  await dispatch(env, post, "portfolio-command.yml", `enc:${b64(iv)}:${b64(ct)}`, "portfolio");
+  await dispatch(env, post, "portfolio-command.yml", await seal(env, text), "portfolio");
 }
 
-async function dispatch(env, post, workflow, text, what) {
+// Starts a workflow with {text, message_id}; returns null, or what went wrong.
+async function startWorkflow(env, workflow, text, messageId) {
   const repo = env.REPO || "DulanjayaChathura/cse-analyses";
-  let problem = null;
   try {
     const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${workflow}/dispatches`, {
       method: "POST",
@@ -307,12 +313,54 @@ async function dispatch(env, post, workflow, text, what) {
         "User-Agent": "cse-summary-listener",
         "X-GitHub-Api-Version": "2022-11-28",
       },
-      body: JSON.stringify({ ref: "main", inputs: { text: text.slice(0, 500), message_id: String(post.message_id) } }),
+      body: JSON.stringify({ ref: "main", inputs: { text: text.slice(0, 500), message_id: messageId } }),
     });
-    if (!r.ok) problem = `GitHub ${r.status}`;
+    return r.ok ? null : `GitHub ${r.status}`;
   } catch (e) {
-    problem = "GitHub unreachable";
+    return "GitHub unreachable";
   }
+}
+
+// The Portfolio page's "Add" form and delete buttons (assets/js/portfolio-edit.js). Only the owner:
+// the page sends a write token made from the passphrase (PBKDF2), and the worker keeps only its
+// SHA-256 (PORTFOLIO_WRITE_HASH; the page shows it under "Set up saving from this page").
+// The command then goes the same way as one typed in Telegram, sealed, and the channel gets the reply.
+const SITE_COMMAND = /^\/(buy|sell|div|undo|edit)(?:\s[^\n]{0,120})?$/i;
+
+async function portfolioFromSite(request, env) {
+  const site = (env.SITE_ORIGIN || "https://dulanjayachathura.github.io").replace(/\/$/, "");
+  const cors = {
+    "Access-Control-Allow-Origin": site,
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "86400",
+    "Cache-Control": "no-store",
+    "Vary": "Origin",
+  };
+  const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if ((request.headers.get("Origin") || "") !== site) return reply({ error: "Only the site can use this." }, 403);
+  if (request.method !== "POST") return reply({ error: "POST only." }, 405);
+  if (!env.PORTFOLIO_WRITE_HASH || !env.PORTFOLIO_LINK_KEY) {
+    return reply({ error: "Saving from the page isn't set up on the worker yet (PORTFOLIO_WRITE_HASH)." }, 503);
+  }
+  const body = await request.json().catch(() => ({}));
+  const token = String(body.token || ""), command = String(body.command || "").trim();
+  if (!/^[0-9a-f]{64}$/.test(token) || (await sha256hex(token)) !== String(env.PORTFOLIO_WRITE_HASH).trim().toLowerCase()) {
+    return reply({ error: "This passphrase can't save. Unlock with the right one." }, 403);
+  }
+  if (!SITE_COMMAND.test(command)) return reply({ error: "Only /buy, /sell, /edit, /div and /undo." }, 400);
+  const problem = await startWorkflow(env, "portfolio-command.yml", await seal(env, command), "");
+  return problem ? reply({ error: `Not saved: ${problem}. Try again in a minute.` }, 502) : reply({ ok: true });
+}
+
+async function sha256hex(text) {
+  const d = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text)));
+  return [...d].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function dispatch(env, post, workflow, text, what) {
+  const problem = await startWorkflow(env, workflow, text, String(post.message_id));
   if (problem) {
     await telegram(env, "sendMessage", {
       chat_id: post.chat.id,

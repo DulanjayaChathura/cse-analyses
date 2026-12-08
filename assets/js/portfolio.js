@@ -42,12 +42,14 @@
   }
   const fromStore = (data) => ({
     example: false,
-    trades: (data.trades || []).map((t) => ({ d: t.d, code: t.code, side: t.side, n: t.n, p: t.p, fees: t.fees })),
+    trades: (data.trades || []).map((t) => ({ id: t.id, d: t.d, code: t.code, side: t.side, n: t.n, p: t.p, fees: t.fees })),
     divs: Object.entries(data.dividends || {}).flatMap(([code, rows]) => rows.map((r) => ({ code, dps: r.dps, xd: r.xd, pay: r.pay || r.xd, note: r.note })))
-      .concat((data.manual || []).map((m) => ({ code: m.code, dps: m.dps, xd: m.xd, pay: m.pay || m.xd, note: "entered by hand" }))),
+      .concat((data.manual || []).map((m) => ({ id: m.id, code: m.code, dps: m.dps, xd: m.xd, pay: m.pay || m.xd, note: "entered by hand" }))),
     updated: data.updated,
   });
   const EXAMPLE = { example: true, trades: EXAMPLE_TRADES, divs: EXAMPLE_DIVS };
+  let PASS = null;   // kept only in this page's memory, to save changes (assets/js/portfolio-edit.js)
+  const open = async (pass) => { const data = await unlock(pass); PASS = pass; render(fromStore(data)); };
 
   function lockScreen(msg) {
     sub.textContent = "Locked · your portfolio is encrypted";
@@ -66,18 +68,62 @@
       const pass = f.querySelector(".pf-pass").value, rem = f.querySelector(".pf-rem").checked;
       f.querySelector(".pf-go").textContent = "Unlocking…";
       try {
-        const data = await unlock(pass);
+        await open(pass);
         try { if (rem) localStorage.setItem("pfPass", pass); else localStorage.removeItem("pfPass"); } catch (err) { /* storage off */ }
-        render(fromStore(data));
       } catch (err) { lockScreen("That passphrase doesn't unlock it. Try again."); }
     });
   }
 
   if (sealed && new URLSearchParams(location.search).get("example") === null) {
     let saved = null; try { saved = localStorage.getItem("pfPass"); } catch (e) { /* storage off */ }
-    if (saved) { try { render(fromStore(await unlock(saved))); } catch (e) { lockScreen("The saved passphrase no longer works."); } }
+    if (saved) { try { await open(saved); } catch (e) { lockScreen("The saved passphrase no longer works."); } }
     else lockScreen();
   } else render(EXAMPLE);
+
+  /* ---- changing it from the page (assets/js/portfolio-edit.js) ---- */
+  const canEdit = () => PASS && window.PortfolioEdit && App.STARS_URL;
+  function editBar() {
+    if (!canEdit()) return "";
+    return `<div class="pfe-bar"><button type="button" class="pfe-add">＋ Add a trade</button>
+      <button type="button" class="pfe-undo">↶ Undo the last entry</button>
+      <button type="button" class="pfe-setup-btn">Set up saving</button></div><div class="pfe-box"></div>`;
+  }
+  function wireEdit(model) {
+    if (model.example || !canEdit()) return;
+    const box = root.querySelector(".pfe-box");
+    if (!box) return;
+    const PE = window.PortfolioEdit, url = App.STARS_URL;
+    const onSaved = () => refreshWhenSaved();
+    const companies = index.companies.slice().sort((a, b) => a.name.localeCompare(b.name));
+    root.querySelector(".pfe-add").addEventListener("click", () => PE.form(box, { url, pass: PASS, companies, today: TODAY, onSaved }));
+    root.querySelector(".pfe-setup-btn").addEventListener("click", () => PE.setup(box, PASS));
+    root.querySelectorAll(".pfe-edit").forEach((b) => b.addEventListener("click", () => {
+      const trade = model.trades.find((x) => String(x.id) === b.dataset.id);
+      if (!trade) return;
+      PE.form(box, { url, pass: PASS, companies, today: TODAY, onSaved, trade });
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+    }));
+    const remove = (cmd, what) => {
+      box.innerHTML = `<p class="pfe-status">${what} <button type="button" class="pf-go pfe-yes">Yes, delete</button> <button type="button" class="pfe-cancel">Cancel</button></p>`;
+      box.querySelector(".pfe-cancel").addEventListener("click", () => { box.innerHTML = ""; });
+      box.querySelector(".pfe-yes").addEventListener("click", () => PE.send(box, { url, pass: PASS, onSaved }, cmd));
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+    root.querySelector(".pfe-undo").addEventListener("click", () => remove(PE.command({ kind: "undo" }).command, "Delete the last entry you added?"));
+    root.querySelectorAll(".pfe-del").forEach((b) => b.addEventListener("click", () => {
+      const row = b.closest(".pf-log-r"), text = row ? `${row.querySelector("span:nth-child(2)").textContent} · ${row.querySelector("em").textContent.trim()}` : "";
+      remove(PE.command({ kind: "undo", id: b.dataset.id }).command, `Delete “${PE.esc(text)}”?`);
+    }));
+  }
+  // after a save: watch for the new portfolio file, then unlock it again and redraw
+  async function refreshWhenSaved() {
+    const load = () => fetch(`data/portfolio.enc.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null));
+    const before = sealed && sealed.data;
+    if (await window.PortfolioEdit.waitForChange(load, before)) {
+      sealed = await load();
+      try { await open(PASS); } catch (e) { lockScreen("The portfolio changed; unlock it again."); }
+    }
+  }
 
   function render(model) {
   const TRADES = model.trades;
@@ -88,7 +134,9 @@
   const sgn = (x, d = 1) => `${x >= 0 ? "+" : "−"}${N(Math.abs(x), d)}`;
   if (!TRADES.length) {
     sub.textContent = "Your portfolio · nothing recorded yet";
-    root.innerHTML = `<div class="pf-demo"><span aria-hidden="true">💼</span><div><b>Nothing recorded yet.</b> Post <code>/buy COCR 200 95.20</code> in your Telegram channel to add your first purchase.</div></div>`;
+    root.innerHTML = `<div class="pf-demo"><span aria-hidden="true">💼</span><div><b>Nothing recorded yet.</b> Post <code>/buy COCR 200 95.20</code> in your Telegram channel to add your first purchase${model.example ? "" : ", or add it here"}.</div></div>
+      ${model.example ? "" : `<section class="pf-box">${editBar()}</section>`}`;
+    wireEdit(model);
     return;
   }
 
@@ -305,10 +353,12 @@
         return `<div class="pf-up-r"><span class="pf-cal"><small>${dd.toLocaleString("en-GB", { month: "short" })}</small><b>${dd.getDate()}</b></span>
           <span class="pf-up-n">${App.esc(nm.replace(/\s+PLC$/, ""))}<small>Rs ${N(u.dps, 2)} a share · ex-dividend ${App.date(u.ex)}${u.est ? " · expected, not declared" : ""}</small></span><b>${big(amt)}</b></div>`; }).join("")}</div>
         <p class="pf-note">After ${N(DIV_TAX * 100)}% tax, for the shares you hold now.</p></section>
-      <section class="pf-box"><h2>🧾 Trades and dividends</h2><div class="pf-log">${TRADES.map((t) => ({ ...t, k: "t" })).concat(DIVS.map((x) => ({ ...x, k: "d" })))
+      <section class="pf-box"><h2>🧾 Trades and dividends</h2>${model.example ? "" : editBar()}<div class="pf-log">${TRADES.map((t) => ({ ...t, k: "t" })).concat(DIVS.map((x) => ({ ...x, k: "d" })))
         .sort((a, b) => b.d.localeCompare(a.d)).map((x) => { const c = byCode.get(x.code), nm = c ? c.name.replace(/\s+PLC$/, "") : x.code;
-          if (x.k === "d") return `<div class="pf-log-r"><span class="pf-tag div">Dividend</span><span>${App.esc(nm)} · Rs ${N(x.dps, 2)} × ${N(x.shares)} = Rs ${N(x.shares * x.dps * (1 - DIV_TAX))} after tax</span><em>${App.date(x.d)}</em></div>`;
-          const fee = x.fees; return `<div class="pf-log-r"><span class="pf-tag ${x.side}">${x.side === "buy" ? "Buy" : "Sell"}</span><span>${App.esc(nm)} · ${N(x.n)} × Rs ${N(x.p, 2)} <small>fees Rs ${N(fee)}</small></span><em>${App.date(x.d)}</em></div>`; }).join("")}</div></section>
+          const del = (!model.example && x.id && canEdit() ? (x.k === "t" ? `<button type="button" class="pfe-edit" data-id="${x.id}" title="Change this trade" aria-label="Change this trade">✏️</button>` : "")
+            + `<button type="button" class="pfe-del" data-id="${x.id}" title="Delete this entry" aria-label="Delete this entry">🗑</button>` : "");
+          if (x.k === "d") return `<div class="pf-log-r"><span class="pf-tag div">Dividend</span><span>${App.esc(nm)} · Rs ${N(x.dps, 2)} × ${N(x.shares)} = Rs ${N(x.shares * x.dps * (1 - DIV_TAX))} after tax</span><em>${App.date(x.d)}${del}</em></div>`;
+          const fee = x.fees; return `<div class="pf-log-r"><span class="pf-tag ${x.side}">${x.side === "buy" ? "Buy" : "Sell"}</span><span>${App.esc(nm)} · ${N(x.n)} × Rs ${N(x.p, 2)} <small>fees Rs ${N(fee)}</small></span><em>${App.date(x.d)}${del}</em></div>`; }).join("")}</div></section>
     </div>`;
   if (App.reveal) App.reveal(root, ".pf-tiles, .pf-box, .pf-group");
   // point at a sector: light up its slice
@@ -317,6 +367,7 @@
       root.querySelectorAll(`.pf-hero [data-k="${k}"]`).forEach((x) => x.classList.toggle("on", v)); };
     el.addEventListener("mouseenter", on(true)); el.addEventListener("mouseleave", on(false));
   });
+  wireEdit(model);
   if (!model.example) {
     const lock = document.createElement("p"); lock.className = "pf-foot";
     lock.innerHTML = `🔒 Unlocked on this device${model.updated ? ` · last change ${App.date(model.updated.slice(0, 10))}` : ""} · <button type="button" class="pf-lockbtn">Lock</button>`;
