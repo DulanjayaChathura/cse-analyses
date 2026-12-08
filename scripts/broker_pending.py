@@ -340,8 +340,11 @@ def main():
     if "--done" in sys.argv:
         args = sys.argv[sys.argv.index("--done") + 1:]
         cid = int(args[0])
-        mine = next((r for r in pending() if r["commandId"] == cid and not r["duplicateOf"]), None)
-        mark_done(cid, args[1] if len(args) > 1 else None, int(args[2]) if len(args) > 2 else None,
+        date = args[1] if len(args) > 1 and args[1] != "none" else None
+        # The summary run writes broker/<date>.json (listing this command) before --done, so look
+        # the command up as it was before that file was written, or it seems handled already.
+        mine = next((r for r in pending(skip=date) if r["commandId"] == cid and not r["duplicateOf"]), None)
+        mark_done(cid, date, int(args[2]) if len(args) > 2 else None,
                   mine["messageIds"] if mine else None, bool(mine and mine["redo"]))
         return 0
     if "--still-missing" in sys.argv:
