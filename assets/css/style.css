@@ -1780,3 +1780,14 @@ img.logo.sm.wide { max-width: 84px; } img.logo.xs.wide { max-width: 64px; }
 .pfe-del:hover, .pfe-del:focus-visible, .pfe-edit:hover, .pfe-edit:focus-visible { opacity: 1; }
 .pfe-setup p { font-size: 0.8rem; color: var(--ink-soft); margin: 0.3rem 0 0.5rem; }
 .pfe-fp { display: block; font-size: 0.75rem; word-break: break-all; padding: 0.5rem; border-radius: 8px; background: var(--card, rgba(127,127,127,.08)); user-select: all; }
+.pfe-dlg { border: 0; border-radius: 16px; padding: 1.3rem 1.4rem 1.1rem; width: min(22rem, 90vw); background: var(--card, var(--bg)); color: var(--ink); box-shadow: 0 20px 50px rgba(0,0,0,.25); text-align: center; }
+.pfe-dlg::backdrop { background: rgba(0,0,0,.45); }
+.pfe-dlg-ic { font-size: 1.6rem; }
+.pfe-dlg h3 { margin: 0.3rem 0 0.6rem; font-size: 1.05rem; }
+.pfe-dlg-what { font-size: 0.88rem; margin: 0 0 0.5rem; line-height: 1.5; }
+.pfe-dlg-what small { color: var(--ink-soft); }
+.pfe-dlg-note { font-size: 0.78rem; color: var(--ink-soft); margin: 0 0 1rem; }
+.pfe-dlg-btns { display: flex; gap: 0.6rem; }
+.pfe-dlg-btns button { flex: 1; font: inherit; font-weight: 600; padding: 0.6rem; border-radius: 10px; cursor: pointer; }
+.pfe-dlg-no { border: 1px solid var(--rule); background: var(--bg); color: var(--ink); }
+.pfe-dlg-yes { border: 0; background: #c0392b; color: #fff; }

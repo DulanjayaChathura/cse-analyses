@@ -85,7 +85,6 @@
   function editBar() {
     if (!canEdit()) return "";
     return `<div class="pfe-bar"><button type="button" class="pfe-add">＋ Add a trade</button>
-      <button type="button" class="pfe-undo">↶ Undo the last entry</button>
       <button type="button" class="pfe-setup-btn">Set up saving</button></div><div class="pfe-box"></div>`;
   }
   function wireEdit(model) {
@@ -103,17 +102,26 @@
       PE.form(box, { url, pass: PASS, companies, today: TODAY, onSaved, trade });
       box.scrollIntoView({ behavior: "smooth", block: "center" });
     }));
-    const remove = (cmd, what) => {
-      box.innerHTML = `<p class="pfe-status">${what} <button type="button" class="pf-go pfe-yes">Yes, delete</button> <button type="button" class="pfe-cancel">Cancel</button></p>`;
-      box.querySelector(".pfe-cancel").addEventListener("click", () => { box.innerHTML = ""; });
-      box.querySelector(".pfe-yes").addEventListener("click", () => PE.send(box, { url, pass: PASS, onSaved }, cmd));
-      box.scrollIntoView({ behavior: "smooth", block: "center" });
+    // delete: ask in a popup first
+    const remove = (cmd, row) => {
+      const kind = row.querySelector(".pf-tag").textContent, what = row.querySelector("span:nth-child(2)").textContent,
+        when = row.querySelector("em").firstChild.textContent.trim();   // the date, without the ✏️ 🗑 buttons
+      const dlg = document.createElement("dialog");
+      dlg.className = "pfe-dlg";
+      dlg.innerHTML = `<form method="dialog"><div class="pfe-dlg-ic" aria-hidden="true">🗑</div><h3>Delete this entry?</h3>
+        <p class="pfe-dlg-what"><span class="pf-tag ${row.querySelector(".pf-tag").className.split(" ").pop()}">${PE.esc(kind)}</span> ${PE.esc(what)}<br><small>${PE.esc(when)}</small></p>
+        <p class="pfe-dlg-note">It's removed from your portfolio; you can add it again later.</p>
+        <div class="pfe-dlg-btns"><button value="cancel" class="pfe-dlg-no">Cancel</button><button value="yes" class="pfe-dlg-yes">Delete</button></div></form>`;
+      document.body.appendChild(dlg);
+      dlg.addEventListener("close", () => {
+        if (dlg.returnValue === "yes") { PE.send(box, { url, pass: PASS, onSaved }, cmd); box.scrollIntoView({ behavior: "smooth", block: "center" }); }
+        dlg.remove();
+      });
+      dlg.showModal();
+      dlg.querySelector(".pfe-dlg-no").focus();
     };
-    root.querySelector(".pfe-undo").addEventListener("click", () => remove(PE.command({ kind: "undo" }).command, "Delete the last entry you added?"));
-    root.querySelectorAll(".pfe-del").forEach((b) => b.addEventListener("click", () => {
-      const row = b.closest(".pf-log-r"), text = row ? `${row.querySelector("span:nth-child(2)").textContent} · ${row.querySelector("em").textContent.trim()}` : "";
-      remove(PE.command({ kind: "undo", id: b.dataset.id }).command, `Delete “${PE.esc(text)}”?`);
-    }));
+    root.querySelectorAll(".pfe-del").forEach((b) => b.addEventListener("click", () =>
+      remove(PE.command({ kind: "undo", id: b.dataset.id }).command, b.closest(".pf-log-r"))));
   }
   // after a save: watch for the new portfolio file, then unlock it again and redraw
   async function refreshWhenSaved() {
