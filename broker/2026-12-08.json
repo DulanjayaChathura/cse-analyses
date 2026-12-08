@@ -1,0 +1,830 @@
+{
+ "schemaVersion": 2,
+ "date": "2026-12-08",
+ "source": "HNB Stockbrokers",
+ "posts": 3,
+ "messageIds": [
+  657,
+  658,
+  659
+ ],
+ "commands": [
+  660
+ ],
+ "note": "Three posts sent on 8 Dec (command 660): the news highlights, Bloomberg's world index screen and the Daily Market Update PDF for the 8 Dec close. The news post is headed 'News highlights 08th November 2026', but its linked articles are dated 8 December 2026, so it is read as 8 Dec. No recommendation table, research report or dividend card was posted, so there are no broker calls to compare with the site's fair values today. The turnover tile shows Rs 5.66bn with '5.13' under '% change'; against the previous day's Rs 922.66M that fits a 5.13-fold rise (about +513%), not +5.13%, so it is recorded as printed in 'other' with this caveat; the PDF doesn't say what drove the jump (possibly a crossing). Foreign flows by share are read off a chart without figures (≈); WAPOR and CRL are kept as the chart labels them. Heat-map tiles with no printed figure are left out. Three news links couldn't be downloaded (Customs item: HTTP 520; China gold and oil items: HTTP 401), so the post's own text is used for them.",
+ "highlights": [
+  {
+   "icon": "📉",
+   "tone": "down",
+   "title": "Index slips on heavy turnover",
+   "figure": "ASPI −0.41%",
+   "text": "The ASPI fell 85.93 points to 20,941.18 and the S&P SL20 0.08% to 6,021.48, but turnover jumped to Rs 5.66bn from Rs 0.92bn the day before. Market P/E eased to 10.83x; P/BV 1.25x."
+  },
+  {
+   "icon": "🌍",
+   "tone": "down",
+   "title": "Foreigners sell ABL and DIAL",
+   "figure": "−Rs 12.26M",
+   "text": "Foreigners bought Rs 17M and sold Rs 29M. Amana Bank (≈Rs 23M) and Dialog (≈Rs 5M) led the selling; HNB (≈Rs 11M) and Guardian Capital (≈Rs 3.5M) were bought."
+  },
+  {
+   "icon": "🔻",
+   "tone": "warn",
+   "title": "Sharp drops in a few names",
+   "figure": "SEYB −7.22%",
+   "text": "Seylan Bank fell 7.22% (non-voting −2.17%), GREG 7.29%, Hunas Holdings 6.34%, Malwatte 3.36% and LOLC 3.31%. Singer Sri Lanka leads 10-day momentum at +92.6%."
+  },
+  {
+   "icon": "🏛️",
+   "tone": "warn",
+   "title": "Budget back in deficit",
+   "figure": "Rs 78.6bn",
+   "text": "A Rs 100.9bn October shortfall, as revenue fell 15% on a year, turned the ten-month budget into a Rs 78.6bn deficit, still far below Rs 455.8bn a year earlier. The primary surplus is Rs 1,919bn, 5.3 times the full-year target."
+  },
+  {
+   "icon": "💵",
+   "tone": "up",
+   "title": "Reserves above $7.1bn",
+   "figure": "$7,104mn",
+   "text": "Official reserves rose $237mn in October to $7,104mn, including the PBOC swap. Customs beat its monthly target for an 11th month, while the IMF says policy uncertainty, not taxes, holds back FDI."
+  }
+ ],
+ "market": {
+  "aspi": 20941.18,
+  "aspiChangePct": -0.41,
+  "aspiPoints": -85.93,
+  "sp20": 6021.48,
+  "sp20ChangePct": -0.08,
+  "turnoverBn": 5.66,
+  "marketPE": 10.83,
+  "marketPBV": 1.25,
+  "marketCapTn": 7.57,
+  "foreignBuyMn": 17,
+  "foreignSellMn": 29,
+  "foreignNetMn": -12.26,
+  "foreignFlows": [
+   {
+    "code": "HNB.N0000",
+    "mn": 11,
+    "approx": true
+   },
+   {
+    "code": "GUAR.N0000",
+    "mn": 3.5,
+    "approx": true
+   },
+   {
+    "code": "SEYB.N0000",
+    "mn": 1,
+    "approx": true
+   },
+   {
+    "code": "SMOT.N0000",
+    "mn": 0.7,
+    "approx": true
+   },
+   {
+    "code": "Other",
+    "mn": 0.7,
+    "approx": true
+   },
+   {
+    "code": "JFP.N0000",
+    "mn": 0.2,
+    "approx": true
+   },
+   {
+    "code": "WAPOR",
+    "mn": -0.2,
+    "approx": true
+   },
+   {
+    "code": "CRL",
+    "mn": -0.4,
+    "approx": true
+   },
+   {
+    "code": "ASHO.N0000",
+    "mn": -0.4,
+    "approx": true
+   },
+   {
+    "code": "DIAL.N0000",
+    "mn": -5,
+    "approx": true
+   },
+   {
+    "code": "ABL.N0000",
+    "mn": -23,
+    "approx": true
+   }
+  ],
+  "momentum": [
+   {
+    "code": "SING.N0000",
+    "pct": 92.6
+   },
+   {
+    "code": "CABO.N0000",
+    "pct": 17.6
+   },
+   {
+    "code": "RGEM.N0000",
+    "pct": 12.7
+   },
+   {
+    "code": "HDFC.N0000",
+    "pct": 11.2
+   },
+   {
+    "code": "OFEQ.N0000",
+    "pct": 11.0
+   },
+   {
+    "code": "CPRT.N0000",
+    "pct": 10.7
+   },
+   {
+    "code": "LPRT.N0000",
+    "pct": 9.0
+   },
+   {
+    "code": "CTLD.N0000",
+    "pct": 8.6
+   },
+   {
+    "code": "SMOT.N0000",
+    "pct": 7.8
+   },
+   {
+    "code": "COLO.N0000",
+    "pct": 6.7
+   }
+  ],
+  "other": [
+   {
+    "label": "Daily turnover change (as printed; fits a 5.13-fold rise, see note)",
+    "value": "5.13",
+    "unit": "% change (printed)"
+   },
+   {
+    "label": "S&P SL20 change",
+    "value": "−4.94",
+    "unit": "points"
+   },
+   {
+    "label": "Market cap change",
+    "value": "0.00",
+    "unit": "%"
+   },
+   {
+    "label": "Turnover to market cap",
+    "value": "0.07",
+    "unit": "%"
+   },
+   {
+    "label": "Dividend yield (previous)",
+    "value": "3.20 (3.20)",
+    "unit": "%"
+   },
+   {
+    "label": "Market P/BV (previous)",
+    "value": "1.25 (1.25)",
+    "unit": "x"
+   },
+   {
+    "label": "Market P/E (previous)",
+    "value": "10.83 (10.87)",
+    "unit": "x"
+   },
+   {
+    "label": "Net foreign flow in dollars",
+    "value": "−36.81",
+    "unit": "US$ thousand"
+   }
+  ],
+  "heatmap": [
+   {
+    "code": "CTC",
+    "pct": 0.16
+   },
+   {
+    "code": "LION",
+    "pct": 0.0
+   },
+   {
+    "code": "CARS",
+    "pct": -2.3
+   },
+   {
+    "code": "CCS",
+    "pct": 0.2
+   },
+   {
+    "code": "DIST",
+    "pct": 0.0
+   },
+   {
+    "code": "BUKI",
+    "pct": -0.72
+   },
+   {
+    "code": "BREW",
+    "pct": 0.0
+   },
+   {
+    "code": "WATA",
+    "pct": -0.45
+   },
+   {
+    "code": "LAMB",
+    "pct": 0.0
+   },
+   {
+    "code": "MELS",
+    "pct": 0.53
+   },
+   {
+    "code": "BIL",
+    "pct": 0.0
+   },
+   {
+    "code": "LMF",
+    "pct": 0.0
+   },
+   {
+    "code": "CTEA",
+    "pct": 0.0
+   },
+   {
+    "code": "SUN",
+    "pct": 0.0
+   },
+   {
+    "code": "GRAN",
+    "pct": -0.44
+   },
+   {
+    "code": "NAMU",
+    "pct": -0.3
+   },
+   {
+    "code": "TAFL",
+    "pct": 0.32
+   },
+   {
+    "code": "MAL",
+    "pct": -3.36
+   },
+   {
+    "code": "JKH",
+    "pct": 0.0
+   },
+   {
+    "code": "HAYL",
+    "pct": 0.0
+   },
+   {
+    "code": "VONE",
+    "pct": 0.23
+   },
+   {
+    "code": "ACL",
+    "pct": -0.41
+   },
+   {
+    "code": "SPEN",
+    "pct": 0.17
+   },
+   {
+    "code": "RICH",
+    "pct": 0.39
+   },
+   {
+    "code": "HHL",
+    "pct": -0.32
+   },
+   {
+    "code": "RCL",
+    "pct": -0.9
+   },
+   {
+    "code": "BRWN",
+    "pct": -1.57
+   },
+   {
+    "code": "KCAB",
+    "pct": -0.48
+   },
+   {
+    "code": "AEL",
+    "pct": -0.73
+   },
+   {
+    "code": "DOCK",
+    "pct": -0.3
+   },
+   {
+    "code": "COMB",
+    "pct": -0.24
+   },
+   {
+    "code": "HNB",
+    "pct": 0.25
+   },
+   {
+    "code": "SAMP",
+    "pct": 0.17
+   },
+   {
+    "code": "NTB",
+    "pct": 0.33
+   },
+   {
+    "code": "DFCC",
+    "pct": 0.79
+   },
+   {
+    "code": "NDB",
+    "pct": -0.9
+   },
+   {
+    "code": "SEYB",
+    "pct": -7.22
+   },
+   {
+    "code": "PABC",
+    "pct": -0.98
+   },
+   {
+    "code": "HNB.X",
+    "pct": 0.15
+   },
+   {
+    "code": "SEYB.X",
+    "pct": -2.17
+   },
+   {
+    "code": "CBNK",
+    "pct": 0.0
+   },
+   {
+    "code": "LOLC",
+    "pct": -3.31
+   },
+   {
+    "code": "CFIN",
+    "pct": 0.71
+   },
+   {
+    "code": "PLC",
+    "pct": 0.0
+   },
+   {
+    "code": "COCR",
+    "pct": -0.42
+   },
+   {
+    "code": "CALH",
+    "pct": -0.79
+   },
+   {
+    "code": "SFCL",
+    "pct": -1.81
+   },
+   {
+    "code": "VFIN",
+    "pct": 0.61
+   },
+   {
+    "code": "JXG",
+    "pct": -2.06
+   },
+   {
+    "code": "CDB",
+    "pct": -1.51
+   },
+   {
+    "code": "FCT",
+    "pct": -0.36
+   },
+   {
+    "code": "MERC",
+    "pct": 0.0
+   },
+   {
+    "code": "GUAR",
+    "pct": 0.0
+   },
+   {
+    "code": "WLTH",
+    "pct": 0.0
+   },
+   {
+    "code": "LOFC",
+    "pct": 0.0
+   },
+   {
+    "code": "LFIN",
+    "pct": 0.0
+   },
+   {
+    "code": "DIAL",
+    "pct": 0.22
+   },
+   {
+    "code": "SLTL",
+    "pct": -0.45
+   },
+   {
+    "code": "CARG",
+    "pct": 0.27
+   },
+   {
+    "code": "CTHR",
+    "pct": 0.0
+   },
+   {
+    "code": "CINS",
+    "pct": 0.0
+   },
+   {
+    "code": "JINS",
+    "pct": -0.57
+   },
+   {
+    "code": "AAIC",
+    "pct": 0.0
+   },
+   {
+    "code": "UAL",
+    "pct": 2.19
+   },
+   {
+    "code": "AHUN",
+    "pct": -1.31
+   },
+   {
+    "code": "PALM",
+    "pct": 0.0
+   },
+   {
+    "code": "EDEN",
+    "pct": 1.11
+   },
+   {
+    "code": "HUNA",
+    "pct": -6.34
+   },
+   {
+    "code": "KHL",
+    "pct": 0.0
+   },
+   {
+    "code": "AHPL",
+    "pct": -0.4
+   },
+   {
+    "code": "HAYC",
+    "pct": -0.23
+   },
+   {
+    "code": "GLAS",
+    "pct": -1.64
+   },
+   {
+    "code": "LLUB",
+    "pct": -0.25
+   },
+   {
+    "code": "DIPD",
+    "pct": -0.59
+   },
+   {
+    "code": "TKYO",
+    "pct": 0.37
+   },
+   {
+    "code": "JAT",
+    "pct": -0.79
+   },
+   {
+    "code": "CIC",
+    "pct": -1.79
+   },
+   {
+    "code": "SINS",
+    "pct": -0.69
+   },
+   {
+    "code": "OSEA",
+    "pct": 0.2
+   },
+   {
+    "code": "GREG",
+    "pct": -7.29
+   },
+   {
+    "code": "TJL",
+    "pct": 0.0
+   },
+   {
+    "code": "ASIR",
+    "pct": -1.34
+   },
+   {
+    "code": "NHL",
+    "pct": -2.65
+   },
+   {
+    "code": "WIND",
+    "pct": 0.82
+   },
+   {
+    "code": "VLL",
+    "pct": -0.46
+   },
+   {
+    "code": "LIOC",
+    "pct": 0.2
+   },
+   {
+    "code": "PKME",
+    "pct": 0.0
+   }
+  ],
+  "world": [
+   {
+    "name": "Dow Jones",
+    "pct": -0.67,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "S&P 500",
+    "pct": -1.02,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "S&P/TSX Comp",
+    "pct": -0.45,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "IBOVESPA",
+    "pct": -0.83,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "pct": -0.21,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "FTSE 100",
+    "pct": 0.01,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "CAC 40",
+    "pct": -0.01,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "DAX",
+    "pct": -0.45,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "Nikkei",
+    "pct": -0.45,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "Hang Seng",
+    "pct": 0.89,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "CSI 300",
+    "pct": 0.33,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "S&P/ASX 200",
+    "pct": -0.07,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "KOSPI",
+    "pct": 0.67,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "Nifty",
+    "pct": 0.87,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "TAIEX",
+    "pct": 0.68,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "Jakarta Comp",
+    "pct": 0.32,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "FTSE/BM KLCI",
+    "pct": -0.69,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "FTSE/ST",
+    "pct": -0.6,
+    "asOf": "8 Dec 08:49 SL"
+   },
+   {
+    "name": "BBG World L/M",
+    "pct": -0.02,
+    "asOf": "8 Dec 08:49 SL"
+   }
+  ]
+ },
+ "calls": [],
+ "dividends": [],
+ "news": [
+  {
+   "title": "Budget slips to Rs 78.6bn deficit in 10 months",
+   "topic": "Economy",
+   "figure": "Rs 78.6bn",
+   "text": "October revenue fell 15.1% to Rs 432.5bn and the month's Rs 100.9bn deficit wiped out the surplus to September. Ten-month revenue is up 16% to Rs 5,027.4bn (tax up 15.4% to Rs 4,655bn), spending up 6.4%, and capital spending is only 38.1% of its allocation."
+  },
+  {
+   "title": "IMF: uncertainty, not taxes, deters FDI",
+   "topic": "Policy",
+   "figure": "$1.45bn",
+   "text": "The IMF says policy uncertainty, weak governance and red tape keep foreign investment low despite generous tax breaks. It expects net FDI of $1.03bn in 2026 rising only to $1.45bn (1.1% of GDP) by 2030, and doubts the 2027 Budget's 200% capital allowance will help."
+  },
+  {
+   "title": "Official reserves pass $7.1bn",
+   "topic": "External sector",
+   "figure": "$7,104mn",
+   "text": "Reserves rose $237mn in October to $7,104mn (foreign currency $6,859mn, gold $198mn), including the People's Bank of China swap line."
+  },
+  {
+   "title": "Customs beats target for 11th month",
+   "topic": "Revenue",
+   "figure": "12.8%",
+   "text": "Customs beat its November target by 7.5%, and revenue for the first 11 months of 2026 is up about 12.8% on a year."
+  },
+  {
+   "title": "President pushes minerals as forex earner",
+   "topic": "Mining",
+   "text": "The President called for systematic exploration of mineral resources and better coordination among state agencies to implement the National Mineral Policy, with a focus on investment, value addition and simpler exports."
+  },
+  {
+   "title": "Drive to raise women's work participation",
+   "topic": "Labour",
+   "figure": "32.4%",
+   "text": "Female labour force participation is about 32.4% against 69.1% for men (2025 survey); the deputy finance minister said unemployment is about 4%."
+  },
+  {
+   "title": "China becomes third-largest gold holder",
+   "topic": "Global markets",
+   "text": "China has likely overtaken France and Italy in official gold reserves after the PBOC extended its buying streak in November; only the US, Germany and the IMF hold more."
+  },
+  {
+   "title": "Oil falls a fourth session",
+   "topic": "Energy",
+   "text": "Oil prices fell for a fourth straight day as supply improvements outweighed concern about shipping through the Strait of Hormuz."
+  }
+ ],
+ "coverage": [
+  {
+   "post": 657,
+   "kind": "text",
+   "title": "News highlights (headed 8 Nov, dated 8 Dec)",
+   "items": [
+    {
+     "item": "Budget deficit (with linked article: October revenue, primary surplus, interest, capital spending)",
+     "status": "included",
+     "source": "https://tinyurl.com/4ce2p2at"
+    },
+    {
+     "item": "Linked budget article: customs, VAT on imports, remaining-year deficit arithmetic",
+     "status": "left-out",
+     "reason": "line-item detail beyond what the summary needs; the headline fiscal figures are kept",
+     "source": "https://tinyurl.com/4ce2p2at"
+    },
+    {
+     "item": "IMF on FDI (with linked article: FDI forecasts, investor surveys, 200% allowance)",
+     "status": "included",
+     "source": "https://tinyurl.com/2dszayer"
+    },
+    {
+     "item": "Reserve assets (with linked article: foreign currency and gold split)",
+     "status": "included",
+     "source": "https://tinyurl.com/ypsxycyy"
+    },
+    {
+     "item": "Customs revenue",
+     "status": "included"
+    },
+    {
+     "item": "Link for the Customs item (tinyurl.com/we4d967v)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 520: <none>"
+    },
+    {
+     "item": "Mineral sector policy (with linked article)",
+     "status": "included",
+     "source": "https://tinyurl.com/mr3ttmme"
+    },
+    {
+     "item": "Female workforce participation (with linked article: 2025 survey, unemployment)",
+     "status": "included",
+     "source": "https://tinyurl.com/dd8z6w47"
+    },
+    {
+     "item": "China gold reserves",
+     "status": "included"
+    },
+    {
+     "item": "Link for the China gold item (tinyurl.com/dnc53xfk)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 401: HTTP Forbidden"
+    },
+    {
+     "item": "Oil decline",
+     "status": "included"
+    },
+    {
+     "item": "Link for the oil item (tinyurl.com/mrxpkpmr)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 401: HTTP Forbidden"
+    }
+   ]
+  },
+  {
+   "post": 658,
+   "kind": "image",
+   "title": "Bloomberg world equity indices (08:49, 8 Dec)",
+   "items": [
+    {
+     "item": "Daily % change of 19 indices",
+     "status": "included"
+    },
+    {
+     "item": "Futures, index levels, net change, AVAT, P/E, estimated P/E, dividend yield and year-to-date columns",
+     "status": "left-out",
+     "reason": "the summary keeps the daily move only; foreign index valuations aren't used on this site"
+    }
+   ]
+  },
+  {
+   "post": 659,
+   "kind": "pdf",
+   "title": "HNB Daily Market Update, 8 Dec 2026",
+   "items": [
+    {
+     "item": "ASPI and S&P SL20 tiles",
+     "status": "included"
+    },
+    {
+     "item": "Turnover, market cap and turnover-to-market-cap tiles",
+     "status": "included"
+    },
+    {
+     "item": "Net foreign flow (Rs and US$) tiles",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling donut",
+     "status": "included"
+    },
+    {
+     "item": "Metrics table (dividend yield, P/BV, P/E)",
+     "status": "included"
+    },
+    {
+     "item": "Top 10 momentum stocks (10 days)",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling by stock chart",
+     "status": "approx"
+    },
+    {
+     "item": "Sector heat map (page 2), tiles with printed figures",
+     "status": "included"
+    },
+    {
+     "item": "Heat-map tiles without a printed figure",
+     "status": "left-out",
+     "reason": "the tile is too small to show a % change"
+    }
+   ]
+  }
+ ]
+}
