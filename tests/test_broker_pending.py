@@ -372,6 +372,14 @@ class EveryPostTest(RedoTest):
         self.assertEqual(self.log()["done"]["4"]["messageIds"], [1, 2, 3])
         self.assertNotIn("redo", self.log()["done"]["4"])
 
+    def test_done_after_the_summary_file_is_written(self):
+        """The real order: the summary run writes broker/<date>.json (listing the command) first,
+        then runs --done. The posts must still be recorded (7 Dec saved only the count)."""
+        self.day("2026-12-05", [post(1), post(2), post(3), self.cmd(4, "2026-12-05T15:00+05:30")])
+        self.summary_file("2026-12-05", [1, 2, 3], [4])
+        self.done(4, "2026-12-05", 3)
+        self.assertEqual(self.log()["done"]["4"]["messageIds"], [1, 2, 3])
+
     def test_done_records_a_redo(self):
         self.day("2026-12-05", [post(1), self.cmd(4, "2026-12-05T15:00+05:30", "/summary4 redo", day=4, redo=True)])
         self.done(4, "2026-12-04", 1)
