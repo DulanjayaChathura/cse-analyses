@@ -188,6 +188,33 @@ def day_label(date):
         return str(date)
 
 
+DELETED_LOOKBACK = 5     # deleted commands in a row worth checking before a new one
+
+
+def drop_deleted():
+    """A summary command deleted in the channel shouldn't split the posts any more, but Telegram
+    never tells the bot about deletions. So before each new command, check the commands before it
+    (newest first) and mark the deleted ones; stop at the first that still exists or can't be checked."""
+    if not telegram.configured():
+        return []
+    messages = broker_pending.load_messages()
+    commands = [m for m in messages if m.get("command")]
+    _, done = broker_pending.load_done()
+    gone = []
+    for i, cmd in enumerate(commands):
+        if cmd["id"] in done:
+            continue
+        for prev in reversed(commands[max(0, i - DELETED_LOOKBACK):i]):
+            if prev["id"] in gone:
+                continue
+            if telegram.message_exists(prev["id"]) is not False:
+                break
+            broker_pending.mark_deleted(prev["id"])
+            gone.append(prev["id"])
+            print(f"Command {prev['id']} ({prev.get('text', '').strip()}) was deleted in the channel: ignored from now on.")
+    return gone
+
+
 def main():
     action = option("--action")
     reply_to = option("--reply-to")
@@ -195,6 +222,7 @@ def main():
         print("No /summary or yes reply: the daily collection only collects, no summary is started.")
         return 0
 
+    drop_deleted()
     pending = broker_pending.pending()
     if not pending:
         print("No pending /summary commands.")

@@ -551,3 +551,57 @@ class EveryPostTest(RedoTest):
             telegram.configured, telegram.send = saved
         self.assertIn("Telegram message failed: down", out.getvalue())
 
+
+
+class DeletedCommandTest(RedoTest):
+    """A summary command deleted in the channel (marked "deleted" by broker_gate.py) no longer
+    splits the posts. The owner's three cases, with A = an earlier /summary, posts 2 and 3,
+    B = the second /summary (already summarised them), post 5, then C."""
+
+    done = EveryPostTest.done
+    summary_file = EveryPostTest.summary_file
+
+    def case(self, c_text="/summary", redo=False, delete_b=False):
+        self.day("2026-12-05", [self.cmd(1, "2026-12-04T20:00+05:30"), post(2), post(3),
+                                self.cmd(4, "2026-12-05T15:00+05:30"), post(5),
+                                self.cmd(6, "2026-12-05T16:00+05:30", c_text, redo=redo)])
+        self.done(1, "2026-12-04", 0)
+        self.done(4, "2026-12-05", 2)
+        self.summary_file("2026-12-05", [2, 3], [4])
+        if delete_b:
+            self.assertTrue(broker_pending.mark_deleted(4))
+        [c] = [r for r in broker_pending.pending() if r["commandId"] == 6]
+        return c
+
+    def test_plain_summary_adds_post_5(self):
+        c = self.case()
+        self.assertEqual((c["messageIds"], c["redo"]), ([5], False))   # 2 and 3 are already in, 5 is added
+
+    def test_redo_after_post_5_takes_only_post_5(self):
+        c = self.case("/summary redo", redo=True)
+        self.assertEqual(c["messageIds"], [5])
+
+    def test_redo_after_deleting_b_takes_2_3_and_5(self):
+        c = self.case("/summary redo", redo=True, delete_b=True)
+        self.assertEqual((c["messageIds"], c["afterCommandId"]), ([2, 3, 5], 1))
+
+    def test_plain_summary_after_deleting_b_still_adds_only_post_5(self):
+        c = self.case(delete_b=True)
+        self.assertEqual(c["messageIds"], [5])
+
+    def test_redo_never_takes_another_days_posts(self):
+        self.day("2026-12-05", [post(2), self.cmd(4, "2026-12-04T23:00+05:30"), post(5),
+                                self.cmd(6, "2026-12-05T16:00+05:30", "/summary redo", redo=True)])
+        self.done(4, "2026-12-04", 1)
+        self.summary_file("2026-12-04", [2], [4])
+        broker_pending.mark_deleted(4)
+        [c] = broker_pending.pending()
+        self.assertEqual(c["messageIds"], [5])                        # post 2 is the 4th's
+
+    def test_deleted_messages_are_not_loaded(self):
+        self.day("2026-12-05", [post(2), dict(post(3), deleted=True)])
+        self.assertEqual([m["id"] for m in broker_pending.load_messages()], [2])
+
+    def test_marking_an_unknown_message(self):
+        self.day("2026-12-05", [post(2)])
+        self.assertFalse(broker_pending.mark_deleted(99))

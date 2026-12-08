@@ -1,0 +1,33 @@
+# Manual check: does a channel message still exist? (Telegram never tells the bot about
+# deleted channel messages, so broker_gate.py asks with telegram.message_exists before a
+# new summary command, and ignores summary commands you deleted.) Run it once on a deleted
+# command and once on a live one: it should print "deleted" and "exists".
+name: Check a channel message
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: "Message number (the end of its t.me link)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          result=$(python scripts/telegram.py --exists "$MESSAGE")
+          echo "$result"
+          echo "Message $MESSAGE: **$result**" >> "$GITHUB_STEP_SUMMARY"

@@ -233,4 +233,5 @@ test("the help list explains today, the day number, redo and repeats", async () 
   assert.match(text, /filed under the 12th of this month \(last month if the 12th hasn't come yet\)/);
   assert.match(text, /replaces the 12th's summary with the posts since your last summary command; if there are none, rewrites the 12th/);
   assert.match(text, /The same command twice with no posts in between: the second is ignored/);
+  assert.match(text, /Deleted a summary command\? It's ignored from your next summary command on/);
 });
