@@ -11,6 +11,7 @@ again and replies in the channel. No Claude involved.
   /holdings                                   what you hold, with today's value and return
   /trades [COCR]                              your recorded trades and dividends, numbered
   /undo [number]                              remove the last entry, or entry number N
+  /edit 12 buy COCR 200 95.20 [date] [fees 213]  change trade #12 (keeps its number)
 
 Dates: 2026-11-27, 11/27 (month/day), 27/11 (day/month when the first number is over 12),
 27 (that day this month, or last month if it hasn't come yet), today or yesterday.
@@ -35,6 +36,7 @@ DIV = re.compile(rf"^/div(?:@\w+)?\s+(\S+)\s+{NUM}(.*)$", re.I | re.S)
 HOLD = re.compile(r"^/holdings(?:@\w+)?\s*$", re.I)
 TRADES = re.compile(r"^/trades(?:@\w+)?(?:\s+(\S+))?\s*$", re.I)
 UNDO = re.compile(r"^/undo(?:@\w+)?(?:\s+#?(\d+))?\s*$", re.I)
+EDIT = re.compile(rf"^/edit(?:@\w+)?\s+#?(\d+)\s+((?:buy|sell)\s+\S+\s+[\d,]+\s+{NUM}.*)$", re.I | re.S)
 FEES = re.compile(rf"\bfees?\s+{NUM}", re.I)
 
 
@@ -220,6 +222,42 @@ def trades_reply(data, code_in=None):
     return "\n".join(lines)
 
 
+def bad_sale(trades):
+    """The first sale that sells more shares than were held then (buys and sales up to its day), or None."""
+    for t in trades:
+        if t["side"] == "sell":
+            before = [r for r in trades if r["d"] <= t["d"] and r["id"] != t["id"]]
+            if ps.shares_on({"trades": before}, t["code"], "9999") < t["n"]:
+                return t
+    return None
+
+
+def edit(m, data):
+    """/edit 12 buy COCR 200 95.20 [date] [fees 213]: replace trade #12, keeping its number."""
+    tid = int(m[1])
+    old = next((t for t in data["trades"] if t["id"] == tid), None)
+    if old is None:
+        if any(x["id"] == tid for x in data["manual"]):
+            return f"⚠️ #{tid} is a dividend entered by hand: remove it with <code>/undo {tid}</code> and enter it again.", False
+        return f"⚠️ There's no trade #{tid}. See <code>/trades</code>.", False
+    trial = dict(data, trades=[t for t in data["trades"] if t["id"] != tid])
+    reply, ok = trade(TRADE.match("/" + m[2].strip()), trial)
+    if not ok:
+        return reply, False
+    new = trial["trades"][-1]
+    new.update(id=tid, added=old.get("added"), edited=datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat())
+    trades = sorted(trial["trades"], key=lambda t: t["id"])
+    bad = bad_sale(trades)
+    if bad:
+        return f"⚠️ That change would leave sale #{bad['id']} selling shares you didn't hold. Change or undo that sale first.", False
+    data["trades"] = trades
+    for k, v in trial.items():          # past dividends found for a new code
+        if k != "trades":
+            data[k] = v
+    was = f"{old['side']} {old['n']:,} {esc(old['code'])} at {rs(old['p'])} on {old['d']}"
+    return re.sub(r"^✅ #\d+", f"✏️ #{tid} changed (was {was}). Now:", reply, count=1), True
+
+
 def undo(m, data):
     entries = [(t["id"], "t", t) for t in data["trades"]] + [(x["id"], "m", x) for x in data["manual"]]
     if not entries:
@@ -255,6 +293,9 @@ def handle(text, data):
     m = UNDO.match(text)
     if m:
         return undo(m, data)
+    m = EDIT.match(text)
+    if m:
+        return edit(m, data)
     m = TRADE.match(text)
     if m:
         return trade(m, data)

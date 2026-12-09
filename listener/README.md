@@ -136,5 +136,10 @@ One-time setup:
 2. **Make a link key**: a random 32-byte key in base64. In a terminal: `openssl rand -base64 32` (or in any browser console: `btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32))))`).
 3. GitHub → the `cse-analyses` repository → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, twice: `PORTFOLIO_KEY` (the passphrase) and `PORTFOLIO_LINK_KEY` (the link key).
 4. Cloudflare → the `cse-summary` worker → **Settings** → **Variables and secrets** → add a **Secret** `PORTFOLIO_LINK_KEY` with the same link key.
+
+**Saving from the Portfolio page** (optional): the page's "＋ Add" form and 🗑 buttons send the same commands to the worker (`POST /portfolio`). Only the owner can: the page makes a write token from the passphrase, and the worker keeps only its fingerprint (SHA-256).
+1. Unlock the Portfolio page and tap **Set up saving**. It shows the fingerprint.
+2. Cloudflare → the `cse-summary` worker → **Settings** → **Variables and secrets** → add a **Secret** `PORTFOLIO_WRITE_HASH` with that fingerprint, and deploy.
+If you change the passphrase, do this again.
 5. **Edit code**, paste the new `worker.js`, **Deploy**.
 6. Post `/buy …` for each holding (or `/holdings` to check). Open the site's Portfolio page and unlock it with the passphrase.
