@@ -1,0 +1,823 @@
+{
+ "schemaVersion": 2,
+ "date": "2026-12-10",
+ "source": "HNB Stockbrokers",
+ "posts": 4,
+ "messageIds": [
+  680,
+  681,
+  682,
+  683
+ ],
+ "commands": [
+  684
+ ],
+ "note": "Four posts sent on 10 Dec (command 684): the news highlights, Bloomberg's world index screen (08:36, 10 Dec), a dividend card for Sathosa Motors and the Daily Market Update PDF for the 10 Dec close. No recommendation table or research report was posted, so there are no broker calls or targets to compare with the site's fair values today. Foreign flows by share are read off a chart without figures (≈); only Dialog and Asian Mills (AMSL) show visible bars, the rest are close to zero and left out. Heat-map tiles with no printed figure are left out. Two news links couldn't be downloaded (Infosys digital ID: HTTP 520; Fed: HTTP 401), so the post's own text is used for them. The Sathosa Motors card is dated 4 Dec but was posted on 10 Dec.",
+ "highlights": [
+  {
+   "icon": "📉",
+   "tone": "down",
+   "title": "Market edges lower",
+   "figure": "ASPI −0.17%",
+   "text": "The ASPI fell 34.87 points to 20,871.02 and the S&P SL20 0.07% to 6,006.96. Turnover rose to Rs 3.74bn; market P/E 10.80x, P/BV 1.24x."
+  },
+  {
+   "icon": "🌍",
+   "tone": "down",
+   "title": "Foreigners dump Dialog again",
+   "figure": "−Rs 145.68M",
+   "text": "Foreigners bought Rs 11M and sold Rs 157M. Dialog took almost all of it (≈Rs 140M sold, shares −0.65%) for a third straight day, with Asian Mills (≈Rs 12M) next. The site's Dialog fair value is Rs 29.05, well below where the shares have traded recently."
+  },
+  {
+   "icon": "🏦",
+   "tone": "warn",
+   "title": "Fed hikes, oil back over $90",
+   "figure": "$90.89",
+   "text": "The US Federal Reserve raised rates by a quarter point and signalled more hikes, while Brent rose back above $90 a barrel on fresh tanker attacks around the Strait of Hormuz. Asian markets still opened higher, led by KOSPI (+2.06%)."
+  },
+  {
+   "icon": "📈",
+   "tone": "up",
+   "title": "ADB lifts Sri Lanka growth",
+   "figure": "4.3%",
+   "text": "The ADB raised its 2026 growth forecast for Sri Lanka to 4.3% from 4.0%, kept 2027 at 4.0% and sees inflation at 6.0% this year and 5.2% next."
+  },
+  {
+   "icon": "📱",
+   "tone": "info",
+   "title": "Number portability coming",
+   "figure": "Rs 782M",
+   "text": "Mobile number portability should start before end-2027; the five operators, including Dialog and SLT, will share the Rs 782M-plus set-up cost. It lets customers switch networks without losing their numbers."
+  }
+ ],
+ "market": {
+  "aspi": 20871.02,
+  "aspiChangePct": -0.17,
+  "aspiPoints": -34.87,
+  "sp20": 6006.96,
+  "sp20ChangePct": -0.07,
+  "turnoverBn": 3.74,
+  "marketPE": 10.8,
+  "marketPBV": 1.24,
+  "marketCapTn": 7.55,
+  "foreignBuyMn": 11,
+  "foreignSellMn": 157,
+  "foreignNetMn": -145.68,
+  "foreignFlows": [
+   {
+    "code": "AMSL.N0000",
+    "mn": -12,
+    "approx": true
+   },
+   {
+    "code": "DIAL.N0000",
+    "mn": -140,
+    "approx": true
+   }
+  ],
+  "momentum": [
+   {
+    "code": "SING.N0000",
+    "pct": 35.8
+   },
+   {
+    "code": "CPRT.N0000",
+    "pct": 13.8
+   },
+   {
+    "code": "CABO.N0000",
+    "pct": 11.7
+   },
+   {
+    "code": "SEMB.N0000",
+    "pct": 11.1
+   },
+   {
+    "code": "OFEQ.N0000",
+    "pct": 11.0
+   },
+   {
+    "code": "MULL.N0000",
+    "pct": 9.8
+   },
+   {
+    "code": "LPRT.N0000",
+    "pct": 9.0
+   },
+   {
+    "code": "BIL.N0000",
+    "pct": 8.9
+   },
+   {
+    "code": "AGST.X0000",
+    "pct": 6.8
+   },
+   {
+    "code": "LHCL.N0000",
+    "pct": 6.8
+   }
+  ],
+  "other": [
+   {
+    "label": "Daily turnover change",
+    "value": "1.10",
+    "unit": "% change (as printed)"
+   },
+   {
+    "label": "S&P SL20 change",
+    "value": "−4.23",
+    "unit": "points"
+   },
+   {
+    "label": "Market cap change",
+    "value": "0.00",
+    "unit": "%"
+   },
+   {
+    "label": "Turnover to market cap",
+    "value": "0.05",
+    "unit": "%"
+   },
+   {
+    "label": "Dividend yield (previous)",
+    "value": "3.20 (3.20)",
+    "unit": "%"
+   },
+   {
+    "label": "Market P/BV (previous)",
+    "value": "1.24 (1.25)",
+    "unit": "x"
+   },
+   {
+    "label": "Market P/E (previous)",
+    "value": "10.80 (10.82)",
+    "unit": "x"
+   },
+   {
+    "label": "Net foreign flow in dollars",
+    "value": "−437.47",
+    "unit": "US$ thousand"
+   }
+  ],
+  "heatmap": [
+   {
+    "code": "CTC",
+    "pct": -0.11
+   },
+   {
+    "code": "LION",
+    "pct": -3.71
+   },
+   {
+    "code": "CARS",
+    "pct": 0.0
+   },
+   {
+    "code": "CCS",
+    "pct": -0.2
+   },
+   {
+    "code": "DIST",
+    "pct": 0.0
+   },
+   {
+    "code": "BUKI",
+    "pct": -0.48
+   },
+   {
+    "code": "BREW",
+    "pct": 0.0
+   },
+   {
+    "code": "WATA",
+    "pct": 0.92
+   },
+   {
+    "code": "LAMB",
+    "pct": 0.0
+   },
+   {
+    "code": "MELS",
+    "pct": 0.92
+   },
+   {
+    "code": "BIL",
+    "pct": 0.0
+   },
+   {
+    "code": "LMF",
+    "pct": 0.12
+   },
+   {
+    "code": "NAMU",
+    "pct": -0.76
+   },
+   {
+    "code": "TAFL",
+    "pct": 0.04
+   },
+   {
+    "code": "CTEA",
+    "pct": -0.55
+   },
+   {
+    "code": "MAL",
+    "pct": -2.06
+   },
+   {
+    "code": "SUN",
+    "pct": 0.34
+   },
+   {
+    "code": "GRAN",
+    "pct": 0.17
+   },
+   {
+    "code": "COMB",
+    "pct": 0.12
+   },
+   {
+    "code": "NTB",
+    "pct": -0.16
+   },
+   {
+    "code": "DFCC",
+    "pct": -1.57
+   },
+   {
+    "code": "HNB",
+    "pct": -0.38
+   },
+   {
+    "code": "SAMP",
+    "pct": 0.0
+   },
+   {
+    "code": "NDB",
+    "pct": 0.0
+   },
+   {
+    "code": "SEYB",
+    "pct": 0.11
+   },
+   {
+    "code": "SEYB.X",
+    "pct": 1.02
+   },
+   {
+    "code": "HNB.X",
+    "pct": 0.0
+   },
+   {
+    "code": "PABC",
+    "pct": 0.99
+   },
+   {
+    "code": "CBNK",
+    "pct": 1.43
+   },
+   {
+    "code": "DIAL",
+    "pct": -0.65
+   },
+   {
+    "code": "SLTL",
+    "pct": 1.26
+   },
+   {
+    "code": "HAYC",
+    "pct": 0.57
+   },
+   {
+    "code": "GLAS",
+    "pct": 0.0
+   },
+   {
+    "code": "LLUB",
+    "pct": 0.61
+   },
+   {
+    "code": "DIPD",
+    "pct": -0.59
+   },
+   {
+    "code": "TKYO",
+    "pct": 0.24
+   },
+   {
+    "code": "JAT",
+    "pct": -0.27
+   },
+   {
+    "code": "CIC",
+    "pct": -0.36
+   },
+   {
+    "code": "CARG",
+    "pct": -0.51
+   },
+   {
+    "code": "CTHR",
+    "pct": -7.95
+   },
+   {
+    "code": "SINS",
+    "pct": -1.38
+   },
+   {
+    "code": "OSEA",
+    "pct": 1.2
+   },
+   {
+    "code": "PLR",
+    "pct": 1.11
+   },
+   {
+    "code": "JKH",
+    "pct": 0.54
+   },
+   {
+    "code": "HAYL",
+    "pct": 0.44
+   },
+   {
+    "code": "VONE",
+    "pct": 0.0
+   },
+   {
+    "code": "HHL",
+    "pct": 0.0
+   },
+   {
+    "code": "AEL",
+    "pct": -0.36
+   },
+   {
+    "code": "ACL",
+    "pct": 0.1
+   },
+   {
+    "code": "SPEN",
+    "pct": 0.0
+   },
+   {
+    "code": "RICH",
+    "pct": -1.54
+   },
+   {
+    "code": "RCL",
+    "pct": -2.05
+   },
+   {
+    "code": "BRWN",
+    "pct": -0.88
+   },
+   {
+    "code": "KCAB",
+    "pct": -1.69
+   },
+   {
+    "code": "DOCK",
+    "pct": 0.61
+   },
+   {
+    "code": "LOLC",
+    "pct": -1.46
+   },
+   {
+    "code": "LOFC",
+    "pct": 0.0
+   },
+   {
+    "code": "LFIN",
+    "pct": 0.33
+   },
+   {
+    "code": "CFIN",
+    "pct": -0.95
+   },
+   {
+    "code": "PLC",
+    "pct": 0.56
+   },
+   {
+    "code": "COCR",
+    "pct": -0.11
+   },
+   {
+    "code": "CALH",
+    "pct": 2.44
+   },
+   {
+    "code": "SFCL",
+    "pct": 0.0
+   },
+   {
+    "code": "JXG",
+    "pct": 2.08
+   },
+   {
+    "code": "VFIN",
+    "pct": 0.12
+   },
+   {
+    "code": "CDB",
+    "pct": -3.38
+   },
+   {
+    "code": "GUAR",
+    "pct": 0.0
+   },
+   {
+    "code": "MERC",
+    "pct": 0.96
+   },
+   {
+    "code": "SMOT",
+    "pct": 0.0
+   },
+   {
+    "code": "EAST",
+    "pct": 0.51
+   },
+   {
+    "code": "CINS",
+    "pct": 0.0
+   },
+   {
+    "code": "JINS",
+    "pct": 0.56
+   },
+   {
+    "code": "AAIC",
+    "pct": 0.0
+   },
+   {
+    "code": "UAL",
+    "pct": 1.46
+   },
+   {
+    "code": "GREG",
+    "pct": -2.17
+   },
+   {
+    "code": "ASIR",
+    "pct": 0.33
+   },
+   {
+    "code": "NHL",
+    "pct": 0.0
+   },
+   {
+    "code": "TJL",
+    "pct": -0.29
+   },
+   {
+    "code": "WIND",
+    "pct": -0.27
+   },
+   {
+    "code": "VLL",
+    "pct": -1.4
+   },
+   {
+    "code": "AHUN",
+    "pct": 0.24
+   },
+   {
+    "code": "PALM",
+    "pct": 0.0
+   },
+   {
+    "code": "EDEN",
+    "pct": -1.1
+   },
+   {
+    "code": "HUNA",
+    "pct": -4.26
+   },
+   {
+    "code": "KHL",
+    "pct": 0.63
+   },
+   {
+    "code": "AHPL",
+    "pct": 6.3
+   },
+   {
+    "code": "LIOC",
+    "pct": -0.4
+   },
+   {
+    "code": "PKME",
+    "pct": 0.27
+   }
+  ],
+  "world": [
+   {
+    "name": "Dow Jones",
+    "pct": -0.01,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "S&P 500",
+    "pct": 0.01,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "S&P/TSX Composite",
+    "pct": 0.72,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Ibovespa",
+    "pct": 0.23,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "pct": 0.59,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "FTSE 100",
+    "pct": 0.24,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "CAC 40",
+    "pct": 0.79,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "DAX",
+    "pct": 0.84,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Nikkei",
+    "pct": 0.47,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Hang Seng",
+    "pct": 0.25,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "CSI 300",
+    "pct": 1.06,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "S&P/ASX 200",
+    "pct": 0.32,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "KOSPI",
+    "pct": 2.06,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Nifty",
+    "pct": 0.11,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "TAIEX",
+    "pct": 0.89,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Jakarta Composite",
+    "pct": 0.4,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "FTSE/BM KLCI",
+    "pct": -0.57,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "FTSE Straits Times",
+    "pct": 0.53,
+    "asOf": "10 Dec 08:36 SL"
+   },
+   {
+    "name": "Bloomberg World",
+    "pct": 0.12,
+    "asOf": "10 Dec 08:36 SL"
+   }
+  ]
+ },
+ "calls": [],
+ "dividends": [
+  {
+   "code": "SMOT.N0000",
+   "name": "Sathosa Motors PLC",
+   "dps": 25.0,
+   "type": "First interim",
+   "price": 1702.75,
+   "yieldPct": 3.8,
+   "xd": "2026-12-15",
+   "pay": "2027-01-06"
+  }
+ ],
+ "news": [
+  {
+   "title": "ADB raises Sri Lanka's 2026 growth forecast",
+   "topic": "Economy",
+   "figure": "4.3%",
+   "text": "The ADB's December outlook lifts Sri Lanka's 2026 growth to 4.3% (4.0% in September), keeps 2027 at 4.0%, and sees inflation at 6.0% in 2026 and 5.2% in 2027. Developing Asia is expected to grow 5% in both years, with an AI-investment slowdown and energy prices the main risks."
+  },
+  {
+   "title": "HNB CEO: budget MSME push won't mean easy credit",
+   "topic": "Banking",
+   "figure": "Rs 67.7bn",
+   "text": "HNB's CEO said budget money alone won't make projects bankable and banks may tighten credit over the next year as lending grows. The 2027 budget sets aside Rs 67.7bn for interest subsidies and refinancing to unlock about Rs 174bn of cheap MSME loans (2026: about Rs 54bn backing Rs 97bn)."
+  },
+  {
+   "title": "Rs 4bn fertiliser subsidy for Maha season",
+   "topic": "Agriculture",
+   "figure": "Rs 4bn",
+   "text": "Parliament's finance committee approved a Rs 4bn supplementary estimate for the 2026/27 Maha fertiliser subsidy: Rs 30,000 per hectare for up to two hectares, paid in one instalment this time. It also considered Rs 23.403bn of extra 2026 spending."
+  },
+  {
+   "title": "$300mn logistics park tender; foreign caps to go",
+   "topic": "Ports",
+   "figure": "$300mn",
+   "text": "The government will call for bids on a $300mn multimodal logistics park, aiming to award it by end-2027, after the $392mn China Merchants–Access Engineering hub was dropped in October. The 40% foreign ownership cap on shipping agents and freight forwarders is to be removed, and ECT will be split from the SLPA as a state-owned company."
+  },
+  {
+   "title": "Mobile number portability by end-2027",
+   "topic": "Telecom",
+   "figure": "Rs 782 million",
+   "text": "All five operators (Dialog, SLT-Mobitel, Hutchison; SLT and Dialog for fixed lines) signed with a technology supplier on 7 Dec and will bear the Rs 782 million-plus cost. Mobile portability follows nine months of technical work; fixed lines within two more years. Banks and payment firms must upgrade, as prefixes will no longer identify the network."
+  },
+  {
+   "title": "Digital ID deal signed with Infosys",
+   "topic": "Technology",
+   "text": "Sri Lanka signed its delayed Unique Digital Identity agreement with India's Infosys on Wednesday, aimed at building the digital economy."
+  },
+  {
+   "title": "Brent back above $90",
+   "topic": "Energy",
+   "figure": "$90.89",
+   "text": "Oil reversed this week's dip on reports of tankers hitting mines in the Strait of Hormuz and an LNG tanker being struck; Brent traded at $90.89 and WTI at $82.38. Middle East exports were above 80% of pre-war levels in November, slightly lower than October."
+  },
+  {
+   "title": "Fed raises rates, signals more",
+   "topic": "Global markets",
+   "text": "The US Federal Reserve raised rates by a quarter point and signalled further increases next year, despite the President's calls for a cut; its chair called inflation too high."
+  }
+ ],
+ "coverage": [
+  {
+   "post": 680,
+   "kind": "text",
+   "title": "News highlights 10 Dec 2026",
+   "items": [
+    {
+     "item": "ADB growth outlook (with linked article: inflation, regional forecasts)",
+     "status": "included",
+     "source": "https://tinyurl.com/mr2jfc5n"
+    },
+    {
+     "item": "Linked ADB article: India, other South Asian country detail",
+     "status": "left-out",
+     "reason": "regional detail beyond what the summary needs; Sri Lanka and regional headline figures are kept",
+     "source": "https://tinyurl.com/mr2jfc5n"
+    },
+    {
+     "item": "Budget 2027 MSME credit (with linked article: Rs 67.7bn package)",
+     "status": "included",
+     "source": "https://tinyurl.com/524d9f72"
+    },
+    {
+     "item": "Fertiliser subsidy (with linked article: per-hectare rate, Rs 23.403bn estimate)",
+     "status": "included",
+     "source": "https://tinyurl.com/55h3m2hh"
+    },
+    {
+     "item": "Linked fertiliser page: readers' comments",
+     "status": "left-out",
+     "reason": "reader comments, not news",
+     "source": "https://tinyurl.com/55h3m2hh"
+    },
+    {
+     "item": "Logistics park EOIs and foreign ownership caps (with linked article: ECT, SLPA reform)",
+     "status": "included",
+     "source": "https://tinyurl.com/3hza9r6t"
+    },
+    {
+     "item": "Mobile number portability (with linked article: operators, timeline)",
+     "status": "included",
+     "source": "https://tinyurl.com/ysjmm8hr"
+    },
+    {
+     "item": "Infosys digital identity deal",
+     "status": "included"
+    },
+    {
+     "item": "Link for the Infosys item (tinyurl.com/ctbpvt3u)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 520: <none>",
+     "source": "https://tinyurl.com/ctbpvt3u"
+    },
+    {
+     "item": "Brent above $90 (with linked article: prices, Hormuz attacks, export levels)",
+     "status": "included",
+     "source": "https://tinyurl.com/ywp7wc76"
+    },
+    {
+     "item": "Linked oil page: price tickers for other crude grades",
+     "status": "left-out",
+     "reason": "page sidebar of other grades, not part of the story",
+     "source": "https://tinyurl.com/ywp7wc76"
+    },
+    {
+     "item": "Fed rate hike",
+     "status": "included"
+    },
+    {
+     "item": "Link for the Fed item (tinyurl.com/4dfw5t7u)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 401: HTTP Forbidden",
+     "source": "https://tinyurl.com/4dfw5t7u"
+    }
+   ]
+  },
+  {
+   "post": 681,
+   "kind": "image",
+   "title": "Bloomberg world equity indices (08:36, 10 Dec)",
+   "items": [
+    {
+     "item": "Daily % change of 19 indices",
+     "status": "included"
+    },
+    {
+     "item": "Futures, index levels, net change, AVAT, P/E, estimated P/E, dividend yield and year-to-date columns",
+     "status": "left-out",
+     "reason": "the summary keeps the daily move only; foreign index valuations aren't used on this site"
+    }
+   ]
+  },
+  {
+   "post": 682,
+   "kind": "image",
+   "title": "Dividend card: Sathosa Motors (SMOT.N)",
+   "items": [
+    {
+     "item": "Dividend per share, price, type, XD and payment dates, TTM yield",
+     "status": "included"
+    }
+   ]
+  },
+  {
+   "post": 683,
+   "kind": "pdf",
+   "title": "HNB Daily Market Update, 10 Dec 2026",
+   "items": [
+    {
+     "item": "ASPI and S&P SL20 tiles",
+     "status": "included"
+    },
+    {
+     "item": "Turnover, market cap and turnover-to-market-cap tiles",
+     "status": "included"
+    },
+    {
+     "item": "Net foreign flow (Rs and US$) tiles",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling donut",
+     "status": "included"
+    },
+    {
+     "item": "Metrics table (dividend yield, P/BV, P/E)",
+     "status": "included"
+    },
+    {
+     "item": "Top 10 momentum stocks (10 days)",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling by stock chart",
+     "status": "approx"
+    },
+    {
+     "item": "Sector heat map (page 2), tiles with printed figures",
+     "status": "included"
+    },
+    {
+     "item": "Heat-map tiles without a printed figure",
+     "status": "left-out",
+     "reason": "the tile is too small to show a % change"
+    }
+   ]
+  }
+ ]
+}
