@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "ticker": "BRWN.N0000",
+  "analysisDate": "2026-12-10",
+  "valuation": {
+    "fairValue": 73.67,
+    "buyPrice": 62.62,
+    "strongBuyPrice": 55.26,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 491.62,
+    "note": "Fair value weights each method's bear/base/bull 30/50/20 and averages four methods: a look-through sum of the parts (Browns Investments stake at this site's BIL values plus the rest at book) and price to NAV on the share's own history (both by hand), and justified P/B and residual income (computed by scripts/valuation.py at a 23.6% cost of equity). No P/E (losses), no dividend model (no dividend in the last two years' statements) and no DCF (operating cash before interest −Rs 36.1bn in 2025/26). Fair value is 0.15x NAV."
+  },
+  "models": [
+    {
+      "id": "lookthrough",
+      "name": "Sum of the parts (look-through)",
+      "bear": 68.05,
+      "base": 112.38,
+      "bull": 149.9,
+      "weighted": 106.59,
+      "comment": "By hand: 64.55% of Browns Investments (14,369.7m shares) at this site's BIL scenario values (Rs 1.56 / 2.16 / 3.02 a share, analysis of 7 Dec 2026) = Rs 14.47bn / 20.04bn / 28.01bn, plus everything else Brown owns less what the holding company owes, at book: Rs 3.86bn (owners' equity Rs 110.62bn less 64.55% of BIL's Rs 165.39bn net assets, March 2026, note 47). Bear counts the rest at nil, since the company's own trading arm lost money after its interest bill. Divided by 212.625m shares."
+    },
+    {
+      "id": "nav",
+      "name": "Price to NAV (history)",
+      "bear": 108.16,
+      "base": 137.65,
+      "bull": 167.15,
+      "weighted": 134.7,
+      "comment": "By hand: NAV Rs 491.62 (30 Sep 2026) × 0.22x / 0.28x / 0.34x. Year-end price to NAV was 0.32–0.34x from 2022 to 2025, 0.29x in March 2026 and 0.26x in September 2026; bear below the latest, bull at the top of the range. A market-relative check, not a value from the business's returns."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 20.4,
+      "base": 45.52,
+      "bull": 102.96,
+      "weighted": 49.47,
+      "comment": "Book Rs 491.62 × (ROE − growth) ÷ (cost of equity − growth): long-run ROE 2 / 4 / 7%, growth 1 / 2 / 3%, cost of equity 25.1 / 23.6 / 22.1%, so 0.04x / 0.09x / 0.21x book. Even the bull ROE is a big recovery from −15.8% now."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 1.15,
+      "base": 3.26,
+      "bull": 9.83,
+      "weighted": 3.94,
+      "comment": "Book Rs 491.62, ROE moving in a straight line from −15.8% (last twelve months, calculated) to 2 / 4 / 7% over ten years, nothing paid out, at a 25.1 / 23.6 / 22.1% cost of equity. Years of losses and the wide gap to the required return use up almost all of book: Rs 1.15 / 3.26 / 9.83."
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 25.1,
+      "base": 23.6,
+      "bull": 22.1
+    },
+    "wacc": {
+      "bear": 19.5,
+      "base": 19.3,
+      "bull": 19.1
+    },
+    "debtWeight": 87.5,
+    "shares": 212.625,
+    "netDebt": 190.4,
+    "pb": {
+      "book": 491.62,
+      "bear": {
+        "roe": 2,
+        "longRun": 1
+      },
+      "base": {
+        "roe": 4,
+        "longRun": 2
+      },
+      "bull": {
+        "roe": 7,
+        "longRun": 3
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 491.62,
+      "payout": 0,
+      "roeStart": -15.751,
+      "bear": {
+        "roe": 2,
+        "longRun": 1
+      },
+      "base": {
+        "roe": 4,
+        "longRun": 2
+      },
+      "bull": {
+        "roe": 7,
+        "longRun": 3
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "company": {
+    "name": "Brown and Company PLC",
+    "sector": "Diversified holding (trading, plantations, hotels, manufacturing)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "BRWN.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (audited, year to 31 March 2026)",
+      "Interim financial statements to 30 September 2026 (unaudited)"
+    ]
+  },
+  "price": {
+    "value": 128.0,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 September 2026, interim report p. 11",
+    "note": "BRWN isn't yet in the site's CSE price file and the CSE site couldn't be reached from this run; the daily CSE close will replace this figure. Web quotes found were from 2025 and not used. July–September 2026 range Rs 125.25–150.00; 2025/26 range Rs 142.50–210.00, close Rs 150.25 (AR p. 230)."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A holding company on top of a heavily indebted group: fair value about Rs 74 against Rs 128; avoid for now",
+    "text": "Brown & Company is the LOLC group's listed conglomerate: its own trading business (Browns tractors and harvesters, batteries, tools, agrochemicals), 58.77% of AgStar, and 64.55% of Browns Investments (BIL), which owns tea estates in Sri Lanka and East Africa, sugar in Sierra Leone, Browns hotels, Sierra Cables and more. LOLC Holdings owns 66.83%; the public 16.44%.\n\nThe businesses are improving before interest (operating result Rs 10.02bn in the six months to September 2026, up 76%), but finance costs rose 36% to Rs 29.06bn, so the owners lost Rs 10.66bn (EPS −Rs 50.14) after Rs 15.56bn in 2025/26 (−Rs 73.17). Borrowings and leases less cash are Rs 190.4bn, with a further Rs 202.4bn owed to related parties, mostly LOLC Holdings. Interest cover is 0.40x and no dividend has been paid in the last two years.\n\nAt Rs 128 the share is 0.26x NAV (Rs 491.62). It looks cheap, but most of that NAV is the BIL stake, and BIL itself is worth far less than its book (this site's fair value Rs 2.15 against Rs 11.99 book). Fair value is Rs 73.67 (bear Rs 49.44 / base Rs 74.70 / bull Rs 107.46). Buy at Rs 62.62 or lower; strong buy Rs 55.26. It fails all four business tests: category 3 (avoid for now)."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 0,
+    "outOf": 4,
+    "reason": "Losses after interest, net debt 1.8x owners' equity before Rs 202bn owed to related parties, profit only in years with one-off gains, and negative operating cash with no dividend.",
+    "assessed": "2026-12-10",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "About −16%",
+        "note": "Owners' ROE −15.8% for the twelve months to September 2026 (calculated) and −14.06% in 2025/26 (printed). The printed 32.40% for 2024/25 and 25.34% for 2021/22 came from acquisition gains (Rs 64.90bn bargain purchase in 2024/25); 3.39% in 2023/24 and −7.88% in 2022/23."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": false,
+        "value": "Rs 190.4bn vs Rs 104.5bn equity; interest cover 0.40x",
+        "note": "Borrowings (including Rs 45.2bn of related-party loans) and leases less cash: Rs 190.4bn at 30 Sep 2026, 1.82x owners' equity. A further Rs 202.4bn is owed to related parties, mostly LOLC Holdings (Rs 169.7bn at March, note 39). Interest cover 0.42x in 2025/26 (p. 1) and 0.40x (interim p. 11); current ratio 0.36x."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit",
+        "pass": false,
+        "value": "Owners' losses in 3 of the last 5 years",
+        "note": "Owners' losses in 2022/23 and 2025/26 and in H1 2026/27; 2023/24's Rs 2.38bn profit was small, and the big profits (2021/22, 2024/25) rested on acquisition and revaluation gains (ten-year summary, p. 228)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": false,
+        "value": "Operating cash −Rs 66.66bn (2025/26); no dividend",
+        "note": "Operating cash flow after interest −Rs 66.66bn in 2025/26, −Rs 6.50bn in 2024/25 and −Rs 14.14bn in H1 2026/27; even before interest it was −Rs 36.1bn in 2025/26. No dividend in the statements of changes in equity for 2024/25, 2025/26 or H1 2026/27."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 1.49,
+    "betaBasis": "Provisional. Segments weighted by net assets at 31 March 2026 (plantation 70.1%, leisure 15.1%, manufacturing and construction 8.9%, trading 5.9%; AR pp. 224–225) at Damodaran's January 2026 unlevered stand-ins (farming 0.49, hotels 0.66, building materials and specialty retail 0.90): 0.577. Relevered with group net debt including the Rs 202.4bn owed to related parties against Brown's market value plus minorities at book: D/E 2.25, beta 1.49. No verified local 5-year betas. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 25.1,
+      "base": 23.6,
+      "bull": 22.1
+    },
+    "costOfDebt": 26.71,
+    "wacc": {
+      "bear": 19.5,
+      "base": 19.3,
+      "bull": 19.1
+    },
+    "debtWeight": 87.5,
+    "asOf": "2026-12-10",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran's January 2026 sector betas (stand-ins used across this site) weighted by segment net assets, Annual Report 2025/26 pp. 224–225"
+    ],
+    "note": "Cost of equity = 8.24% + 1.49 × (4.2% + 6.08%) = 23.6%; bear +1.5, bull −1.5 points. Above the usual 12–22% range because the group carries more than twice as much debt as equity at market value. Cost of debt 26.71% = interest paid (Rs 43.70bn) ÷ average borrowings and leases (2025/26): too high because much of the interest is on related-party balances that aren't in borrowings, so it isn't a real borrowing rate. WACC 19.3% is shown but not used (no DCF)."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "none for 2025/26",
+    "source": "Annual Report 2025/26, p. 98 (statement of changes in equity: no dividend)",
+    "note": "No dividend in 2024/25, 2025/26 or the six months to September 2026; the ten-year summary has no dividend line, so earlier years weren't checked."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 491.62,
+      "unit": "Rs",
+      "note": "30 Sep 2026 (Rs 520.27 in March, Rs 470.77 in March 2025)"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.26,
+      "unit": "x",
+      "note": "At Rs 128"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, twelve months",
+      "value": -72.92,
+      "unit": "Rs",
+      "note": "To Sep 2026 (calculated); −Rs 73.17 in 2025/26"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": -15.8,
+      "unit": "%",
+      "note": "Twelve months to Sep 2026 (calculated)"
+    },
+    {
+      "id": "oper",
+      "label": "Operating result, six months",
+      "value": 10.02,
+      "unit": "Rs bn",
+      "note": "To Sep 2026; Rs 5.71bn a year earlier"
+    },
+    {
+      "id": "finance",
+      "label": "Finance costs, six months",
+      "value": 29.06,
+      "unit": "Rs bn",
+      "note": "To Sep 2026; Rs 21.40bn a year earlier"
+    },
+    {
+      "id": "debt",
+      "label": "Borrowings + leases − cash",
+      "value": 190.4,
+      "unit": "Rs bn",
+      "note": "30 Sep 2026; plus Rs 202.40bn owed to related parties"
+    },
+    {
+      "id": "cover",
+      "label": "Interest cover",
+      "value": 0.4,
+      "unit": "x",
+      "note": "Interim p. 11 (0.42x in 2025/26)"
+    },
+    {
+      "id": "bil",
+      "label": "BIL stake at market",
+      "value": 45.45,
+      "unit": "Rs bn",
+      "note": "64.55% of BIL at Rs 4.90 (CSE close 9 Dec 2026): Rs 213.76 a Brown share"
+    },
+    {
+      "id": "mcap",
+      "label": "Market value",
+      "value": 27.22,
+      "unit": "Rs bn",
+      "note": "212.625m shares at Rs 128"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Six months to September 2026 (unaudited)",
+      "text": "Revenue up 17% to Rs 86.23bn; gross profit up 73% to Rs 22.60bn and the operating result up 76% to Rs 10.02bn. Finance costs rose 36% to Rs 29.06bn, so the loss before tax widened to Rs 17.38bn. Owners' loss Rs 10.66bn (EPS −Rs 50.14, −Rs 50.39 a year earlier); Q2 −Rs 26.43 (−Rs 25.35), with Q2 finance costs up 69%."
+    },
+    {
+      "title": "Segments",
+      "text": "H1 profit before tax: plantation Rs 1.17bn (−Rs 1.29bn a year earlier), manufacturing and engineering Rs 1.57bn (Rs 0.44bn), trading Rs 1.21bn (Rs 2.96bn), leisure −Rs 6.51bn (−Rs 2.61bn), investments (the holding companies' interest bill) −Rs 14.47bn (−Rs 12.06bn). Interim p. 10."
+    },
+    {
+      "title": "Debt keeps rising",
+      "text": "Borrowings and leases less cash rose from Rs 168.6bn in March to Rs 190.4bn; overdrafts from Rs 17.53bn to Rs 28.59bn, and amounts due to related parties from Rs 182.78bn to Rs 202.40bn. Interest paid in the half: Rs 28.08bn."
+    },
+    {
+      "title": "Book value held up by currency gains",
+      "text": "NAV fell to Rs 491.62 (Rs 520.27 in March): the Rs 10.66bn loss was partly offset by Rs 5.13bn of currency translation gains on overseas assets. Q2 alone had a Rs 6.01bn translation loss for the group."
+    },
+    {
+      "title": "2025/26 full year (audited)",
+      "text": "Revenue Rs 154.39bn (+47%); owners' loss Rs 15.56bn after finance costs of Rs 46.19bn, despite Rs 9.0bn of fair value gains and a Rs 2.58bn bargain-purchase gain (profit Rs 32.43bn in 2024/25, from Rs 64.90bn of acquisition gains). Browns Agriculture (revenue Rs 19.3bn, +92%) and Sierra Cables (Rs 16bn, +70%) had record years."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25",
+      "2025/26",
+      "Last 12 months"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          25.34,
+          -7.88,
+          3.39,
+          32.4,
+          -14.06,
+          -15.8
+        ],
+        "notes": [
+          "Printed; acquisition and revaluation gains",
+          null,
+          null,
+          "Printed; Rs 64.9bn acquisition gains",
+          "Printed",
+          "To Sep 2026 (calculated)"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS (to shareholders)",
+        "unit": "Rs",
+        "values": [
+          101.54,
+          -29.3,
+          11.2,
+          152.51,
+          -73.17,
+          -72.92
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "To Sep 2026 (calculated)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year-end)",
+        "unit": "x",
+        "values": [
+          1.31,
+          null,
+          9.82,
+          1.04,
+          null,
+          null
+        ],
+        "notes": [
+          "Printed",
+          "Loss",
+          "Printed",
+          "Printed",
+          "Loss",
+          "Loss"
+        ]
+      },
+      {
+        "id": "pb",
+        "label": "Price to NAV (year-end)",
+        "unit": "x",
+        "values": [
+          0.33,
+          0.32,
+          0.33,
+          0.34,
+          0.29,
+          0.26
+        ],
+        "notes": [
+          "Rs 133.50 ÷ 400.74",
+          "Rs 119.50 ÷ 372.03",
+          "Rs 110.00 ÷ 330.12",
+          "Rs 158.25 ÷ 470.77",
+          "Rs 150.25 ÷ 520.27",
+          "Rs 128 ÷ 491.62 (Sep 2026)"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 491.62",
+      "reading": "Owners' equity at 30 September 2026. About Rs 502 a share of it is the 64.55% BIL stake at BIL's book value (March 2026), so NAV stands or falls with BIL's revalued estates and hotels. The price is 0.26x NAV, the lowest in the last five years."
+    },
+    {
+      "method": "Sum of the parts (look-through)",
+      "value": "Rs 106.59",
+      "reading": "The BIL stake at this site's BIL values (Rs 1.56 / 2.16 / 3.02 a BIL share) plus the rest of the group at book: Rs 68 / 112 / 150. At BIL's market price (Rs 4.90) the stake alone would be worth Rs 214 a Brown share, which is why the share looks cheap; the BIL analysis finds that price too high."
+    },
+    {
+      "method": "Price to NAV (history)",
+      "value": "Rs 134.70",
+      "reading": "0.22x / 0.28x / 0.34x NAV, around where the market has priced it since 2022 (0.26–0.34x). A market-relative check, not a value from the business's returns."
+    },
+    {
+      "method": "Justified P/B",
+      "value": "Rs 49.47",
+      "reading": "(ROE − growth) ÷ (cost of equity − growth) with long-run ROE 2 / 4 / 7%: 0.04x / 0.09x / 0.21x book."
+    },
+    {
+      "method": "Residual income",
+      "value": "Rs 3.94",
+      "reading": "Starting from −15.8% ROE and recovering to 2 / 4 / 7% over ten years, the losses eat almost all of book before returns turn positive, at a 23.6% required return."
+    },
+    {
+      "method": "P/E, dividends, DCF",
+      "value": "Not used",
+      "reading": "Losses, no dividends, and negative operating cash even before interest (−Rs 36.1bn in 2025/26)."
+    }
+  ],
+  "modelsNote": "Four methods, averaged; justified P/B and residual income from scripts/valuation.py, the look-through sum of the parts and price to NAV by hand. Equity-based methods because the businesses can't be valued apart from the debt that funds them: cash before interest was −Rs 36.1bn in 2025/26, and Rs 202.4bn is owed to LOLC group companies on top of Rs 190.4bn of borrowings and leases less cash. No P/E (owners' losses in 2025/26 and H1 2026/27; run-rate −Rs 72.92 a share), no dividend model (no dividend) and no DCF. Growth check: assumed 1% / 2% / 3% long-run growth; the calculator's supported rate (17.7% = 313% reinvestment rate × 5.6% return on capital) is inflated by Rs 33.95bn of working capital, much of it related-party balances, which isn't growth spending; on capex alone (Rs 11.69bn booked less Rs 8.93bn depreciation) about a quarter of capex is growth. All three scenarios are below the supported rate, the 12.24% bond yield and the 22.1–25.1% cost of equity. The 23.6% cost of equity is above the usual 12–22% because the group's debt is more than twice its equity at market value; the 26.7% cost of debt the calculator prints isn't a real borrowing rate (interest on related-party balances divided by borrowings only), and WACC isn't used.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "25.1%",
+        "base": "23.6%",
+        "bull": "22.1%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "2%",
+        "base": "4%",
+        "bull": "7%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "1%",
+        "base": "2%",
+        "bull": "3%"
+      },
+      {
+        "label": "ROE path (residual income)",
+        "bear": "−15.8% to 2% in 10 years",
+        "base": "−15.8% to 4%",
+        "bull": "−15.8% to 7%"
+      },
+      {
+        "label": "BIL value a share (look-through)",
+        "bear": "Rs 1.56, rest nil",
+        "base": "Rs 2.16, rest at book",
+        "bull": "Rs 3.02, rest at book"
+      },
+      {
+        "label": "Price to NAV (history)",
+        "bear": "0.22x",
+        "base": "0.28x",
+        "bull": "0.34x"
+      },
+      {
+        "label": "What it means",
+        "bear": "Interest keeps eating the operating gains",
+        "base": "Plantations and cables recover; related-party debt unchanged",
+        "bull": "Debt cut by asset sales or cheaper LOLC funding"
+      }
+    ],
+    "averages": {
+      "bear": 49.44,
+      "base": 74.7,
+      "bull": 107.46
+    },
+    "common": "Cost of equity from the house formula: risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 1.49 × (4.2% + 6.08% country premium). Book Rs 491.62 (30 Sep 2026); 212.625m shares; no dividends assumed. Owners' share of group figures throughout."
+  },
+  "sensitivity": {
+    "title": "Justified price to book, Rs per share (long-run growth 2%)",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "22.1%",
+      "23.6%",
+      "25.1%"
+    ],
+    "columns": [
+      "4%",
+      "7%",
+      "10%",
+      "15%"
+    ],
+    "values": [
+      [
+        48.92,
+        122.29,
+        195.67,
+        317.96
+      ],
+      [
+        45.52,
+        113.8,
+        182.08,
+        295.88
+      ],
+      [
+        42.56,
+        106.41,
+        170.26,
+        276.67
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 0
+    },
+    "note": "At a 23.6% cost of equity the Rs 128 price needs a long-run ROE of about 7.6% on today's book, against −15.8% now and owners' losses in three of the last five years."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 150,
+        "maxPrice": 73.67
+      },
+      {
+        "shares": 200,
+        "maxPrice": 62.62
+      },
+      {
+        "shares": 150,
+        "maxPrice": 55.26
+      }
+    ],
+    "averagePrice": 63.73,
+    "totalCost": 31864,
+    "note": "About Rs 31,900 in total, against Rs 64,000 for 500 shares at Rs 128. Only worth starting if the business tests improve; the first tier is at fair value.",
+    "realism": "Not realistic for now. Rs 62.62 is 51% below the price; the share traded Rs 125.25–150.00 in July–September 2026, Rs 142.50–210.00 in 2025/26, and its lowest price in five years was Rs 91.00 (2023/24). It would take a forced sale, a debt crisis or a sharp fall in BIL to get there, and the case would need rechecking then. Better to wait for the operating result to cover the interest bill."
+  },
+  "changeMyView": {
+    "higher": [
+      "Operating result above finance costs for a full year (H1 2026/27: Rs 10.02bn against Rs 29.06bn).",
+      "The LOLC Holdings balances (Rs 169.7bn at March) cut, converted to equity or repriced.",
+      "Asset sales (like the USD 57.5m Maldives resort) used to repay debt, so finance costs fall.",
+      "BIL's own value rising: East African tea back in profit and hotels improving, as management targets."
+    ],
+    "lower": [
+      "Finance costs keep rising faster than operating profit (+36% in H1; +69% in Q2).",
+      "A stronger rupee reversing the currency gains that hold up NAV (Rs 5.13bn in H1).",
+      "More debt from overdrafts or related parties (overdrafts up from Rs 17.53bn to Rs 28.59bn in six months).",
+      "A fall in BIL's share price or book value, since the BIL stake is most of Brown's NAV."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the audited 2025/26 annual report and the unaudited interim report to 30 September 2026, at the last traded price of 30 September 2026 (the site shows the latest CSE close). This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-10",
+    "source": "Annual Report 2025/26: Management Discussion and Analysis by business cluster (pp. 6–31; there is no separate Chairman's or CEO's message); progress from the interim to 30 September 2026",
+    "takeaway": "Management reports record years in agricultural machinery and cables and turnarounds in African tea, but says nothing about reducing the debt and related-party balances whose interest turns those gains into losses.",
+    "said": [
+      {
+        "text": "Browns Agriculture had its best year: revenue Rs 19.3bn (+92%), net contribution Rs 2.03bn; about 40% of the tractor and 65% of the combine harvester market",
+        "ref": "p. 8"
+      },
+      {
+        "text": "Sierra Cables had a record year: revenue about Rs 16bn (+70%), profit after tax Rs 2.5bn",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Sri Lankan plantation companies made over Rs 23.46bn of revenue and all met crop targets; Browns Plantations Kenya made about USD 1.5m profit",
+        "ref": "pp. 14, 19"
+      },
+      {
+        "text": "East African (former Lipton) estates cut their losses; USD 4m of the loss was one-off restructuring",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Browns Engineering revenue halved to Rs 2.7bn (Rs 5.6bn) in a restructuring, with operating and net losses",
+        "ref": "p. 28"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Return the East African tea business to profit in 2026/27",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Second phase of rooftop solar on 16 more factories, 15 possible hydropower sites; carbon neutrality in most tea factories by 2030",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Start granite exports from the Matugama quarry in Q2 2026/27; marble licence in Passara pending",
+        "ref": "p. 30"
+      },
+      {
+        "text": "Browns Agri Solutions to add herbicides, fungicides and seeds and set up a pest-control unit in 2026/27",
+        "ref": "p. 11"
+      },
+      {
+        "text": "Engineering restructuring to pay off in 2026/27 and 2027/28",
+        "ref": "p. 28"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Rooftop solar on 20 Sri Lankan tea factories",
+        "amount": "About Rs 660mn",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Second CTC line and more withering capacity in Rwanda",
+        "amount": "About USD 2.4m",
+        "ref": "p. 20"
+      },
+      {
+        "text": "Gasification pilots in Kenya to cut firewood use",
+        "amount": "About USD 1.5m",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Excel World entertainment park upgrade",
+        "amount": "About Rs 200mn",
+        "ref": "p. 26"
+      },
+      {
+        "text": "More radiator and plastic-moulding capacity at the manufacturing unit",
+        "amount": null,
+        "ref": "p. 7"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Return East African tea to profitability in 2026/27",
+        "result": "Plantation segment profit before tax Rs 1.17bn in H1 2026/27 against a Rs 1.29bn loss; East Africa isn't reported separately",
+        "status": "too-early",
+        "ref": "Interim p. 10"
+      },
+      {
+        "promise": "Engineering restructuring to pay off in 2026/27–2027/28",
+        "result": "Manufacturing and engineering profit before tax Rs 1.57bn in H1 against Rs 0.44bn (includes Sierra Cables)",
+        "status": "on-track",
+        "ref": "Interim p. 10"
+      },
+      {
+        "promise": "Trading businesses to keep growing after a record 2025/26 (one unit cited a strong order pipeline)",
+        "result": "Trading revenue flat at Rs 25.45bn (Rs 25.57bn) and profit before tax down to Rs 1.21bn from Rs 2.96bn in H1",
+        "status": "missed",
+        "ref": "Interim p. 10; AR p. 13"
+      },
+      {
+        "promise": "Hotels entering 2026/27 on a stronger footing (the Maldives hotel ahead of budget in Q1)",
+        "result": "Leisure loss before tax widened to Rs 6.51bn from Rs 2.61bn in H1",
+        "status": "missed",
+        "ref": "Interim p. 10; AR p. 24"
+      },
+      {
+        "promise": "Granite exports from Q2 2026/27",
+        "result": "The interim report doesn't mention it",
+        "status": "too-early",
+        "ref": "AR p. 30"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, p. 11 (top 20, directors' holdings, public holding) against the Annual Report 2025/26 list at 31 March 2026 (p. 231).",
+    "takeaway": "LOLC Holdings controls the company with 66.83% across three accounts (two pledged to banks), and group companies Engineering Services (7.80%), Masons Mixture (6.46%) and Browns Holdings (2.33%) hold most of the rest. Nothing moved among the big holders in the half; the public holds 16.44%.",
+    "groups": [
+      {
+        "name": "LOLC Holdings PLC",
+        "pct": 66.83
+      },
+      {
+        "name": "Engineering Services (Pvt) Ltd",
+        "pct": 7.8
+      },
+      {
+        "name": "Masons Mixture Ltd",
+        "pct": 6.46
+      },
+      {
+        "name": "Browns Holdings Ltd",
+        "pct": 2.33
+      },
+      {
+        "name": "Directors",
+        "pct": 0.14
+      },
+      {
+        "name": "Public",
+        "pct": 16.44
+      }
+    ],
+    "publicFloat": 16.44,
+    "publicHolders": 5656,
+    "publicHoldersPrev": 5533,
+    "directors": [
+      {
+        "name": "Mr I C Nanayakkara (Executive Chairman; via Sampath Bank PLC)",
+        "shares": 299700
+      },
+      {
+        "name": "Mr W D K Jayawardena",
+        "shares": 0
+      },
+      {
+        "name": "Mrs K U Amarasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Mr W K D T Abeyrathne",
+        "shares": 0
+      },
+      {
+        "name": "Mr Sanakan Thamotharampillai",
+        "shares": 0
+      },
+      {
+        "name": "Mr K Sundararaj",
+        "shares": 0
+      },
+      {
+        "name": "Mr Chitral Wijesinha",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "LOLC Holdings PLC (Seylan Bank PLC collateral 60,000,000; own name 52,092,103; Hatton National Bank PLC 30,000,000)",
+        "shares": 142092103,
+        "pct": 66.83,
+        "change": 0,
+        "new": false,
+        "note": "Three accounts listed as 1.1–1.3 (28.22% + 24.50% + 14.11%); same in each account as in March"
+      },
+      {
+        "name": "Engineering Services (Pvt) Limited",
+        "shares": 16588962,
+        "pct": 7.8,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Masons Mixture Limited",
+        "shares": 13732632,
+        "pct": 6.46,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 5114259,
+        "pct": 2.41,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Browns Holdings Limited",
+        "shares": 4948182,
+        "pct": 2.33,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "ACE Bonus Investments Limited",
+        "shares": 1755000,
+        "pct": 0.83,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Vyjanthi & Company Ltd",
+        "shares": 1155897,
+        "pct": 0.54,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/K.L.G.Udayananda",
+        "shares": 1119995,
+        "pct": 0.53,
+        "change": 419995,
+        "new": false,
+        "note": "700,000 in March; the same holder's own-name account (406,995 in March) is no longer in the top 20, so the shares may have been moved into this account"
+      },
+      {
+        "name": "Commercial Bank Of Ceylon PLC/S.A.Gulamhusein",
+        "shares": 716015,
+        "pct": 0.34,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC/Almas Holdings (Pvt) Ltd",
+        "shares": 488803,
+        "pct": 0.23,
+        "change": -29847,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC/Arunasalam Sithampalam",
+        "shares": 407983,
+        "pct": 0.19,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Life Ltd Participating Portfolio A/C 01",
+        "shares": 388247,
+        "pct": 0.18,
+        "change": null,
+        "new": true,
+        "note": "March listed 'Sri Lanka Insurance Corporation Ltd - Life Fund' with 394,047; possibly the same holding renamed, not confirmed"
+      },
+      {
+        "name": "Mrs. P.C Cooray",
+        "shares": 331408,
+        "pct": 0.16,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC/Sarravanan Neelakandan",
+        "shares": 310098,
+        "pct": 0.15,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Sampath Bank PLC/Ishara Chinthaka Nanayakkara",
+        "shares": 299700,
+        "pct": 0.14,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC/Dinesh Nagendra Sellamuttu",
+        "shares": 292129,
+        "pct": 0.14,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr S Vasudevan Subramaniam",
+        "shares": 240000,
+        "pct": 0.11,
+        "change": 0,
+        "new": false,
+        "note": "'Mr S. Vasudevan' in March"
+      },
+      {
+        "name": "Mr A D C G Gunawardana",
+        "shares": 220029,
+        "pct": 0.1,
+        "change": -9981,
+        "new": false
+      },
+      {
+        "name": "Mr. C.K. Sangakkara",
+        "shares": 196938,
+        "pct": 0.09,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Miss M.P. Radhakrishnan",
+        "shares": 192880,
+        "pct": 0.09,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr K.L.G. Udayananda Karagoda Loku Gamage",
+        "prevShares": 406995
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Ltd - Life Fund",
+        "prevShares": 394047
+      },
+      {
+        "name": "Mrs S.C.K.W.K.M.R.N. Kumudu Kumari Bandara",
+        "prevShares": 215000
+      }
+    ]
+  },
+  "fullText": "**Brown and Company PLC (BRWN.N0000): first analysis, 10 December 2026**\n\n**Summary.** At Rs 128 (last traded price at 30 September 2026; the CSE couldn't be reached from this run) Brown & Company is overpriced against a fair value of Rs 73.67. Buy at Rs 62.62 or lower; strong buy at Rs 55.26. It fails all four business tests (category 3, avoid for now). The share looks cheap at 0.26x NAV, but most of that NAV is a stake in Browns Investments (BIL), which is itself worth far less than its book, and the group loses money after interest.\n\n**What the business is.** The LOLC group's listed conglomerate (LOLC Holdings owns 66.83%). The company itself trades agricultural machinery (Browns Agriculture: about 40% of tractors and 65% of combine harvesters sold), batteries, tools, power and engineering products and agrochemicals; it owns 58.77% of AgStar (fertiliser) and 64.55% of Browns Investments, which holds the tea estates in Sri Lanka, Kenya, Tanzania, Rwanda and China, the former Lipton estates in East Africa, sugar in Sierra Leone, Browns hotels in Sri Lanka, the Maldives and Mauritius, and Sierra Cables. 2025/26 revenue by segment: plantation Rs 63.63bn, trading Rs 54.17bn, manufacturing and construction Rs 22.43bn, leisure Rs 15.70bn (note 46, pp. 224–225).\n\n**Latest results.** Six months to September 2026 (unaudited): revenue Rs 86.23bn (+17%), gross profit Rs 22.60bn (+73%), operating result Rs 10.02bn (Rs 5.71bn). Finance costs Rs 29.06bn (+36%), so the loss before tax was Rs 17.38bn; after a Rs 1.75bn tax credit, owners' loss Rs 10.66bn, EPS −Rs 50.14 (−Rs 50.39). By segment, plantations and manufacturing improved, trading profit fell to Rs 1.21bn (Rs 2.96bn) and leisure lost Rs 6.51bn (−Rs 2.61bn). Overdrafts rose from Rs 17.53bn to Rs 28.59bn and amounts due to related parties from Rs 182.78bn to Rs 202.40bn.\n\n2025/26 (audited): revenue Rs 154.39bn (+47%), owners' loss Rs 15.56bn (EPS −Rs 73.17) after Rs 46.19bn of finance costs, even with Rs 9.0bn of fair value gains and a Rs 2.58bn bargain-purchase gain. The 2024/25 profit of Rs 32.43bn came from Rs 64.90bn of acquisition gains.\n\n**The debt.** Borrowings (including Rs 45.2bn of related-party loans, mostly from LOLC Holdings at 12%) and leases less cash: Rs 190.4bn at 30 September 2026, 1.82x owners' equity. A further Rs 202.4bn is owed to related parties (LOLC Holdings Rs 169.7bn at March; the notes don't say how much carries interest). Interest cover 0.40x. Operating cash flow was −Rs 66.66bn in 2025/26 and −Rs 14.14bn in the half year.\n\n**Valuation.** Four methods, bear/base/bull weighted 30/50/20:\n\n- Look-through sum of the parts: 64.55% of BIL at this site's BIL values (Rs 1.56 / 2.16 / 3.02 a BIL share) plus the rest of the group at book (Rs 3.86bn; nil in the bear case): Rs 68.05 / 112.38 / 149.90, weighted Rs 106.59.\n- Price to NAV on history: 0.22x / 0.28x / 0.34x of Rs 491.62: Rs 108.16 / 137.65 / 167.15, weighted Rs 134.70.\n- Justified P/B (code): long-run ROE 2 / 4 / 7%, growth 1 / 2 / 3%, cost of equity 25.1 / 23.6 / 22.1%: Rs 20.40 / 45.52 / 102.96, weighted Rs 49.47.\n- Residual income (code): ROE from −15.8% to 2 / 4 / 7% over ten years: Rs 1.15 / 3.26 / 9.83, weighted Rs 3.94.\n\nScenario averages: bear Rs 49.44, base Rs 74.70, bull Rs 107.46. **Fair value Rs 73.67; buy Rs 62.62 (−15%); strong buy Rs 55.26 (−25%).** No P/E (losses), dividend model (no dividend) or DCF (cash before interest −Rs 36.1bn in 2025/26).\n\n**Why the share looks cheap but isn't.** At BIL's market price (Rs 4.90) Brown's stake is worth Rs 45.45bn, Rs 214 a Brown share, well above Brown's Rs 128. But BIL loses money after interest and this site values it at Rs 2.15, so the stake is worth about Rs 94 a Brown share; everything else Brown owns is worth only about Rs 18 a share at book once the holding company's own debts are taken off.\n\n**Required return.** Beta 1.49 (segments weighted by net assets, relevered on group debt against Brown's market value plus minorities at book); cost of equity 8.24% + 1.49 × 10.28% = 23.6% (bear 25.1%, bull 22.1%). Above the usual range because the group's debt is more than twice its equity. Long-run growth 1–3% stays below the 12.24% bond yield.\n\n**Growth check.** Assumed 1% / 2% / 3%; the calculator's supported 17.7% is inflated by Rs 33.95bn of working capital, much of it related-party balances. On capex alone (Rs 11.69bn booked against Rs 8.93bn depreciation) roughly a quarter of capex is growth. Growth only enters P/B and residual income, where with ROE below the cost of equity more growth lowers value.\n\n**Business tests (0 of 4).** Return on equity about −16% (fail); net debt 1.82x equity before related-party dues, interest cover 0.40x (fail); owners' losses in three of the last five years and one-off gains in the profitable ones (fail); negative operating cash and no dividend (fail).\n\n**Buy plan (500 shares).** 150 at Rs 73.67, 200 at Rs 62.62, 150 at Rs 55.26: average Rs 63.73, about Rs 31,900. Not realistic for now: the share hasn't traded below Rs 91 in five years. Wait for the operating result to cover the interest bill.\n\n**What would change the view.** Higher: operating result above finance costs; LOLC balances cut, converted or repriced; asset sales used to repay debt; East African tea back in profit. Lower: finance costs outrunning operating profit; a stronger rupee reversing translation gains; more overdraft or related-party funding; a fall in BIL's value.\n\n**Shareholders.** LOLC Holdings 66.83% (two of its three accounts pledged to Seylan Bank and HNB); group companies Engineering Services 7.80%, Masons Mixture 6.46% and Browns Holdings 2.33%; EPF 2.41%. No change among the large holders since March.\n\n**Uncertain or missing.** Price is the September last trade, not a current close. No verified local betas. The notes don't say how much of the Rs 202.4bn owed to related parties carries interest. Dividend history before 2024/25 wasn't checked (the ten-year summary has no dividend line). The look-through method depends on this site's BIL analysis of 7 December 2026."
+}
