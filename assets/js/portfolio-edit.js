@@ -96,6 +96,20 @@
     return false;
   }
 
+  /* ---- loading and remembering (used by assets/js/portfolio.js) ---- */
+  // GitHub Pages lets browsers and its servers keep a file for up to 10 minutes; a unique address skips that
+  const fresh = (url, now = Date.now()) => `${url}${url.includes("?") ? "&" : "?"}t=${now}`;
+
+  // "Remember on this device": save or forget the passphrase. `store` returns localStorage (it can throw
+  // in private modes); true when it was done.
+  function remember(store, rem, pass) {
+    try {
+      const s = store();
+      if (rem) s.setItem("pfPass", pass); else s.removeItem("pfPass");
+      return true;
+    } catch (e) { return false; }
+  }
+
   /* ---- the form ---- */
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -173,5 +187,5 @@
     return fp;
   }
 
-  root.PortfolioEdit = { command, shortCode, writeToken, fingerprint, save, waitForChange, form, send, setup, esc };
+  root.PortfolioEdit = { fresh, remember, command, shortCode, writeToken, fingerprint, save, waitForChange, form, send, setup, esc };
 })(typeof window !== "undefined" ? window : globalThis);

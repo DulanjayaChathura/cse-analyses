@@ -27,7 +27,7 @@
   let index, prices, aspi, bond, sealed, yearEnd;
   try {
     [index, prices, aspi, bond, sealed, yearEnd] = await Promise.all([App.load("data/index.json"), App.loadOptional("data/prices.json", {}),
-      App.loadOptional("data/aspi.json", {}), App.loadOptional("data/bond.json", {}), App.loadOptional("data/portfolio.enc.json", null), App.loadOptional("data/year-end.json", {})]);
+      App.loadOptional("data/aspi.json", {}), App.loadOptional("data/bond.json", {}), App.loadOptional(window.PortfolioEdit ? window.PortfolioEdit.fresh("data/portfolio.enc.json") : "data/portfolio.enc.json", null), App.loadOptional("data/year-end.json", {})]);
   } catch (e) { root.innerHTML = `<p class="error">The data couldn't be loaded.</p>`; return; }
   const byCode = new Map(index.companies.map((c) => [c.ticker, c]));
 
@@ -49,7 +49,17 @@
   });
   const EXAMPLE = { example: true, trades: EXAMPLE_TRADES, divs: EXAMPLE_DIVS };
   let PASS = null;   // kept only in this page's memory, to save changes (assets/js/portfolio-edit.js)
-  const open = async (pass) => { const data = await unlock(pass); PASS = pass; render(fromStore(data)); };
+  // Unlock, remember (when asked) as soon as the passphrase is known to work, then draw. Only a wrong
+  // passphrase fails the unlock; a problem drawing the page is shown as what it is.
+  const open = async (pass, rem) => {
+    const data = await unlock(pass);
+    PASS = pass;
+    if (rem !== undefined && window.PortfolioEdit) window.PortfolioEdit.remember(() => localStorage, rem, pass);
+    try { render(fromStore(data)); } catch (err) {
+      console.error(err);
+      root.innerHTML = `<p class="error">Your portfolio unlocked, but the page couldn't be drawn (${App.esc(err.message)}). Reload the page; if it keeps happening, tell Claude.</p>`;
+    }
+  };
 
   function lockScreen(msg) {
     sub.textContent = "Locked · your portfolio is encrypted";
@@ -68,17 +78,11 @@
       const pass = f.querySelector(".pf-pass").value, rem = f.querySelector(".pf-rem").checked;
       f.querySelector(".pf-go").textContent = "Unlocking…";
       try {
-        await open(pass);
-        try { if (rem) localStorage.setItem("pfPass", pass); else localStorage.removeItem("pfPass"); } catch (err) { /* storage off */ }
+        await open(pass, rem);
       } catch (err) { lockScreen("That passphrase doesn't unlock it. Try again."); }
     });
   }
 
-  if (sealed && new URLSearchParams(location.search).get("example") === null) {
-    let saved = null; try { saved = localStorage.getItem("pfPass"); } catch (e) { /* storage off */ }
-    if (saved) { try { await open(saved); } catch (e) { lockScreen("The saved passphrase no longer works."); } }
-    else lockScreen();
-  } else render(EXAMPLE);
 
   /* ---- changing it from the page (assets/js/portfolio-edit.js) ---- */
   const canEdit = () => PASS && window.PortfolioEdit && App.STARS_URL;
@@ -125,7 +129,7 @@
   }
   // after a save: watch for the new portfolio file, then unlock it again and redraw
   async function refreshWhenSaved() {
-    const load = () => fetch(`data/portfolio.enc.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null));
+    const load = () => fetch(window.PortfolioEdit.fresh("data/portfolio.enc.json"), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null));
     const before = sealed && sealed.data;
     if (await window.PortfolioEdit.waitForChange(load, before)) {
       sealed = await load();
@@ -383,4 +387,12 @@
     lock.querySelector("button").addEventListener("click", () => { try { localStorage.removeItem("pfPass"); } catch (e) { /* off */ } lockScreen(); });
   }
   }
+
+  // Start: after everything above is defined (render uses canEdit and the other helpers; running this
+  // earlier made a remembered passphrase fail and the page ask for it every time).
+  if (sealed && new URLSearchParams(location.search).get("example") === null) {
+    let saved = null; try { saved = localStorage.getItem("pfPass"); } catch (e) { /* storage off */ }
+    if (saved) { try { await open(saved); } catch (e) { lockScreen("The saved passphrase no longer works."); } }
+    else lockScreen();
+  } else render(EXAMPLE);
 })();

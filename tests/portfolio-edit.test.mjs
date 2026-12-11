@@ -89,3 +89,20 @@ test("changing a trade becomes /edit with its number", () => {
   assert.match(PE.command({ kind: "div", code: "DIAL", dps: 1, xd: "2026-01-01", edit: 2 }).error, /Only a buy or a sale/);
   assert.match(PE.command({ kind: "buy", code: "DIAL", shares: 1, price: 1, edit: "x" }).error, /no number/);
 });
+
+test("fresh: a unique address, so a reload never gets an old copy of the portfolio", () => {
+  assert.equal(PE.fresh("data/portfolio.enc.json", 123), "data/portfolio.enc.json?t=123");
+  assert.equal(PE.fresh("data/x.json?a=1", 5), "data/x.json?a=1&t=5");
+  assert.match(PE.fresh("data/portfolio.enc.json"), /\?t=\d{13}$/);
+});
+
+test("remember: saves or forgets the passphrase, and survives storage being off", () => {
+  const box = new Map();
+  const store = { setItem: (k, v) => box.set(k, v), removeItem: (k) => box.delete(k) };
+  assert.equal(PE.remember(() => store, true, "secret"), true);
+  assert.equal(box.get("pfPass"), "secret");
+  assert.equal(PE.remember(() => store, false, "secret"), true);
+  assert.equal(box.has("pfPass"), false);
+  assert.equal(PE.remember(() => { throw new Error("private mode"); }, true, "secret"), false);
+  assert.equal(PE.remember(() => ({ setItem() { throw new Error("full"); } }), true, "secret"), false);
+});
