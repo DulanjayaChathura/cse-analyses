@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ticker": "HNB.N0000",
-  "analysisDate": "2026-11-16",
+  "analysisDate": "2026-12-11",
   "company": {
     "name": "Hatton National Bank PLC",
     "sector": "Banking",
@@ -27,20 +27,20 @@
     ]
   },
   "price": {
-    "value": 399.75,
-    "date": "2026-11-16",
+    "value": 398.0,
+    "date": "2026-12-11",
     "source": "CSE closing price",
-    "note": "Non-voting Rs 346.25. Closed Rs 384.00 (non-voting Rs 327.00) on 30 September 2026; 2026 range to September Rs 377.00–460.00 (non-voting Rs 314.50–404.00)."
+    "note": "Non-voting Rs 343.50. Closed Rs 384.00 (non-voting Rs 327.00) on 30 September 2026; 2026 range to September Rs 377.00–460.00 (non-voting Rs 314.50–404.00)."
   },
   "summary": {
     "verdict": "buy",
-    "headline": "Fair value Rs 448: the non-voting share at Rs 346.25 is a buy; the voting share at Rs 399.75 is fair, buy it at Rs 381 or lower",
-    "text": "Hatton National Bank (HNB.N0000 voting, HNB.X0000 non-voting) is one of Sri Lanka's strongest private banks, and it is growing fast: loans up 20.7% in nine months, net interest income up 24% and fees up 25%. But profit hasn't followed, because provisions are a charge again (Rs 6.6bn for the group, against a Rs 6.9bn write-back a year earlier): group profit for the nine months to September 2026 fell 3% to Rs 32.4bn (EPS Rs 56.11), and group return on equity is about 13.9% (bank 15.7%). I now value it at about Rs 448 a share (Rs 351 before). Most of the rise comes from the house cost of equity of 16.5% (beta 0.80), which replaces the 18% I set by hand; the rest from a higher NAV (Rs 554.63). I cut the long-run ROE a point to 13 / 15 / 17%. Buy price Rs 381, strong buy Rs 336. The voting share at Rs 399.75 is about 11% below fair value but above the buy price. The non-voting share at Rs 346.25 has the same dividends and profit share, sits below the buy price and only 3% above the strong-buy price: that is the one to buy. Watch capital: CET1 fell to 14.26% from 16.85% as loans grew."
+    "headline": "Fair value Rs 451: the non-voting share at Rs 343.50 is a buy; the voting share at Rs 398 is fair, buy it at Rs 383 or lower",
+    "text": "Hatton National Bank (HNB.N0000 voting, HNB.X0000 non-voting) is one of Sri Lanka's strongest private banks and is growing fast: loans up 20.7% in nine months, net interest income up 24% and fees up 25%. Profit hasn't followed, because provisions are a charge again (Rs 6.6bn for the group, against a Rs 6.9bn write-back a year earlier): group profit for the nine months to September 2026 fell 3% to Rs 32.4bn (EPS Rs 56.11), and group return on equity for the last twelve months is 15.2% (bank 15.7%). I value it at about Rs 451 a share (Rs 448 before): this rebuild from the same four reports changes almost nothing, except that the residual income method now starts from the code-worked twelve-month ROE of 15.2% instead of my earlier 13.9% estimate. Buy price Rs 383, strong buy Rs 338. The voting share at Rs 398.00 is 12% below fair value but above the buy price. The non-voting share at Rs 343.50 gets the same dividends and profit, sits below the buy price and less than 2% above the strong-buy price: that is the one to buy. Watch capital: CET1 fell to 14.26% from 16.85% as loans grew."
   },
   "valuation": {
-    "fairValue": 448,
-    "buyPrice": 381,
-    "strongBuyPrice": 336,
+    "fairValue": 450.88,
+    "buyPrice": 383.25,
+    "strongBuyPrice": 338.16,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -51,13 +51,13 @@
       "bull": 20
     },
     "nav": 554.63,
-    "note": "Fair value weights the bear/base/bull averages of the four methods 30/50/20 (Rs 448.1, about 0.81x group NAV). It applies to both share classes, which have the same rights to profit and dividends."
+    "note": "Fair value weights the bear/base/bull values of four methods 30/50/20 and averages them (about 0.81x group NAV), all worked by scripts/valuation.py from modelInputs. It applies to both share classes, which have the same rights to profit and dividends."
   },
   "dividend": {
     "perShare": 20.0,
     "label": "final for 2025 (Rs 15 cash, Rs 5 scrip)",
-    "source": "Annual report 2025, p. 332",
-    "note": "Paid once a year after the annual results; no interim declared for 2026."
+    "source": "Annual Report 2025, income statement (PDF p. 334)",
+    "note": "Paid once a year after the annual results; no interim declared for 2026 in the reports to September."
   },
   "keyMetrics": [
     {
@@ -72,21 +72,21 @@
       "label": "Price to NAV",
       "value": 0.72,
       "unit": "x",
-      "note": "Non-voting 0.62x; passes your NAV rule"
+      "note": "Non-voting 0.62x"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
       "value": 4.9,
       "unit": "x",
-      "note": "Trailing group EPS Rs 81.35"
+      "note": "Trailing group EPS Rs 81.35 (code-worked)"
     },
     {
       "id": "roe",
-      "label": "Return on equity (9M 2026)",
-      "value": 13.9,
+      "label": "Return on equity (12 months to Sep 2026)",
+      "value": 15.2,
       "unit": "%",
-      "note": "Group, annualised; bank 15.74%"
+      "note": "Group, on average equity (code-worked); bank 15.74% annualised"
     },
     {
       "id": "dividendYield",
@@ -100,7 +100,7 @@
       "label": "Payout ratio",
       "value": 24,
       "unit": "%",
-      "note": "Of 2025 group profit, including the scrip"
+      "note": "Of 2025 group EPS, including the scrip"
     },
     {
       "id": "nim",
@@ -133,24 +133,24 @@
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 225,
+      "value": 223,
       "unit": "Rs bn",
-      "display": "~Rs 225bn",
+      "display": "~Rs 223bn",
       "note": "Both share classes"
     }
   ],
   "highlights": [
     {
       "title": "Nine months to September 2026 (unaudited)",
-      "text": "Group profit attributable fell 3.2% to Rs 32.4bn and group EPS to Rs 56.11 from Rs 57.99; Q3 down 4.6%. The bank alone earned Rs 33.0bn, up 4.8%."
+      "text": "Group profit attributable fell 3.2% to Rs 32.4bn and group EPS to Rs 56.11 from Rs 57.99; Q3 EPS Rs 18.24 against Rs 19.12. The bank alone earned Rs 33.0bn, up 4.8%."
     },
     {
       "title": "Strong growth, eaten by provisions",
-      "text": "Bank net interest income rose 23.6% (margin 4.50%) and fees 25.4%. Impairment was a Rs 5.3bn charge at the bank against a Rs 7.5bn write-back a year earlier, so group pre-tax profit was flat. A Q3 trading loss of Rs 8.8bn was largely offset by exchange gains in other income."
+      "text": "Bank net interest income rose 23.6% (margin 4.50%) and fees 25.4%. Impairment was a Rs 5.3bn charge at the bank against a Rs 7.5bn write-back a year earlier, so group pre-tax profit was flat. A Q3 trading loss of Rs 9.0bn (group) was largely offset by exchange gains in other income."
     },
     {
       "title": "Loans and asset quality",
-      "text": "Gross loans up Rs 313.5bn (20.7%) to Rs 1.83tn in nine months; deposits up 12.8% to Rs 2.21tn. Net Stage 3 steady at 1.09%, coverage 73.5%."
+      "text": "Gross loans up Rs 313.5bn (20.7%) to Rs 1.83tn in nine months; deposits up 12.8% to Rs 2.21tn, CASA 32.0% (35.3% at end-2025). Net Stage 3 steady at 1.09%, gross down to 4.12%, coverage 73.5%."
     },
     {
       "title": "Capital is tightening",
@@ -177,15 +177,15 @@
           11.5,
           18.39,
           16.87,
-          13.9
+          15.2
         ],
         "notes": [
           "Not in the reports read",
           "Not in the reports read",
-          null,
+          "Strategy scorecard, Annual Report 2025",
           "Helped by provision write-backs",
           "Helped by provision write-backs",
-          "9M 2026, annualised"
+          "Twelve months to September 2026, code-worked"
         ]
       },
       {
@@ -219,7 +219,7 @@
           4.16,
           4.2,
           4.79,
-          4.91
+          4.89
         ],
         "notes": [
           "Year-end",
@@ -227,7 +227,7 @@
           "Year-end",
           "Year-end",
           "Year-end",
-          "Trailing, at Rs 399.75"
+          "Trailing, at Rs 398.00"
         ]
       },
       {
@@ -248,7 +248,7 @@
           "Year-end",
           "Year-end",
           "Year-end",
-          "At Rs 399.75"
+          "At Rs 398.00"
         ]
       }
     ]
@@ -257,12 +257,12 @@
     {
       "method": "NAV",
       "value": "Rs 554.63",
-      "reading": "Group NAV per share at 30 September 2026 (bank Rs 500.83). The voting share is at 0.72x and the non-voting at 0.62x, so both pass your NAV rule."
+      "reading": "Group NAV per share at 30 September 2026 (bank Rs 500.83). The voting share is at 0.72x and the non-voting at 0.62x."
     },
     {
       "method": "Return on equity",
-      "value": "13.9% group / 15.7% bank",
-      "reading": "Nine months of 2026, annualised. Group 16.9% in 2025 and 18.4% in 2024, helped by provision write-backs; 11.5% in 2023."
+      "value": "15.2% group / 15.7% bank",
+      "reading": "Group: twelve months to September 2026 on average equity (code-worked). 16.9% in 2025 and 18.4% in 2024, helped by provision write-backs; 11.5% in 2023."
     },
     {
       "method": "P/E",
@@ -272,7 +272,7 @@
     {
       "method": "Dividends",
       "value": "5.0% yield",
-      "reading": "Rs 20 for 2025: Rs 15 cash and Rs 5 in new shares. Cash alone is 3.8% (4.3% on the non-voting share)."
+      "reading": "Rs 20 for 2025: Rs 15 cash and Rs 5 in new shares. Cash alone is 3.8% (4.4% on the non-voting share)."
     },
     {
       "method": "Required return",
@@ -294,11 +294,11 @@
     {
       "id": "pb",
       "name": "Justified price to book",
-      "bear": 341.3,
+      "bear": 341.31,
       "base": 475.4,
-      "bull": 693.3,
-      "weighted": 478.8,
-      "comment": "(Long-run ROE − growth) ÷ (cost of equity − growth) × group NAV Rs 554.63: 0.62x / 0.86x / 1.25x book, with ROE 13% / 15% / 17% and growth 5% / 6% / 7%."
+      "bull": 693.29,
+      "weighted": 478.75,
+      "comment": "(Long-run ROE − growth) ÷ (cost of equity − growth) × group NAV Rs 554.63: 0.62x / 0.86x / 1.25x book, with ROE 13% / 15% / 17% and growth 5% / 6% / 7%. The voting price implies a long-run ROE of about 13.5%."
     },
     {
       "id": "pe",
@@ -307,28 +307,28 @@
       "base": 462.0,
       "bull": 598.0,
       "weighted": 450.5,
-      "comment": "2027 group EPS Rs 74 / 84 / 92 × 4.5 / 5.5 / 6.5. Base is about the Rs 81–83 run-rate plus 2027 growth; the bear case is 9–11% below it because the trailing figure includes Q4 2025's provision write-back. P/Es are a little above the 2.8–4.8x year-ends of 2021–2025 and below the justified 5.0x / 6.1x / 7.9x."
+      "comment": "2027 group EPS Rs 74 / 84 / 92 × 4.5 / 5.5 / 6.5. Base is 3% above the Rs 81.35 trailing run-rate; the bear case is 9% below it because the trailing year includes Q4 2025's provision write-back. P/Es are a little above the 2.8–4.8x year-ends of 2021–2025 and below the justified 4.7x / 5.7x / 7.4x."
     },
     {
       "id": "ddm",
       "name": "Dividend model",
-      "bear": 264.4,
-      "base": 410.8,
-      "bull": 657.4,
-      "weighted": 416.2,
-      "comment": "24% of EPS paid (as for 2025, counting the scrip) for five years while profit grows 6% / 9% / 12% (supported 12.8%), then the payout rises to 1 − growth ÷ ROE (62% / 60% / 59%) at 5% / 6% / 7% growth. The cash dividend alone (Rs 15) would give less."
+      "bear": 265.23,
+      "base": 410.15,
+      "bull": 657.05,
+      "weighted": 416.05,
+      "comment": "Next year's dividend Rs 18 / 20 / 22 (about 24% of 2027 EPS, as for 2025 counting the scrip), growing 6% / 9% / 12% for five years (supported 12.8%), then 5% / 6% / 7% with the payout rising to 1 − growth ÷ ROE (62% / 60% / 59%). The cash dividend alone (Rs 15) would give less."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 276.0,
-      "base": 436.0,
-      "bull": 730.8,
-      "weighted": 447.0,
-      "comment": "Used instead of a cash-flow DCF, which doesn't suit a bank. Book Rs 554.63 plus profit above the cost of equity: group ROE 13% flat / 14.5%→15% / 16%→17% over ten years, 24% payout, then the excess return grows at the long-run rate."
+      "bear": 302.21,
+      "base": 449.19,
+      "bull": 714.77,
+      "weighted": 458.21,
+      "comment": "Used instead of a cash-flow DCF, which doesn't suit a bank. Book Rs 554.63 plus profit above the cost of equity: group ROE moves in a straight line from 15.2% (trailing, code-worked) to 13% / 15% / 17% over ten years, 24% payout, then the excess return grows at 5% / 6% / 7%."
     }
   ],
-  "modelsNote": "A bank's cash flows are mostly lending and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, alongside P/E and dividends, all at the 16.5% cost of equity (18.0% / 15.0% bear / bull). Growth check: assumed 6% / 9% / 12% a year for the next five years against 12.8% supported (76% of profit kept × 16.9% group ROE in 2025); all within 2 points. Long-run growth 5–7% stays below the 12.24% bond yield and needs 38–41% of profit kept.",
+  "modelsNote": "A bank's cash flows are mostly lending and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, with P/E and dividends, all at the 16.5% cost of equity (18.0% / 15.0% bear / bull) and all worked by scripts/valuation.py. Growth check: assumed 6% / 9% / 12% a year for the next five years against 12.8% supported (76% of profit kept × 16.9% group ROE in 2025); all within 2 points. Long-run growth 5–7% stays below the 12.24% bond yield and needs 38–41% of profit kept.",
   "scenarios": {
     "assumptions": [
       {
@@ -345,12 +345,12 @@
       },
       {
         "label": "Return on equity path (residual income)",
-        "bear": "13% flat",
-        "base": "14.5% rising to 15%",
-        "bull": "16% rising to 17%"
+        "bear": "15.2% → 13%",
+        "base": "15.2% → 15%",
+        "bull": "15.2% → 17%"
       },
       {
-        "label": "Profit growth, next five years",
+        "label": "Profit and dividend growth, next five years",
         "bear": "6%",
         "base": "9%",
         "bull": "12%"
@@ -368,16 +368,22 @@
         "bull": "92 × 6.5"
       },
       {
-        "label": "Payout",
-        "bear": "24%, then 62%",
-        "base": "24%, then 60%",
-        "bull": "24%, then 59%"
+        "label": "Next year's dividend",
+        "bear": "Rs 18",
+        "base": "Rs 20",
+        "bull": "Rs 22"
+      },
+      {
+        "label": "Payout after five years",
+        "bear": "62%",
+        "base": "60%",
+        "bull": "59%"
       }
     ],
     "averages": {
-      "bear": 303.7,
-      "base": 446.1,
-      "bull": 669.9
+      "bear": 310.44,
+      "base": 449.19,
+      "bull": 665.78
     },
     "common": "Cost of equity from the house formula (risk-free 8.24% + beta 0.80 × 10.28% equity premium). 2026 group EPS about Rs 77 (Rs 56.11 for nine months); 2027 assumes loans keep growing and provisions stay at a normal charge. Per-share figures use 577.32mn shares (voting and non-voting together)."
   },
@@ -397,33 +403,33 @@
     ],
     "values": [
       [
-        405.8,
-        543.6,
-        704.7
+        432.8,
+        559.6,
+        702.6
       ],
       [
-        329.0,
-        436.0,
-        560.9
+        351.6,
+        449.2,
+        559.2
       ],
       [
-        273.4,
-        358.6,
-        457.7
+        292.9,
+        369.8,
+        456.3
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "The voting share's Rs 399.75 is near a 16.5% cost of equity with ROE settling at 14%; at the old 18% cost of equity the base case would be about Rs 359."
+    "note": "Long-run growth 6%, ROE starting at 15.2%. The voting share's Rs 398 sits between a 13% and a 15% long-run ROE at the 16.5% cost of equity."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 381
+        "maxPrice": 383
       },
       {
         "shares": 150,
@@ -431,17 +437,17 @@
       },
       {
         "shares": 150,
-        "maxPrice": 336
+        "maxPrice": 338
       }
     ],
-    "averagePrice": 361.2,
-    "totalCost": 180600,
-    "note": "About Rs 180,600 in total. The prices apply to either share class; the non-voting share already meets the first two tiers.",
-    "realism": "The non-voting share at Rs 346.25 is below the first two tiers; the third needs a 3% fall, and it traded at Rs 314.50 in Q3 2026 (2026 range Rs 314.50–404.00). The voting share at Rs 399.75 needs about 5% for the first tier (2026 low Rs 377.00) and 16% for the strong-buy price, which it hasn't reached this year."
+    "averagePrice": 362.6,
+    "totalCost": 181300,
+    "note": "About Rs 181,300 in total. The prices apply to either share class; the non-voting share already meets the first two tiers.",
+    "realism": "The non-voting share at Rs 343.50 is below the first two tiers; the third needs a 1.6% fall, and it traded at Rs 314.50 in Q3 2026 (2026 range to September Rs 314.50–404.00). The voting share at Rs 398.00 needs about a 4% fall for the first tier (2026 low Rs 377.00) and 15% for the strong-buy price, which it hasn't reached this year."
   },
   "changeMyView": {
     "higher": [
-      "Group ROE back above 15% with provisions at a normal level.",
+      "Group ROE back above 15% for a full year with provisions at a normal level.",
       "Q4 2026 results showing group profit growing again.",
       "The net interest margin holding near 4.5% while loans keep growing.",
       "A larger cash dividend (more than Rs 15) for 2026.",
@@ -452,7 +458,7 @@
       "Capital falling further (total capital 16.59% against 13.5%), leading to more scrip dividends or a rights issue.",
       "More trading losses not offset by exchange gains.",
       "Higher taxes on banks.",
-      "Deposit costs rising faster than loan rates."
+      "Deposit costs rising faster than loan rates (CASA already down to 32.0% from 35.3%)."
     ]
   },
   "quality": {
@@ -460,35 +466,35 @@
     "passed": 4,
     "outOf": 4,
     "reason": "Still a good bank, but thinner on two tests: ROE is near the 15% line and capital headroom is shrinking.",
-    "assessed": "2026-11-16",
+    "assessed": "2026-12-11",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": true,
-        "value": "About 16% (bank)",
-        "note": "Bank 15.7% for 9M 2026 (annualised), 18.1% in 2025, 19.9% in 2024; group 13.9%, 16.9%, 18.4%. 9–12% in 2021–2023. A borderline pass: it fails if the group stays under 15% for 2026."
+        "value": "About 15–16%",
+        "note": "Group 15.2% for the twelve months to September 2026 (code-worked), 16.87% in 2025, 18.39% in 2024; bank 15.74% annualised for 9M 2026, 18.11% in 2025. 9–12% in 2021–2023 (bank). A borderline pass: it fails if group ROE ends 2026 below 15%."
       },
       {
         "id": "debt",
         "label": "Net debt no more than equity",
         "pass": true,
         "value": "Above minimums",
-        "note": "A bank, so judged on capital: CET1 14.26% (minimum 8.0%), total capital 16.59% (minimum 13.5%), leverage 6.97%. Down from 16.85% / 19.95% at end-2025 as loans grew 21%."
+        "note": "A bank, so judged on capital: CET1 14.26% (minimum 8.0%), total capital 16.59% (minimum 13.5%), leverage 6.97% (minimum 3%). Down from 16.85% / 19.95% at end-2025 as loans grew 21%."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year",
-        "note": "Profit in every year of the ten-year record, including the 2022 crisis. 2024–2025 were lifted by write-backs; 2026 shows the normal level, about Rs 77 of EPS."
+        "note": "Bank profit in every year of the ten-year summary, including the 2022 crisis. 2024–2025 were lifted by write-backs (2024 also had a Rs 49.5bn loss on the sovereign bond exchange); 2026 shows the normal level, about Rs 77 of EPS."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": true,
         "value": "3.8% cash yield",
-        "note": "Rs 15 cash plus Rs 5 in shares for 2025 (Rs 8.5bn paid in cash in 2026); a bank keeps most profit to fund loans."
+        "note": "Rs 15 cash plus Rs 5 in shares for 2025 (Rs 8.5bn paid in cash in 2026); a dividend every year of the decade. A bank keeps most profit to fund loans."
       }
     ]
   },
@@ -506,9 +512,9 @@
     "costOfDebt": null,
     "wacc": null,
     "debtWeight": null,
-    "asOf": "2026-11-16",
+    "asOf": "2026-12-11",
     "sources": [
-      "10-year rupee bond 12.24%: Cbonds (13 Oct 2026)",
+      "10-year rupee bond 12.24%: research/market-inputs.json (Cbonds, 13 Oct 2026)",
       "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
       "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
       "Beta: web-search extracts of Damodaran's sector betas (January 2026), StockAnalysis, TradingView and Simply Wall St (16 Nov 2026)"
@@ -516,7 +522,416 @@
     "note": "Cost of equity = 8.24% + 0.80 × (4.2% + 6.08%) = 16.5%; bear +1.5, bull −1.5 points. No WACC: a bank's debt is its raw material, so it is valued on equity (P/B, P/E, dividends, residual income)."
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2025 annual report and the 2026 interim reports. The interim figures are unaudited, and the price is from 2026-11-16 (CSE closing price), so check it before ordering. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025 annual report and the 2026 interim reports. The interim figures are unaudited, and the price is from 2026-12-11 (CSE closing price), so check it before ordering. This is analysis, not personal financial advice."
   },
-  "fullText": "Summary: Hatton National Bank (HNB.N0000 voting, HNB.X0000 non-voting) is one of Sri Lanka's strongest private banks, and it is growing fast: loans up 20.7% in nine months, net interest income up 24% and fees up 25%. But profit hasn't followed, because provisions are a charge again (Rs 6.6bn for the group, against a Rs 6.9bn write-back a year earlier): group profit for the nine months to September 2026 fell 3% to Rs 32.4bn (EPS Rs 56.11), and group return on equity is about 13.9% (bank 15.7%). I now value it at about Rs 448 a share (Rs 351 before). Most of the rise comes from the house cost of equity of 16.5% (beta 0.80), which replaces the 18% I set by hand; the rest from a higher NAV (Rs 554.63). I cut the long-run ROE a point to 13 / 15 / 17%. Buy price Rs 381, strong buy Rs 336. The voting share at Rs 399.75 is about 11% below fair value but above the buy price. The non-voting share at Rs 346.25 has the same dividends and profit share, sits below the buy price and only 3% above the strong-buy price: that is the one to buy. Watch capital: CET1 fell to 14.26% from 16.85% as loans grew.\n\nPrice and key figures\nPrice: Rs 399.75 voting and Rs 346.25 non-voting (CSE close, 16 November 2026). On 30 September 2026 they closed at Rs 384.00 and Rs 327.00. 2026 range to September: voting Rs 377.00–460.00, non-voting Rs 314.50–404.00.\nNine months to 30 September 2026 (unaudited): group profit attributable Rs 32.4bn, down 3.2%; group EPS Rs 56.11 against Rs 57.99. Q3 alone Rs 10.5bn (EPS Rs 18.24), down 4.6%. The bank alone earned Rs 33.0bn, up 4.8%.\nWhat drove it: bank net interest income up 23.6% to Rs 85.5bn (margin 4.50% against 4.26% for 2025), net fees up 25.4% to Rs 20.6bn, total operating income up 23% to Rs 112.7bn. Q3 showed an Rs 8.8bn trading loss at the bank, offset by Rs 7.3bn of other operating income (mostly exchange gains), so read the two together. Costs up 13.6%; cost to income 36.1%. Against that, impairment was a Rs 5.3bn charge at the bank (group Rs 6.6bn), against a Rs 7.5bn write-back a year earlier: that swing of about Rs 13bn is why profit is flat while the business grows. Group pre-tax profit was flat (−0.2%).\nBalance sheet: gross loans Rs 1.83tn, up Rs 313.5bn (20.7%) since December; deposits Rs 2.21tn, up 12.8%; CASA 32.0%. Net Stage 3 1.09% (gross 4.12%, coverage 73.5%). CET1 14.26% (16.85% at end-2025), total capital 16.59% against a 13.5% minimum; Rs 8.1bn of subordinated debt was repaid. Liquidity coverage 165% (228% at end-2025).\nTrack record (group): EPS Rs 33.27 (2021), 26.81 (2022), 39.82 (2023), 76.14 (2024), 83.23 (2025), adjusted for the share count. Group ROE 11.5% (2023), 18.4% (2024), 16.9% (2025); bank ROE 12.1%, 9.0%, 11.8%, 19.9%, 18.1% for 2021–2025. 2024–2025 were lifted by provision write-backs (Rs 78bn in 2024, partly offset by a Rs 49.5bn loss on the sovereign bond exchange; Rs 8.4bn in 2025).\nDividends: Rs 20 for 2025 (Rs 15 cash, Rs 5 scrip), Rs 15 cash for 2024; about 24% of group profit.\nNAV: group Rs 554.63 per share at 30 September 2026 (bank Rs 500.83). Voting share at 0.72x, non-voting at 0.62x.\n\nRequired return\nCost of equity 16.5% (bear 18.0%, bull 15.0%) = risk-free 8.24% + beta 0.80 × (4.2% mature-market premium + 6.08% country premium). Beta 0.80 is the higher of Damodaran's money-center bank beta (0.70) and the median of three local betas (0.65, 0.80, 0.84), all from web-search extracts, so it is provisional until January. No WACC: a bank's debt is its raw material.\n\nValuation (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 341.3 | 475.4 | 693.3 | 478.8\nP/E method | 333.0 | 462.0 | 598.0 | 450.5\nDividend model | 264.4 | 410.8 | 657.4 | 416.2\nResidual income | 276.0 | 436.0 | 730.8 | 447.0\nAverage | 303.7 | 446.1 | 669.9 | 448\nFair value Rs 448 (weights 30/50/20, about 0.81x group NAV), buy price Rs 381 (15% below), strong buy Rs 336 (25% below).\n\nAssumptions\nCost of equity 18.0% / 16.5% / 15.0%; long-run group ROE 13% / 15% / 17% (one point lower than before); ROE path 13% flat / 14.5%→15% / 16%→17%; profit growth for five years 6% / 9% / 12%; long-run growth 5% / 6% / 7%; 2027 EPS Rs 74 / 84 / 92 at 4.5x / 5.5x / 6.5x; payout 24%, rising to 62% / 60% / 59% after five years.\nGrowth check: share of profit kept × ROE (76% × 16.9% for 2025) supports 12.8% a year; every scenario is at or below it. Long-run growth stays under the 12.24% bond yield and needs 38–41% of profit kept. Earnings run-rate: the base Rs 84 is about level with the Rs 81–83 trailing figure; the bear Rs 74 is 9–11% below it, because the trailing year includes Q4 2025's write-back.\n\nVoting or non-voting?\nBoth classes get the same dividends and the same share of profit; only the voting share has a vote. The non-voting share at Rs 346.25 is 13% cheaper and below the buy price, so for a long-term investor buying 500 shares it is the better buy.\n\nBuy plan (500 shares)\n200 at up to Rs 381, 150 at up to Rs 360, 150 at up to Rs 336: average about Rs 361, total about Rs 180,600.\nThe non-voting share at Rs 346.25 already meets the first two tiers; the third needs a 3% fall, and it traded at Rs 314.50 in Q3. The voting share needs about a 5% fall for the first tier (its 2026 low was Rs 377.00) and about 16% for the strong-buy price, which it hasn't touched in 2026.\n\nWhat would change my view\nHigher: group ROE back above 15% with provisions at a normal level; Q4 2026 profit growing again; the margin holding near 4.5% while loans grow; a bigger cash dividend for 2026; lower interest rates.\nLower: the 20% loan growth turning into bad loans in 2027–2028; capital falling further, leading to more scrip dividends or a rights issue; more trading losses not offset by exchange gains; higher bank taxes; deposit costs rising faster than loan rates.\n\nBusiness tests: 4 of 4 passed (return on equity, capital, steady profit, dividends), so HNB is still a good business, but two are getting thinner: the bank's ROE (15.7%) is only just above 15% and the group's (13.9%) is below, and capital headroom has shrunk to about 3 points of total capital. Category: buy now (the non-voting share is below the buy price), up from watch list."
+  "fullText": "Summary: Hatton National Bank (HNB.N0000 voting, HNB.X0000 non-voting) is one of Sri Lanka's strongest private banks and is growing fast: loans up 20.7% in nine months, net interest income up 24% and fees up 25%. Profit hasn't followed, because provisions are a charge again (Rs 6.6bn for the group, against a Rs 6.9bn write-back a year earlier): group profit for the nine months to September 2026 fell 3% to Rs 32.4bn (EPS Rs 56.11), and group return on equity for the last twelve months is 15.2% (bank 15.7%). I value it at about Rs 451 a share (Rs 448 before): this rebuild from the same four reports changes almost nothing, except that the residual income method now starts from the code-worked twelve-month ROE of 15.2% instead of my earlier 13.9% estimate. Buy price Rs 383, strong buy Rs 338. The voting share at Rs 398.00 is 12% below fair value but above the buy price. The non-voting share at Rs 343.50 gets the same dividends and profit, sits below the buy price and less than 2% above the strong-buy price: that is the one to buy. Watch capital: CET1 fell to 14.26% from 16.85% as loans grew.\n\nPrice and key figures\nPrice: Rs 398.00 voting and Rs 343.50 non-voting (CSE close, 11 December 2026). On 30 September 2026 they closed at Rs 384.00 and Rs 327.00. 2026 range to September: voting Rs 377.00–460.00, non-voting Rs 314.50–404.00.\nNine months to 30 September 2026 (unaudited): group profit attributable Rs 32.4bn, down 3.2%; group EPS Rs 56.11 against Rs 57.99. Q3 alone EPS Rs 18.24 against Rs 19.12. The bank alone earned Rs 33.0bn, up 4.8%.\nWhat drove it: bank net interest income up 23.6% to Rs 85.5bn (margin 4.50% against 4.26% for 2025), net fees up 25.4% to Rs 20.6bn, total operating income up 23% to Rs 112.7bn. Q3 showed a trading loss of about Rs 9bn, offset by Rs 8.0bn of other operating income at group level (mostly exchange gains), so read the two together. Bank costs up 13.6%; cost to income 36.1%. Against that, impairment was a Rs 5.3bn charge at the bank (group Rs 6.6bn), against a Rs 7.5bn write-back a year earlier: that swing of about Rs 13bn is why profit is flat while the business grows. Group pre-tax profit was flat (−0.2%).\nBalance sheet: gross loans Rs 1.83tn at the bank, up Rs 313.5bn (20.7%) since December; deposits Rs 2.21tn, up 12.8%; CASA 32.0% (35.3% at end-2025). Net Stage 3 1.09% (gross 4.12%, coverage 73.5%). CET1 14.26% (16.85% at end-2025), total capital 16.59% against a 13.5% minimum; Rs 8.1bn of subordinated debt was repaid. Liquidity coverage 165% (228% at end-2025).\nTrack record (group): EPS Rs 33.27 (2021), 26.81 (2022), 39.82 (2023), 76.14 (2024), 83.23 (2025), adjusted for the share count; trailing twelve months Rs 81.35. Group ROE 11.5% (2023), 18.4% (2024), 16.9% (2025), 15.2% for the twelve months to September 2026; bank ROE 12.1%, 9.0%, 11.8%, 19.9%, 18.1% for 2021–2025. 2024–2025 were lifted by provision write-backs (Rs 77.9bn for the group in 2024, partly offset by a Rs 49.5bn loss on the sovereign bond exchange; Rs 8.4bn in 2025).\nDividends: Rs 20 for 2025 (Rs 15 cash, Rs 5 scrip), Rs 15 cash for 2024; about 24% of group profit.\nNAV: group Rs 554.63 per share at 30 September 2026 (bank Rs 500.83). Voting share at 0.72x, non-voting at 0.62x.\n\nManagement and plans\nThe 2025 annual report sets out a 2026–2030 plan, approved in January 2026, to make HNB Sri Lanka's largest private-sector bank by 2030, after two years of groundwork with a global strategy firm. The plan is more regional and offshore lending, value-chain finance for small firms, and more automation and AI. Nine months in, loan growth and asset quality are on track, fees keep growing, and the Rs 10bn sustainable bond is being used on schedule. But the CASA ratio has slipped to 32.0% from 35.3%, so deposits cost more, and capital is falling as loans grow.\n\nShareholders\nNo one controls the bank. The biggest voting holders are Ceylon Steel (9.99%), the EPF (9.75%) and Sri Lanka Insurance through three accounts (12.40%). Milford Exports, Stassen Exports and Distilleries together hold 17.06%, but can vote only 10%. In the September quarter Sri Lanka Insurance moved 3.0m shares from its General Fund into a new account and sold about 0.56m from its Life Fund, and Galle Face Capital Partners bought 0.43m. Public holders of voting shares rose to 16,867 from 15,830.\n\nRequired return\nCost of equity 16.5% (bear 18.0%, bull 15.0%) = risk-free 8.24% + beta 0.80 × (4.2% mature-market premium + 6.08% country premium). Beta 0.80 is the higher of Damodaran's money-center bank beta (0.70) and the median of three local betas (0.65, 0.80, 0.84), all from web-search extracts, so it is provisional until January. No WACC: a bank's debt is its raw material.\n\nValuation (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 341.31 | 475.4 | 693.29 | 478.75\nP/E method | 333.0 | 462.0 | 598.0 | 450.5\nDividend model | 265.23 | 410.15 | 657.05 | 416.05\nResidual income | 302.21 | 449.19 | 714.77 | 458.21\nAverage | 310.44 | 449.19 | 665.78 | 450.88\nFair value Rs 450.88 (weights 30/50/20, about 0.81x group NAV), buy price Rs 383.25 (15% below), strong buy Rs 338.16 (25% below). All four methods are worked by scripts/valuation.py.\nWhat changed since 16 November: nothing in the reports or the main assumptions. The residual income method now starts from the twelve-month group ROE that the code works out from the reports (15.2%, on average equity) instead of my estimate of 13.9% (nine months annualised), and moves in a straight line to the long-run ROE. That adds about Rs 13 to its base case. The dividend model now starts from next year's dividend (Rs 18 / 20 / 22) instead of 24% of EPS, which changes it by under Rs 1.\n\nAssumptions\nCost of equity 18.0% / 16.5% / 15.0%; long-run group ROE 13% / 15% / 17%; residual income ROE path from 15.2% to those levels over ten years; profit and dividend growth for five years 6% / 9% / 12%; long-run growth 5% / 6% / 7%; 2027 EPS Rs 74 / 84 / 92 at 4.5x / 5.5x / 6.5x; next year's dividend Rs 18 / 20 / 22, payout rising to 62% / 60% / 59% after five years.\nGrowth check: share of profit kept × ROE (76% × 16.9% for 2025) supports 12.8% a year; every scenario is at or below it. Long-run growth stays under the 12.24% bond yield and needs 38–41% of profit kept. Earnings run-rate: the base Rs 84 is 3% above the Rs 81.35 trailing figure; the bear Rs 74 is 9% below it, because the trailing year includes Q4 2025's write-back. The chosen P/Es are below the justified 4.7x / 5.7x / 7.4x.\n\nVoting or non-voting?\nBoth classes get the same dividends and the same share of profit; only the voting share has a vote. The non-voting share at Rs 343.50 is 14% cheaper and below the buy price, so for a long-term investor buying 500 shares it is the better buy.\n\nBuy plan (500 shares)\n200 at up to Rs 383, 150 at up to Rs 360, 150 at up to Rs 338: average about Rs 362.60, total about Rs 181,300.\nThe non-voting share at Rs 343.50 already meets the first two tiers. The third needs a 1.6% fall, and the share traded at Rs 314.50 in Q3. The voting share needs about a 4% fall for the first tier (its 2026 low was Rs 377.00) and about 15% for the strong-buy price, which it hasn't touched in 2026.\n\nWhat would change my view\nHigher: group ROE back above 15% for a full year with provisions at a normal level; Q4 2026 profit growing again; the margin holding near 4.5% while loans grow; a bigger cash dividend for 2026; lower interest rates.\nLower: the 20% loan growth turning into bad loans in 2027–2028; capital falling further, leading to more scrip dividends or a rights issue; more trading losses not offset by exchange gains; higher bank taxes; deposit costs rising faster than loan rates.\n\nBusiness tests: 4 of 4 passed (return on equity, capital, steady profit, dividends), so HNB is still a good business. Two tests are getting thinner: group ROE (15.2% over twelve months) is only just above 15%, and capital headroom has shrunk to about 3 points of total capital. Category: buy now (the non-voting share is below the buy price), unchanged.",
+  "management": {
+    "asOf": "2026-12-11",
+    "source": "Annual Report 2025: Chairman's message (PDF pp. 12–14), MD/CEO's review (PDF pp. 15–22), strategy scorecard (PDF p. 38); progress from the interim to 30 Sep 2026",
+    "takeaway": "Management is pushing loans hard (31% in 2025, 21% more in nine months of 2026) under a new 2026–2030 plan to become Sri Lanka's largest private bank; bad loans are steady so far, but profit has stopped growing as provisions return and capital headroom is shrinking.",
+    "said": [
+      {
+        "text": "Group profit after tax Rs 49.8bn in 2025, up 11.1%; group ROE 16.87%",
+        "ref": "PDF p. 13"
+      },
+      {
+        "text": "Gross loans up Rs 354.2bn (31%) to over Rs 1.5tn, funded partly by moving money out of government securities",
+        "ref": "PDF p. 15"
+      },
+      {
+        "text": "Net interest income slipped 0.6% as rates fell; fees up 28.9% and exchange income of Rs 6.3bn made up for it",
+        "ref": "PDF pp. 15–16"
+      },
+      {
+        "text": "Net Stage 3 down to 1.09% from 1.88% with a Rs 9.2bn impairment reversal; a provision made for Cyclone Ditwah's effect on borrowers",
+        "ref": "PDF pp. 16, 19"
+      },
+      {
+        "text": "Dividend of Rs 20 a share for 2025: Rs 15 cash and Rs 5 in new shares, Rs 11.4bn in total",
+        "ref": "PDF p. 13"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Strategic Plan 2026–2030 (Board approval 30 January 2026): become Sri Lanka's largest private-sector bank by 2030",
+        "ref": "PDF pp. 14, 17, 22"
+      },
+      {
+        "text": "A five-year transformation with a global strategy firm: two years laying foundations from 2025, then three years of faster growth",
+        "ref": "PDF p. 17"
+      },
+      {
+        "text": "Wholesale: more regional and offshore lending to spread risk; SME: value-chain finance",
+        "ref": "PDF pp. 21–22"
+      },
+      {
+        "text": "More automation, machine learning and AI, with staff moved towards winning business",
+        "ref": "PDF p. 22"
+      },
+      {
+        "text": "Help 30,000 farmers over five years through soil testing and precision-farming pilots",
+        "ref": "PDF p. 17"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Sustainable bond for green (60%) and social (40%) projects, to be used within 24 months",
+        "amount": "Rs 10bn (December 2025)",
+        "ref": "PDF p. 19; Interim to 30 Sep 2026, PDF p. 12"
+      },
+      {
+        "text": "Bought the remaining 50% of Acuity Partners, now HNB Investment Bank",
+        "amount": null,
+        "ref": "PDF p. 13"
+      },
+      {
+        "text": "Cybersecurity systems and specialist staff",
+        "amount": null,
+        "ref": "PDF p. 19"
+      },
+      {
+        "text": "Contribution to the Rebuild Sri Lanka Fund after Cyclone Ditwah",
+        "amount": "Rs 100mn (2025)",
+        "ref": "PDF p. 20"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Grow loans while keeping asset quality",
+        "result": "Gross loans +20.7% in nine months; net Stage 3 steady at 1.09%, gross down to 4.12% from 4.56%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF pp. 2, 14"
+      },
+      {
+        "promise": "Drive fee income (strategy scorecard)",
+        "result": "Bank net fees +25.4% in nine months of 2026, after +28.9% in 2025",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 3"
+      },
+      {
+        "promise": "CASA growth (strategy scorecard; 35.3% at end-2025)",
+        "result": "CASA ratio down to 32.0% at September 2026 as rates rose",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, PDF p. 2; Annual Report 2025, PDF p. 38"
+      },
+      {
+        "promise": "Use the Rs 10bn sustainable bond within 24 months",
+        "result": "Rs 4.19bn of Rs 6bn green and Rs 0.60bn of Rs 4bn social used by September 2026; the rest in government securities",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 12"
+      },
+      {
+        "promise": "Keep capital comfortably within requirements",
+        "result": "CET1 14.26% (minimum 8%), total capital 16.59% (minimum 13.5%), down from 16.85% and 19.95%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 14"
+      },
+      {
+        "promise": "Largest private-sector bank by 2030",
+        "result": "Plan approved January 2026; nothing to measure yet",
+        "status": "too-early",
+        "ref": "Annual Report 2025, PDF p. 22"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026: twenty largest voting shareholders (PDF p. 17), public holding and directors' holdings (PDF p. 16), against the interim to 30 Jun 2026 (PDF pp. 16–17). Voting shares only; the non-voting list (largest holder 7.90%) is in the same report.",
+    "takeaway": "No controlling owner: Ceylon Steel (9.99%), the EPF (9.75%) and Sri Lanka Insurance's three accounts (12.40%) are the biggest voting holders, and the Milford/Stassen/Distilleries group holds 17.06% but can vote only 10%. The September quarter was quiet: Sri Lanka Insurance moved 3.0m shares from its General Fund into a new account and sold about 0.56m from its Life Fund.",
+    "groups": [
+      {
+        "name": "Milford, Stassen and Distilleries (votes capped at 10%)",
+        "pct": 17.06
+      },
+      {
+        "name": "Sri Lanka Insurance (three accounts)",
+        "pct": 12.4
+      },
+      {
+        "name": "Ceylon Steel Corporation",
+        "pct": 9.99
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "pct": 9.75
+      },
+      {
+        "name": "Mr Y S H I Silva",
+        "pct": 6.53
+      },
+      {
+        "name": "Sonetto Holdings",
+        "pct": 4.91
+      },
+      {
+        "name": "Other shareholders",
+        "pct": 39.36
+      }
+    ],
+    "publicFloat": 70,
+    "publicHolders": 16867,
+    "publicHoldersPrev": 15830,
+    "directors": [
+      {
+        "name": "Mr Murtaza Ali Jafferjee",
+        "shares": 253285
+      },
+      {
+        "name": "Mr G B R P Gunawardana",
+        "shares": 26536
+      },
+      {
+        "name": "Mr M P D Cooray",
+        "shares": 9593
+      },
+      {
+        "name": "Mr Suresh Kumar Shah (Chairman from 1 Apr 2026) and the MD/CEO Mr P G D B Pallewatte; other directors",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "CEYLON STEEL CORPORATION LIMITED",
+        "shares": 46020031,
+        "pct": 9.99,
+        "change": 0
+      },
+      {
+        "name": "EMPLOYEE'S PROVIDENT FUND",
+        "shares": 44857582,
+        "pct": 9.75,
+        "change": 0
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LTD-LIFE FUND",
+        "shares": 37490667,
+        "pct": 8.15,
+        "change": -556938
+      },
+      {
+        "name": "MILFORD EXPORTS (CEYLON) (PVT) LIMITED",
+        "shares": 36391882,
+        "pct": 7.91,
+        "change": 0,
+        "note": "Voting rights of Milford, Stassen and Distilleries together capped at 10% under the Banking Act directions"
+      },
+      {
+        "name": "STASSEN EXPORTS (PVT) LIMITED",
+        "shares": 31543274,
+        "pct": 6.85,
+        "change": 0,
+        "note": "In the 10% voting cap with Milford and Distilleries"
+      },
+      {
+        "name": "MR. Y. S. H. I. SILVA",
+        "shares": 30041371,
+        "pct": 6.53,
+        "change": 0
+      },
+      {
+        "name": "SONETTO HOLDINGS LIMITED",
+        "shares": 22619251,
+        "pct": 4.91,
+        "change": 0
+      },
+      {
+        "name": "MR. H. H. ABDULHUSEIN",
+        "shares": 17000000,
+        "pct": 3.69,
+        "change": 0
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LTD-GENERAL FUND",
+        "shares": 16524570,
+        "pct": 3.59,
+        "change": -3022281,
+        "note": "The 3,022,281 shares that left this account match the new 'Sri Lanka Insurance Corporation General Limited' holding: probably a transfer within SLIC"
+      },
+      {
+        "name": "NATIONAL SAVINGS BANK",
+        "shares": 13270608,
+        "pct": 2.88,
+        "change": 0
+      },
+      {
+        "name": "DISTILLERIES COMPANY OF SRI LANKA PLC",
+        "shares": 10580239,
+        "pct": 2.3,
+        "change": 0,
+        "note": "In the 10% voting cap with Milford and Stassen"
+      },
+      {
+        "name": "STANDARD CHARTERED BANK SINGAPORE S/A HL BANK SINGAPORE BRANCH",
+        "shares": 8637884,
+        "pct": 1.88,
+        "change": 0
+      },
+      {
+        "name": "MR. Y.S.H.R.S. SILVA",
+        "shares": 8145221,
+        "pct": 1.77,
+        "change": 0
+      },
+      {
+        "name": "COMMERCIAL BANK OF CEYLON PLC/ PHANTOM INVESTMENTS (PRIVATE) LIMITED",
+        "shares": 7867396,
+        "pct": 1.71,
+        "change": 0
+      },
+      {
+        "name": "COMMERCIAL BANK OF CEYLON PLC/ N.A. MADANAYAKE",
+        "shares": 5248464,
+        "pct": 1.14,
+        "change": 0
+      },
+      {
+        "name": "GALLE FACE CAPITAL PARTNERS PLC",
+        "shares": 5150424,
+        "pct": 1.12,
+        "change": 426000
+      },
+      {
+        "name": "SIMONAS TRUST SERVICE PVT LTD",
+        "shares": 4683980,
+        "pct": 1.02,
+        "change": 0
+      },
+      {
+        "name": "MR. N.A. MADANAYAKE",
+        "shares": 4169362,
+        "pct": 0.91,
+        "change": 0
+      },
+      {
+        "name": "FIRST CAPITAL HOLDINGS PLC",
+        "shares": 3633552,
+        "pct": 0.79,
+        "change": 0
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION GENERAL LIMITED",
+        "shares": 3022281,
+        "pct": 0.66,
+        "change": null,
+        "new": true,
+        "note": "New account; same number of shares as left the SLIC General Fund"
+      }
+    ],
+    "gone": [
+      {
+        "name": "STAR PACKAGING (PVT) LTD",
+        "prevShares": 2926000
+      }
+    ]
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.0,
+      "base": 16.5,
+      "bull": 15.0
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 577.322,
+    "netDebt": null,
+    "pb": {
+      "book": 554.63,
+      "bear": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 15,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE (group)",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: 9M 2026.navPerShare"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 74,
+        "pe": 4.5
+      },
+      "base": {
+        "eps": 84,
+        "pe": 5.5
+      },
+      "bull": {
+        "eps": 92,
+        "pe": 6.5
+      },
+      "basis": {
+        "eps": "valuationInputs: 2027 EPS × P/E",
+        "pe": "valuationInputs: 2027 EPS × P/E"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 18.0,
+        "growth": 6,
+        "longRun": 5,
+        "eps": 74,
+        "roe": 13
+      },
+      "base": {
+        "dividend": 20.0,
+        "growth": 9,
+        "longRun": 6,
+        "eps": 84,
+        "roe": 15
+      },
+      "bull": {
+        "dividend": 22.0,
+        "growth": 12,
+        "longRun": 7,
+        "eps": 92,
+        "roe": 17
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividends",
+        "growth": "valuationInputs: Growth check",
+        "eps": "valuationInputs: 2027 EPS × P/E",
+        "roe": "valuationInputs: Long-run ROE (group)",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 554.63,
+      "payout": 24,
+      "roeStart": 15.246,
+      "bear": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 15,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "payout": "valuationInputs: Dividends",
+        "roe": "valuationInputs: ROE path (residual income)",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "shares": "latest.sharesVoting + latest.sharesNonVoting"
+    }
+  }
 }
