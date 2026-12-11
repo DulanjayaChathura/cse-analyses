@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "DIAL.N0000",
   "localFolder": "dialog",
-  "updated": "2026-11-21",
+  "updated": "2026-12-11",
   "reportsRead": [
     {
       "file": "Dialog Annual Report 2024.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-14",
-      "note": "Re-read 2026-11-14 for /redo DIAL full from the CSE download (laptop copy: 'Dialog Annual Report as at 31st December 2025.pdf'). Re-read 2026-11-11 with page references: highlights (p. 15), business review (p. 63), share information (p. 72), financial capital (pp. 75–76), audit report and key audit matters, cash flow (p. 208), notes 21 (borrowings), 25 (provisions), 37 (related parties), tax note, five-year summary (pp. 286–287). First read 2026-10-26. This read added: statements pp. 204–210, note 7 intangibles (p. 237), note 8 PPE (p. 242), note 9 leases, note 26(c) contract costs (p. 269), tax note (p. 277), note 33 cash flow (pp. 275–276), network capex (p. 127). Printed page = PDF page − 2."
+      "readOn": "2026-12-11",
+      "note": "Re-read 2026-12-11 for /redo DIAL full (figures checked against the record; they agree; health-check lines added from the statements pp. 204–206, note 18 p. 259 and the five-year summary p. 286). Re-read 2026-11-14 for /redo DIAL full from the CSE download (laptop copy: 'Dialog Annual Report as at 31st December 2025.pdf'). Re-read 2026-11-11 with page references: highlights (p. 15), business review (p. 63), share information (p. 72), financial capital (pp. 75–76), audit report and key audit matters, cash flow (p. 208), notes 21 (borrowings), 25 (provisions), 37 (related parties), tax note, five-year summary (pp. 286–287). First read 2026-10-26. This read added: statements pp. 204–210, note 7 intangibles (p. 237), note 8 PPE (p. 242), note 9 leases, note 26(c) contract costs (p. 269), tax note (p. 277), note 33 cash flow (pp. 275–276), network capex (p. 127). Printed page = PDF page − 2."
     },
     {
       "file": "Dialog Interim Financial Statements for the Quarter ended 31st December 2025.pdf",
@@ -51,8 +51,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-14",
-      "note": "Re-read 2026-11-14 for /redo DIAL full from the CSE download (laptop copy: 'Dialog Interim Financial Statements for the Quarter ended 30th June 2026.pdf'). Re-read 2026-11-11 with page references; reviewed by Deloitte. First read 2026-10-26."
+      "readOn": "2026-12-11",
+      "note": "Re-read 2026-12-11 for /redo DIAL full (figures checked against the record; they agree). Re-read 2026-11-14 for /redo DIAL full from the CSE download (laptop copy: 'Dialog Interim Financial Statements for the Quarter ended 30th June 2026.pdf'). Re-read 2026-11-11 with page references; reviewed by Deloitte. First read 2026-10-26."
     },
     {
       "file": "reports/DIAL.N0000/2026-11-11_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -61,8 +61,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-14",
-      "note": "Re-read 2026-11-14 for /redo DIAL full from the CSE download (laptop copy: 'Interim Financial Statements for the Quarter ended 30th September 2026.pdf'). Reviewed by Deloitte (10 Nov 2026). Balance sheet p. 2, nine months p. 3, quarter p. 4, cash flow p. 7, segments note 3 (pp. 8–10), share price and shareholders pp. 11, capex commitments and events after the period p. 14."
+      "readOn": "2026-12-11",
+      "note": "Re-read 2026-12-11 for /redo DIAL full (figures checked against the record; they agree). Re-read 2026-11-14 for /redo DIAL full from the CSE download (laptop copy: 'Interim Financial Statements for the Quarter ended 30th September 2026.pdf'). Reviewed by Deloitte (10 Nov 2026). Balance sheet p. 2, nine months p. 3, quarter p. 4, cash flow p. 7, segments note 3 (pp. 8–10), share price and shareholders pp. 11, capex commitments and events after the period p. 14."
     }
   ],
   "periods": [
@@ -208,6 +208,36 @@
           "value": 13.5,
           "unit": "%",
           "source": "Annual Report 2025, financial highlights (p. 15)"
+        },
+        "ppe": {
+          "value": 151.278847,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, five-year summary (p. 286)",
+          "note": "Restated"
+        },
+        "otherNonCurrentAssets": {
+          "value": 41.315382,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, five-year summary (p. 286)",
+          "note": "Restated; total assets not printed, so scores.py adds PPE + other non-current + current assets"
+        },
+        "currentAssets": {
+          "value": 93.652888,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, five-year summary (p. 286)",
+          "note": "Restated"
+        },
+        "retainedEarnings": {
+          "value": 36.776686,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, five-year summary (p. 286)",
+          "note": "Restated"
+        },
+        "statedCapital": {
+          "value": 29.349706,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, five-year summary (p. 286)",
+          "note": null
         }
       }
     },
@@ -411,6 +441,90 @@
           "unit": "Rs bn",
           "source": "Annual Report 2025, statement of cash flows (p. 209)",
           "note": "Principal element of lease payment; comparative column"
+        },
+        "totalAssets": {
+          "value": 309.147354,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Comparative column (restated)"
+        },
+        "currentAssets": {
+          "value": 86.891525,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Comparative column (restated)"
+        },
+        "currentLiabilities": {
+          "value": 170.11598,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 205)",
+          "note": "Comparative column (restated)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 60.751411,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 205)",
+          "note": "Comparative column (restated)"
+        },
+        "longTermBorrowings": {
+          "value": 46.583997,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 205)",
+          "note": "Non-current borrowings 35.750 + non-current lease liabilities 10.834; Comparative column (restated)"
+        },
+        "receivables": {
+          "value": 47.411228,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Trade and other receivables (current); Comparative column (restated)"
+        },
+        "retainedEarnings": {
+          "value": 38.222484,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, note 18 (p. 259)",
+          "note": "Group retained earnings attributable to owners; Comparative column (restated)"
+        },
+        "ppe": {
+          "value": 157.185633,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Comparative column (restated)"
+        },
+        "longTermInvestments": {
+          "value": 4.015608,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Other financial assets (non-current); Comparative column (restated)"
+        },
+        "statedCapital": {
+          "value": 39.905563,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Comparative column (restated)"
+        },
+        "distributionCosts": {
+          "value": 18.540038,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": "Comparative column (restated)"
+        },
+        "administrativeCosts": {
+          "value": 31.993895,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": "Comparative column (restated)"
+        },
+        "grossProfit": {
+          "value": 72.694717,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": "Comparative column (restated)"
+        },
+        "profitAfterTax": {
+          "value": 12.434868,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": "Group profit for the year; Comparative column (restated)"
         }
       }
     },
@@ -883,6 +997,90 @@
           "unit": "Rs bn",
           "source": "Annual Report 2025, statement of cash flows (p. 209)",
           "note": "Principal element of lease payment"
+        },
+        "totalAssets": {
+          "value": 275.475186,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": null
+        },
+        "currentAssets": {
+          "value": 66.610679,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": null
+        },
+        "currentLiabilities": {
+          "value": 143.079697,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 205)",
+          "note": null
+        },
+        "nonCurrentLiabilities": {
+          "value": 42.382761,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 205)",
+          "note": null
+        },
+        "longTermBorrowings": {
+          "value": 24.909548,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 205)",
+          "note": "Non-current borrowings 15.482 + non-current lease liabilities 9.427"
+        },
+        "receivables": {
+          "value": 37.788321,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Trade and other receivables (current)"
+        },
+        "retainedEarnings": {
+          "value": 50.027368,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, note 18 (p. 259)",
+          "note": "Group retained earnings attributable to owners"
+        },
+        "ppe": {
+          "value": 141.688633,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": null
+        },
+        "longTermInvestments": {
+          "value": 3.533279,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": "Other financial assets (non-current)"
+        },
+        "statedCapital": {
+          "value": 39.905563,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of financial position (p. 204)",
+          "note": null
+        },
+        "distributionCosts": {
+          "value": 20.199431,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": null
+        },
+        "administrativeCosts": {
+          "value": 34.584995,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": null
+        },
+        "grossProfit": {
+          "value": 95.87773,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": null
+        },
+        "profitAfterTax": {
+          "value": 20.759998,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, statement of comprehensive income (p. 206)",
+          "note": "Group profit for the year"
         }
       }
     },
@@ -1302,13 +1500,13 @@
     {
       "name": "Beta",
       "value": "0.63 (provisional)",
-      "reason": "8 steps, 14 Nov 2026. (1) Business: one segment in effect, integrated Sri Lankan telecom (mobile 78% of nine-month 2026 revenue, broadband 15%, TV 7%), so one sector beta. (2) Damodaran's emerging-markets unlevered beta for telecom (betaEmerg, January 2026) could NOT be read: his site is blocked by this run's network settings. As a stand-in, his US Telecom Services unlevered beta (January 2026, cash-corrected 0.38, from a web-search extract of his Betas page) was used; recheck with the emerging-markets figure. (3) Relevered with net debt Rs 56.7bn ÷ market value Rs 461.9bn = 0.12 and 22.2% tax: 0.38 × (1 + 0.778 × 0.12) = 0.42. (4) Local 5-year betas from web-search extracts (the pages themselves couldn't be opened): StockAnalysis 0.66 (5Y), Investing.com 0.48 (5Y), Simply Wall St 0.63 (period not stated); median 0.63. Not a thinly traded share. (5) Higher of 0.42 and 0.63 = 0.63. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's emerging-markets dataset and three verified local 5-year betas.",
+      "reason": "8 steps, 14 Nov 2026. (1) Business: one segment in effect, integrated Sri Lankan telecom (mobile 78% of nine-month 2026 revenue, broadband 15%, TV 7%), so one sector beta. (2) Damodaran's emerging-markets unlevered beta for telecom (betaEmerg, January 2026) could NOT be read: his site is blocked by this run's network settings. As a stand-in, his US Telecom Services unlevered beta (January 2026, cash-corrected 0.38, from a web-search extract of his Betas page) was used; recheck with the emerging-markets figure. (3) Relevered with net debt Rs 56.7bn ÷ market value Rs 461.9bn = 0.12 and 22.2% tax: 0.38 × (1 + 0.778 × 0.12) = 0.42. (4) Local 5-year betas from web-search extracts (the pages themselves couldn't be opened): StockAnalysis 0.66 (5Y), Investing.com 0.48 (5Y), Simply Wall St 0.63 (period not stated); median 0.63. Not a thinly traded share. (5) Higher of 0.42 and 0.63 = 0.63. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's emerging-markets dataset and three verified local 5-year betas. 11 Dec 2026 (/redo DIAL full): Damodaran's site was again blocked (pages.stern.nyu.edu refused by this run's network), so the provisional 0.63 is kept.",
       "since": "2026-11-14"
     },
     {
       "name": "Cost of equity",
       "value": "Bear 16.2% / Base 14.7% / Bull 13.2%",
-      "reason": "From scripts/reinvestment.py (14 Nov 2026): 8.24% + 0.63 × (4.2% + 6.08%) = 14.7%, ±1.5 points. Replaces the hand-set 18 / 16.5 / 15%.",
+      "reason": "From scripts/reinvestment.py (14 Nov 2026): 8.24% + 0.63 × (4.2% + 6.08%) = 14.7%, ±1.5 points. Replaces the hand-set 18 / 16.5 / 15%. Rechecked 11 Dec 2026: unchanged (bond 12.24%, beta 0.63).",
       "since": "2026-11-14"
     },
     {
@@ -1373,9 +1571,9 @@
     },
     {
       "name": "WACC",
-      "value": "Bear 15.1% / Base 13.8% / Bull 12.5%",
-      "reason": "From scripts/reinvestment.py (14 Nov 2026): cost of debt 8.25% (interest paid ÷ average borrowings and leases, 2025), tax 22.2%, debt weight 10.9% (net debt Rs 56.7bn, market cap Rs 461.9bn at Rs 50.20).",
-      "since": "2026-11-14"
+      "value": "Bear 15.1% / Base 13.7% / Bull 12.4%",
+      "reason": "From scripts/reinvestment.py on 11 Dec 2026: cost of equity 16.2 / 14.7 / 13.2% weighted 88.4%, after-tax cost of debt 6.4% (8.25% × (1 − 22.16%)) weighted 11.6%, at market cap Rs 431.5bn (Rs 46.90, CSE close 11 Dec 2026) and net debt Rs 56.7bn (30 Sep 2026). Was 15.1 / 13.8 / 12.5% at Rs 50.20.",
+      "since": "2026-12-11"
     },
     {
       "name": "Scenario weights",
@@ -1385,12 +1583,13 @@
     }
   ],
   "openQuestions": [
-    "Beta: replace the provisional 0.63 in January 2027 with Damodaran's emerging-markets telecom unlevered beta (betaEmerg) and three verified local 5-year betas; this run couldn't open those sites.",
+    "Beta: replace the provisional 0.63 in January 2027 with Damodaran's emerging-markets telecom unlevered beta (betaEmerg) and three verified local 5-year betas; runs so far couldn't open his site.",
     "Full-year 2026 results (due early February 2027): final dividend, capex booked vs paid (Rs 35.0bn vs Rs 19.0bn in nine months), working-capital swing, and whether 2026 reinvestment turns positive (capex above depreciation).",
     "BOI tax concession: the 2025 goodwill note mentions an 'impending expiration of tax concession in year 2027' (p. 241). Does the 2% revenue-based tax end, and what rate applies after?",
     "Does Dialog give any maintenance/growth capex split for 5G and fibre?",
     "Why did the asset-retirement provision rise by about Rs 4bn in January–March 2026? Look in the 2026 annual report's provisions note.",
     "Nine-month 2026 dividends paid Rs 33.5bn (cash flow) vs Rs 26.7bn (company equity statement): what is the difference?",
+    "Altman Z″ is in the red zone (0.22) because current liabilities are 2.1x current assets: watch the current ratio and short-term borrowings (Rs 47.3bn at Sep 2026) in the 2026 balance sheet.",
     "Effect of deconsolidating Digital Health (now an associate) in Q4 2026; any 2027 budget changes to telecom levies."
   ],
   "changeLog": [
@@ -1463,6 +1662,16 @@
       "strongBuyPrice": 21.79,
       "priceAtTime": 50.2,
       "archive": "research/DIAL.N0000/history/2026-11-14.json"
+    },
+    {
+      "date": "2026-12-11",
+      "basedOn": "Annual Report 2025; Interims to 30 Jun 2026 and 30 Sep 2026 (CSE downloads)",
+      "summary": "Requested from Telegram (/redo DIAL.N0000 full). No newer report than on 14 November: the three downloaded reports were re-read and the record checked against them (figures agree; derived.py reports nothing missing). Added the health-check lines the record lacked: total, current and non-current assets and liabilities, long-term borrowings (non-current borrowings + non-current leases), receivables, retained earnings (note 18), PPE, other non-current financial assets, stated capital, distribution and administrative costs, gross profit and profit after tax for FY 2025 and FY 2024 (comparative, restated); FY 2023 PPE, other non-current assets, current assets, retained earnings and stated capital from the five-year summary. Health checks now run: Piotroski 7/9, Beneish −3.43 (no sign), Altman Z″ 0.22 red (current liabilities 2.1x current assets, typical of a prepaid telecom funded by payables and short-term bank lines). Valuation inputs unchanged; the price fell to Rs 46.90, so debt weight 10.9% → 11.6% and WACC 15.1 / 13.7 / 12.4% (was 15.1 / 13.8 / 12.5%); DCF weighted 25.89 → 26.23. Beta still provisional (Damodaran's site blocked). Text rewritten; textFigures removed. Business tests 3 of 4: category 2 (watch list), unchanged.",
+      "fairValue": 29.14,
+      "buyPrice": 24.76,
+      "strongBuyPrice": 21.85,
+      "priceAtTime": 46.9,
+      "archive": "research/DIAL.N0000/history/2026-11-14-2.json"
     }
   ]
 }
