@@ -95,6 +95,11 @@ class Record:
             a, b = self.raw(p, "purchasePPE"), self.raw(p, "purchaseIntangibles")
             c = self.raw(p, "purchaseBiological") or 0.0   # plantations: field development (bearer plants)
             return a + b + c if None not in (a, b) else v
+        if key == "totalAssets":
+            # not printed (a ten-year summary often gives only its parts): the parts of any balance
+            # sheet, non-current plus current assets (LKAS 1 / IAS 1), when all three are printed
+            parts = [self.raw(p, k) for k in ("ppe", "otherNonCurrentAssets", "currentAssets")]
+            return sum(parts) if None not in parts else None
         if key == "netDebt":
             b, l, c = self.raw(p, "borrowings"), self.raw(p, "leaseLiabilities"), self.raw(p, "cash")
             return b + l - c if None not in (b, l, c) else None
