@@ -31,6 +31,11 @@ every queued request (see CLAUDE.md), so a multi-code command costs one run, not
         (done and failed also remove that company's downloaded PDFs; see remove_reports)
   python scripts/research_request.py cleanup         remove every downloaded PDF no queued request needs
   python scripts/research_request.py failed <id> "<reason>"
+  python scripts/research_request.py merge-queue <theirs.json> <ours.json>
+        the queue as saved on main (theirs: a research run may have finished requests since) plus
+        this run's new requests (ours), written to research/requests.json; for a save that clashed
+  python scripts/research_request.py unsaved <ours.json> [message id]
+        saving failed: tell the channel which requests to send again (Claude isn't started)
 """
 import datetime
 import html
@@ -39,6 +44,7 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 import cse
 import telegram
@@ -441,6 +447,28 @@ def finish(rid, status, result):
     return 1
 
 
+def merge_queue(theirs, ours):
+    """The queue on main plus this run's new requests. A request already on main keeps main's copy:
+    a research run may have marked it done or failed meanwhile."""
+    have = {r.get("id") for r in theirs.get("requests", [])}
+    added = [r for r in ours.get("requests", []) if r.get("id") not in have]
+    return dict(theirs, requests=list(theirs.get("requests", [])) + added), added
+
+
+def unsaved(ours, theirs, message_id=None):
+    """This run's requests that aren't on main: tell the owner to send them again."""
+    have = {r.get("id") for r in theirs.get("requests", [])}
+    lost = [r for r in ours.get("requests", []) if r.get("id") not in have and r.get("status") == "pending"]
+    if not lost:
+        return []
+    names = ", ".join(html.escape(r.get("ticker") or r.get("id", "?")) for r in lost)
+    cmd = (lost[0].get("command") or "").strip()
+    say(f"⚠️ Couldn't save the request for {names} (another run was saving at the same moment), so it "
+        f"hasn't started: ignore the ⏳ above. Send it again{f': <code>{html.escape(cmd)}</code>' if cmd else ''}.",
+        message_id)
+    return lost
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -452,6 +480,14 @@ def main():
         return list_pending()
     if args[0] == "cleanup":
         remove_reports()
+        return 0
+    if args[0] == "merge-queue" and len(args) == 3:
+        merged, added = merge_queue(read_json(Path(args[1]), {"requests": []}), read_json(Path(args[2]), {"requests": []}))
+        write_json(REQUESTS, merged)
+        print(f"Queue merged: {len(added)} new request(s) added to the saved queue.")
+        return 0
+    if args[0] == "unsaved" and len(args) >= 2:
+        unsaved(read_json(Path(args[1]), {"requests": []}), load_requests(), args[2] if len(args) > 2 and args[2] else None)
         return 0
     if args[0] in ("done", "failed") and len(args) >= 3:
         return finish(args[1], args[0], args[2])
