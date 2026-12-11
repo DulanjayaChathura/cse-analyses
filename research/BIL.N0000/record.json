@@ -85,13 +85,31 @@
           "value": null,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 186",
-          "note": "Not printed: the ten-year summary gives PPE, other non-current assets and current assets but no total"
+          "note": "Not printed: the ten-year summary gives PP&E, other non-current assets and current assets, stored as printed; scripts/derived.py adds them up"
         },
         "sharePriceYearEnd": {
           "value": 5.4,
           "unit": "Rs",
           "source": "Annual Report 2025/26, p. 186",
           "note": "Market price at 31 March 2024"
+        },
+        "ppe": {
+          "value": 188.636512,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 186",
+          "note": "Ten-year summary: Property, plant and equipment (PP&E), Rs.000 188,636,512"
+        },
+        "otherNonCurrentAssets": {
+          "value": 233.969647,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 186",
+          "note": "Ten-year summary: Non-current assets other than PP&E, Rs.000 233,969,647"
+        },
+        "currentAssets": {
+          "value": 74.726265,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 186",
+          "note": "Ten-year summary: Current assets, Rs.000 74,726,265"
         }
       }
     },
@@ -1094,6 +1112,10 @@
       "strongBuyPrice": 1.61,
       "priceAtTime": 4.9,
       "archive": null
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "FY 2024 PP&E, non-current assets other than PP&E and current assets added from the ten-year summary (Annual Report 2025/26, p. 186), so the scores can add up the FY 2024 total assets the report doesn't print; this completes the Piotroski F-score. No valuation change."
     }
   ]
 }

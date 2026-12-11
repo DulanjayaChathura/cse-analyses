@@ -246,3 +246,35 @@ class FilesAndCommand(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TotalAssetsFromParts(unittest.TestCase):
+    """A year whose total assets isn't printed (only the ten-year summary's parts): the scores add
+    up PPE + other non-current assets + current assets. Browns Investments' FY 2024 (Annual Report
+    2025/26, p. 186, Rs '000): 188,636,512 + 233,969,647 + 74,726,265 = 497,332,424; the same lines
+    for 2025 give the printed total 670,137,535."""
+    PARTS = {"ppe": 188636512, "otherNonCurrentAssets": 233969647, "currentAssets": 74726265}
+
+    def fy24(self, **figs):
+        return {"totalAssets": None, **figs}
+
+    def test_parts_give_the_total(self):
+        f = scores.Figures(record(fy24=self.fy24(**self.PARTS)))
+        self.assertAlmostEqual(f.v(f.t2, "totalAssets"), 497332424 / 1e3)        # Rs mn → Rs bn, as every figure
+        self.assertIsNotNone(scores.compute(record(fy24=self.fy24(**{k: v / 1e5 for k, v in self.PARTS.items()})), "x")["piotroski"])
+
+    def test_matches_a_printed_total(self):
+        parts = {"ppe": 249015461, "otherNonCurrentAssets": 306729703, "currentAssets": 114392371}
+        f = scores.Figures(record(fy24=self.fy24(**parts)))
+        self.assertAlmostEqual(f.v(f.t2, "totalAssets"), 670137535 / 1e3)
+
+    def test_a_printed_total_always_wins(self):
+        f = scores.Figures(record(fy24={"totalAssets": 9469, **self.PARTS}))
+        self.assertAlmostEqual(f.v(f.t2, "totalAssets"), 9.469)
+
+    def test_a_missing_part_leaves_it_blank(self):
+        for gone in self.PARTS:
+            parts = {k: v for k, v in self.PARTS.items() if k != gone}
+            out = scores.compute(record(fy24=self.fy24(**parts)), "x")
+            self.assertIsNone(out["piotroski"], gone)
+            self.assertIn("totalAssets (FY2024)", out["missing"])

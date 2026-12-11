@@ -41,6 +41,8 @@ operatingCashFlow, depreciation, distributionCosts, administrativeCosts, totalAs
 currentAssets, currentLiabilities, nonCurrentLiabilities, longTermBorrowings, receivables,
 retainedEarnings, ppe, statedCapital (else sharesOutstanding), totalEquity, and
 longTermInvestments when printed (taken as 0 otherwise).
+Total assets not printed for a year (a ten-year summary often gives only its parts): derived.py adds
+up the printed ppe + otherNonCurrentAssets + currentAssets; a printed total always wins.
 
     python scripts/scores.py BFL.N0000      print the three scores and what's missing
 """
