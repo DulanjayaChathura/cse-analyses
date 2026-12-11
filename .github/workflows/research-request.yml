@@ -38,16 +38,37 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           COMMAND_TEXT: ${{ inputs.text }}
         run: python scripts/research_request.py check "$COMMAND_TEXT" "${{ inputs.message_id }}"
+      # A research run (Claude) may save the queue at the same moment (marking a request done):
+      # on a clash, the queue is merged (main's copy plus this run's new requests) and saving is
+      # tried again. If it still can't be saved, the channel is told and Claude isn't started.
       - name: Save the request and reports
+        id: save
         if: steps.check.outputs.start == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp research/requests.json /tmp/ours.json
           git add research/requests.json reports
-          if ! git diff --cached --quiet; then
-            git commit -m "Research request ${{ steps.check.outputs.request }} [skip ci]"
-            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
-          fi
+          git diff --cached --quiet && exit 0
+          git commit -m "Research request ${{ steps.check.outputs.request }} [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            if ! git rebase origin/main; then
+              git show origin/main:research/requests.json > /tmp/theirs.json
+              python scripts/research_request.py merge-queue /tmp/theirs.json /tmp/ours.json
+              git add research/requests.json
+              if ! GIT_EDITOR=true git rebase --continue; then git rebase --abort; sleep 5; continue; fi
+            fi
+            if git push; then exit 0; fi
+            sleep 5
+          done
+          git rebase --abort 2>/dev/null || true
+          git fetch -q origin main && git checkout -q origin/main -- research/requests.json
+          python scripts/research_request.py unsaved /tmp/ours.json "${{ inputs.message_id }}"
+          exit 1
       - name: Start Claude
         if: steps.check.outputs.start == 'true'
         env:
