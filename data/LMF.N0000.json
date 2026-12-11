@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "ticker": "LMF.N0000",
+  "analysisDate": "2026-12-11",
   "company": {
     "name": "Lanka Milk Foods (CWE) PLC",
     "sector": "Food and investments",
@@ -12,68 +13,94 @@
       "label": "Voting"
     }
   ],
-  "analysisDate": "2026-11-13",
   "resultsCovered": {
     "label": "Six months to 30 September 2026",
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual reports 2024/25 and 2025/26 (KPMG)",
-      "Interim reports to 31 Mar, 30 Jun and 30 Sep 2026 (unaudited)"
+      "Annual Report 2025/26 (KPMG, audited), with 2024/25 comparatives and the ten-year summary",
+      "Interim reports to 30 Jun and 30 Sep 2026 (unaudited)"
     ]
   },
   "price": {
-    "value": 91.9,
-    "date": "2026-11-12",
-    "source": "CSE closing price (cse.lk)",
-    "note": "12-month range Rs 62.60–97.70. July–September 2026 Rs 83.00–90.10, closed September at Rs 83.90. Closed March 2026 at Rs 80.10."
+    "value": 84.5,
+    "date": "2026-12-11",
+    "source": "CSE closing price (generated/prices.json)",
+    "note": "Quarter ranges: April–June 2026 Rs 79.00–97.70 (closed Rs 86.50), July–September Rs 83.00–90.10 (closed Rs 83.90); 2025/26 Rs 38.00–96.70 (closed March 2026 at Rs 80.10). Melstacorp Rs 192.50 and Distilleries Rs 55.00 on the same day."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "Mostly a holding of Melstacorp shares with a dairy business attached",
-    "text": "Lanka Milk Foods (LMF.N0000) makes Lakspray milk powder and Ambewela dairy products, but most of its value is shares: 151.8m Melstacorp shares and 45m Distilleries shares, worth about Rs 32bn (Rs 80 a share) at 12 November prices. Melstacorp in turn owns 32.6% of Lanka Milk Foods, so the Jayawardena group's holdings run in a circle. The dairy business is growing (revenue up 26% in the half year to Rs 12.7bn; group profit up 18% to Rs 1.40bn, EPS Rs 3.49) but earns a low return on the group's equity (6.9% in 2025/26), and the dividend is small (Rs 1.00). At Rs 91.90 (CSE, 12 November 2026) it trades at 0.87x NAV (Rs 105.14) and about 13x trailing earnings. Three methods put fair value at about Rs 76.90, so the price is about 20% above it. I'd buy at up to Rs 65.40 and treat under Rs 57.70 as a strong buy."
+    "headline": "Mostly Melstacorp shares with a cash-hungry dairy attached; about 19% above fair value",
+    "text": "Lanka Milk Foods (LMF.N0000) makes Lakspray milk powder, Ambewela and Daily dairy products, but most of what a share is worth is other shares: 151.8mn Melstacorp and 45.0mn Distilleries shares, worth Rs 31.7bn (Rs 79 a share) at today's prices. Melstacorp owns 32.6% of Lanka Milk Foods in turn, so the Jayawardena group's holdings run in a circle. The dairy is growing fast (revenue up 26% to Rs 12.7bn in the half year to September 2026; group EPS Rs 3.49 against Rs 2.97), but most of its profit is the rising value of its cattle, which isn't cash: operating cash flow was negative in 2025/26 (−Rs 0.40bn) while capex tripled to Rs 1.19bn. Return on equity is low (6.9% in 2025/26) and the dividend small (Rs 1.00, 1.2% yield). At Rs 84.50 (CSE, 11 December 2026) the share trades at 0.80x NAV (Rs 105.14) and 12x trailing earnings. Two methods, the parts at market less a holding-company discount and NAV less that discount, put fair value at about Rs 70.97, so the price is about 19% above it. I'd buy at up to Rs 60.32 and treat under Rs 53.23 as a strong buy. The business passes 2 of the 4 tests (debt, steady profit), so it stays in category 3, avoid for now."
   },
   "quality": {
     "rating": "weak",
     "passed": 2,
     "outOf": 4,
-    "reason": "Low debt and steady profits, but low returns and a small dividend.",
-    "assessed": "2026-11-13",
+    "reason": "Little debt and profit every year, but low returns on equity and profit that doesn't turn into cash.",
+    "assessed": "2026-12-11",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": false,
         "value": "6.9% (2025/26)",
-        "note": "3.5–10.2% over five years; equity is mostly share holdings yielding dividends."
+        "note": "Company figures 9.32% / 8.09% / 10.16% / 3.48% / 6.87% for 2021/22–2025/26 (ten-year summary, p. 228); 7.1% over the 12 months to Sep 2026 (derived.py). Three quarters of equity is Melstacorp and Distilleries shares at market, which earn only their dividends in profit."
       },
       {
         "id": "debt",
         "label": "Net debt no more than equity",
         "pass": true,
         "value": "0.11x",
-        "note": "Net debt about Rs 4.6bn (including leases) against equity of Rs 42.1bn (Sep 2026)."
+        "note": "Net debt Rs 4.65bn at 30 Sep 2026 (borrowings and overdraft 4.41 + leases 0.67 − cash 0.43) against owners' equity Rs 42.05bn. Against the dairy alone (equity less the share holdings, Rs 11.09bn) it is 0.42x, and 1.5x trailing EBITDA (about 2.9x without the livestock fair-value gains). Rs 3.44bn of the loans are due within a year."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year",
-        "note": "Profit swings with tax: Rs 1.0bn in 2024/25, Rs 2.6bn in 2025/26."
+        "note": "Profit after tax Rs 1.06bn / 1.19bn / 2.22bn / 1.01bn / 2.62bn for 2021/22–2025/26. 2024/25 was cut by a one-off deferred tax charge (livestock became taxable); 2025/26 includes a Rs 309mn court award. A pass with a caveat: about half of operating profit is the non-cash rise in the value of the herd (Rs 1.29bn in 2025/26)."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": false,
-        "value": "15% payout",
-        "note": "Rs 1.00 a share for 2025/26 against EPS Rs 6.55."
+        "value": "−Rs 0.40bn operating cash",
+        "note": "Operating cash flow −Rs 0.40bn in 2025/26 and Rs 0.09bn in 2024/25 against profit of Rs 2.62bn and Rs 1.01bn; Rs 0.21bn in the first half of 2026/27. Cattle sales (Rs 0.81bn, in investing) and dividends received (Rs 1.14bn) pay for capex and the Rs 1.00 dividend (15% of EPS)."
       }
     ]
   },
+  "requiredReturn": {
+    "beta": 0.69,
+    "betaBasis": "Provisional. Weighted by value: Melstacorp shares 68% (this site's MELS beta 0.70), Distilleries 6% (site's DIST beta 0.63), dairy 26% at book (half farming 0.49, half food processing 0.56, relevered at its net debt to book equity 0.42 and 30% tax = 0.68). Damodaran's emerging-markets file and local 5-year betas couldn't be checked from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.8,
+      "base": 15.3,
+      "bull": 13.8
+    },
+    "costOfDebt": 5.78,
+    "wacc": {
+      "bear": 15.4,
+      "base": 14.0,
+      "bull": 12.7
+    },
+    "debtWeight": 12.1,
+    "asOf": "2026-12-11",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (research/market-inputs.json, 14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, July 2026",
+      "Beta: research/LMF.N0000/record.json, valuationInputs 'Beta'"
+    ],
+    "note": "The cost of equity prices the dairy's justified P/E inside the sum of the parts. WACC isn't used: there is no DCF (operating cash flow was negative). The 5.78% cost of debt is understated: interest paid (Rs 350mn) excludes Rs 189mn of lease interest, while the average debt includes leases that were remeasured down by Rs 1.5bn in 2025/26; finance costs over average debt would be about 9.7%."
+  },
   "valuation": {
-    "fairValue": 76.9,
-    "buyPrice": 65.4,
-    "strongBuyPrice": 57.7,
+    "fairValue": 70.97,
+    "buyPrice": 60.32,
+    "strongBuyPrice": 53.23,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -84,12 +111,13 @@
       "bull": 20
     },
     "nav": 105.14,
-    "note": "Fair value weights the bear/base/bull averages of three methods 30/50/20 (about 0.73x NAV). Residual income isn't used because most book value is unrealised share gains that never pass through profit; dividends are shown as a reading."
+    "note": "Fair value averages two methods, each weighted bear/base/bull 30/50/20: sum of the parts (Rs 68.11) and NAV less a holding discount (Rs 73.82); scenario averages Rs 59.68 / 71.81 / 85.8. The dairy's P/E inside the sum of the parts is the justified P/E from scripts/valuation.py's formula at the 15.3% cost of equity (beta 0.69). The whole-company DCF, P/E, P/B, residual income and dividend models aren't averaged in: on group figures they value the company at Rs 12–32 a share, below the Rs 79 of listed shares it holds, because the holdings' returns come mostly as price gains that bypass profit (see Method readings)."
   },
   "dividend": {
     "perShare": 1.0,
-    "label": "for 2025/26",
-    "source": "Annual Report 2025/26, financial highlights (p. 16)"
+    "label": "interim for 2025/26 (no final)",
+    "source": "Annual Report 2025/26, directors' report (p. 157) and financial highlights (p. 16)",
+    "note": "None declared yet for 2026/27 (none paid April–September 2026)."
   },
   "keyMetrics": [
     {
@@ -97,65 +125,73 @@
       "label": "NAV per share",
       "value": 105.14,
       "unit": "Rs",
-      "note": "30 Sep 2026"
+      "note": "30 Sep 2026; Rs 106.99 at today's Melstacorp and Distilleries prices"
     },
     {
       "id": "pnav",
       "label": "Price to NAV",
-      "value": 0.87,
+      "value": 0.8,
       "unit": "x"
     },
     {
       "id": "investments",
-      "label": "Share holdings at market",
-      "value": 80.1,
+      "label": "Listed shares held",
+      "value": 79.27,
       "unit": "Rs",
-      "note": "Per LMF share, 12 Nov prices"
+      "note": "Per LMF share, at 11 Dec 2026 prices (Rs 31.7bn)"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 13.0,
+      "value": 11.95,
       "unit": "x",
-      "note": "EPS Rs 7.07"
+      "note": "EPS Rs 7.07, 12 months to Sep 2026"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 6.87,
+      "value": 7.1,
       "unit": "%",
-      "note": "2025/26"
+      "note": "12 months to Sep 2026"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield",
-      "value": 1.1,
-      "unit": "%"
+      "value": 1.18,
+      "unit": "%",
+      "note": "Rs 1.00"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt",
+      "value": 4.65,
+      "unit": "Rs bn",
+      "note": "30 Sep 2026, including leases"
     },
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 36.8,
+      "value": 33.8,
       "unit": "Rs bn",
-      "display": "~Rs 37bn"
+      "display": "~Rs 34bn"
     }
   ],
   "highlights": [
     {
       "title": "Six months to September 2026 (unaudited)",
-      "text": "Revenue up 26% to Rs 12.7bn; gross profit up 19%. Group profit up 18% to Rs 1.40bn (EPS Rs 3.49 against Rs 2.97), including Rs 0.55bn of dividends from its Melstacorp and Distilleries shares."
-    },
-    {
-      "title": "The share holdings",
-      "text": "151.8m Melstacorp shares (Rs 29.4bn at Rs 193.75) and 45.0m Distilleries shares (Rs 2.6bn at Rs 58.00), held at market value through equity. Their value rose Rs 7.0bn in 2025/26, which isn't counted in profit."
+      "text": "Revenue up 26% to Rs 12.67bn (liquid milk up 33%); gross margin slipped to 19.1% from 20.2%. Profit up 18% to Rs 1.40bn, EPS Rs 3.49 against Rs 2.97, helped by Rs 0.55bn of dividends received (Rs 0.32bn a year earlier) and a Rs 0.54bn livestock fair-value gain (Rs 0.29bn). Operating cash flow Rs 0.21bn; capex Rs 0.55bn (Rs 0.07bn)."
     },
     {
       "title": "2025/26 (audited)",
-      "text": "Revenue Rs 20.8bn (up 10%), profit Rs 2.62bn (Rs 1.01bn), EPS Rs 6.55, dividend Rs 1.00, NAV Rs 95.39."
+      "text": "Revenue Rs 20.83bn (+10%), profit Rs 2.62bn (Rs 1.01bn after a one-off deferred tax charge the year before), EPS Rs 6.55, dividend Rs 1.00, NAV Rs 95.39. Profit included a Rs 1.29bn rise in the value of the herd and a Rs 309mn court award against Seylan Bank; operating cash flow was −Rs 0.40bn as stock rose Rs 0.88bn."
     },
     {
-      "title": "Circular ownership",
-      "text": "Melstacorp owns 32.6% of Lanka Milk Foods and Milford Exports (Ceylon) (Pvt) Ltd 33.6%, while Lanka Milk Foods owns 13% of Melstacorp."
+      "title": "The share holdings",
+      "text": "151.8mn Melstacorp shares (Rs 29.2bn at Rs 192.50) and 45.0mn Distilleries shares (Rs 2.5bn at Rs 55.00), carried at market through equity. They rose Rs 7.0bn in 2025/26 and Rs 2.5bn in the first half, none of it in profit. The shares pledged to banks a year earlier (Rs 19.3bn) are now unpledged."
+    },
+    {
+      "title": "Ownership",
+      "text": "Milford Exports (Ceylon) 33.6% and Melstacorp 32.6%; Lanka Milk Foods owns about 13% of Melstacorp. EPF bought into the top 20 in the September quarter (3.78%) as Seylan Bank/ARRC Capital sold 9.2mn shares."
     }
   ],
   "history": {
@@ -184,8 +220,8 @@
           "Split-adjusted",
           "Split-adjusted",
           "Split-adjusted",
-          "Split-adjusted",
-          "Split-adjusted",
+          "One-off deferred tax",
+          "Incl. Rs 309mn court award",
           "To Sep 2026"
         ]
       },
@@ -199,7 +235,7 @@
           10.16,
           3.48,
           6.87,
-          null
+          7.1
         ],
         "notes": [
           null,
@@ -207,7 +243,7 @@
           null,
           null,
           null,
-          "See 2025/26"
+          "derived.py"
         ]
       },
       {
@@ -220,7 +256,7 @@
           4.91,
           17.29,
           12.22,
-          13.0
+          11.95
         ],
         "notes": [
           "Company figure",
@@ -228,7 +264,7 @@
           "Company figure",
           "Company figure",
           "Company figure",
-          "At Rs 91.90"
+          "At Rs 84.50"
         ]
       },
       {
@@ -249,7 +285,7 @@
           null,
           null,
           null,
-          "Not yet declared"
+          "None declared yet"
         ]
       }
     ]
@@ -258,59 +294,60 @@
     {
       "method": "NAV",
       "value": "Rs 105.14",
-      "reading": "0.87x. Most of NAV is the Melstacorp and Distilleries shares at market."
+      "reading": "0.80x. Three quarters of NAV is the Melstacorp and Distilleries shares at market; Rs 106.99 at today's prices."
     },
     {
       "method": "Sum of the parts",
-      "value": "Rs 80 + dairy",
-      "reading": "Shares worth Rs 80 a share at market; dairy worth roughly Rs 30–50 a share. Holding companies like this usually trade 30–50% below their parts."
+      "value": "Rs 79 + dairy",
+      "reading": "Listed shares Rs 79.27 a share at market; the dairy Rs 8–23 a share at a justified P/E of 4.3–7.0x. Holding companies like this usually trade 20–40% below their parts."
     },
     {
       "method": "P/E",
-      "value": "13x",
-      "reading": "Trailing EPS Rs 7.07, about a third of which is dividends received."
+      "value": "11.95x",
+      "reading": "Trailing EPS Rs 7.07, of which about Rs 3.4 is dividends received and Rs 0.8 the one-off court award."
     },
     {
       "method": "Return on equity",
-      "value": "6.9%",
-      "reading": "Low, because most equity is shares yielding about 2–4% in dividends."
+      "value": "7.1%",
+      "reading": "Below the 15.3% cost of equity: most equity is shares yielding about 3.5% in dividends."
+    },
+    {
+      "method": "Code methods on group figures",
+      "value": "Rs 12–32",
+      "reading": "Justified P/E Rs 14–24, justified P/B Rs 16–32, residual income Rs 12–24 and a dividend model Rs 12–21 (scripts/valuation.py formulas, group ROE 6–8%). All below the listed shares alone, so not used: they miss the holdings' price gains."
+    },
+    {
+      "method": "Cash-flow DCF",
+      "value": "Not workable",
+      "reading": "Cash before interest was −Rs 0.11bn in 2025/26 (operating cash −Rs 0.40bn), so after maintenance capex the start cash is negative; cattle sales of Rs 0.81bn sit in investing."
     },
     {
       "method": "Dividends",
-      "value": "1.1% yield",
-      "reading": "Rs 1.00 for 2025/26; too small to value on."
+      "value": "1.2% yield",
+      "reading": "Rs 1.00 for 2025/26 (15% of EPS); paid out of the Rs 1.14bn of dividends received, not dairy cash."
     }
   ],
   "models": [
     {
+      "id": "sotp",
+      "name": "Sum of the parts (shares at market less discount, plus dairy)",
+      "bear": 55.16,
+      "base": 68.73,
+      "bull": 86.0,
+      "weighted": 68.11,
+      "comment": "Melstacorp 151.846mn × Rs 192.50 + Distilleries 44.991mn × Rs 55.00 = Rs 31.70bn (Rs 79.27 a share, CSE 11 Dec 2026) less a 40% / 30% / 20% holding discount: Rs 47.56 / 55.49 / 63.41. Plus the dairy (net of all group debt): profit Rs 0.7 / 1.0 / 1.3bn (Rs 1.75 / 2.50 / 3.25 a share) at the justified P/E 4.34x / 5.30x / 6.95x (payout 1 − g ÷ ROE, long-run ROE 9 / 11 / 13%, growth 4 / 5 / 5.5%, cost of equity 16.8 / 15.3 / 13.8%; scripts/valuation.py's P/E formula): Rs 7.60 / 13.24 / 22.59. Worked by hand."
+    },
+    {
       "id": "nav",
       "name": "NAV less holding discount",
-      "bear": 63.1,
-      "base": 73.6,
-      "bull": 84.1,
-      "weighted": 72.5,
-      "comment": "NAV Rs 105.14 less 40% / 30% / 20%."
-    },
-    {
-      "id": "sotp",
-      "name": "Sum of the parts",
-      "bear": 72.0,
-      "base": 91.1,
-      "bull": 112.1,
-      "weighted": 89.6,
-      "comment": "Dairy profit Rs 1.2bn / 1.4bn / 1.6bn at 8 / 10 / 12 times, plus the Melstacorp and Distilleries shares (Rs 32.0bn at 12 Nov prices) less 40% / 30% / 20%."
-    },
-    {
-      "id": "pe",
-      "name": "P/E method",
-      "bear": 48,
-      "base": 70,
-      "bull": 96,
-      "weighted": 68.6,
-      "comment": "EPS of Rs 6 / 7 / 8 (including dividends received) at 8 / 10 / 12 times."
+      "bear": 64.2,
+      "base": 74.89,
+      "bull": 85.59,
+      "weighted": 73.82,
+      "comment": "NAV Rs 105.14 at 30 Sep 2026, moved to today's Melstacorp and Distilleries prices (+Rs 0.74bn) = Rs 106.99, less 40% / 30% / 20%. The dairy is in at book here (Rs 11.09bn), more than its earnings justify. Worked by hand."
     }
   ],
-  "modelsNote": "A holding company with an operating dairy business, so NAV less a discount and a sum of the parts at market prices, checked against P/E. Residual income would undervalue it (book value is mostly unrealised share gains), and the dividend is too small to model.",
+  "modelsNote": "A holding company with an operating dairy, so the parts at market less a holding discount, checked against NAV less the same discount. The code methods (DCF, justified P/E and P/B, residual income, dividend model) don't fit the whole group: three quarters of equity is listed shares whose return comes mostly as price gains outside profit, so on group figures they give Rs 12–32, less than the shares alone; and the dairy DCF has no positive start cash (operating cash −Rs 0.40bn in 2025/26). The justified P/E formula is used for the dairy part only. Growth check: dairy growth of 4% / 5% / 5.5% against 5.3% supported (reinvestment rate 94.5% × return on capital 5.7%, 2025/26); 5.8% on profit kept × ROE. All within 2 points. Capex of Rs 1.19bn in 2025/26 was 2.7x depreciation (Rs 0.44bn): about half growth (farm machinery, sterilisation lines, United Dairies Lanka herd) and half upkeep. Ratios outside the usual ranges: ROE 6.9% (explained by the share holdings at market); maintenance capex range Rs 0.44–0.78bn is up to 1.8x depreciation because the two-year capex average includes the expansion; dividend cover from dairy cash is below 1x (dividends come from dividends received).",
   "scenarios": {
     "assumptions": [
       {
@@ -320,136 +357,398 @@
         "bull": "20%"
       },
       {
-        "label": "Dairy profit × P/E",
-        "bear": "Rs 1.2bn × 8",
-        "base": "Rs 1.4bn × 10",
-        "bull": "Rs 1.6bn × 12"
+        "label": "Dairy profit (after tax, incl. livestock gains)",
+        "bear": "Rs 0.7bn",
+        "base": "Rs 1.0bn",
+        "bull": "Rs 1.3bn"
       },
       {
-        "label": "EPS × P/E",
-        "bear": "6 × 8",
-        "base": "7 × 10",
-        "bull": "8 × 12"
+        "label": "Dairy long-run ROE / growth",
+        "bear": "9% / 4%",
+        "base": "11% / 5%",
+        "bull": "13% / 5.5%"
+      },
+      {
+        "label": "Cost of equity (beta 0.69)",
+        "bear": "16.8%",
+        "base": "15.3%",
+        "bull": "13.8%"
+      },
+      {
+        "label": "Dairy justified P/E",
+        "bear": "4.34x",
+        "base": "5.30x",
+        "bull": "6.95x"
       }
     ],
     "averages": {
-      "bear": 61.0,
-      "base": 78.2,
-      "bull": 97.4
+      "bear": 59.68,
+      "base": 71.81,
+      "bull": 85.8
     },
-    "common": "Melstacorp Rs 193.75 and Distilleries Rs 58.00 (CSE, 12 Nov 2026). Dairy profit excludes dividends received."
+    "common": "Melstacorp Rs 192.50 and Distilleries Rs 55.00 (CSE, 11 Dec 2026). 399.98mn shares. NAV Rs 105.14 and net debt Rs 4.65bn at 30 Sep 2026. Dairy profit excludes dividends received, the Rs 309mn court award and share-trading gains."
   },
   "sensitivity": {
-    "title": "Sum of the parts base case, Rs per share",
+    "title": "Sum of the parts, base dairy (Rs 13.24), Rs per share",
     "rowLabel": "Holding discount",
-    "columnLabel": "Dairy P/E",
+    "columnLabel": "Melstacorp price",
     "rows": [
       "20%",
       "30%",
       "40%"
     ],
     "columns": [
-      "8x",
-      "10x",
-      "12x"
+      "Rs 150",
+      "Rs 192.50",
+      "Rs 230"
     ],
     "values": [
       [
-        92.1,
-        99.1,
-        106.1
+        63.74,
+        76.65,
+        88.04
       ],
       [
-        84.1,
-        91.1,
-        98.1
+        57.43,
+        68.73,
+        78.69
       ],
       [
-        76.0,
-        83.0,
-        90.0
+        51.12,
+        60.8,
+        69.34
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Today's Rs 91.90 is close to the base sum of the parts; the NAV and P/E methods are lower."
+    "note": "Melstacorp is 92% of the holdings, so its price moves the value most. This site's own Melstacorp analysis puts its fair value near Rs 111, well below Rs 192.50: if the market came round to that, LMF's parts would be worth about Rs 47 a share in the base case."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 76.9
+        "maxPrice": 70.97
       },
       {
         "shares": 150,
-        "maxPrice": 65.4
+        "maxPrice": 60.32
       },
       {
         "shares": 150,
-        "maxPrice": 57.7
+        "maxPrice": 53.23
       }
     ],
-    "averagePrice": 67.69,
-    "totalCost": 33845,
-    "note": "About Rs 33,845 in total, against Rs 45,950 at Rs 91.90.",
-    "realism": "The 12-month low was Rs 62.60, so Rs 65.40 is within this year's range; it also depends on Melstacorp's price."
+    "averagePrice": 62.45,
+    "totalCost": 31226.5,
+    "note": "About Rs 31,227 in total, against Rs 42,250 for 500 shares at Rs 84.50.",
+    "realism": "Unlikely soon: the lowest price in the two reported quarters (April–September 2026) was Rs 79.00; the previous analysis gave a 12-month low of Rs 62.60 (to November 2026). The buy price needs a fall of about 29% from Rs 84.50, which would most likely come with a fall in Melstacorp."
   },
   "changeMyView": {
     "higher": [
-      "Higher dividends passed through from Melstacorp and Distilleries.",
-      "Dairy profit above Rs 2bn.",
-      "A simpler group structure."
+      "Dairy operating cash flow turning clearly positive (above Rs 1bn a year) as the new capacity fills.",
+      "Higher dividends passed through from the Rs 1.1–1.4bn received each year.",
+      "A narrower holding discount: a simpler group structure or a sale of part of the Melstacorp stake."
     ],
     "lower": [
-      "A fall in Melstacorp's share price (90% of the holdings).",
-      "Milk-powder import competition or price controls.",
-      "Related-party dealings within the Jayawardena group."
+      "A fall in Melstacorp's share price (92% of the holdings); this site values Melstacorp well below its market price.",
+      "Lower milk prices or a cut in cattle values, which would turn the livestock gains into losses.",
+      "More borrowing for farm expansion (Rs 3.4bn of loans due within a year) or related-party dealings within the group."
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2024/25 and 2025/26 annual reports and the interim reports to September 2026 (unaudited). This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025/26 annual report (audited) and the interim reports to June and September 2026 (unaudited). This is analysis, not personal financial advice."
   },
-  "Decision box": {
-    "Verdict": "Overpriced: about 20% above fair value of Rs 76.90.",
-    "Downside / upside": "Bear case -34% (Rs 61.0); bull case 6% (Rs 97.4).",
-    "Confidence": "Low to medium: value depends mostly on Melstacorp's price.",
-    "Margin of safety": "Buy 15% below fair value (Rs 65.40), strong buy 25% below (Rs 57.70)."
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 20–21), Group CEO's message (pp. 22–24), strategy (p. 59), financial and manufactured capital (pp. 69, 72, 79, 91); promises checked against the interim to 30 Sep 2026. The 2024/25 annual report wasn't read, so last year's promises aren't checked.",
+    "takeaway": "Management is spending heavily to grow its own milk supply and processing capacity, but the dairy isn't yet turning that growth into cash.",
+    "said": [
+      {
+        "text": "Revenue rose 9.9% to Rs 20.8bn and profit after tax was Rs 2.31bn excluding an extraordinary item; the dividend paid rose 59%.",
+        "ref": "p. 20"
+      },
+      {
+        "text": "Own farms produced a record 22.8mn litres of fresh milk; the United Dairies Lanka herd grew to 4,600 cows.",
+        "ref": "p. 4"
+      },
+      {
+        "text": "A weaker rupee raised the cost of imported packaging, fuel and utilities, and Cyclone Ditwah disrupted farming.",
+        "ref": "p. 22"
+      },
+      {
+        "text": "Lakspray milk powder is now bought from a single New Zealand source to keep its taste consistent.",
+        "ref": "p. 20"
+      },
+      {
+        "text": "Five new products were launched, including Suddhi, a cheaper fresh milk made from smallholder farmers' milk.",
+        "ref": "pp. 20–21"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Upgrade the Tetra Pak packing plant and expand capacity for cheese, butter and yoghurt.",
+        "ref": "p. 21"
+      },
+      {
+        "text": "Strengthen the local liquid-milk supply network and expand capacity for specialised nutrition products.",
+        "ref": "p. 24"
+      },
+      {
+        "text": "Grow own-farm and smallholder milk supply, processing capacity and distribution reach.",
+        "ref": "p. 59"
+      },
+      {
+        "text": "Build a greenhouse-gas reduction roadmap; water, waste and energy audits have been approved.",
+        "ref": "p. 24"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capex on farm machinery, utility equipment and new sterilisation machinery.",
+        "amount": "Rs 1,194mn in 2025/26",
+        "ref": "p. 69"
+      },
+      {
+        "text": "United Dairies Lanka: cattle housing and milking at Ambewela and Pattipola, aiming at 36 litres per cow a day.",
+        "amount": "Rs 5.6bn in total",
+        "ref": "p. 72"
+      },
+      {
+        "text": "Modernisation of the Welisara and Ambewela factories (automation and new machinery).",
+        "amount": "About Rs 5bn (programme total)",
+        "ref": "p. 91"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Upgrade the packing plant and expand processing capacity",
+        "result": "Capex Rs 550mn in the first half of 2026/27 against Rs 65mn a year earlier",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 7"
+      },
+      {
+        "promise": "Grow liquid milk and value-added products",
+        "result": "Liquid milk segment revenue up 33% to Rs 9.33bn and its operating profit up 60% to Rs 1.18bn in the half year",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 8"
+      },
+      {
+        "promise": "Expand own-farm milk supply",
+        "result": "Agriculture segment revenue up 9%, but its operating profit fell to Rs 98mn from Rs 262mn and it lost Rs 279mn after finance costs; milk volumes aren't given in the interim",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 8"
+      },
+      {
+        "promise": "Keep growing profit and dividends",
+        "result": "Half-year EPS Rs 3.49 against Rs 2.97; no interim dividend yet",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      }
+    ]
   },
-  "Business and moat": {
-    "What it does": "Dairy: Lakspray milk powder, Ambewela and Happy Cow brands, farms at Ambewela and Pattipola; plus share holdings in Melstacorp and Distilleries.",
-    "Moat": "Moderate: well-known brands and its own farms; competes with imported milk powder."
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 9–10 (top 25, directors, public holding), compared with the interim to 30 Jun 2026, p. 10",
+    "takeaway": "Controlled by the Jayawardena group: Milford Exports 33.6% and Melstacorp 32.6% (Lanka Milk Foods owns about 13% of Melstacorp in turn). In the September quarter EPF bought in with 3.78% while Seylan Bank/ARRC Capital sold 9.2mn shares, cutting its stake from 5.36% to 3.05%.",
+    "groups": [
+      {
+        "name": "Milford Exports (Ceylon)",
+        "pct": 33.57
+      },
+      {
+        "name": "Melstacorp",
+        "pct": 32.59
+      },
+      {
+        "name": "Public",
+        "pct": 33.82
+      }
+    ],
+    "publicFloat": 33.82,
+    "publicHolders": 12728,
+    "publicHoldersPrev": 11998,
+    "directors": [
+      {
+        "name": "Ms. D.S.T. Jayawardena (Deputy Chairperson)",
+        "shares": 29340
+      },
+      {
+        "name": "Mr. Sasanka Perera (Group CEO)",
+        "shares": 11230
+      }
+    ],
+    "top": [
+      {
+        "name": "MILFORD EXPORTS (CEYLON) (PVT) LIMITED",
+        "shares": 134265400,
+        "pct": 33.57,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "MELSTACORP PLC",
+        "shares": 130360740,
+        "pct": 32.59,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "EMPLOYEE'S PROVIDEND FUND",
+        "shares": 15116512,
+        "pct": 3.78,
+        "change": null,
+        "new": true,
+        "note": "Name as printed (Employees' Provident Fund)"
+      },
+      {
+        "name": "SEYLAN BANK PLC/ARRC CAPITAL (PVT) LTD",
+        "shares": 12200707,
+        "pct": 3.05,
+        "change": -9229794,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "SENKADAGALA FINANCE PLC.",
+        "shares": 7953790,
+        "pct": 1.99,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "HATTON NATIONAL BANK PLC- CAPITAL ALLIANCE QUANTITATIVE FUND",
+        "shares": 4024486,
+        "pct": 1.01,
+        "change": 746956,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "MUZAFFAR ALI YASEEN",
+        "shares": 3896816,
+        "pct": 0.97,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "COMMERCIAL BANK OF CEYLON PLC - P SUBASINGHE",
+        "shares": 3316864,
+        "pct": 0.83,
+        "change": -278000,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "ISP SECURITIES LTD",
+        "shares": 2500000,
+        "pct": 0.63,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "SARASVATHI VASUDEVAN",
+        "shares": 2500000,
+        "pct": 0.63,
+        "change": -319921,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "GF CAPITAL GLOBAL LIMITED",
+        "shares": 2061350,
+        "pct": 0.52,
+        "change": 601350,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "OSHAN SENANAYAKE",
+        "shares": 1947536,
+        "pct": 0.49,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "HATTON NATIONAL BANK PLC/NDB WEALTH GROWTH AND INCOME FUND",
+        "shares": 1750000,
+        "pct": 0.44,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LIFE LTD PARTICIPATING PORTFOLIO A/C 01",
+        "shares": 1535970,
+        "pct": 0.38,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "BANK OF CEYLON A/C CEYBANK UNIT TRUST",
+        "shares": 1445766,
+        "pct": 0.36,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "MANICKAM VALLIPURAM THEAGARAJAH",
+        "shares": 1409330,
+        "pct": 0.35,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "ANDAL RADHAKRISHNAN",
+        "shares": 1279645,
+        "pct": 0.32,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "MEENAMBIGAI PRIYADARSHINI RADHAKRISHNAN",
+        "shares": 1279645,
+        "pct": 0.32,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "SUMAYA AMARASEKERA",
+        "shares": 1200487,
+        "pct": 0.3,
+        "change": -114852,
+        "new": false,
+        "note": "Printed 'SAUMYA AMARASEKERA' in the June list; treated as the same holder"
+      },
+      {
+        "name": "SEYLAN BANK PLC /EDIRIYA (PVT) LTD",
+        "shares": 1137480,
+        "pct": 0.28,
+        "change": 0,
+        "new": false,
+        "note": null
+      }
+    ],
+    "gone": [
+      {
+        "name": "PEOPLE S LEASING AND FINANCE PLC/ S. P PERERA",
+        "prevShares": 1110177
+      }
+    ]
   },
-  "Management and governance": {
-    "Ownership": "Milford Exports (Ceylon) 33.6%, Melstacorp 32.6%, EPF 3.8%. Controlled by the Jayawardena group.",
-    "Auditor": "KPMG.",
-    "Rating": "Watch"
-  },
-  "Sri Lanka checks": {
-    "Dairy prices": "Risk: milk-powder prices are often regulated.",
-    "Share market": "Risk: Melstacorp's price drives NAV.",
-    "Liquidity": "Moderate."
-  },
-  "Investment case and sell rules": {
-    "Why own it": "A discounted way to own Melstacorp and Distilleries plus a growing dairy, at the right price.",
-    "Sell triggers": "Price more than 30% above fair value (above Rs 99.97)."
-  },
-  "Suggested Telegram alerts (not set; needs your approval)": {
-    "Buy": "Rs 65.40 or lower",
-    "Strong buy": "Rs 57.70 or lower",
-    "Sell trigger": "Rs 99.97 or higher"
-  },
-  "Key ratios (five-year trend)": {
-    "Revenue": "2021/22 Rs 9.8bn · 2022/23 Rs 14.2bn · 2023/24 Rs 16.7bn · 2024/25 Rs 18.9bn · 2025/26 Rs 20.8bn",
-    "Profit": "Rs 1.06bn · Rs 1.19bn · Rs 2.22bn · Rs 1.01bn · Rs 2.62bn",
-    "NAV per share": "Rs 28.58 · Rs 36.76 · Rs 54.52 · Rs 72.27 · Rs 95.39 · Sep 2026 Rs 105.14",
-    "Gross margin": "14.9% · 12.6% · 16.0% · 14.9% · 16.2%"
-  },
-  "What this analysis doesn't cover": [
-    "Melstacorp's own valuation (its 32.6% stake in Lanka Milk Foods makes the holdings circular).",
-    "Dairy segment detail beyond group figures."
-  ],
-  "fullText": "Summary: Lanka Milk Foods (LMF.N0000) makes Lakspray milk powder and Ambewela dairy products, but most of its value is shares: 151.8m Melstacorp shares and 45m Distilleries shares, worth about Rs 32bn (Rs 80 a share) at 12 November prices. Melstacorp in turn owns 32.6% of Lanka Milk Foods, so the Jayawardena group's holdings run in a circle. The dairy business is growing (revenue up 26% in the half year to Rs 12.7bn; group profit up 18% to Rs 1.40bn, EPS Rs 3.49) but earns a low return on the group's equity (6.9% in 2025/26), and the dividend is small (Rs 1.00). At Rs 91.90 (CSE, 12 November 2026) it trades at 0.87x NAV (Rs 105.14) and about 13x trailing earnings. Three methods put fair value at about Rs 76.90, so the price is about 20% above it. I'd buy at up to Rs 65.40 and treat under Rs 57.70 as a strong buy.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nNAV less holding discount | 63.1 | 73.6 | 84.1 | 72.5\nSum of the parts | 72.0 | 91.1 | 112.1 | 89.6\nP/E method | 48 | 70 | 96 | 68.6\nAverage | 61.0 | 78.2 | 97.4 | 76.9\n\nBusiness tests: 2 of 4 passed (debt, steady profit; fails returns and dividends), so it's weak: avoid for now."
+  "fullText": "Summary: Lanka Milk Foods (LMF.N0000) makes Lakspray milk powder, Ambewela and Daily dairy products, but most of what a share is worth is other shares: 151.8mn Melstacorp and 45.0mn Distilleries shares, worth Rs 31.7bn (Rs 79 a share) at today's prices. Melstacorp owns 32.6% of Lanka Milk Foods in turn, so the Jayawardena group's holdings run in a circle. The dairy is growing fast (revenue up 26% to Rs 12.7bn in the half year to September 2026; group EPS Rs 3.49 against Rs 2.97), but most of its profit is the rising value of its cattle, which isn't cash: operating cash flow was negative in 2025/26 (−Rs 0.40bn) while capex tripled to Rs 1.19bn. Return on equity is low (6.9% in 2025/26) and the dividend small (Rs 1.00, 1.2% yield). At Rs 84.50 (CSE, 11 December 2026) the share trades at 0.80x NAV (Rs 105.14) and 12x trailing earnings. Two methods, the parts at market less a holding-company discount and NAV less that discount, put fair value at about Rs 70.97, so the price is about 19% above it. I'd buy at up to Rs 60.32 and treat under Rs 53.23 as a strong buy. The business passes 2 of the 4 tests (debt, steady profit), so it stays in category 3, avoid for now.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nSum of the parts | 55.16 | 68.73 | 86.0 | 68.11\nNAV less holding discount | 64.2 | 74.89 | 85.59 | 73.82\nAverage | 59.68 | 71.81 | 85.8 | 70.97\n\n**What you own.** Each LMF share carries about 0.38 Melstacorp shares and 0.11 Distilleries shares (Rs 79.27 at today's prices) plus a slice of a dairy group: Lakspray milk powder (imported from New Zealand and packed), Daily UHT milk and MyJuicee (Lanka Dairies), Ambewela fresh milk, yoghurt and cheese, and farms at Ambewela and Pattipola with about 4,600 cows at United Dairies Lanka. The holdings pay LMF Rs 1.1–1.4bn of dividends a year, which is roughly half the group's profit.\n\n**The dairy.** Revenue grew 10% in 2025/26 and 26% in the first half of 2026/27, led by liquid milk. But profit from operations depends on the yearly rise in the value of the herd (Rs 1.29bn of the Rs 2.37bn in 2025/26; Rs 0.54bn of Rs 1.43bn in the half year), which turns into cash only as cattle are sold (Rs 0.81bn of sales in 2025/26, shown under investing). Operating cash flow was −Rs 0.40bn in 2025/26 as stock rose Rs 0.88bn, and capex tripled to Rs 1.19bn (2.7x depreciation), so the dairy relied on dividends received and Rs 0.83bn of new borrowing. I value its earnings (Rs 0.7 / 1.0 / 1.3bn a year after tax, excluding dividends, the court award and trading gains) at the P/E its returns justify, 4.3–7.0x: about Rs 8–23 a share.\n\n**Required return.** Cost of equity 15.3% (bear 16.8%, bull 13.8%): risk-free 8.24% + beta 0.69 × (4.2% + 6.08%). The beta weights Melstacorp, Distilleries and the dairy by value.\n\n**Why not the other methods.** On group figures a justified P/E, P/B, residual income or dividend model gives Rs 12–32 a share, below the listed shares alone, because those shares' returns come as price gains that never pass through profit. A cash-flow DCF of the dairy isn't workable while its operating cash is negative. These are shown under Method readings, not averaged in.\n\n**Health checks.** Piotroski 6 of 9 (weaker cash and asset turnover), Altman Z'' 6.01 (safe), Beneish −2.20 (borderline: profit not backed by cash, which is the livestock gains, and overheads up faster than sales). None in the red zone.\n\n**Buy plan.** 200 shares at up to Rs 70.97, 150 at up to Rs 60.32 and 150 at up to Rs 53.23: about Rs 31,227 for 500 shares (average Rs 62.45). The share hasn't traded below Rs 79 since April 2026, so this needs patience or a fall in Melstacorp.\n\nBusiness tests: 2 of 4 passed (debt, steady profit; fails returns and cash), so it's weak: category 3, avoid for now (unchanged)."
 }
