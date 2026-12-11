@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "RHL.N0000",
   "localFolder": "renuka h",
-  "updated": "2026-11-14",
+  "updated": "2026-12-11",
   "reportsRead": [
     {
       "file": "Annual Report 2024,25.pdf",
@@ -23,6 +23,16 @@
       "audited": true,
       "readOn": "2026-11-12",
       "note": "KPMG, clean opinion. Chairperson's review (pp. 9–10), balance sheet (p. 56), income statement (p. 57), cash flow (p. 60), notes 10 (investment property), 11.1/11.4/11.5 (subsidiaries, NCI, ownership changes), 14 (portfolio), 23 (borrowings), 38 (commitments), 40 (related parties), 44 (segments), five-year summary (p. 123). Page numbers follow the printed footers; the contents page is off by about two."
+    },
+    {
+      "file": "reports/RHL.N0000/2026-08-31_annual_Annual-Report-as-at-31st-March-2026.pdf",
+      "title": "Annual report 2025/26 (CSE download)",
+      "period": "FY 2025/26",
+      "periodEnd": "2026-03-31",
+      "type": "annual",
+      "audited": true,
+      "readOn": "2026-12-11",
+      "note": "Downloaded from the CSE for /redo RHL.N0000 full. Same report as the laptop copy; printed page = PDF page − 2. Chairperson's review pp. 9–10, MD&A pp. 13–15, balance sheet p. 56, income statement p. 57, equity p. 58, cash flow p. 60, PPE note 8 pp. 76–77, investment property note 10 p. 81, subsidiaries note 11.4–11.5 pp. 87–89, borrowings note 23 p. 99, capital commitments note 38 p. 110, segments note 44 pp. 114–115, five-year summary p. 123, share information pp. 124–126, top 20 pp. 127–128, AGM notice and scrip dividend circular pp. 129–134."
     },
     {
       "file": "Errata to the Annual Report as at 31st March 2026 (With the amended Notice of the Meeting and Circular to the Shareholders).pdf",
@@ -81,8 +91,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-14",
-      "note": "Downloaded from the CSE for a Telegram request. Not reviewed by auditors; opening March 2026 balance is now the audited one. Operational review p. 2, income statement p. 3, balance sheet p. 4, equity p. 5, cash flow p. 6, segments p. 7 (six months only), notes pp. 8–9, shareholders pp. 10–11, corporate information p. 12 (auditors Ernst & Young)."
+      "readOn": "2026-12-11",
+      "note": "Downloaded from the CSE for a Telegram request. Not reviewed by auditors; opening March 2026 balance is now the audited one. Operational review p. 2, income statement p. 3, balance sheet p. 4, equity p. 5, cash flow p. 6, segments p. 7 (six months only), notes pp. 8–9, shareholders pp. 10–11, corporate information p. 12 (auditors Ernst & Young). Re-read in full on 11 Dec 2026 for /redo full."
     }
   ],
   "periods": [
@@ -94,23 +104,40 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 10.741,
+          "value": 10.740549,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
         "grossProfit": {
-          "value": 1.837,
+          "value": 1.837395,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "netProfit": {
-          "value": 0.943,
+        "operatingProfit": {
+          "value": 0.925017,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)",
-          "note": "Group"
+          "note": "\"Profit before net finance cost and tax\""
+        },
+        "profitBeforeTax": {
+          "value": 1.130905,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "incomeTax": {
+          "value": 0.187926,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Printed with inconsistent signs in the summary; stored as a charge (positive) or credit (negative), checked against profit before tax less profit after tax"
+        },
+        "netProfit": {
+          "value": 0.942979,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Group, after tax"
         },
         "netProfitOwners": {
-          "value": 0.439,
+          "value": 0.439154,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
@@ -124,8 +151,60 @@
           "unit": "Rs",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "equityOwners": {
-          "value": 8.709,
+        "totalEquity": {
+          "value": 8.709487,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Shareholders' fund (owners)"
+        },
+        "nci": {
+          "value": 3.94995,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "statedCapital": {
+          "value": 2.223194,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "retainedEarnings": {
+          "value": 5.744963,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "ppe": {
+          "value": 4.648015,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "investmentProperty": {
+          "value": 4.478442,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "otherNonCurrentAssets": {
+          "value": 0.640647,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Printed \"other non-current assets\" (investment property is a separate line)"
+        },
+        "currentAssets": {
+          "value": 8.07634,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "totalAssets": {
+          "value": 17.843444,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.420403,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "currentLiabilities": {
+          "value": 3.863606,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         }
@@ -139,23 +218,40 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 17.089,
+          "value": 17.08901,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
         "grossProfit": {
-          "value": 3.298,
+          "value": 3.298389,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "netProfit": {
-          "value": 0.903,
+        "operatingProfit": {
+          "value": 1.521171,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)",
-          "note": "Group"
+          "note": "\"Profit before net finance cost and tax\""
+        },
+        "profitBeforeTax": {
+          "value": 1.327537,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "incomeTax": {
+          "value": 0.42453,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Printed with inconsistent signs in the summary; stored as a charge (positive) or credit (negative), checked against profit before tax less profit after tax"
+        },
+        "netProfit": {
+          "value": 0.903006,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Group, after tax"
         },
         "netProfitOwners": {
-          "value": 0.433,
+          "value": 0.432962,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
@@ -169,15 +265,62 @@
           "unit": "Rs",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "equityOwners": {
-          "value": 9.197,
+        "totalEquity": {
+          "value": 9.19655,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Shareholders' fund (owners)"
+        },
+        "nci": {
+          "value": 4.036963,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "roe": {
-          "value": 4.8,
-          "unit": "%",
-          "source": "Worked out: owners' profit ÷ average owners' equity"
+        "statedCapital": {
+          "value": 2.294518,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "retainedEarnings": {
+          "value": 6.196336,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "ppe": {
+          "value": 4.556294,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "investmentProperty": {
+          "value": 5.238374,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "otherNonCurrentAssets": {
+          "value": 1.213084,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Printed \"other non-current assets\" (investment property is a separate line)"
+        },
+        "currentAssets": {
+          "value": 7.799583,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "totalAssets": {
+          "value": 18.807335,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.588567,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "currentLiabilities": {
+          "value": 3.985255,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
         }
       }
     },
@@ -189,23 +332,40 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 14.273,
+          "value": 14.27329,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
         "grossProfit": {
-          "value": 1.807,
+          "value": 1.806874,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "netProfit": {
-          "value": -0.411,
+        "operatingProfit": {
+          "value": -0.33174,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)",
-          "note": "Group"
+          "note": "\"Profit before net finance cost and tax\""
+        },
+        "profitBeforeTax": {
+          "value": -0.454332,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "incomeTax": {
+          "value": -0.043686,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Printed with inconsistent signs in the summary; stored as a charge (positive) or credit (negative), checked against profit before tax less profit after tax"
+        },
+        "netProfit": {
+          "value": -0.410646,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Group, after tax"
         },
         "netProfitOwners": {
-          "value": -0.204,
+          "value": -0.204091,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
@@ -220,20 +380,62 @@
           "source": "Annual Report 2025/26, five-year summary (p. 123)",
           "note": "Scrip"
         },
-        "equityOwners": {
-          "value": 9.154,
+        "totalEquity": {
+          "value": 9.153841,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Shareholders' fund (owners)"
+        },
+        "nci": {
+          "value": 3.56255,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "navPerShare": {
-          "value": 48.26,
-          "unit": "Rs",
-          "source": "Worked out: owners' equity ÷ 189.69m shares"
+        "statedCapital": {
+          "value": 2.36848,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
-        "roe": {
-          "value": -2.2,
-          "unit": "%",
-          "source": "Worked out"
+        "retainedEarnings": {
+          "value": 6.05933,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "ppe": {
+          "value": 4.706288,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "investmentProperty": {
+          "value": 5.668868,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "otherNonCurrentAssets": {
+          "value": 0.710518,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Printed \"other non-current assets\" (investment property is a separate line)"
+        },
+        "currentAssets": {
+          "value": 8.045497,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "totalAssets": {
+          "value": 19.131171,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.454782,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
+        },
+        "currentLiabilities": {
+          "value": 4.959998,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)"
         },
         "operatingCashFlow": {
           "value": 0.224,
@@ -248,30 +450,69 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Comparative column of the 2025/26 annual report",
       "figures": {
         "revenue": {
-          "value": 13.921,
+          "value": 13.921433,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57"
         },
         "grossProfit": {
-          "value": 1.95,
+          "value": 1.949567,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57"
         },
-        "grossMarginPct": {
-          "value": 14.0,
-          "unit": "%",
-          "source": "Worked out"
+        "administrativeCosts": {
+          "value": 1.29096,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "distributionCosts": {
+          "value": 1.027622,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "operatingProfit": {
+          "value": -0.08371,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "Profit/(loss) from operations"
+        },
+        "financeIncome": {
+          "value": 0.057685,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "financeCosts": {
+          "value": 0.390596,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "portfolioGains": {
+          "value": 0.626769,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "Fair-value gain on shares held at fair value through profit or loss"
+        },
+        "profitBeforeTax": {
+          "value": 0.190872,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "incomeTax": {
+          "value": -0.115513,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "A tax credit"
         },
         "netProfit": {
-          "value": 0.306,
+          "value": 0.306384,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57",
           "note": "Group"
         },
         "netProfitOwners": {
-          "value": 0.069,
+          "value": 0.069185,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57"
         },
@@ -284,45 +525,367 @@
         "dividendPerShare": {
           "value": 0,
           "unit": "Rs",
-          "source": "Annual Report 2024/25, note 36.3",
-          "note": "None paid in the year; the share-information page repeats a 'proposed Rs 0.40', which doesn't match the accounts"
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "\"-\" on the income statement; none paid in the year. The share-information page (p. 124) shows a \"proposed final\" Rs 0.40 for 2025, which the accounts don't show"
         },
-        "equityOwners": {
-          "value": 9.702,
+        "totalEquity": {
+          "value": 9.701816,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 56"
-        },
-        "navPerShare": {
-          "value": 51.15,
-          "unit": "Rs",
-          "source": "Worked out; matches the company's figure"
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Equity attributable to owners"
         },
         "nci": {
-          "value": 4.673,
+          "value": 4.67268,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 56"
         },
-        "roe": {
-          "value": 0.7,
-          "unit": "%",
-          "source": "Worked out"
-        },
         "operatingCashFlow": {
-          "value": -1.808,
+          "value": -1.807891,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 60"
         },
-        "netDebt": {
-          "value": 3.81,
+        "interestPaid": {
+          "value": 0.390596,
           "unit": "Rs bn",
-          "source": "Worked out from p. 56",
-          "note": "Borrowings, overdraft and leases less cash and deposits"
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.245755,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "No line in the cash flow statement"
+        },
+        "purchaseBiological": {
+          "value": 0.017162,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Investment in biological assets"
+        },
+        "depreciation": {
+          "value": 0.30709,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Depreciation of property, plant and equipment; intangible amortisation Rs 1.6m and right-of-use amortisation Rs 9.7m are separate lines"
+        },
+        "capexBooked": {
+          "value": 0.245755,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, note 8 (p. 76)",
+          "note": "PPE additions"
+        },
+        "impairment": {
+          "value": 0.122224,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Goodwill impairment"
+        },
+        "workingCapitalChange": {
+          "value": 1.486279,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Increase in working capital from the cash flow lines: inventories 95.1m, receivables 1,191.1m, related parties −0.3m, other current assets −0.3m, payables 207.5m, other current liabilities −6.8m (Rs)"
+        },
+        "acquisitions": {
+          "value": -0.190873,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Acquisition of subsidiary, net of cash acquired (an inflow)"
+        },
+        "leasePrincipal": {
+          "value": 0.003745,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60"
+        },
+        "dividendsPaid": {
+          "value": 0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60"
+        },
+        "borrowings": {
+          "value": 4.588458,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Interest-bearing borrowings 4,447.2m (note 23: 143.1m after one year, 4,304.1m within) + bank overdraft 141.3m"
+        },
+        "leaseLiabilities": {
+          "value": 0.139961,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, note 23 (p. 99)"
+        },
+        "cash": {
+          "value": 0.914791,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Cash and cash equivalents 906.6m + short-term deposits 8.2m"
+        },
+        "quotedShares": {
+          "value": 2.882619,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Investments at fair value through profit or loss"
+        },
+        "investmentProperty": {
+          "value": 5.744863,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "totalAssets": {
+          "value": 21.813874,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "currentAssets": {
+          "value": 9.901008,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "currentLiabilities": {
+          "value": 6.005888,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.43349,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "longTermBorrowings": {
+          "value": 0.270303,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Interest-bearing borrowings due after one year 143.1m + non-current lease obligation 127.2m"
+        },
+        "receivables": {
+          "value": 3.523843,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "retainedEarnings": {
+          "value": 6.199374,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "ppe": {
+          "value": 5.48013,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "longTermInvestments": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Not printed: no non-current investments other than subsidiaries"
+        },
+        "statedCapital": {
+          "value": 2.36848,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
         },
         "priceYearEnd": {
           "value": 18.0,
           "unit": "Rs",
           "source": "Annual Report 2025/26, share information (p. 124)",
           "note": "Non-voting Rs 14.50"
+        },
+        "sharesOutstanding": {
+          "value": 189.68999,
+          "unit": "",
+          "source": "Annual Report 2025/26, p. 124",
+          "note": "Millions: 165,488,271 voting + 24,201,719 non-voting"
+        }
+      }
+    },
+    {
+      "period": "H1 2025/26",
+      "periodEnd": "2025-09-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 8.868944,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "grossProfit": {
+          "value": 1.941385,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "administrativeCosts": {
+          "value": 0.464005,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "distributionCosts": {
+          "value": 0.580535,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "operatingProfit": {
+          "value": 0.978023,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "financeIncome": {
+          "value": 0.106516,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "financeCosts": {
+          "value": 0.292058,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "portfolioGains": {
+          "value": 0.789936,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 1.582417,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 5.3e-05,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 1.582363,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column; group. Unaudited, from before the 2025/26 audit adjustments"
+        },
+        "netProfitOwners": {
+          "value": 0.864869,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column. Unaudited, from before the 2025/26 audit adjustments"
+        },
+        "eps": {
+          "value": 4.56,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "operatingCashFlow": {
+          "value": -0.307109,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "interestPaid": {
+          "value": 0.207271,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.13705,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; no line"
+        },
+        "purchaseBiological": {
+          "value": 0.007781,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "depreciation": {
+          "value": 0.126782,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; PPE"
+        },
+        "totalEquity": {
+          "value": 11.495261,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 5",
+          "note": "Comparative column: owners' equity at 30 Sep 2025, unaudited and built on the unaudited March 2025 figures; includes a Rs 928.6m credit from stake changes that the audited 2025/26 accounts turned into a Rs 684.1m charge"
+        },
+        "leasePrincipal": {
+          "value": -0.018757,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; printed as an inflow of 18,757 (Rs 000) under \"payment of lease liabilities\""
+        }
+      }
+    },
+    {
+      "period": "Q2 2025/26",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 5.008154,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column"
+        },
+        "grossProfit": {
+          "value": 1.257335,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column"
+        },
+        "operatingProfit": {
+          "value": 0.764587,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column"
+        },
+        "portfolioGains": {
+          "value": 0.483645,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column"
+        },
+        "netProfit": {
+          "value": 1.155682,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column; group"
+        },
+        "netProfitOwners": {
+          "value": 0.657578,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column"
+        },
+        "eps": {
+          "value": 3.47,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; comparative column"
         }
       }
     },
@@ -399,154 +962,309 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 18.167,
+          "value": 18.167089,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57"
         },
         "grossProfit": {
-          "value": 3.425,
+          "value": 3.425161,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57"
         },
-        "grossMarginPct": {
-          "value": 18.9,
-          "unit": "%",
-          "source": "Worked out"
+        "administrativeCosts": {
+          "value": 1.18549,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "distributionCosts": {
+          "value": 1.118449,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "otherOperatingIncome": {
+          "value": 0.572207,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "Note 29: includes the gain on disposal of shares 389.2m"
         },
         "operatingProfit": {
-          "value": 1.693,
+          "value": 1.69343,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "Profit from operations"
+        },
+        "financeIncome": {
+          "value": 0.145312,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57"
         },
-        "netProfit": {
-          "value": 1.247,
+        "financeCosts": {
+          "value": 0.47758,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "portfolioGains": {
+          "value": 0.358266,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57",
-          "note": "Group; unaudited March interim showed 2.629"
+          "note": "Fair-value gain on shares at fair value through profit or loss; gain on disposal of shares 389.2m is in other operating income (p. 60) and other financial items 124.2m"
+        },
+        "profitBeforeTax": {
+          "value": 1.846016,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57"
+        },
+        "incomeTax": {
+          "value": 0.599109,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "Note 34; deferred tax mostly"
+        },
+        "netProfit": {
+          "value": 1.246907,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 57",
+          "note": "Group; the unaudited March interim showed 2.629"
         },
         "netProfitOwners": {
-          "value": 0.702,
+          "value": 0.70193,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 57",
-          "note": "Unaudited March interim showed 1.014"
+          "note": "The unaudited March interim showed 1.014"
         },
         "eps": {
           "value": 3.7,
           "unit": "Rs",
           "source": "Annual Report 2025/26, p. 57",
-          "note": "Unaudited March interim showed 5.34"
+          "note": "The unaudited March interim showed 5.34"
         },
-        "portfolioGains": {
-          "value": 0.871,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 57 and note 29",
-          "note": "Fair-value gain 358m + gain on disposal of shares 389m + other financial items 124m, pre-tax"
+        "dividendPerShare": {
+          "value": 0.212,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, notice of meeting (p. 129)",
+          "note": "First and final, paid in new shares (scrip): 788,393 voting and 160,336 non-voting shares, Rs 40.2m in all"
         },
-        "taxCharge": {
-          "value": 0.599,
+        "totalEquity": {
+          "value": 9.660373,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 34",
-          "note": "Deferred tax 538m"
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Equity attributable to owners; the unaudited March interim showed 10.785"
+        },
+        "nci": {
+          "value": 11.649437,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "navPerShare": {
+          "value": 50.93,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Company figure for 31 March 2026 (March column). The five-year summary prints 119.51, which doesn't reconcile"
+        },
+        "roe": {
+          "value": 5.85,
+          "unit": "%",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Company figure, kept for reference"
+        },
+        "interestCover": {
+          "value": 3.55,
+          "unit": "x",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Company figure"
+        },
+        "currentRatio": {
+          "value": 2.57,
+          "unit": "x",
+          "source": "Annual Report 2025/26, five-year summary (p. 123)",
+          "note": "Company figure"
+        },
+        "ownershipChangeToOwners": {
+          "value": -0.684059,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, note 11.5 (p. 89)",
+          "note": "Stakes in Galle Face Capital Partners, Renuka Foods, Ceylon Land & Equity and Renuka Agri Foods sold or diluted below book value; Rs 5,698.9m received"
         },
         "segmentProfit": {
           "value": null,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 44 (pp. 114–115)",
-          "note": "Agri exports 0.146, consumer brands 0.387, property and investment 0.714 (after tax, before NCI)"
+          "source": "Annual Report 2025/26, note 44 (p. 114)",
+          "note": "After tax, before minorities: agri food export 0.146 (−0.733), consumer brands 0.387 (0.488), property and investment 0.714 (0.551)"
         },
         "exportRevenue": {
           "value": 9.75,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, chairperson's review (p. 9)",
-          "note": "6.27 in 2024/25"
-        },
-        "dividendPerShare": {
-          "value": 0.212,
-          "unit": "Rs",
-          "source": "Errata to Annual Report 2025/26, pp. 129–133",
-          "note": "Scrip: 788,393 voting and 160,336 non-voting new shares"
-        },
-        "equityOwners": {
-          "value": 9.66,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 56",
-          "note": "Unaudited March interim showed 10.785; June interim's March column shows 10.078"
-        },
-        "navPerShare": {
-          "value": 50.93,
-          "unit": "Rs",
-          "source": "Worked out: 9.660bn ÷ 189.69m shares",
-          "note": "Five-year summary shows 119.51, which doesn't reconcile"
-        },
-        "nci": {
-          "value": 11.649,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 56"
-        },
-        "roe": {
-          "value": 7.3,
-          "unit": "%",
-          "source": "Worked out"
-        },
-        "ownershipChangeToOwners": {
-          "value": -0.684,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 11.5 (p. 89)",
-          "note": "Stakes in subsidiaries sold below book value; Rs 5.70bn received"
+          "note": "Rs 6.27bn in 2024/25"
         },
         "operatingCashFlow": {
-          "value": 0.943,
+          "value": 0.942522,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 60"
         },
-        "capexPaid": {
-          "value": 0.386,
+        "interestPaid": {
+          "value": 0.47758,
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, p. 60",
-          "note": "PPE"
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.385492,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "No line in the cash flow statement (intangible additions of 13.5m were goodwill on an acquisition, note 9)"
+        },
+        "purchaseBiological": {
+          "value": 0.01511,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Investment in biological assets"
+        },
+        "depreciation": {
+          "value": 0.31285,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Depreciation of property, plant and equipment; intangible amortisation Rs 1.5m and right-of-use amortisation Rs 9.8m are separate lines"
+        },
+        "capexBooked": {
+          "value": 0.432251,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, note 8 (p. 76) and note 8.7 (p. 77)",
+          "note": "PPE additions; note 8.7 says all paid in cash, though the cash flow statement shows 385.5m"
+        },
+        "impairment": {
+          "value": 0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "No goodwill impairment in the year; note 8.1: no PPE impairment"
+        },
+        "licenceAmortisation": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Not applicable"
+        },
+        "growthCapexNamed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, note 38 (p. 110)",
+          "note": "None named in the year. The Galle Face Icon (investment property under construction since 2018) had additions of only Rs 0.9m; its capital commitments are \"under renegotiation\""
+        },
+        "workingCapitalChange": {
+          "value": 0.046212,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Increase in working capital from the cash flow lines: inventories 439.8m, receivables −502.7m, other current assets 37.6m, payables 313.2m, other current liabilities −241.7m (Rs)"
+        },
+        "acquisitions": {
+          "value": 0.029883,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "Acquisition of subsidiary, net of cash acquired. Separately, Rs 5,698.9m was received from selling shares in existing subsidiaries (not an acquisition)"
+        },
+        "leasePrincipal": {
+          "value": 0.011959,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60"
+        },
+        "dividendsPaid": {
+          "value": 0.003282,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 60",
+          "note": "To minority shareholders of subsidiaries"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26",
+          "note": "Not disclosed"
         },
         "borrowings": {
-          "value": 3.768,
+          "value": 5.958263,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 23",
-          "note": "3.404 due within a year"
-        },
-        "bankOverdraft": {
-          "value": 2.19,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 56"
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Interest-bearing borrowings 3,768.4m (note 23: 364.5m after one year, 3,403.9m within) + bank overdraft 2,189.9m"
         },
         "leaseLiabilities": {
-          "value": 0.235,
+          "value": 0.235482,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 23"
+          "source": "Annual Report 2025/26, note 23 (p. 99)"
         },
         "cash": {
-          "value": 6.288,
+          "value": 8.530423,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 56"
-        },
-        "shortTermDeposits": {
-          "value": 2.242,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 56"
-        },
-        "netDebt": {
-          "value": -2.34,
-          "unit": "Rs bn",
-          "source": "Worked out",
-          "note": "Net cash"
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Cash and cash equivalents 6,288.1m + short-term deposits 2,242.3m"
         },
         "quotedShares": {
-          "value": 3.292,
+          "value": 4.085964,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 14"
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Investments at fair value through profit or loss"
         },
         "investmentProperty": {
-          "value": 5.771,
+          "value": 5.770744,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, note 10",
-          "note": "Galle Face land 2.236 + building WIP 2.228; Campbell Place 0.949; Renuka Trading 0.358"
+          "source": "Annual Report 2025/26, note 10 (p. 81)",
+          "note": "Galle Face land 2.236 + building work in progress 2.228; Campbell Place 0.949; Renuka Trading 0.358"
+        },
+        "totalAssets": {
+          "value": 30.829041,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "currentAssets": {
+          "value": 18.644905,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "currentLiabilities": {
+          "value": 7.259593,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "nonCurrentLiabilities": {
+          "value": 2.259639,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "longTermBorrowings": {
+          "value": 0.566756,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Interest-bearing borrowings due after one year 364.5m + non-current lease obligation 202.3m"
+        },
+        "receivables": {
+          "value": 3.084213,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "retainedEarnings": {
+          "value": 6.393986,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "ppe": {
+          "value": 5.613352,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
+        },
+        "longTermInvestments": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56",
+          "note": "Not printed: no non-current investments other than subsidiaries"
+        },
+        "statedCapital": {
+          "value": 2.36848,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, p. 56"
         },
         "keyManagementPay": {
           "value": 0.34,
@@ -560,27 +1278,17 @@
           "source": "Annual Report 2025/26, note 40.2",
           "note": "Renuka International Ltd"
         },
-        "interestCover": {
-          "value": 3.55,
-          "unit": "x",
-          "source": "Annual Report 2025/26, five-year summary (p. 123)"
-        },
-        "currentRatio": {
-          "value": 2.57,
-          "unit": "x",
-          "source": "Annual Report 2025/26, five-year summary (p. 123)"
-        },
         "priceYearEnd": {
           "value": 50.7,
           "unit": "Rs",
           "source": "Annual Report 2025/26, share information (p. 124)",
-          "note": "Non-voting Rs 40.00; year range voting Rs 15.30–64.90"
+          "note": "Non-voting Rs 40.00; year range voting Rs 15.30–64.90. The MD&A (p. 14) gives different figures (close Rs 28.90, range Rs 22.50–79.20)"
         },
         "sharesOutstanding": {
-          "value": 189.69,
+          "value": 189.68999,
           "unit": "",
-          "source": "Annual Report 2025/26, share information (p. 124)",
-          "note": "Millions: 165.488 voting + 24.202 non-voting"
+          "source": "Annual Report 2025/26, p. 124",
+          "note": "Millions: 165,488,271 voting + 24,201,719 non-voting"
         }
       }
     },
@@ -602,12 +1310,6 @@
           "unit": "Rs bn",
           "source": "Interim to 30 Jun 2026, p. 3"
         },
-        "grossMarginPct": {
-          "value": 20.6,
-          "unit": "%",
-          "source": "Interim to 30 Jun 2026, p. 3",
-          "note": "17.2% a year earlier"
-        },
         "financeIncome": {
           "value": 0.293,
           "unit": "Rs bn",
@@ -627,16 +1329,16 @@
           "note": "Group; 0.427 a year earlier"
         },
         "netProfitOwners": {
-          "value": 0.137,
+          "value": 0.148,
           "unit": "Rs bn",
-          "source": "Worked out from Interim Q2 2026/27, p. 3 (six months 0.160 less quarter 0.023)",
-          "note": "Restated (implied): the June interim showed 0.148; group profit unchanged at 0.407. 0.207 a year earlier"
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Quarter. The September interim implies 0.137 (six months 0.160 less the quarter 0.023). 0.207 a year earlier"
         },
         "eps": {
-          "value": 0.72,
+          "value": 0.78,
           "unit": "Rs",
-          "source": "Worked out from Interim Q2 2026/27, p. 3 (0.84 − 0.12)",
-          "note": "Restated (implied): the June interim showed 0.78. 1.09 a year earlier"
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Quarter. The September interim implies 0.72 (0.84 − 0.12). 1.09 a year earlier"
         },
         "segmentProfit": {
           "value": null,
@@ -686,12 +1388,6 @@
           "unit": "Rs bn",
           "source": "Interim to 30 Jun 2026, p. 4"
         },
-        "netDebt": {
-          "value": -1.97,
-          "unit": "Rs bn",
-          "source": "Worked out",
-          "note": "Net cash, including Rs 0.235bn leases"
-        },
         "renukaGroupHoldingPct": {
           "value": 50.07,
           "unit": "%",
@@ -713,27 +1409,264 @@
       }
     },
     {
-      "period": "TTM Jun 2026",
-      "periodEnd": "2026-06-30",
-      "months": 12,
+      "period": "H1 2026/27",
+      "periodEnd": "2026-09-30",
+      "months": 6,
       "type": "interim",
       "audited": false,
       "figures": {
-        "eps": {
-          "value": 3.39,
-          "unit": "Rs",
-          "source": "Worked out: 3.70 + 0.78 − 1.09",
-          "note": "Based on the June interim's Q1 EPS 0.78; about 3.33 with the implied restated 0.72"
+        "revenue": {
+          "value": 7.645079,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 3.800 (5.008 a year earlier)"
+        },
+        "grossProfit": {
+          "value": 1.472991,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 0.683 (1.257)"
+        },
+        "administrativeCosts": {
+          "value": 0.518621,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "distributionCosts": {
+          "value": 0.597313,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "otherOperatingIncome": {
+          "value": 0.213138,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "operatingProfit": {
+          "value": 0.570195,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 0.231 (0.765)"
+        },
+        "financeIncome": {
+          "value": 0.501199,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 0.208 (0.035)"
+        },
+        "financeCosts": {
+          "value": 0.365337,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 0.204 (0.128)"
+        },
+        "portfolioGains": {
+          "value": -0.293241,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months, fair-value loss on quoted shares; quarter −0.308 (+0.484)"
+        },
+        "profitBeforeTax": {
+          "value": 0.412815,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 0.084952,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfit": {
+          "value": 0.327863,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Group, six months; quarter −0.079 (1.156)"
         },
         "netProfitOwners": {
-          "value": 0.643,
+          "value": 0.15985,
           "unit": "Rs bn",
-          "source": "Worked out"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 0.023 (0.658). Minorities −0.102 in the quarter"
         },
-        "roe": {
-          "value": 6.7,
+        "eps": {
+          "value": 0.84,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Six months; quarter 0.12 (3.47)"
+        },
+        "dividendPerShare": {
+          "value": null,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "No interim dividend"
+        },
+        "segmentProfit": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "Six months, after tax before minorities: agri food exports 0.244 (0.219), consumer brands 0.038 (0.492), investment 0.046 (0.871)"
+        },
+        "operatingCashFlow": {
+          "value": 0.638702,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Six months"
+        },
+        "interestPaid": {
+          "value": 0.365337,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.414983,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6"
+        },
+        "purchaseIntangibles": {
+          "value": 0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "No line"
+        },
+        "purchaseBiological": {
+          "value": 0.006343,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6"
+        },
+        "depreciation": {
+          "value": 0.148641,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "PPE; intangible amortisation 0.8m and right-of-use 9.9m separate"
+        },
+        "acquisitions": {
+          "value": 0.741045,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Acquisition of subsidiary, net of cash acquired; the company itself paid 268.8m. Not explained: note 8 says no significant events. Shares in existing subsidiaries: +234.1m net received"
+        },
+        "leasePrincipal": {
+          "value": 0.009919,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6"
+        },
+        "ownershipChangeToOwners": {
+          "value": -0.573031,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 5",
+          "note": "Changes in ownership interest without loss of control (minorities +66.1m). Not explained"
+        },
+        "totalEquity": {
+          "value": 9.247192,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Owners; opening March balance is the audited 9.660"
+        },
+        "nci": {
+          "value": 11.883552,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "navPerShare": {
+          "value": 48.75,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Company figure; 50.93 in March"
+        },
+        "borrowings": {
+          "value": 4.105135,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Interest-bearing borrowings due within one year 3,200.2m + after one year 359.4m + bank overdraft 545.6m"
+        },
+        "leaseLiabilities": {
+          "value": 0.225562,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Non-current 204.2m + current 21.3m"
+        },
+        "cash": {
+          "value": 6.82771,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Cash and cash equivalents 6,370.7m + short-term deposits 457.0m"
+        },
+        "quotedShares": {
+          "value": 3.342835,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "4.086 in March; 743.1m net sold in six months (p. 6)"
+        },
+        "investmentProperty": {
+          "value": 5.763071,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "totalAssets": {
+          "value": 28.480694,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "currentAssets": {
+          "value": 16.042233,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "currentLiabilities": {
+          "value": 5.095889,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "nonCurrentLiabilities": {
+          "value": 2.254061,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "receivables": {
+          "value": 3.034228,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "retainedEarnings": {
+          "value": 5.980804,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "ppe": {
+          "value": 5.879694,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "statedCapital": {
+          "value": 2.36848,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "sharesOutstanding": {
+          "value": 189.68999,
+          "unit": "",
+          "source": "Interim to 30 Sep 2026, note 3 (p. 8)",
+          "note": "Millions: 165,488,271 voting + 24,201,719 non-voting, unchanged from March. The 2025/26 scrip shares (788,393 + 160,336, approved at the 24 Sep 2026 AGM) aren't included yet"
+        },
+        "renukaGroupHoldingPct": {
+          "value": 50.07,
           "unit": "%",
-          "source": "Worked out, estimated"
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Voting; unchanged from June (46.89% in March)"
+        },
+        "publicFloatPct": {
+          "value": 29.61,
+          "unit": "%",
+          "source": "Interim to 30 Sep 2026, note 6 (p. 8)",
+          "note": "Voting; non-voting 93.03%"
+        },
+        "priceRangeQuarter": {
+          "value": null,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, note 5 (p. 8)",
+          "note": "July–September: voting high 50.40, low 38.80, last 39.90; non-voting 39.10 / 28.00 / 29.90"
         }
       }
     },
@@ -745,225 +1678,74 @@
       "audited": false,
       "figures": {
         "revenue": {
-          "value": 3.8,
+          "value": 3.799931,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter; 5.008 a year earlier. Six months 7.645 (8.869)"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter"
         },
         "grossProfit": {
-          "value": 0.683,
+          "value": 0.682703,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter; 1.257 a year earlier. Six months 1.473 (1.941)"
-        },
-        "grossMarginPct": {
-          "value": 18.0,
-          "unit": "%",
-          "source": "Worked out",
-          "note": "Quarter; 25.1% a year earlier. Six months 19.3% (21.9%)"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter"
         },
         "operatingProfit": {
-          "value": 0.231,
+          "value": 0.231316,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter; 0.765 a year earlier. Six months 0.570 (0.978)"
-        },
-        "financeIncome": {
-          "value": 0.208,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter; 0.035 a year earlier. Six months 0.501 (0.107); finance cost six months 0.365"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter"
         },
         "portfolioGains": {
-          "value": -0.308,
+          "value": -0.307613,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter, fair-value loss on quoted shares; +0.484 a year earlier. Six months −0.293 (+0.790)"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; fair-value loss on quoted shares"
         },
         "netProfit": {
-          "value": -0.079,
+          "value": -0.079171,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Group, quarter; 1.156 a year earlier. Six months 0.328 (1.582)"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter; group"
         },
         "netProfitOwners": {
-          "value": 0.023,
+          "value": 0.022625,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter (22.6m); 0.658 a year earlier. Six months 0.160 (0.865). Minorities −0.102 in the quarter"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter"
         },
         "eps": {
           "value": 0.12,
           "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "Quarter; 3.47 a year earlier. Six months 0.84 (4.56)"
-        },
-        "dividendPerShare": {
-          "value": null,
-          "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 3",
-          "note": "No interim dividend shown"
-        },
-        "segmentProfit": {
-          "value": null,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 7",
-          "note": "Six months, after tax before NCI: agri exports 0.244 (0.219), consumer brands 0.038 (0.492), investment 0.046 (0.871). Quarter by difference from the June interim: about 0.119, 0.009, −0.207"
-        },
-        "operatingCashFlow": {
-          "value": 0.639,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 6",
-          "note": "Six months; −0.307 a year earlier. About 0.797 in the quarter by difference"
-        },
-        "capexPaid": {
-          "value": 0.415,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 6",
-          "note": "Six months, PPE"
-        },
-        "acquisitionOfSubsidiary": {
-          "value": 0.741,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 6",
-          "note": "Six months, net of cash acquired; company paid 0.269. Not explained; note 8 says no significant events. Shares in existing subsidiaries: +0.234 net"
-        },
-        "ownershipChangeToOwners": {
-          "value": -0.573,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 5",
-          "note": "Six months (NCI +0.066); about −0.320 in the quarter after −0.253 in April–June. Not explained"
-        },
-        "equityOwners": {
-          "value": 9.247,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4",
-          "note": "Opening March balance now the audited 9.660"
-        },
-        "navPerShare": {
-          "value": 48.75,
-          "unit": "Rs",
-          "source": "Interim Q2 2026/27, p. 4",
-          "note": "On 189.69m shares; 50.93 in March"
-        },
-        "nci": {
-          "value": 11.884,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4",
-          "note": "56% of group equity"
-        },
-        "borrowings": {
-          "value": 3.56,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4",
-          "note": "3.200 due within a year + 0.359 after"
-        },
-        "bankOverdraft": {
-          "value": 0.546,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4"
-        },
-        "leaseLiabilities": {
-          "value": 0.226,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4"
-        },
-        "cash": {
-          "value": 6.371,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4"
-        },
-        "shortTermDeposits": {
-          "value": 0.457,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4"
-        },
-        "quotedShares": {
-          "value": 3.343,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026/27, p. 4",
-          "note": "4.086 in March; 0.743 net sold in six months"
-        },
-        "netDebt": {
-          "value": -2.5,
-          "unit": "Rs bn",
-          "source": "Worked out",
-          "note": "Net cash: 6.828 cash and deposits less 4.331 borrowings, overdraft and leases"
-        },
-        "currentRatio": {
-          "value": 3.15,
-          "unit": "x",
-          "source": "Worked out from p. 4"
-        },
-        "sharesOutstanding": {
-          "value": 189.69,
-          "unit": "",
-          "source": "Interim Q2 2026/27, note 3 (p. 8)",
-          "note": "Millions: 165.488 voting + 24.202 non-voting, unchanged from March; the 2025/26 scrip shares (0.788m + 0.160m) aren't shown and no scrip dividend appears in equity"
-        },
-        "renukaGroupHoldingPct": {
-          "value": 50.07,
-          "unit": "%",
-          "source": "Interim Q2 2026/27, p. 10",
-          "note": "Voting; unchanged from June"
-        },
-        "publicFloatPct": {
-          "value": 29.61,
-          "unit": "%",
-          "source": "Interim Q2 2026/27, note 6 (p. 8)",
-          "note": "Voting; non-voting 93.03%"
-        },
-        "priceRangeQuarter": {
-          "value": null,
-          "unit": "Rs",
-          "source": "Interim Q2 2026/27, note 5 (p. 8)",
-          "note": "Voting high 50.40, low 38.80, last 39.90; non-voting 39.10 / 28.00 / 29.90"
-        }
-      }
-    },
-    {
-      "period": "TTM Sep 2026",
-      "periodEnd": "2026-09-30",
-      "months": 12,
-      "type": "interim",
-      "audited": false,
-      "figures": {
-        "eps": {
-          "value": -0.02,
-          "unit": "Rs",
-          "source": "Worked out: 3.70 + 0.84 − 4.56",
-          "note": "The prior-year six months (unaudited) were before the 2025/26 audit cuts"
-        },
-        "netProfitOwners": {
-          "value": -0.003,
-          "unit": "Rs bn",
-          "source": "Worked out: 0.702 + 0.160 − 0.865"
-        },
-        "netProfit": {
-          "value": -0.007,
-          "unit": "Rs bn",
-          "source": "Worked out: 1.247 + 0.328 − 1.582",
-          "note": "Group"
-        },
-        "operatingCashFlow": {
-          "value": 1.889,
-          "unit": "Rs bn",
-          "source": "Worked out: 0.943 + 0.639 + 0.307"
-        },
-        "roe": {
-          "value": 0.0,
-          "unit": "%",
-          "source": "Worked out, estimated"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter"
         }
       }
     }
   ],
   "valuationInputs": [
     {
+      "name": "Beta",
+      "value": "0.52 (provisional)",
+      "since": "2026-12-11",
+      "reason": "8 steps, 11 Dec 2026. (1) Business: a holding company; weighted by segment net assets at 31 March 2026 (segment assets less liabilities, Annual Report 2025/26, note 44, pp. 114–115; total Rs 21.31bn): agri food export Rs 4.81bn (22.6%), consumer brands Rs 4.16bn (19.5%), and property and investment Rs 12.34bn (57.9%), split into investment property Rs 5.41bn, quoted shares Rs 3.25bn and the rest (mostly cash and deposits, net of the segment's debts) Rs 3.68bn. Profit weights aren't used: 2025/26 segment profit is mostly share-portfolio gains. (2) Damodaran's emerging-markets dataset can't be reached from this run; the stand-ins this site uses elsewhere: Food Processing 0.56 (both food segments, as for BFL and KFP), Real Estate (Development) 0.56 (investment property), diversified/investment 0.94 (the quoted share portfolio, as for MELS and CARS), cash 0. Weighted: (4.81 × 0.56 + 4.16 × 0.56 + 5.41 × 0.56 + 3.25 × 0.94 + 3.68 × 0) ÷ 21.31 = 0.52. (3) Not relevered: the group has net cash (Rs 2.50bn at 30 Sep 2026, derived.py), so net debt to equity is below zero and the unlevered beta stands. (4) Local 5-year betas weren't checked in this run (data-vendor sites aren't reachable from it); the shares also trade thinly (5,444 voting trades in 2025/26, AR p. 124). (5) 0.52. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with Damodaran's file and local betas."
+    },
+    {
       "name": "Cost of equity",
-      "value": "Bear 19% / Base 18% / Bull 17%",
-      "reason": "10-year bond about 12.4% (9 Nov 2026) plus about 5.5 points for a small, family-controlled holding company with volatile earnings.",
-      "since": "2026-11-12"
+      "value": "Bear 15.1% / Base 13.6% / Bull 12.1%",
+      "reason": "From scripts/reinvestment.py (11 Dec 2026): 8.24% + 0.52 × (4.2% + 6.08%) = 13.6%, ±1.5 points. Replaces the hand-set 19% / 18% / 17% (bond about 12.4% plus about 5.5 points) of November.",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "WACC",
+      "value": "Bear 15.1% / Base 13.6% / Bull 12.1%",
+      "reason": "From scripts/reinvestment.py (11 Dec 2026, price Rs 32.40): net debt −Rs 2.50bn (net cash, H1 2026/27), so the debt weight is nil and WACC equals the cost of equity. Cost of debt 8.75% (interest paid 0.478 ÷ average borrowings and leases, FY 2025/26), tax 32.45% (FY 2025/26 effective). For reference only: no DCF.",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "Methods used",
+      "value": "NAV less discount, justified P/B, P/E (justified), residual income",
+      "reason": "A holding company: NAV for the assets, and three methods on what they earn for RHL's own shareholders. Sum of the parts dropped on 11 Dec 2026: Ceylon Land & Equity (KZOO) and Galle Face Capital Partners (WAPO) aren't in the CSE price feed, their share counts aren't in RHL's reports, and the stakes changed in April–September 2026 (Rs 741m acquisition, Rs 573m charge to owners) without explanation. No DCF: minorities own 56% of group equity (Interim to 30 Sep 2026, p. 4) and group operating cash flow swung from −Rs 1.81bn to +Rs 0.94bn in two years. No dividend model: dividends are scrip only (Rs 0.212 for 2025/26, AR p. 129).",
+      "since": "2026-12-11"
     },
     {
       "name": "Scenario weights",
@@ -972,9 +1754,15 @@
       "since": "2026-11-12"
     },
     {
+      "name": "Margins of safety",
+      "value": "Buy 15% / Strong buy 25%",
+      "reason": "Standard; confidence is low, but the methods already take deep discounts to NAV.",
+      "since": "2026-11-12"
+    },
+    {
       "name": "NAV per share",
       "value": "Rs 48.75",
-      "reason": "September 2026 owners' equity Rs 9,247m (now built on the audited March balance) ÷ 189.69m shares, the company's own figure (Interim Q2 2026/27, p. 4). Was Rs 50.12 (June, rebuilt on 190.64m shares); the September report shows no scrip shares issued.",
+      "reason": "Company figure at 30 Sep 2026 (Interim to 30 Sep 2026, p. 4): owners' equity Rs 9,247m on 189.69m shares; Rs 50.93 in March 2026. The 2025/26 scrip shares (0.95m) aren't in the share count yet.",
       "since": "2026-11-14"
     },
     {
@@ -984,38 +1772,56 @@
       "since": "2026-11-12"
     },
     {
-      "name": "Listed stakes at market (sum of the parts)",
-      "value": "Rs 41.8 / 43.8 / 45.8 a share, less 40% / 30% / 20%",
-      "reason": "Renuka Foods 43.41%, Ceylon Land & Equity 43.55%, Galle Face Capital Partners 29.55% (may overlap; excluded in the low case), Campbell Place land 72.24%, at CSE prices of 11 Nov 2026: COCO.N 22.70, COCO.X 22.20, KZOO.N 8.90, WAPO.N 20.90. Checked 14 Nov 2026: Renuka Foods at 13 Nov closes (COCO.N 22.50, COCO.X 20.20) takes about Rs 0.24 a share off, offset by using 189.69m shares; rounded values unchanged. KZOO and WAPO not in the CSE feed, kept at 11 Nov prices.",
-      "since": "2026-11-12"
-    },
-    {
-      "name": "Normal EPS × P/E",
-      "value": "2.00 × 8 / 2.60 × 10 / 3.20 × 12",
-      "reason": "Trailing EPS Rs 3.39 is mostly portfolio gains; the food businesses earned about Rs 1 a share for owners in 2025/26; interest on Rs 6bn of cash adds about Rs 1. Kept 14 Nov 2026: April–September owners' EPS Rs 0.84 includes a Rs 293m portfolio loss and Rs 501m of interest income; without the loss, underlying earnings look like roughly Rs 2.00–3.50 a year.",
-      "since": "2026-11-12"
-    },
-    {
-      "name": "Owners' ROE",
+      "name": "Long-run ROE",
       "value": "5% / 7% / 9%",
-      "reason": "Owners' ROE −2% to 7% over the last four years.",
+      "reason": "Owners' ROE −3.2% to 7.5% over the five years to 2025/26 (company figures, five-year summary p. 123: 7.51, 6.82, −3.23, 1.99, 5.85%); 7.3% in 2025/26 on average owners' equity (derived.py); about 3.4% annualised in April–September 2026. Bull assumes consumer brands back at 2025/26 profits and an ordinary portfolio year. (Was 'Owners' ROE', same values, since 12 Nov 2026.)",
       "since": "2026-11-12"
     },
     {
-      "name": "Margins of safety",
-      "value": "Buy 15% / Strong buy 25%",
-      "reason": "Standard; confidence is low, but the methods already take deep discounts to NAV.",
-      "since": "2026-11-12"
+      "name": "Long-run growth",
+      "value": "2% / 3% / 3%",
+      "reason": "Supported growth 1.4% (2025/26 reinvestment 17.1% of after-tax operating profit × 8.5% return on capital, reinvestment.py); profit kept × ROE gives 5.5% (94.3% × 5.8%). All three within 2 points of the reinvestment rate and below the 12.24% bond yield and the cost of equity.",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "Growth check",
+      "value": "Assumed 2% / 3% / 3%; supported 1.4% (reinvestment rate 17.1% × return on capital 8.5%, FY 2025/26); 5.5% on profit kept 94.3% × ROE 5.8%",
+      "reason": "From scripts/reinvestment.py (11 Dec 2026). All within 2 points of the reinvestment-based rate. Capex booked Rs 0.432bn against depreciation Rs 0.313bn (AR note 8 and p. 60); no growth project named; working capital took Rs 46m.",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "EPS next year",
+      "value": "Rs 1.50 / 2.40 / 3.20",
+      "reason": "Owners' EPS 2.46, 2.43, −1.08, 0.36 and 3.70 over the five years to 2025/26 (five-year summary p. 123; AR p. 57): average 1.57 (bear), median 2.43 (base); bull a year like 2025/26 without its share-portfolio rally. April–September 2026 EPS Rs 0.84 after a Rs 293m portfolio loss and with Rs 501m of interest income (Interim to 30 Sep 2026, p. 3). All three are above the run-rate (12 months Rs −0.02; September quarter × 4 Rs 0.48), which reflects the portfolio loss and last year's pre-audit comparatives. Replaces 'Normal EPS × P/E' (2.00 × 8 / 2.60 × 10 / 3.20 × 12): the P/E now comes from the justified-P/E formula.",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "ROE now",
+      "value": "3.4%",
+      "reason": "Owners' profit Rs 159.9m for April–September 2026 × 2 ÷ average owners' equity (Rs 9,660m March, Rs 9,247m September; Interim to 30 Sep 2026, pp. 3–4). Used as the residual income starting ROE instead of the 12-month −0.03%, which is pulled down by last year's pre-audit first half.",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "Payout",
+      "value": "0%",
+      "reason": "No cash dividend: the 2025/26 dividend (Rs 0.212) is paid in new shares (AR p. 129), which doesn't reduce book value; none for 2024/25 (AR p. 57).",
+      "since": "2026-12-11"
+    },
+    {
+      "name": "Maintenance capex basis",
+      "value": "depreciation",
+      "reason": "The company gives no split between maintenance and growth capex; reinvestment.py's range Rs 0.313–0.339bn (depreciation Rs 0.313bn; average capex booked over two years Rs 0.339bn).",
+      "since": "2026-12-11"
     }
   ],
   "openQuestions": [
-    "December 2026 quarter (due by mid-February): owners' profit without portfolio gains or losses, consumer-brands recovery (Rs 38m in six months against Rs 492m), interest income as cash is used.",
-    "Which subsidiary was acquired for Rs 741m (company paid Rs 269m), and which stake changes cost owners Rs 573m in April–September 2026 (about Rs 320m in the September quarter)?",
-    "Were the 2025/26 scrip dividend shares (788,393 voting, 160,336 non-voting) issued? The September interim still shows 189.69m shares and no scrip dividend in equity.",
-    "Why the segment assets moved so much between March and September (investment Rs 15.8bn → Rs 3.4bn; agri and consumer up).",
-    "Galle Face Icon: remaining cost, funding, timetable, and the renegotiated contractor commitments.",
-    "First audit by Ernst & Young (2026/27); any changes to valuations or tax.",
-    "Exact holding chain inside the group (does Ceylon Land & Equity hold part of Galle Face Capital Partners?), and current stakes after the 2026 changes, to firm up the sum of the parts."
+    "December 2026 quarter (due by mid-February 2027): owners' profit without portfolio gains or losses; whether consumer brands recover (Rs 38m in six months against Rs 492m); interest income as cash is spent.",
+    "Which subsidiary was bought for Rs 741m (net of cash; the company paid Rs 269m) and which stake changes cost owners Rs 573m in April–September 2026?",
+    "Issue of the 2025/26 scrip shares (788,393 voting, 160,336 non-voting) after the 24 September 2026 AGM: the share count should rise to about 190.64m.",
+    "Current stakes in Renuka Foods, Ceylon Land & Equity and Galle Face Capital Partners after the 2026 changes, and prices and share counts for KZOO and WAPO, to bring back the sum of the parts.",
+    "Galle Face Icon: remaining cost, funding, timetable and the renegotiated contractor commitments (AR note 38).",
+    "First audit by Ernst & Young (2026/27): any changes to valuations, tax or the 2025/26 comparatives.",
+    "Local 5-year betas and Damodaran's January 2027 betas (the beta of 0.52 is provisional)."
   ],
   "changeLog": [
     {
@@ -1037,6 +1843,16 @@
       "strongBuyPrice": 19.8,
       "priceAtTime": 36.1,
       "archive": "research/RHL.N0000/history/2026-11-12.json"
+    },
+    {
+      "date": "2026-12-11",
+      "basedOn": "Annual report 2025/26 (audited, CSE download) and interim to 30 Sep 2026 (unaudited), with earlier reports already in the record",
+      "summary": "Requested from Telegram (/redo RHL.N0000 full). Research record rebuilt from the downloaded annual report and September interim to 'report figures only': printed lines for FY 2021/22–2025/26 (five-year summary), full statements for FY 2024/25 and 2025/26, H1 2026/27 with its H1 2025/26 comparative and the September quarters; reinvestment and health-check figures added (capex booked Rs 432m, depreciation Rs 313m, interest paid Rs 478m in operating cash flow, working capital, acquisitions). Replaced worked-out entries (ROE, NAV per share, net debt, gross margins, TTM periods, implied Q1 restatement) with printed lines; Q1 2026/27 owners' profit and EPS now the June interim's printed 0.148 / 0.78. Required return now from the house formula: beta 0.52 (provisional, segment net assets, net cash) → cost of equity 13.6% (was a hand-set 18%). P/B, P/E (now justified P/E) and residual income computed by scripts/valuation.py; NAV less 45/35/25% discount kept. Sum of the parts dropped (KZOO/WAPO prices and share counts not available; stakes changed without explanation). New inputs: long-run growth 2/3/3% (growth check: supported 1.4%), EPS next year 1.50/2.40/3.20, ROE now 3.4%, payout 0. Management (track: exports, consumer brands and margins missed in H1; working capital on track; Galle Face Icon too early) and shareholders (Renuka Group 50.07%) sections added. Health checks: Piotroski 7, Altman Z'' 4.53, Beneish −2.63, all green. Fair value Rs 26.40 → 18.21, buy 22.40 → 15.48, strong buy 19.80 → 13.66. Business tests 1 of 4: category 3 (avoid for now), unchanged. Price Rs 32.40 voting / Rs 22.10 non-voting (CSE close, 11 Dec 2026).",
+      "fairValue": 18.21,
+      "buyPrice": 15.48,
+      "strongBuyPrice": 13.66,
+      "priceAtTime": 32.4,
+      "archive": "research/RHL.N0000/history/2026-11-14.json"
     }
   ]
 }
