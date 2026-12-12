@@ -23,15 +23,15 @@
   ]
  },
  "price": {
-  "value": 17.9,
-  "date": "2026-09-30",
-  "source": "CSE closing price, 30 September 2026 (Interim to 30 Sep 2026, note 3.8, p. 8)",
-  "note": "The site's price file didn't have the share yet and the CSE couldn't be reached from this run; a web quote (TradingView, Rs 22.80) was undated, so it isn't used. The next site build replaces this with the latest CSE close. July–September 2026 range Rs 17.50–21.00; 2025/26 range Rs 8.30–33.00 (annual report, p. 148)."
+  "value": 21.9,
+  "date": "2026-12-11",
+  "source": "CSE closing price (generated/prices.json)",
+  "note": "The first build fetched the CSE close; the first draft of this analysis used the 30 September 2026 close of Rs 17.90 (interim p. 8). July–September 2026 range Rs 17.50–21.00; 2025/26 range Rs 8.30–33.00 (annual report, p. 148)."
  },
  "summary": {
   "verdict": "overpriced",
   "headline": "A debt-free salt maker with Rs 6 a share in deposits, but the price still reflects last year's shortage profits",
-  "text": "Raigam Wayamba Salterns (RWSL.N0000) makes salt at Palavi near Puttalam and at Hambantota and sells it under the Raigam brand. Its parent companies own 71.7%. It has almost no debt and Rs 1.75bn of fixed deposits, about Rs 6.18 a share.\n\nThe last two years were unusual. A salt shortage let it import and sell at high prices, and 2025/26 revenue rose 17% to Rs 2.98bn. Cyclone Ditwah then destroyed stored salt, a Rs 258mn write-off, but profit still rose to Rs 433mn (EPS Rs 1.53). Once imports refilled the market, the six months to September 2026 brought revenue down 25% and profit down 49% (EPS Rs 0.61).\n\nAt Rs 17.90 (CSE close on 30 September 2026), the share is 1.5x NAV and about 18.6x trailing earnings (11x before the cyclone loss). Six methods put fair value at about **Rs 10.70**. The buy price is up to **Rs 9.10** and the strong-buy price **Rs 8.03** or less. It passes 2 of the 4 business tests: return on equity is only 11–13% and profit hasn't turned into cash. **Category 3: avoid for now.**"
+  "text": "Raigam Wayamba Salterns (RWSL.N0000) makes salt at Palavi near Puttalam and at Hambantota and sells it under the Raigam brand. Its parent companies own 71.7%. It has almost no debt and Rs 1.75bn of fixed deposits, about Rs 6.18 a share.\n\nThe last two years were unusual. A salt shortage let it import and sell at high prices, and 2025/26 revenue rose 17% to Rs 2.98bn. Cyclone Ditwah then destroyed stored salt, a Rs 258mn write-off, but profit still rose to Rs 433mn (EPS Rs 1.53). Once imports refilled the market, the six months to September 2026 brought revenue down 25% and profit down 49% (EPS Rs 0.61).\n\nAt Rs 21.90 (CSE close on 11 December 2026), the share is 1.85x NAV and about 22.8x trailing earnings (13x before the cyclone loss). Six methods put fair value at about **Rs 10.70**. The buy price is up to **Rs 9.10** and the strong-buy price **Rs 8.03** or less. It passes 2 of the 4 business tests: return on equity is only 11–13% and profit hasn't turned into cash. **Category 3: avoid for now.**"
  },
  "quality": {
   "rating": "weak",
@@ -72,7 +72,7 @@
  },
  "requiredReturn": {
   "beta": 0.57,
-  "betaBasis": "Provisional. Damodaran's global Food Processing unlevered beta 0.56 (cash-corrected, January 2026; web-search stand-in used across this site, as his emerging-markets file couldn't be opened), relevered at net debt 0.02x market value with 23.1% tax: 0.57. No local 5-year beta found, and the share traded thinly before 2025. Refresh in January 2027.",
+  "betaBasis": "Provisional. Damodaran's global Food Processing unlevered beta 0.56 (cash-corrected, January 2026; web-search stand-in used across this site, as his emerging-markets file couldn't be opened), relevered at net debt 0.02x market value (Rs 0.109bn ÷ Rs 6.18bn) with 23.1% tax: 0.57. No local 5-year beta found, and the share traded thinly before 2025. Refresh in January 2027.",
   "riskFree": 8.24,
   "matureERP": 4.2,
   "countryPremium": 6.08,
@@ -87,7 +87,7 @@
    "base": 14.0,
    "bull": 12.5
   },
-  "debtWeight": 2.1,
+  "debtWeight": 1.7,
   "asOf": "2026-12-12",
   "sources": [
    "10-year rupee bond 12.24%: Cbonds (13 Oct 2026)",
@@ -95,7 +95,7 @@
    "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
    "Beta: Damodaran global Food Processing unlevered 0.56 (January 2026, web-search extract)",
    "Cost of debt: interest paid Rs 25.2mn ÷ average overdraft and leases (Annual Report 2025/26, pp. 108, 137)",
-   "Weights: market cap Rs 5.05bn at Rs 17.90 (CSE close 30 Sep 2026), net debt Rs 0.109bn (30 Sep 2026)"
+   "Weights: market cap Rs 6.18bn at Rs 21.90 (CSE close 11 Dec 2026), net debt Rs 0.109bn (30 Sep 2026)"
   ],
   "note": "Cost of equity = 8.24% + 0.57 × (4.2% + 6.08%) = 14.1%; bear +1.5, bull −1.5 points. That's near the bottom of the 12–22% range for CSE shares: salt is a staple, and the company has almost no debt. WACC is almost the same, because debt is only 2% of value."
  },
@@ -132,16 +132,16 @@
   {
    "id": "pnav",
    "label": "Price to NAV",
-   "value": 1.51,
+   "value": 1.85,
    "unit": "x",
-   "note": "At Rs 17.90; 0.8x was usual before 2025/26"
+   "note": "At Rs 21.90; 0.8x was usual before 2025/26"
   },
   {
    "id": "pe",
    "label": "P/E (trailing)",
-   "value": 18.6,
+   "value": 22.8,
    "unit": "x",
-   "note": "Trailing EPS Rs 0.96, after the cyclone write-off (about Rs 0.70 a share after tax); about 10.8x without it"
+   "note": "Trailing EPS Rs 0.96, after the cyclone write-off (about Rs 0.70 a share after tax); about 13.2x without it"
   },
   {
    "id": "roe",
@@ -153,9 +153,9 @@
   {
    "id": "dividendYield",
    "label": "Dividend yield",
-   "value": 1.4,
+   "value": 1.1,
    "unit": "%",
-   "note": "Rs 0.25 at Rs 17.90"
+   "note": "Rs 0.25 at Rs 21.90"
   },
   {
    "id": "deposits",
@@ -259,7 +259,7 @@
      7.29,
      6.7,
      12.7,
-     18.6
+     22.8
     ],
     "notes": [
      null,
@@ -267,7 +267,7 @@
      null,
      null,
      null,
-     "At Rs 17.90 on trailing EPS"
+     "At Rs 21.90 on trailing EPS"
     ]
    },
    {
@@ -297,7 +297,7 @@
   {
    "method": "NAV",
    "value": "Rs 11.85",
-   "reading": "The price is 1.51x NAV. About half of NAV is deposits and cash, and the salterns and land were revalued in March 2025."
+   "reading": "The price is 1.85x NAV. About half of NAV is deposits and cash, and the salterns and land were revalued in March 2025."
   },
   {
    "method": "Return on equity",
@@ -306,12 +306,12 @@
   },
   {
    "method": "P/E",
-   "value": "18.6x trailing",
-   "reading": "About 10.8x without the cyclone loss. The justified P/E is 5.5–9.1x at the cost of equity."
+   "value": "22.8x trailing",
+   "reading": "About 13.2x without the cyclone loss. The justified P/E is 5.5–9.1x at the cost of equity."
   },
   {
    "method": "Dividends",
-   "value": "1.4% yield",
+   "value": "1.1% yield",
    "reading": "Rs 0.25 a share, only about 16% of earnings. It's well covered, but the deposits are piling up rather than being paid out."
   },
   {
@@ -346,7 +346,7 @@
    "base": 10.42,
    "bull": 16.16,
    "weighted": 10.59,
-   "comment": "(ROE − growth) ÷ (cost of equity − growth) × NAV of Rs 11.85, with ROE 11 / 13 / 15%, growth 4 / 5 / 6% and cost of equity 15.6 / 14.1 / 12.6%: 0.60 / 0.88 / 1.36x book. Rs 17.90 is 1.51x book."
+   "comment": "(ROE − growth) ÷ (cost of equity − growth) × NAV of Rs 11.85, with ROE 11 / 13 / 15%, growth 4 / 5 / 6% and cost of equity 15.6 / 14.1 / 12.6%: 0.60 / 0.88 / 1.36x book. Rs 21.90 is 1.85x book."
   },
   {
    "id": "ri",
@@ -482,7 +482,7 @@
    "row": 1,
    "column": 1
   },
-  "note": "Growth 5%, NAV Rs 11.85. Rs 17.90 needs a lasting ROE of about 18% at a 14.1% cost of equity. The company has reached that only in the 2022/23 shortage year."
+  "note": "Growth 5%, NAV Rs 11.85. Rs 21.90 needs a lasting ROE of about 22% at a 14.1% cost of equity. The company has come near that only in the 2022/23 shortage year (about 24%)."
  },
  "buyPlan": {
   "totalShares": 500,
@@ -502,8 +502,8 @@
   ],
   "averagePrice": 8.62,
   "totalCost": 4310,
-  "note": "About Rs 4,310 in total, against Rs 8,950 at Rs 17.90.",
-  "realism": "Rs 9.10 needs a fall of about 49%. The share traded at Rs 17.50–21.00 in the September quarter. It was at Rs 8.30–33.00 in 2025/26 and Rs 6.00–8.90 in 2024/25 (annual report, p. 148). So it was below the buy price as recently as early 2025, before the shortage re-rating. It could get back there if profits settle at the H1 2026/27 pace, but not soon unless they do."
+  "note": "About Rs 4,310 in total, against Rs 10,950 at Rs 21.90.",
+  "realism": "Rs 9.10 needs a fall of about 58% from Rs 21.90. The share traded at Rs 17.50–21.00 in the September quarter. It was at Rs 8.30–33.00 in 2025/26 and Rs 6.00–8.90 in 2024/25 (annual report, p. 148). So it was below the buy price as recently as early 2025, before the shortage re-rating. It could get back there if profits settle at the H1 2026/27 pace, but not soon unless they do."
  },
  "changeMyView": {
   "higher": [
@@ -520,7 +520,7 @@
   ]
  },
  "notes": {
-  "disclaimer": "These are estimates from the Annual Report 2025/26 and the interim report to 30 September 2026, at the CSE close of 30 September 2026. Beta inputs are provisional web-search figures. This is analysis, not personal financial advice."
+  "disclaimer": "These are estimates from the Annual Report 2025/26 and the interim report to 30 September 2026, at the CSE close of 11 December 2026. Beta inputs are provisional web-search figures. This is analysis, not personal financial advice."
  },
  "management": {
   "asOf": "2026-12-12",
@@ -804,7 +804,7 @@
    "base": 14.0,
    "bull": 12.5
   },
-  "debtWeight": 2.1,
+  "debtWeight": 1.7,
   "shares": 282.207,
   "netDebt": 0.109,
   "dcf": {
@@ -976,5 +976,5 @@
    }
   }
  },
- "fullText": "RAIGAM WAYAMBA SALTERNS PLC (RWSL.N0000): long-term valuation, 2026-12-12 (first analysis)\n\nSUMMARY\nRaigam Wayamba Salterns makes salt at Palavi near Puttalam and at Hambantota and sells it under the Raigam brand. Two Raigam group companies own 71.66% of it, and the Employees' Provident Fund owns 10%. It has almost no debt and Rs 1.75bn of fixed deposits, about Rs 6.18 a share. The last two years were unusual. In a national salt shortage it imported salt and sold it at high prices. Then Cyclone Ditwah destroyed Rs 258mn of stored salt. Once imports refilled the market, profit for the half to September 2026 fell by half. At Rs 17.90 (CSE close on 30 September 2026), the share is 1.51x NAV and 18.6x trailing earnings (about 10.8x before the cyclone loss). Six methods put fair value at about Rs 10.70. I'd buy at up to Rs 9.10 and treat Rs 8.03 or less as a strong buy. It passes 2 of the 4 business tests: debt and steady profit pass; return on equity and cash conversion fail. Category 3: avoid for now.\n\nTHE FIGURES\n- 2025/26 (audited): revenue Rs 2.98bn (+17%), gross profit Rs 1.05bn (35.1% margin), operating profit Rs 469mn after a Rs 258mn cyclone write-off, finance income Rs 120mn, profit Rs 433mn (+21%), EPS Rs 1.53, dividend Rs 0.25.\n- Half to September 2026 (unaudited): revenue Rs 1.05bn (−25%), gross margin 29.7% (39.6%), operating profit Rs 163mn (−58%), profit Rs 172mn (−49%), EPS Rs 0.61 (Rs 1.18). The September quarter alone earned EPS Rs 0.39, against Rs 0.42 a year earlier.\n- Balance sheet at September 2026: equity Rs 3.34bn (NAV Rs 11.85), fixed deposits Rs 1.75bn, cash Rs 0.11bn, overdraft and leases Rs 0.22bn. Salt and other stocks Rs 489mn; receivables Rs 908mn.\n- Cash: operating cash Rs 7mn in 2024/25, Rs 213mn in 2025/26 and Rs 150mn in the half to September 2026. Capex is small: Rs 27mn of PPE in 2025/26 and Rs 2.5mn in the half.\n- Ten years: revenue grew from Rs 0.78bn (2016/17) to Rs 2.98bn, and EPS from Rs 0.39 to Rs 1.53. The jumps came in shortage years (2022/23 EPS Rs 1.63, then Rs 0.93).\n\nBUSINESS TESTS (2 of 4: weak)\n- Return on equity: fails. 11.0%, 12.4% and 13.4% for 2023/24–2025/26 (company figures); 8.4% for the twelve months to September 2026. The deposits hold it down.\n- Debt: passes. Net debt is Rs 0.11bn against equity of Rs 3.34bn (0.03x), and with the deposits counted the company has net cash.\n- Steady profit: passes, with a caution. There was a profit every year for ten years, but it swings with the weather and salt supply.\n- Profit into cash: fails. Over 2024/25, 2025/26 and the half to September 2026, operating cash was Rs 0.37bn against Rs 0.96bn of profit. First receivables, then salt stocks, soaked it up.\nHealth checks: Piotroski 5/9 (amber: cash, debt, liquidity and asset turnover weakened in 2025/26), Altman Z″ 9.8 (safe), Beneish −2.13 (amber: asset quality and accruals, which reflect the stock build-up rather than any sign of manipulation).\n\nREQUIRED RETURN\nBeta 0.57: Damodaran's Food Processing unlevered beta of 0.56, relevered for almost no debt. This is a provisional web-search stand-in, as his emerging-markets file couldn't be opened, and no reliable local beta was found. Cost of equity = 8.24% + 0.57 × (4.2% + 6.08%) = 14.1% (bear 15.6%, bull 12.6%). WACC 14.0%, because debt is only 2% of value.\n\nVALUATION (Rs a share: bear / base / bull → weighted)\n- Whole-company DCF + fixed deposits: 11.66 / 15.92 / 24.22 → 16.30. The salt business is worth 5.48 / 9.74 / 18.04 on normal-year operating profit of Rs 0.35 / 0.45 / 0.55bn, and the deposits add Rs 6.18. 76% of the bull value comes after year 5.\n- P/E: 5.76 / 8.79 / 14.09 → 8.94. EPS Rs 1.05 / 1.30 / 1.55 at justified P/Es of 5.5 / 6.8 / 9.1x.\n- Justified price to book: 7.15 / 10.42 / 16.16 → 10.59.\n- Residual income: 5.64 / 9.10 / 15.94 → 9.43.\n- Dividend model: 4.00 / 6.92 / 12.22 → 7.10. This is low because only about 16% of profit is paid out.\n- Price to NAV (history, by hand): 9.48 / 11.85 / 15.41 → 11.85.\nFair value Rs 10.70 (0.90x NAV); buy Rs 9.10 (−15%); strong buy Rs 8.03 (−25%).\nGrowth check: assumed 2% / 5% / 7%; supported 5.1% (reinvestment rate 40.9% × return on capital 12.4%). The bull case is 1.9 points above, within the 2-point tolerance, and backed by the new saltern.\nEarnings run-rate: trailing twelve-month EPS is Rs 0.96 and the latest quarter × 4 is Rs 1.56. Base EPS of Rs 1.30 is 16.7% below that, because the September quarter is the harvest-and-selling peak (the June quarter earned Rs 0.22) and prices are falling after the imports.\n\nWHY THE PRICE IS ABOVE FAIR VALUE\nThe share was at 0.8x NAV from 2021/22 to 2024/25. It re-rated to 1.7x during the 2025 salt shortage, when the company could import and sell at high margins. Those margins are now going: H1 gross margin is 29.7%, against 39.6% a year earlier. At Rs 17.90 the market is pricing either a lasting ROE of about 18% or the deposits being paid out. The company has reached that ROE only in shortage years, and it pays out only Rs 0.25 a share.\n\nMANAGEMENT AND PLANS\nThe Chairman and CEO present 2025/26 as proof that the business can absorb climate shocks. They plan to keep the Rs 0.25 dividend, add a saltern in the Eastern Province, and move the loss-making cereals unit (Rs 110mn written off at company level) to Dambulla. They give no cost or timing for the saltern. Expected group capex for 2026/27 is only Rs 50mn, and Rs 2.5mn was spent in the first half.\n\nSHAREHOLDERS\nRaigam Distributors and Raigam Marketing Services hold 35.83% each, and the EPF holds 10.00% (down from 13.25% in March 2025). The public float is 28.02% across 5,359 holders. There were no material moves in the September quarter.\n\nBUY PLAN (500 shares)\n200 at up to Rs 9.10, 150 at up to Rs 8.57 and 150 at up to Rs 8.03: on average about Rs 8.62, or Rs 4,310 in total. That needs a fall of about 49% from Rs 17.90. The share traded at Rs 17.50–21.00 in the September quarter, and at Rs 6.00–8.90 in 2024/25. It's possible if profits settle at the current pace and the market goes back to valuing the share near book, but it's not likely soon.\n\nWHAT WOULD CHANGE THE VIEW\nHigher: profit holding at about Rs 0.40 a quarter through a normal season; the Eastern saltern running, with its cost disclosed; more of the deposits paid out; stocks and receivables coming down.\nLower: another wet season or cyclone; further import windows; more losses at the cereals unit; rising related-party balances with the Raigam group.\n\nWHAT'S UNCERTAIN\nThe price is the 30 September 2026 close, because the CSE couldn't be reached from this run; the site's next build uses the latest close. The beta is a provisional stand-in. Normal-year profit is a judgement, because the last three years were shaped by shortages and a cyclone. The interim doesn't split the overdraft from the current part of the lease liability. Holders who dropped out of the top 20 since June can't be named."
+ "fullText": "RAIGAM WAYAMBA SALTERNS PLC (RWSL.N0000): long-term valuation, 2026-12-12 (first analysis)\n\nSUMMARY\nRaigam Wayamba Salterns makes salt at Palavi near Puttalam and at Hambantota and sells it under the Raigam brand. Two Raigam group companies own 71.66% of it, and the Employees' Provident Fund owns 10%. It has almost no debt and Rs 1.75bn of fixed deposits, about Rs 6.18 a share. The last two years were unusual. In a national salt shortage it imported salt and sold it at high prices. Then Cyclone Ditwah destroyed Rs 258mn of stored salt. Once imports refilled the market, profit for the half to September 2026 fell by half. At Rs 21.90 (CSE close on 11 December 2026), the share is 1.85x NAV and 22.8x trailing earnings (about 13.2x before the cyclone loss). Six methods put fair value at about Rs 10.70. I'd buy at up to Rs 9.10 and treat Rs 8.03 or less as a strong buy. It passes 2 of the 4 business tests: debt and steady profit pass; return on equity and cash conversion fail. Category 3: avoid for now.\n\nTHE FIGURES\n- 2025/26 (audited): revenue Rs 2.98bn (+17%), gross profit Rs 1.05bn (35.1% margin), operating profit Rs 469mn after a Rs 258mn cyclone write-off, finance income Rs 120mn, profit Rs 433mn (+21%), EPS Rs 1.53, dividend Rs 0.25.\n- Half to September 2026 (unaudited): revenue Rs 1.05bn (−25%), gross margin 29.7% (39.6%), operating profit Rs 163mn (−58%), profit Rs 172mn (−49%), EPS Rs 0.61 (Rs 1.18). The September quarter alone earned EPS Rs 0.39, against Rs 0.42 a year earlier.\n- Balance sheet at September 2026: equity Rs 3.34bn (NAV Rs 11.85), fixed deposits Rs 1.75bn, cash Rs 0.11bn, overdraft and leases Rs 0.22bn. Salt and other stocks Rs 489mn; receivables Rs 908mn.\n- Cash: operating cash Rs 7mn in 2024/25, Rs 213mn in 2025/26 and Rs 150mn in the half to September 2026. Capex is small: Rs 27mn of PPE in 2025/26 and Rs 2.5mn in the half.\n- Ten years: revenue grew from Rs 0.78bn (2016/17) to Rs 2.98bn, and EPS from Rs 0.39 to Rs 1.53. The jumps came in shortage years (2022/23 EPS Rs 1.63, then Rs 0.93).\n\nBUSINESS TESTS (2 of 4: weak)\n- Return on equity: fails. 11.0%, 12.4% and 13.4% for 2023/24–2025/26 (company figures); 8.4% for the twelve months to September 2026. The deposits hold it down.\n- Debt: passes. Net debt is Rs 0.11bn against equity of Rs 3.34bn (0.03x), and with the deposits counted the company has net cash.\n- Steady profit: passes, with a caution. There was a profit every year for ten years, but it swings with the weather and salt supply.\n- Profit into cash: fails. Over 2024/25, 2025/26 and the half to September 2026, operating cash was Rs 0.37bn against Rs 0.96bn of profit. First receivables, then salt stocks, soaked it up.\nHealth checks: Piotroski 5/9 (amber: cash, debt, liquidity and asset turnover weakened in 2025/26), Altman Z″ 9.8 (safe), Beneish −2.13 (amber: asset quality and accruals, which reflect the stock build-up rather than any sign of manipulation).\n\nREQUIRED RETURN\nBeta 0.57: Damodaran's Food Processing unlevered beta of 0.56, relevered for almost no debt. This is a provisional web-search stand-in, as his emerging-markets file couldn't be opened, and no reliable local beta was found. Cost of equity = 8.24% + 0.57 × (4.2% + 6.08%) = 14.1% (bear 15.6%, bull 12.6%). WACC 14.0%, because debt is only 2% of value.\n\nVALUATION (Rs a share: bear / base / bull → weighted)\n- Whole-company DCF + fixed deposits: 11.66 / 15.92 / 24.22 → 16.30. The salt business is worth 5.48 / 9.74 / 18.04 on normal-year operating profit of Rs 0.35 / 0.45 / 0.55bn, and the deposits add Rs 6.18. 76% of the bull value comes after year 5.\n- P/E: 5.76 / 8.79 / 14.09 → 8.94. EPS Rs 1.05 / 1.30 / 1.55 at justified P/Es of 5.5 / 6.8 / 9.1x.\n- Justified price to book: 7.15 / 10.42 / 16.16 → 10.59.\n- Residual income: 5.64 / 9.10 / 15.94 → 9.43.\n- Dividend model: 4.00 / 6.92 / 12.22 → 7.10. This is low because only about 16% of profit is paid out.\n- Price to NAV (history, by hand): 9.48 / 11.85 / 15.41 → 11.85.\nFair value Rs 10.70 (0.90x NAV); buy Rs 9.10 (−15%); strong buy Rs 8.03 (−25%).\nGrowth check: assumed 2% / 5% / 7%; supported 5.1% (reinvestment rate 40.9% × return on capital 12.4%). The bull case is 1.9 points above, within the 2-point tolerance, and backed by the new saltern.\nEarnings run-rate: trailing twelve-month EPS is Rs 0.96 and the latest quarter × 4 is Rs 1.56. Base EPS of Rs 1.30 is 16.7% below that, because the September quarter is the harvest-and-selling peak (the June quarter earned Rs 0.22) and prices are falling after the imports.\n\nWHY THE PRICE IS ABOVE FAIR VALUE\nThe share was at 0.8x NAV from 2021/22 to 2024/25. It re-rated to 1.7x during the 2025 salt shortage, when the company could import and sell at high margins. Those margins are now going: H1 gross margin is 29.7%, against 39.6% a year earlier. At Rs 21.90 the market is pricing either a lasting ROE of about 22% or the deposits being paid out. The company has reached that ROE only in shortage years, and it pays out only Rs 0.25 a share.\n\nMANAGEMENT AND PLANS\nThe Chairman and CEO present 2025/26 as proof that the business can absorb climate shocks. They plan to keep the Rs 0.25 dividend, add a saltern in the Eastern Province, and move the loss-making cereals unit (Rs 110mn written off at company level) to Dambulla. They give no cost or timing for the saltern. Expected group capex for 2026/27 is only Rs 50mn, and Rs 2.5mn was spent in the first half.\n\nSHAREHOLDERS\nRaigam Distributors and Raigam Marketing Services hold 35.83% each, and the EPF holds 10.00% (down from 13.25% in March 2025). The public float is 28.02% across 5,359 holders. There were no material moves in the September quarter.\n\nBUY PLAN (500 shares)\n200 at up to Rs 9.10, 150 at up to Rs 8.57 and 150 at up to Rs 8.03: on average about Rs 8.62, or Rs 4,310 in total. That needs a fall of about 58% from Rs 21.90. The share traded at Rs 17.50–21.00 in the September quarter, and at Rs 6.00–8.90 in 2024/25. It's possible if profits settle at the current pace and the market goes back to valuing the share near book, but it's not likely soon.\n\nWHAT WOULD CHANGE THE VIEW\nHigher: profit holding at about Rs 0.40 a quarter through a normal season; the Eastern saltern running, with its cost disclosed; more of the deposits paid out; stocks and receivables coming down.\nLower: another wet season or cyclone; further import windows; more losses at the cereals unit; rising related-party balances with the Raigam group.\n\nWHAT'S UNCERTAIN\nThe price is the CSE close of 11 December 2026, as fetched by the site build. The beta is a provisional stand-in. Normal-year profit is a judgement, because the last three years were shaped by shortages and a cyclone. The interim doesn't split the overdraft from the current part of the lease liability. Holders who dropped out of the top 20 since June can't be named."
 }
