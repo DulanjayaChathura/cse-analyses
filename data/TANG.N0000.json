@@ -1,0 +1,942 @@
+{
+ "schemaVersion": 1,
+ "ticker": "TANG.N0000",
+ "analysisDate": "2026-12-12",
+ "models": [
+  {
+   "id": "nav",
+   "name": "NAV method",
+   "bear": 69.36,
+   "base": 95.36,
+   "bull": 121.37,
+   "weighted": 92.76,
+   "comment": "0.40x / 0.55x / 0.70x NAV of Rs 173.39 (30 Sep 2026). The share has traded at about 0.39–0.57x NAV at the last three March year ends (0.90x only at the Sep 2025 spike to Rs 150). NAV is mostly land and buildings revalued in March 2025 (land Rs 1.57bn, cost Rs 9.8mn) and the Royal Palms stake at Rs 881.5mn."
+  },
+  {
+   "id": "sotp",
+   "name": "Sum of the parts (hotel DCF + Royal Palms stake)",
+   "bear": 50.71,
+   "base": 79.67,
+   "bull": 103.08,
+   "weighted": 75.66,
+   "comment": "Hotel DCF at WACC 16.5% / 15.0% / 13.5% (equal to the cost of equity: no net debt) plus net cash Rs 353mn, giving Rs 23.71 / 43.74 / 59.00 a share; plus the 28.41% Royal Palms stake at Rs 27.00 / 35.93 / 44.08 a share (market value less 25% / market value at 31 Mar 2026 / carrying value). Start cash Rs 36mn / 95mn / 121mn (2025/26 cash before interest Rs 278mn less the Rs 43.8mn working-capital release and the Rs 31.2mn exchange gain, less upkeep capex Rs 167mn / 108mn / 82mn); after-tax operating profit Rs 36mn / 57mn / 78mn at 30% tax; growth 1/3/5% then 2/3/4%, reinvesting growth ÷ 3/5/7% return on capital. 34% / 58% / 69% of the hotel DCF comes after year 5. Because new capital earns less than the cost of capital, faster growth lowers this value."
+  },
+  {
+   "id": "pe",
+   "name": "P/E method (justified P/E)",
+   "bear": 12.07,
+   "base": 24.24,
+   "bull": 36.09,
+   "weighted": 22.96,
+   "comment": "EPS to March 2027 Rs 3.50 / 6.40 / 8.00 × justified P/E 3.45x / 3.79x / 4.51x (long-run ROE 4 / 5.5 / 7%, growth 2/3/4%, cost of equity 16.5 / 15.0 / 13.5%). Base EPS is 9% below the Rs 7.02 run-rate (twelve months to Sep 2026), because 2025/26 had a Rs 1.56-a-share exchange gain and the first half of 2026/27 lost Rs 4.70 a share. The low P/E follows from an ROE far below the cost of equity: the shares are worth less than book on earnings."
+  },
+  {
+   "id": "pb",
+   "name": "Justified price to book",
+   "bear": 23.92,
+   "base": 36.12,
+   "bull": 54.75,
+   "weighted": 36.19,
+   "comment": "NAV Rs 173.39 × (ROE − growth) ÷ (cost of equity − growth): ROE 4 / 5.5 / 7% against 16.5 / 15.0 / 13.5%, so about 0.14x / 0.21x / 0.32x book."
+  }
+ ],
+ "valuation": {
+  "fairValue": 56.89,
+  "buyPrice": 48.36,
+  "strongBuyPrice": 42.67,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
+  },
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": 173.39,
+  "note": "Fair value weights the bear/base/bull averages of four methods (NAV multiple, hotel DCF plus the Royal Palms stake, justified P/E, justified price to book) 30/50/20: about 0.33x NAV. The DCF, P/E and price to book come from scripts/valuation.py."
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 16.5,
+   "base": 15.0,
+   "bull": 13.5
+  },
+  "wacc": {
+   "bear": 16.5,
+   "base": 15.0,
+   "bull": 13.5
+  },
+  "debtWeight": 0.0,
+  "shares": 20.0,
+  "netDebt": -0.353,
+  "dcf": {
+   "years": 5,
+   "bear": {
+    "start": 0.036,
+    "nopat": 0.036,
+    "growth": 1,
+    "longRun": 2,
+    "roc": 3,
+    "maintenance": 0.167
+   },
+   "base": {
+    "start": 0.095,
+    "nopat": 0.057,
+    "growth": 3,
+    "longRun": 3,
+    "roc": 5,
+    "maintenance": 0.108
+   },
+   "bull": {
+    "start": 0.121,
+    "nopat": 0.078,
+    "growth": 5,
+    "longRun": 4,
+    "roc": 7,
+    "maintenance": 0.082
+   },
+   "addOn": {
+    "bear": 27.0,
+    "base": 35.93,
+    "bull": 44.08
+   },
+   "addOnNote": "28.41% of Royal Palms Beach Hotels PLC (14.2mn shares): bear market value less 25% (Rs 27.00), base market value at 31 Mar 2026 Rs 718.7mn (Rs 35.93 a share), bull carrying value Rs 881.5mn (Rs 44.08).",
+   "basis": {
+    "addOn": "valuationInputs: Associate stake (add-on)",
+    "roc": "valuationInputs: Return on new capital",
+    "growth": "valuationInputs: Growth check",
+    "start": "valuationInputs: DCF inputs",
+    "nopat": "valuationInputs: DCF inputs"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": 3.5,
+    "roe": 4,
+    "longRun": 2
+   },
+   "base": {
+    "eps": 6.4,
+    "roe": 5.5,
+    "longRun": 3
+   },
+   "bull": {
+    "eps": 8.0,
+    "roe": 7,
+    "longRun": 4
+   },
+   "basis": {
+    "eps": "valuationInputs: EPS to March 2027 × P/E",
+    "roe": "valuationInputs: Long-run ROE"
+   }
+  },
+  "pb": {
+   "book": 173.39,
+   "bear": {
+    "roe": 4,
+    "longRun": 2
+   },
+   "base": {
+    "roe": 5.5,
+    "longRun": 3
+   },
+   "bull": {
+    "roe": 7,
+    "longRun": 4
+   },
+   "basis": {
+    "roe": "valuationInputs: Long-run ROE"
+   }
+  },
+  "derive": {
+   "shares": "latest.sharesOutstanding",
+   "netDebt": "latest.netDebt",
+   "pb.book": "latest.navPerShare",
+   "dcf.bear.maintenance": "maintenance.bear",
+   "dcf.base.maintenance": "maintenance.base",
+   "dcf.bull.maintenance": "maintenance.bull",
+   "dcf.bear.start": "annual.cashBeforeInterest + annual.workingCapitalChange - annual.fxGainLoss - maintenance",
+   "dcf.base.start": "annual.cashBeforeInterest + annual.workingCapitalChange - annual.fxGainLoss - maintenance",
+   "dcf.bull.start": "annual.cashBeforeInterest + annual.workingCapitalChange - annual.fxGainLoss - maintenance",
+   "dcf.bear.nopat": {
+    "calc": "(annual.operatingProfit - annual.fxGainLoss - 0.06) * (1 - 0.3)",
+    "basis": "valuationInputs: DCF inputs"
+   },
+   "dcf.base.nopat": {
+    "calc": "(annual.operatingProfit - annual.fxGainLoss - 0.03) * (1 - 0.3)",
+    "basis": "valuationInputs: DCF inputs"
+   },
+   "dcf.bull.nopat": {
+    "calc": "(annual.operatingProfit - annual.fxGainLoss) * (1 - 0.3)",
+    "basis": "valuationInputs: DCF inputs"
+   }
+  }
+ },
+ "company": {
+  "name": "Tangerine Beach Hotels PLC",
+  "sector": "Hotels and resorts",
+  "fiscalYearEnd": "03-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "TANG.N0000",
+   "label": "Voting"
+  }
+ ],
+ "resultsCovered": {
+  "label": "Six months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025/26",
+   "Interim report to 30 Sep 2026"
+  ]
+ },
+ "price": {
+  "value": 99.7,
+  "date": "2026-09-30",
+  "source": "Last traded price on 30 Sep 2026, Interim to 30 Sep 2026, p. 6",
+  "note": "The CSE close wasn't available to this run (TANG isn't yet in the site's price feed, and the CSE and price sites were blocked); the site's daily CSE close replaces this figure once the share is added. July–September 2026 range Rs 93.00–115.75; Rs 150.00 a year earlier. 2025/26 range Rs 66.00–164.75 (Annual Report, p. 82)."
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "Debt-free, asset-rich beach hotel that earns far too little on its assets",
+  "text": "Tangerine Beach Hotels PLC (TANG.N0000) owns one resort on 11 acres at Waskaduwa, Kalutara, and 28.41% of the neighbouring Royal Palms Beach Hotels PLC; it's controlled by the Ondaatjie family through Nilaveli Beach Hotels (30.7%) and Mercantile Investments and Finance (19.5%). 2025/26 was its best year since before COVID: revenue up 8.5% to Rs 1.15bn, occupancy 60.3%, EPS Rs 10.01. But about a quarter of that profit was an exchange gain, a fifth the associate's share, and there was no tax to pay. The six months to September 2026 lost Rs 4.70 a share (Rs 1.71 a year earlier) as revenue fell 12% and costs rose 11%. At Rs 99.70 the share is 0.58x its NAV of Rs 173.39 and the company has net cash of Rs 353mn, so it looks cheap on assets. On earnings it isn't: return on equity has been 6% or less for ten years against a 15% required return, and there's been no dividend since 2019/20. The methods put fair value at about Rs 57; I'd buy at up to about Rs 48 and treat under Rs 43 as a strong buy. Category 3: avoid for now."
+ },
+ "dividend": {
+  "perShare": 0,
+  "label": "for 2025/26",
+  "source": "Annual Report 2025/26, directors' report (p. 29) and decade at a glance (p. 84)",
+  "note": "No dividend for six years; the last was Rs 1.00 for 2019/20 (Rs 0.50 a year before that)."
+ },
+ "keyMetrics": [
+  {
+   "id": "price",
+   "label": "Price (30 Sep 2026)",
+   "value": 99.7,
+   "unit": "Rs"
+  },
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": 173.39,
+   "unit": "Rs",
+   "note": "30 Sep 2026"
+  },
+  {
+   "id": "pb",
+   "label": "Price to book",
+   "value": 0.58,
+   "unit": "x"
+  },
+  {
+   "id": "eps",
+   "label": "EPS, last 12 months",
+   "value": 7.02,
+   "unit": "Rs",
+   "note": "Rs 10.01 for 2025/26; −Rs 4.70 for the six months to Sep 2026"
+  },
+  {
+   "id": "pe",
+   "label": "P/E, last 12 months",
+   "value": 14.2,
+   "unit": "x"
+  },
+  {
+   "id": "roe",
+   "label": "Return on equity, last 12 months",
+   "value": 4.1,
+   "unit": "%",
+   "note": "5.6% in 2025/26 (company figure)"
+  },
+  {
+   "id": "netdebt",
+   "label": "Net debt (net cash)",
+   "value": -353,
+   "unit": "Rs mn",
+   "display": "Net cash Rs 353mn",
+   "note": "Cash and deposits Rs 414mn less borrowings Rs 55mn and leases Rs 6mn (30 Sep 2026): Rs 17.67 a share"
+  },
+  {
+   "id": "occupancy",
+   "label": "Occupancy 2025/26",
+   "value": 60.26,
+   "unit": "%"
+  },
+  {
+   "id": "dps",
+   "label": "Dividend per share 2025/26",
+   "value": 0,
+   "unit": "Rs",
+   "note": "None since 2019/20"
+  },
+  {
+   "id": "coe",
+   "label": "Cost of equity (base)",
+   "value": 15.0,
+   "unit": "%"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "First half back in loss",
+   "text": "Six months to Sep 2026: revenue Rs 354mn, down 12%; administrative costs up 11% to Rs 329mn; Royal Palms' share swung to a Rs 18.9mn loss. Loss Rs 93.9mn, Rs 4.70 a share (Rs 34.2mn, Rs 1.71). July–September alone lost Rs 4.06 a share (Rs 1.88). April–September is the off season, so a first-half loss is normal; its size isn't."
+  },
+  {
+   "title": "Best year since COVID, with help",
+   "text": "2025/26: revenue Rs 1.15bn (+8.5%), occupancy 60.26% (+10%), 79,704 guests. Profit before tax Rs 196.8mn (Rs 63.4mn), but Rs 31.2mn was an exchange gain and Rs 43.8mn the associate's share; a tax credit took profit after tax to Rs 200.2mn (Rs 10.01 a share)."
+  },
+  {
+   "title": "Cash-rich, no debt to speak of",
+   "text": "Cash and fixed deposits Rs 414mn at 30 Sep 2026 against borrowings of Rs 55mn (mostly overdraft) and leases of Rs 6mn. Operating cash flow was Rs 277mn in 2025/26, helped by Rs 54mn of receivables collected; capex Rs 162mn."
+  },
+  {
+   "title": "Spending on the property, not on dividends",
+   "text": "Capex has run at about twice depreciation for two years (Rs 172mn and Rs 162mn against Rs 77–82mn): rooms, roof, restaurant, waterproofing, vehicles and rooftop solar. Rs 113mn more in the first half of 2026/27. No dividend since 2019/20."
+  },
+  {
+   "title": "NAV well above the price",
+   "text": "NAV Rs 173.39 a share, mostly land and buildings revalued in March 2025 (Rs 2.74bn) and the Royal Palms stake (Rs 864mn; market value Rs 719mn in March). The share trades at 0.58x NAV."
+  }
+ ],
+ "history": {
+  "periods": [
+   "FY 2017",
+   "FY 2018",
+   "FY 2019",
+   "FY 2020",
+   "FY 2021",
+   "FY 2022",
+   "FY 2023",
+   "FY 2024",
+   "FY 2025",
+   "FY 2026"
+  ],
+  "series": [
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
+    "values": [
+     3.41,
+     4.1,
+     4.14,
+     2,
+     -6,
+     -3,
+     -7,
+     3,
+     1.98,
+     5.63
+    ],
+    "notes": [
+     "Company figure (decade at a glance, pp. 84–85)",
+     "",
+     "",
+     "",
+     "COVID",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E at year end",
+    "unit": "x",
+    "values": [
+     11.26,
+     7.25,
+     5.72,
+     12.06,
+     null,
+     null,
+     null,
+     15,
+     21.11,
+     10.12
+    ],
+    "notes": [
+     "Company figure",
+     "",
+     "",
+     "",
+     "Loss",
+     "Loss",
+     "Loss",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "eps",
+    "label": "EPS",
+    "unit": "Rs",
+    "values": [
+     5.28,
+     6.25,
+     7.1,
+     3,
+     -10,
+     -5,
+     -10,
+     3.87,
+     3.32,
+     10.01
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Includes Rs 1.56 exchange gain"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV multiple",
+   "value": 92.76,
+   "reading": "The only method near the price: at 0.55x NAV the assets are worth about Rs 95. But a buyer of 500 shares can't sell the land; the hotel must earn on it."
+  },
+  {
+   "method": "Hotel DCF + Royal Palms stake",
+   "value": 75.66,
+   "reading": "The hotel's own cash, after upkeep, is worth about Rs 44 a share including Rs 18 of net cash; the Royal Palms stake adds about Rs 36."
+  },
+  {
+   "method": "Justified P/E",
+   "value": 22.96,
+   "reading": "With ROE around 5% against a 15% required return, earnings justify under 4x."
+  },
+  {
+   "method": "Justified price to book",
+   "value": 36.19,
+   "reading": "About 0.2x book: what a 5% return on Rs 173 of book is worth to a shareholder wanting 15%."
+  }
+ ],
+ "modelsNote": "Growth check: assumed 1% / 3% / 5% against a supported 1.2% (reinvestment rate 35.7% × return on capital 3.3%, 2025/26); the bull case is 3.8 points above, justified by filling existing rooms (occupancy 60% against roughly 70–80% before 2019) and rupee price rises, not by new rooms, and the DCF still charges reinvestment for it. The NAV method is written by hand; the others come from scripts/valuation.py. The methods disagree widely because the assets are revalued at market prices but earn about a third of the required return.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Cost of equity (= WACC, no net debt)",
+    "bear": "16.5%",
+    "base": "15.0%",
+    "bull": "13.5%"
+   },
+   {
+    "label": "DCF start cash (before interest, after upkeep)",
+    "bear": "Rs 36mn",
+    "base": "Rs 95mn",
+    "bull": "Rs 121mn"
+   },
+   {
+    "label": "After-tax operating profit",
+    "bear": "Rs 36mn",
+    "base": "Rs 57mn",
+    "bull": "Rs 78mn"
+   },
+   {
+    "label": "Upkeep capex",
+    "bear": "Rs 167mn",
+    "base": "Rs 108mn",
+    "bull": "Rs 82mn"
+   },
+   {
+    "label": "Growth, next 5 years / long run",
+    "bear": "1% / 2%",
+    "base": "3% / 3%",
+    "bull": "5% / 4%"
+   },
+   {
+    "label": "Return on new capital",
+    "bear": "3%",
+    "base": "5%",
+    "bull": "7%"
+   },
+   {
+    "label": "Royal Palms stake, a share",
+    "bear": "Rs 27.00",
+    "base": "Rs 35.93",
+    "bull": "Rs 44.08"
+   },
+   {
+    "label": "EPS to March 2027",
+    "bear": "Rs 3.50",
+    "base": "Rs 6.40",
+    "bull": "Rs 8.00"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "4%",
+    "base": "5.5%",
+    "bull": "7%"
+   },
+   {
+    "label": "NAV multiple",
+    "bear": "0.40x",
+    "base": "0.55x",
+    "bull": "0.70x"
+   }
+  ],
+  "averages": {
+   "bear": 39.02,
+   "base": 58.85,
+   "bull": 78.82
+  },
+  "common": "Cost of equity = 8.24% + 0.66 × (4.2% + 6.08%) = 15.0%, ±1.5 points. With net cash, WACC equals the cost of equity. Net cash Rs 353mn and 20mn shares at 30 Sep 2026. Operating profit taxed at 30% (no tax is paid today because past losses were used up in 2025/26)."
+ },
+ "sensitivity": {
+  "title": "Fair value, Rs per share",
+  "rowLabel": "Cost of equity and WACC (base)",
+  "columnLabel": "Long-run growth (base)",
+  "rows": [
+   "13.5%",
+   "15.0%",
+   "16.5%"
+  ],
+  "columns": [
+   "2%",
+   "3%",
+   "4%"
+  ],
+  "values": [
+   [
+    64.97,
+    60.05,
+    54.05
+   ],
+   [
+    61.45,
+    56.89,
+    51.48
+   ],
+   [
+    58.71,
+    54.49,
+    49.58
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 1
+  },
+  "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth). Faster growth lowers the value, because each rupee reinvested earns about 5% against a 15% required return."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 200,
+    "maxPrice": 48.36
+   },
+   {
+    "shares": 150,
+    "maxPrice": 45.5
+   },
+   {
+    "shares": 150,
+    "maxPrice": 42.67
+   }
+  ],
+  "averagePrice": 45.8,
+  "totalCost": 22897.5,
+  "note": "About Rs 22,900 in total, against Rs 49,850 at Rs 99.70. Thin trading: place limit orders and expect to wait.",
+  "realism": "Unrealistic for now. Rs 48 is less than half of today's Rs 99.70; the low in 2025/26 was Rs 66.00 and in 2024/25 Rs 50.80, and the share last traded near Rs 48 before the 2024/25 recovery. It would take a much weaker second half or a broad market fall to get there."
+ },
+ "changeMyView": {
+  "higher": [
+   "Occupancy rising well above 60% with better room rates, so recurring operating profit passes about Rs 150mn a year",
+   "A dividend policy that pays out the cash the hotel doesn't need (net cash is Rs 18 a share)",
+   "A deal that unlocks the land or the Royal Palms stake (merger, sale or redevelopment) at close to book",
+   "Return on equity above about 8% for two years without exchange gains"
+  ],
+  "lower": [
+   "A second half of 2026/27 weaker than last year's (EPS Rs 11.72 for October–March)",
+   "More loss of beach frontage, which the Chairperson already calls a constraint",
+   "Royal Palms staying in loss, or its share price falling further below book",
+   "Large new capex that doesn't lift occupancy or rates, or a fall in the next revaluation"
+  ]
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the 2025/26 annual report and the interim report to September 2026. The interim figures are unaudited, and the analysis price is from 30 Sep 2026, so check the price before ordering. This is analysis, not personal financial advice."
+ },
+ "quality": {
+  "rating": "weak",
+  "passed": 2,
+  "outOf": 4,
+  "reason": "No debt and profit turns into cash, but returns are far below 15% and profit has been patchy, with losses in three of the last six years and another in the first half of 2026/27.",
+  "assessed": "2026-12-12",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "5.6%",
+    "note": "2025/26, its best in ten years, helped by an exchange gain and the associate; 2% in 2024/25, 3% in 2023/24, losses 2020/21–2022/23, 3.4–4.1% before COVID."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity",
+    "pass": true,
+    "value": "Net cash",
+    "note": "Cash and deposits Rs 414mn against borrowings Rs 55mn and leases Rs 6mn (30 Sep 2026)."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit: no loss in five years, no one-offs",
+    "pass": false,
+    "value": "Losses 2020/21–2022/23",
+    "note": "2025/26 profit leaned on a Rs 31.2mn exchange gain; the half to Sep 2026 lost Rs 4.70 a share."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash and dividends",
+    "pass": true,
+    "value": "Yes, but no dividend",
+    "note": "Operating cash flow Rs 277mn in 2025/26 (Rs 257mn in 2024/25) against profit Rs 200mn (Rs 66mn), partly from collecting receivables; free cash after capex about Rs 113mn. No dividend since 2019/20, so the pass is on cash only."
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 0.66,
+  "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered beta (cash-corrected, January 2026) 0.66, not relevered because the company has net cash (D/E taken as 0). No local 5-year betas; the share trades thinly. Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 16.5,
+   "base": 15.0,
+   "bull": 13.5
+  },
+  "costOfDebt": 1.69,
+  "wacc": {
+   "bear": 16.5,
+   "base": 15.0,
+   "bull": 13.5
+  },
+  "debtWeight": 0.0,
+  "asOf": "2026-12-12",
+  "sources": [
+   "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+   "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Hotel/Gaming beta: Damodaran global sector table, January 2026 (same stand-in as John Keells Hotels)",
+   "Weights: market cap Rs 1.99bn at Rs 99.70 (last trade 30 Sep 2026), net debt −Rs 353mn (30 Sep 2026)",
+   "Cost of debt: interest paid Rs 1.6mn ÷ average borrowings and leases, 2025/26 annual report"
+  ],
+  "note": "Cost of equity 8.24% + 0.66 × 10.28% = 15.0%. The cost of debt looks too low (lease interest is paid inside lease rentals, and the overdraft is used only part of the year) but has no weight, as net debt is negative."
+ },
+ "management": {
+  "asOf": "2026-11-13",
+  "source": "Annual Report 2025/26: Chairperson's message (pp. 2–3), management discussion (pp. 12–13), directors' report (p. 29); Interim to 30 Sep 2026",
+  "takeaway": "Management promises more guests, tighter costs and steady refurbishment, but sets no targets and no dividend; the cash stays in the company while returns stay low.",
+  "said": [
+   {
+    "text": "Revenue rose 8.5% to Rs 1.15bn and occupancy by 10% to 60.26%, with more tourists, especially from India, and domestic guests.",
+    "ref": "pp. 2, 12"
+   },
+   {
+    "text": "Profit before tax rose to Rs 196.8mn, helped by finance income and the associate's contribution.",
+    "ref": "p. 2"
+   },
+   {
+    "text": "The limited beach frontage still holds operations back.",
+    "ref": "p. 2"
+   },
+   {
+    "text": "Banquets, day outings and wellness lost business to competition, including new wellness operations at neighbouring hotels.",
+    "ref": "p. 12"
+   },
+   {
+    "text": "Cost of sales fell from 33% to 31% of revenue through procurement, energy savings and multi-skilling (about 1.5 staff per room).",
+    "ref": "pp. 12–13"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Diversify revenue into wellness, MICE, weddings, corporate and domestic packages.",
+    "ref": "pp. 2, 12"
+   },
+   {
+    "text": "Sell more through digital marketing, online travel agents and tour operators, including the group's Tangerine Tours.",
+    "ref": "pp. 2, 12"
+   },
+   {
+    "text": "Keep tight cost control and keep investing in people and the property.",
+    "ref": "p. 13"
+   },
+   {
+    "text": "Outlook cautious: Middle East tensions, energy prices and weak source markets may hurt travel in 2026.",
+    "ref": "p. 13"
+   },
+   {
+    "text": "No dividend recommended for 2025/26.",
+    "ref": "p. 29"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Guest room refurbishment, roof rehabilitation, restaurant upgrades, waterproofing and basement works.",
+    "amount": "Rs 159.3mn of fixed assets bought in 2025/26 (all projects)",
+    "ref": "pp. 2, 13, 29"
+   },
+   {
+    "text": "More rooftop solar power, partly financed by a Rs 30mn green loan.",
+    "amount": null,
+    "ref": "pp. 2, 69"
+   },
+   {
+    "text": "No significant capital commitments at the year end.",
+    "amount": null,
+    "ref": "p. 72"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Build on 2025/26's growth (sustainable growth and long-term value)",
+    "result": "Revenue for the six months to Sep 2026 fell 12% to Rs 354mn; loss Rs 93.9mn against Rs 34.2mn",
+    "status": "missed",
+    "ref": "Interim to 30 Sep 2026, p. 3"
+   },
+   {
+    "promise": "Disciplined cost management",
+    "result": "Administrative expenses rose 11% to Rs 328.8mn while revenue fell 12%",
+    "status": "missed",
+    "ref": "Interim to 30 Sep 2026, p. 3"
+   },
+   {
+    "promise": "Keep investing in the property",
+    "result": "Rs 112.6mn of PPE bought in six months (Rs 72.4mn a year earlier)",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, p. 5"
+   },
+   {
+    "promise": "Keep a strong financial position",
+    "result": "Net cash Rs 353mn at 30 Sep 2026 (Rs 450mn at Mar 2026); borrowings down to Rs 54.6mn",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, p. 2"
+   },
+   {
+    "promise": "Diversify revenue (wellness, MICE, weddings)",
+    "result": "No figures given; the annual report will show it",
+    "status": "too-early",
+    "ref": "Annual Report 2025/26, p. 12"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-03-31",
+  "source": "Interim to 30 Sep 2026, p. 7; compared with Annual Report 2025/26, p. 82. The last two names in the interim list are split across lines: read as 'Peoples Leasing and Finance PLC/Suhada Gas Distributors Pvt Ltd' and 'Assetline Finance PLC/Suhada Gas Distributors Pvt Ltd'.",
+  "takeaway": "The Ondaatjie family controls the company through Nilaveli Beach Hotels (30.74%), Mercantile Investments and Finance (19.50%) and their own 11% or so. The top 20 barely moved; director N H V Perera bought 76,378 shares.",
+  "groups": [
+   {
+    "name": "Nilaveli Beach Hotels (Pvt) Ltd",
+    "pct": 30.74
+   },
+   {
+    "name": "Mercantile Investments and Finance PLC",
+    "pct": 19.5
+   },
+   {
+    "name": "Directors",
+    "pct": 11.14
+   },
+   {
+    "name": "Other non-public holders",
+    "pct": 2.73
+   },
+   {
+    "name": "Public",
+    "pct": 35.89
+   }
+  ],
+  "publicFloat": 35.89,
+  "publicHolders": 1674,
+  "publicHoldersPrev": 1639,
+  "directors": [
+   {
+    "name": "T J Ondaatjie",
+    "shares": 582220
+   },
+   {
+    "name": "A M Ondaatjie (Chairperson)",
+    "shares": 569982
+   },
+   {
+    "name": "G G Ondaatjie",
+    "shares": 538028
+   },
+   {
+    "name": "N H V Perera",
+    "shares": 278614
+   },
+   {
+    "name": "C A Ondaatjie",
+    "shares": 259854
+   },
+   {
+    "name": "L H Jayasinghe",
+    "shares": 0
+   },
+   {
+    "name": "P S R Casie Chitty",
+    "shares": 0
+   },
+   {
+    "name": "P T K Navaratne",
+    "shares": 0
+   },
+   {
+    "name": "G K Sudath Kumar",
+    "shares": 0
+   },
+   {
+    "name": "A Nanayakkara",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "Nilaveli Beach Hotels (Pvt) Limited",
+    "shares": 6147018,
+    "pct": 30.74,
+    "change": 0
+   },
+   {
+    "name": "Mercantile Investments and Finance PLC",
+    "shares": 3899644,
+    "pct": 19.5,
+    "change": 0
+   },
+   {
+    "name": "Employees Providend Fund",
+    "shares": 1629471,
+    "pct": 8.15,
+    "change": 0,
+    "note": "Spelt as in the report"
+   },
+   {
+    "name": "N Vaitilingam & Co. Ltd",
+    "shares": 981431,
+    "pct": 4.91,
+    "change": 0
+   },
+   {
+    "name": "T J Ondaatjie",
+    "shares": 582220,
+    "pct": 2.91,
+    "change": 0
+   },
+   {
+    "name": "A M Ondaatjie",
+    "shares": 569982,
+    "pct": 2.85,
+    "change": 0
+   },
+   {
+    "name": "G G Ondaatjie",
+    "shares": 538028,
+    "pct": 2.69,
+    "change": 0
+   },
+   {
+    "name": "N J H M Cooray",
+    "shares": 433770,
+    "pct": 2.17,
+    "change": 0
+   },
+   {
+    "name": "Tangerine Tours (Pvt) Ltd",
+    "shares": 405478,
+    "pct": 2.03,
+    "change": 0
+   },
+   {
+    "name": "Blue Oceanic Beach Hotels (Pvt) Ltd",
+    "shares": 295172,
+    "pct": 1.48,
+    "change": 0
+   },
+   {
+    "name": "N H V Perera",
+    "shares": 278614,
+    "pct": 1.39,
+    "change": 76378
+   },
+   {
+    "name": "Jet Travels (Private) Ltd",
+    "shares": 267032,
+    "pct": 1.34,
+    "change": 0
+   },
+   {
+    "name": "C A Ondaatjie",
+    "shares": 259854,
+    "pct": 1.3,
+    "change": 0
+   },
+   {
+    "name": "M Keerthiratne",
+    "shares": 255898,
+    "pct": 1.28,
+    "change": 0
+   },
+   {
+    "name": "N T M S Cooray",
+    "shares": 246072,
+    "pct": 1.23,
+    "change": 0
+   },
+   {
+    "name": "Ceylon Galvanising Industries Ltd",
+    "shares": 201566,
+    "pct": 1.01,
+    "change": 0
+   },
+   {
+    "name": "U Surendra",
+    "shares": 165450,
+    "pct": 0.83,
+    "change": 0
+   },
+   {
+    "name": "H A A de Silva",
+    "shares": 150530,
+    "pct": 0.75,
+    "change": 0
+   },
+   {
+    "name": "Peoples Leasing and Finance PLC/Suhada Gas Distributors Pvt Ltd",
+    "shares": 138567,
+    "pct": 0.69,
+    "change": 0
+   },
+   {
+    "name": "Assetline Finance PLC/Suhada Gas Distributors Pvt Ltd",
+    "shares": 103172,
+    "pct": 0.52,
+    "change": null,
+    "new": true
+   }
+  ],
+  "gone": [
+   {
+    "name": "K M N Perera",
+    "prevShares": 152756
+   }
+  ]
+ },
+ "fullText": "Summary: Tangerine Beach Hotels PLC (TANG.N0000) owns one beach resort on 11 acres at Waskaduwa, Kalutara, and 28.41% of the neighbouring Royal Palms Beach Hotels PLC. The Ondaatjie family controls it through Nilaveli Beach Hotels (30.74%), Mercantile Investments and Finance (19.50%, also the company secretary) and about 11% held by family directors. 2025/26 was the best year since before COVID (EPS Rs 10.01), but much of the profit came from an exchange gain, the associate and a tax credit; the six months to September 2026 lost Rs 4.70 a share. At Rs 99.70 the share is 0.58x NAV, with net cash, but return on equity has been 6% or less for ten years and there's been no dividend since 2019/20. Fair value about Rs 57; buy at up to about Rs 48, strong buy under Rs 43. Category 3: avoid for now.\n\n**Price and key figures**\nPrice: Rs 99.70, the last trade on 30 Sep 2026 (interim report). The CSE close wasn't available to this run; please check it live. It traded between Rs 93.00 and Rs 115.75 in July–September 2026 and was Rs 150.00 a year earlier; the 2025/26 range was Rs 66.00–164.75. 20mn shares, so the market value is about Rs 2.0bn; only about 36% is public and the share trades thinly.\n\nSix months to 30 September 2026 (unaudited): revenue Rs 354.2mn, down 12.2%; gross profit Rs 211.6mn (Rs 257.1mn); administrative costs up 11% to Rs 328.8mn. Other income Rs 44.1mn includes a Rs 17.1mn profit on selling assets. Royal Palms' share was a Rs 18.9mn loss (a Rs 0.6mn profit). Loss Rs 93.9mn, Rs 4.70 a share (Rs 34.2mn, Rs 1.71). July–September: revenue down 11.6% to Rs 178.5mn, loss Rs 4.06 a share (Rs 1.88). April–September is the off season, so a loss is normal; one almost three times last year's isn't.\n\nYear to March 2026 (audited): revenue Rs 1,147.9mn (+8.5%): rooms Rs 382.4mn, food and beverage Rs 725.3mn. Occupancy 60.26% (+10%), 79,704 guests (+12%). Profit from operations Rs 142.0mn (Rs 52.4mn), of which Rs 31.2mn was an exchange gain (a Rs 3.0mn loss the year before). Associate's share Rs 43.8mn (Rs 4.6mn); finance income Rs 13.7mn. Profit before tax Rs 196.8mn; a deferred tax credit of Rs 3.4mn took profit after tax to Rs 200.2mn, Rs 10.01 a share (Rs 3.32). No current tax was paid: the year's taxable profit was covered by past losses. Without the exchange gain the hotel's operating profit was about Rs 111mn.\n\nTwelve months to September 2026: EPS Rs 7.02; return on equity 4.1%.\n\nBalance sheet (30 Sep 2026): NAV Rs 173.39 a share (Rs 177.83 in March). Property Rs 3.06bn, mostly land (Rs 1.57bn at valuation; cost Rs 9.8mn) and buildings, revalued in March 2025. Royal Palms stake Rs 863.7mn (market value Rs 718.7mn at March 2026; 3.24mn of the 14.2mn shares pledged to Commercial Bank). Cash Rs 205.0mn and fixed deposits Rs 208.6mn against borrowings Rs 54.6mn (mostly overdraft) and leases Rs 5.6mn: net cash Rs 353mn, Rs 17.67 a share. Deferred tax Rs 752mn, mostly on the revaluation.\n\nCash: operating cash flow Rs 276.7mn in 2025/26 (Rs 257.1mn), helped by Rs 54.1mn of receivables collected (Rs 114.7mn the year before). Capex Rs 161.7mn (Rs 171.6mn) against PPE depreciation of Rs 82.4mn. First half of 2026/27: operating cash outflow Rs 8.2mn; capex Rs 112.6mn.\n\n**The business tests (2 of 4: weak)**\n- Return on equity of 15% or more: fail. 5.6% in 2025/26, its best in ten years and helped by one-offs.\n- Net debt no more than equity: pass. Net cash.\n- Steady profit: fail. Losses in 2020/21–2022/23 and again in the first half of 2026/27.\n- Profit into cash and dividends: pass on cash (operating cash above profit for two years), but no dividend since 2019/20.\nHealth checks (from the record): Altman Z″ 5.39, safe; Beneish −2.81, no sign of earnings manipulation; the Piotroski score can't be worked out because total assets at March 2024 aren't in the record.\n\n**Required return**\nBeta 0.66: Damodaran's global hotel beta (unlevered, cash-corrected), not relevered because the company has net cash; no usable local betas (thin trading). Cost of equity 8.24% + 0.66 × (4.2% + 6.08%) = 15.0% (bear 16.5%, bull 13.5%). With net cash, WACC is the same.\n\n**Valuation**\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV multiple (0.40 / 0.55 / 0.70x) | 69.36 | 95.36 | 121.37 | 92.76 |\n| Hotel DCF + Royal Palms stake | 50.71 | 79.67 | 103.08 | 75.66 |\n| Justified P/E | 12.07 | 24.24 | 36.09 | 22.96 |\n| Justified price to book | 23.92 | 36.12 | 54.75 | 36.19 |\n| Average | 39.02 | 58.85 | 78.82 | 56.89 |\n\n- NAV: the share has traded at 0.39–0.57x NAV at the last three March year ends.\n- DCF: start cash = 2025/26 cash before interest (Rs 278mn) less the working-capital release (Rs 43.8mn) and the exchange gain (Rs 31.2mn), less upkeep capex of Rs 167mn / 108mn / 82mn, giving Rs 36mn / 95mn / 121mn. After-tax operating profit Rs 36mn / 57mn / 78mn (2025/26's Rs 111mn without the exchange gain, cut for the weaker first half, at 30% tax). Growth 1/3/5% for five years, then 2/3/4%; return on new capital 3/5/7%. Hotel plus net cash: Rs 23.71 / 43.74 / 59.00 a share; 34% / 58% / 69% of the hotel's value comes after year 5. Royal Palms stake: Rs 27.00 / 35.93 / 44.08 a share.\n- P/E: EPS to March 2027 of Rs 3.50 / 6.40 / 8.00 (the run-rate is Rs 7.02; the base is 9% below it because of last year's exchange gain and this year's bigger first-half loss) at justified P/Es of 3.45x / 3.79x / 4.51x.\n- Price to book: ROE 4 / 5.5 / 7% against the cost of equity gives 0.14x / 0.21x / 0.32x book.\n- Growth check: reinvestment rate 35.7% × return on capital 3.3% supports only 1.2% growth; the bull case's 5% (3.8 points above) rests on filling empty rooms and rupee price rises, not new rooms. Because new capital earns well below 15%, faster growth lowers the value.\n- Capex: 2024/25 and 2025/26 capex was about twice depreciation. Apart from the solar system (Rs 28.8mn), it's upkeep: rooms, roof, restaurant, waterproofing, vehicles. This is a property that costs a lot to keep up, not one that's expanding.\n\nFair value Rs 56.89 (30/50/20); buy price Rs 48.36 (−15%); strong buy Rs 42.67 (−25%). The price is about 75% above fair value.\n\n**Why the gap between NAV and value**\nThe land and buildings are carried at market value, but the hotel earns about Rs 80–110mn a year on Rs 3.5bn of equity. Unless the owners sell or redevelop the land, or pay out the cash, a minority shareholder only gets what the hotel earns. That's why the earnings-based methods come in far below NAV.\n\n**500-share buy plan**\n200 shares at up to Rs 48.36, 150 at up to Rs 45.50, 150 at up to Rs 42.67: average about Rs 45.80, about Rs 22,900 in all. Unrealistic for now: Rs 48 is less than half the current price; the low in 2025/26 was Rs 66.00 and in 2024/25 Rs 50.80.\n\n**What would change the view**\nHigher: occupancy well above 60% with better rates; a dividend policy; a deal unlocking the land or the Royal Palms stake; ROE above 8% for two years without exchange gains.\nLower: a weaker October–March than last year's (EPS Rs 11.72); more loss of beach frontage; Royal Palms staying in loss; big capex without better occupancy or rates.\n\n**Uncertain**\nThe price is the last trade on 30 Sep 2026; the CSE couldn't be reached. Rooms and average room rates aren't disclosed. The 31 Mar 2025 share price is printed as Rs 70 in the highlights and Rs 86.50 on the investor page. The interim cash flow statement's column heads say 30 June but it covers the six months to 30 September."
+}
