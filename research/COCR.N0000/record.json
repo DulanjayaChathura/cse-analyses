@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "COCR.N0000",
   "localFolder": null,
-  "updated": "2026-11-25",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "reports/COCR.N0000/2026-08-06_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-25",
-      "note": "Re-read in full for /redo full. Page numbers are the printed ones (PDF page = printed − 2 from p. 28 on). Used: highlights (p. 6), chairperson (pp. 16–18), CEO (pp. 19–21), financial review (pp. 34–35), statements (pp. 160–166), associate note 18 (p. 194), related parties (p. 262), events after the year (p. 265), ten-year summary (pp. 270–271), investor information (pp. 272–275). First read 13 Nov 2026 (PDF page numbers then)."
+      "readOn": "2026-12-12",
+      "note": "Re-read in full for /redo full. Page numbers are the printed ones (PDF page = printed − 2 from p. 28 on). Used: highlights (p. 6), chairperson (pp. 16–18), CEO (pp. 19–21), financial review (pp. 34–35), statements (pp. 160–166), associate note 18 (p. 194), related parties (p. 262), events after the year (p. 265), ten-year summary (pp. 270–271), investor information (pp. 272–275). First read 13 Nov 2026 (PDF page numbers then). Re-checked for the second /redo full on 12 Dec 2026: the income statement, balance sheet, equity and cash flow figures in the record match the PDFs (no restatements)."
     },
     {
       "file": "reports/COCR.N0000/2026-10-30_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-25",
-      "note": "Re-read in full for /redo full. Printed page numbers: balance sheet p. 1, income statements pp. 2–3, equity p. 4, cash flow p. 5, segments pp. 10–11, notes and shareholders pp. 12–13. First read 13 Nov 2026."
+      "readOn": "2026-12-12",
+      "note": "Re-read in full for /redo full. Printed page numbers: balance sheet p. 1, income statements pp. 2–3, equity p. 4, cash flow p. 5, segments pp. 10–11, notes and shareholders pp. 12–13. First read 13 Nov 2026. Re-checked for the second /redo full on 12 Dec 2026: the income statement, balance sheet, equity and cash flow figures in the record match the PDFs (no restatements)."
     }
   ],
   "periods": [
@@ -1767,6 +1767,16 @@
       "strongBuyPrice": 83.35,
       "priceAtTime": 96.2,
       "archive": "research/COCR.N0000/history/2026-11-13.json"
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "Annual Report 2025/26 and interim to 30 Sep 2026 (re-checked)",
+      "summary": "Requested from Telegram (/redo COCR.N0000 full). Same two reports as the 25 Nov rebuild, re-checked against the PDFs: every key statement figure in the record matches and nothing is restated, so no period figures changed. derived.py reports no worked-out figures stored (its 'missing' items are non-financial-company lines that don't apply). Assumptions re-checked and kept: beta 0.97 and cost of equity 18.2% (bond yield still 12.24%), long-run ROE 14% / 18% / 22%, normal 2026/27 EPS Rs 20 / 23 / 26 (base 21% below the Rs 29.28 run-rate because of the 2025/26 provision release), dividends Rs 7 / 8 / 10. Method values recomputed by scripts/valuation.py, unchanged. Price updated to the 11 Dec 2026 CSE close (Rs 94.70, was Rs 96.20): P/B 0.82x, yield 10.6%, now 0.3% above the buy price. Business tests 3 of 4; category unchanged (2, watch list). No 2026/27 dividend in the reports read; the CSE announcements site couldn't be reached from this run.",
+      "fairValue": 111.13,
+      "buyPrice": 94.46,
+      "strongBuyPrice": 83.35,
+      "priceAtTime": 94.7,
+      "archive": "research/COCR.N0000/history/2026-11-25.json"
     }
   ]
 }
