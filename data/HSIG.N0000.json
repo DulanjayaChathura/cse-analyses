@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "ticker": "HSIG.N0000",
+  "analysisDate": "2026-12-12",
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 33.14,
+      "base": 47.87,
+      "bull": 62.59,
+      "weighted": 46.39,
+      "comment": "0.45x / 0.65x / 0.85x NAV of Rs 73.64 (30 Sep 2026). The share ended March at 0.53–1.18x NAV over the last eight years and was 0.87x at the Sep 2026 close. About Rs 34.5 a share of the NAV is net loans to group companies; most of the rest is buildings and the land lease, revalued in March 2025 (revaluation reserve Rs 487mn)."
+    },
+    {
+      "id": "sotp",
+      "name": "Hotel DCF plus loans to group companies",
+      "bear": 25.01,
+      "base": 37.74,
+      "bull": 57.11,
+      "weighted": 37.8,
+      "comment": "Hotel DCF at WACC 16.5% / 15.0% / 13.5% (equal to the cost of equity: no net debt), net debt −Rs 3.3mn, plus the net loans to group companies (Rs 34.48 a share at 31 Mar 2026) counted at 50% / 75% / 100%. Start cash Rs 33mn / 46mn / 64mn: after-tax operating profit Rs 35mn / 47mn / 59mn (twelve months to Sep 2026, the average, 2025/26; taxed at 35.3%) plus depreciation Rs 32.6mn less upkeep capex Rs 35mn / 33mn / 27mn. Growth 2/4/6% then 2/3/4%, reinvesting growth ÷ 5/7/9% return on capital. The hotel itself is worth Rs 7.77 / 11.88 / 22.63 a share; 65% of the base hotel value comes after year 5 (74% bull). The loan interest isn't in the DCF, to avoid counting the loans twice."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "bear": 12.41,
+      "base": 18.1,
+      "bull": 28.07,
+      "weighted": 18.39,
+      "comment": "EPS to March 2027 Rs 3.00 / 3.80 / 4.80 × justified P/E 4.1x / 4.8x / 5.8x (payout 1 − g ÷ ROE with long-run ROE 5/7/9% and growth 2/3/4%, cost of equity 16.5/15.0/13.5%). Base EPS is 3% above the twelve-month run-rate of Rs 3.69 and far below the last quarter × 4 (Rs 9.88), because quarters swing with finance income and the season: Rs 2.47 in July–September 2026, Rs 0.22 in April–June, Rs 1.00 for the whole October–March half of 2025/26."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 15.24,
+      "base": 24.55,
+      "bull": 38.76,
+      "weighted": 24.6,
+      "comment": "Book Rs 73.64 × (ROE − g) ÷ (cost of equity − g), with long-run ROE 5/7/9% and growth 2/3/4%: 0.21x / 0.33x / 0.53x book. ROE on average equity was 8.5% in 2025/26, 4.7% in 2024/25 and 11.6% in 2023/24, with losses in the three years before; book includes the group loans and the March 2025 revaluation."
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "shares": 17.577,
+    "netDebt": -0.003,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.033,
+        "nopat": 0.035,
+        "growth": 2,
+        "longRun": 2,
+        "roc": 5,
+        "maintenance": 0.035
+      },
+      "base": {
+        "start": 0.046,
+        "nopat": 0.047,
+        "growth": 4,
+        "longRun": 3,
+        "roc": 7,
+        "maintenance": 0.033
+      },
+      "bull": {
+        "start": 0.064,
+        "nopat": 0.059,
+        "growth": 6,
+        "longRun": 4,
+        "roc": 9,
+        "maintenance": 0.027
+      },
+      "addOn": {
+        "bear": 17.24,
+        "base": 25.86,
+        "bull": 34.48
+      },
+      "addOnNote": "Loans to group companies, net: other receivables from related parties Rs 676.3mn less other payables to related parties Rs 70.2mn (31 Mar 2026, notes 16.4 and 23.1) = Rs 606.1mn ÷ 17.577mn shares = Rs 34.48 a share, counted at 50% / 75% / 100% (bear/base/bull) because the balances are unsecured, have no repayment terms and keep growing. The interim to Sep 2026 doesn't split them out.",
+      "basis": {
+        "addOn": "valuationInputs: Loans to group companies (add-on)",
+        "roc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 3.0,
+        "roe": 5,
+        "longRun": 2
+      },
+      "base": {
+        "eps": 3.8,
+        "roe": 7,
+        "longRun": 3
+      },
+      "bull": {
+        "eps": 4.8,
+        "roe": 9,
+        "longRun": 4
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027 × P/E",
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "pb": {
+      "book": 73.64,
+      "bear": {
+        "roe": 5,
+        "longRun": 2
+      },
+      "base": {
+        "roe": 7,
+        "longRun": 3
+      },
+      "bull": {
+        "roe": 9,
+        "longRun": 4
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": {
+        "calc": "(ttm.operatingProfit + annual.operatingProfit) / 2 * (1 - annual.taxRate / 100)",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.nopat": "annual.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": "ttm.operatingProfit * (1 - annual.taxRate / 100) + annual.depreciation - maintenance",
+      "dcf.base.start": {
+        "calc": "(ttm.operatingProfit + annual.operatingProfit) / 2 * (1 - annual.taxRate / 100) + annual.depreciation - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.start": "annual.operatingProfit * (1 - annual.taxRate / 100) + annual.depreciation - maintenance"
+    }
+  },
+  "company": {
+    "name": "Hotel Sigiriya PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "HSIG.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 63.9,
+    "date": "2026-09-30",
+    "source": "Closing and last traded price on 30 Sep 2026, Interim to 30 Sep 2026, p. 7",
+    "note": "The CSE close wasn't available to this run (HSIG isn't yet in the site's price feed and the CSE site was blocked; a web search found no dated recent quote). The site's daily CSE close replaces this figure once the share is added. July–September 2026 range Rs 60.00–76.30 (Rs 68.00–118.00 a year earlier); 2025/26 range Rs 66.00–122.00 (Annual Report, p. 94)."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A full hotel at Sigiriya whose cash is lent to its group",
+    "text": "Hotel Sigiriya PLC (HSIG.N0000) owns one 78-room hotel at Sigiriya, on leased land, and is 64.29% owned by Serendib Hotels in the LOLC/Browns group, which also manages it. 2025/26 was a good year for the hotel: occupancy 85%, average room rate up 21% to Rs 29,913, revenue up 17% to Rs 732mn, EPS Rs 5.80 (Rs 2.76). But the cash didn't stay with shareholders. Operating cash flow was −Rs 160mn, because Rs 219mn more was lent to group companies; by March they owed Rs 676mn (Rs 596mn from Sansun Boutique Hotels), about half of equity, while group fees took Rs 156mn of costs. The six months to September 2026 earned Rs 2.69 a share (Rs 4.80), as other costs nearly doubled. At Rs 63.90 the share is 0.87x its NAV of Rs 73.64 and 17x the last twelve months' EPS, with a 5% return on equity and no dividend since 2017/18. Fair value about Rs 31.80; buy at up to Rs 27.03, strong buy under Rs 23.85. Category 3: avoid for now."
+  },
+  "valuation": {
+    "fairValue": 31.8,
+    "buyPrice": 27.03,
+    "strongBuyPrice": 23.85,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 73.64,
+    "note": "Fair value weights the bear/base/bull averages of four methods (NAV multiple, hotel DCF plus the loans to group companies, justified P/E, justified price to book) 30/50/20: about 0.43x NAV. The DCF, P/E and price to book come from scripts/valuation.py."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, directors' report (p. 25) and ten-year review (p. 93)",
+    "note": "No dividend since Rs 12.00 for 2017/18 (Rs 10.00 for 2016/17), on the old share count of 5.859mn."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price (30 Sep 2026)",
+      "value": 63.9,
+      "unit": "Rs"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 73.64,
+      "unit": "Rs",
+      "note": "30 Sep 2026; Rs 34.48 of it is net loans to group companies (March)"
+    },
+    {
+      "id": "pb",
+      "label": "Price to book",
+      "value": 0.87,
+      "unit": "x"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": 3.69,
+      "unit": "Rs",
+      "note": "Rs 5.80 for 2025/26; Rs 2.69 for the six months to Sep 2026 (Rs 4.80)"
+    },
+    {
+      "id": "pe",
+      "label": "P/E, last 12 months",
+      "value": 17.3,
+      "unit": "x"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity, last 12 months",
+      "value": 5.2,
+      "unit": "%",
+      "note": "8.5% in 2025/26 on average equity (company figure 12.64%)"
+    },
+    {
+      "id": "grouploans",
+      "label": "Net loans to group companies",
+      "value": 606.1,
+      "unit": "Rs mn",
+      "note": "Related-party receivables Rs 676.3mn less payables Rs 70.2mn, 31 Mar 2026: 49% of equity"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt",
+      "value": -3.3,
+      "unit": "Rs mn",
+      "display": "About nil",
+      "note": "Overdraft Rs 16.0mn + leases Rs 17.9mn − cash Rs 37.3mn (30 Sep 2026)"
+    },
+    {
+      "id": "occupancy",
+      "label": "Occupancy 2025/26",
+      "value": 85,
+      "unit": "%",
+      "note": "87% in 2024/25; average room rate Rs 29,913 (Rs 24,659)"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share 2025/26",
+      "value": 0,
+      "unit": "Rs",
+      "note": "None since 2017/18"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity (base)",
+      "value": 15.0,
+      "unit": "%"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "A strong year at the hotel",
+      "text": "2025/26: revenue Rs 732.1mn, up 17%; rooms Rs 546.2mn (+16%), food and beverage Rs 144.4mn (+26%). Occupancy 85% (87%) at an average room rate of Rs 29,913 (Rs 24,659). Operating profit Rs 90.5mn (Rs 33.4mn); profit before tax Rs 157.7mn, of which Rs 70.6mn was finance income; EPS Rs 5.80 (Rs 2.76)."
+    },
+    {
+      "title": "The cash went to the group",
+      "text": "Operating cash flow was −Rs 160.2mn (−Rs 59.9mn), because receivables rose Rs 200.9mn. Other receivables from related parties reached Rs 676.3mn at March (Rs 446.9mn): Sansun Boutique Hotels owes Rs 596.1mn. New loans of Rs 219.2mn were granted in the year. Cash fell from Rs 236.5mn to Rs 53.8mn. The loans earned Rs 54.1mn of interest, but only Rs 10.7mn of interest came in as cash."
+    },
+    {
+      "title": "Group fees of Rs 156mn",
+      "text": "Besides the Rs 53.0mn management fee (Rs 30.8mn), Browns Investments charged new fees in 2025/26: treasury and funding Rs 30.8mn, a financial reporting system Rs 35.9mn, marketing Rs 20.5mn and tax advice Rs 15.4mn. That's 21% of revenue. Rs 67.6mn of expenses weren't tax-deductible, so the effective tax rate was 35%."
+    },
+    {
+      "title": "First half weaker",
+      "text": "Six months to Sep 2026: revenue Rs 369.0mn (+9%), but other operating expenses rose to Rs 138.2mn (Rs 76.9mn) and net finance income halved to Rs 21.2mn. Operating profit Rs 46.3mn (Rs 82.5mn); EPS Rs 2.69 (Rs 4.80). July–September alone: EPS Rs 2.47 (Rs 2.11). Receivables rose again to Rs 1,092mn, with payables up to Rs 447mn; the interim doesn't split out the group balances."
+    },
+    {
+      "title": "Accounts flag",
+      "text": "Beneish M-score −1.29, in the red zone: profit is far ahead of cash (accruals 15% of assets), because the lending to the group sits in receivables; the depreciation rate also fell after the March 2025 revaluation. Piotroski 6 of 9; Altman Z″ 6.15 (safe)."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY 2017",
+      "FY 2018",
+      "FY 2019",
+      "FY 2020",
+      "FY 2021",
+      "FY 2022",
+      "FY 2023",
+      "FY 2024",
+      "FY 2025",
+      "FY 2026"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          16.17,
+          7.4,
+          8.41,
+          0.96,
+          -9.84,
+          -11.3,
+          -0.53,
+          11.55,
+          4.68,
+          8.53
+        ],
+        "notes": [
+          "Company figure (ten-year review, p. 93)",
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "Company figure; COVID",
+          "Company figure",
+          "On average equity from here on",
+          "",
+          "",
+          "Company figure 12.64%"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          8.5,
+          13.51,
+          10.31,
+          55.15,
+          null,
+          null,
+          null,
+          8.85,
+          27.83,
+          12.24
+        ],
+        "notes": [
+          "",
+          "",
+          "",
+          "",
+          "Loss",
+          "Loss",
+          "Loss",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          11.45,
+          4.65,
+          5.73,
+          0.66,
+          -7.29,
+          -10.21,
+          -0.2,
+          5.76,
+          2.76,
+          5.8
+        ],
+        "notes": [
+          "On 5.859mn shares until 2021/22 (not restated)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "17.577mn shares from 2022/23",
+          "",
+          "",
+          "Includes about Rs 2.15 of interest on group loans after tax"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV multiple",
+      "value": 46.39,
+      "reading": "The highest method: at 0.65x NAV the assets are worth about Rs 48. But half the NAV is loans to the group a minority holder can't call in."
+    },
+    {
+      "method": "Hotel DCF plus group loans",
+      "value": 37.8,
+      "reading": "The hotel's own cash after upkeep is worth about Rs 8–23 a share; the loans add Rs 17–34 depending on how much of them is counted."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 18.39,
+      "reading": "With return on equity around 7% against a 15% required return, earnings justify about 4.8x."
+    },
+    {
+      "method": "Justified price to book",
+      "value": 24.6,
+      "reading": "About a third of book: what a 7% return on Rs 74 of book is worth to a shareholder wanting 15%."
+    }
+  ],
+  "modelsNote": "Growth check: assumed 2% / 4% / 6% against the calculator's supported 29.9%, which counts Rs 281mn of working capital as reinvestment; most of that is lending to group companies, not hotel spending. Capex less depreciation alone supports about 0.2%, so the growth assumed is rupee room rates on the same 78 rooms, and the DCF still charges reinvestment for it. The NAV method is written by hand; the others come from scripts/valuation.py. Faster growth lowers value here, because new capital earns 5–9% against a 15% required return.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (= WACC, no net debt)",
+        "bear": "16.5%",
+        "base": "15.0%",
+        "bull": "13.5%"
+      },
+      {
+        "label": "After-tax operating profit",
+        "bear": "Rs 35mn",
+        "base": "Rs 47mn",
+        "bull": "Rs 59mn"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "Rs 33mn",
+        "base": "Rs 46mn",
+        "bull": "Rs 64mn"
+      },
+      {
+        "label": "Upkeep capex",
+        "bear": "Rs 35mn",
+        "base": "Rs 33mn",
+        "bull": "Rs 27mn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "2% / 2%",
+        "base": "4% / 3%",
+        "bull": "6% / 4%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "5%",
+        "base": "7%",
+        "bull": "9%"
+      },
+      {
+        "label": "Share of group loans counted",
+        "bear": "50%",
+        "base": "75%",
+        "bull": "100%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 3.00",
+        "base": "Rs 3.80",
+        "bull": "Rs 4.80"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "5%",
+        "base": "7%",
+        "bull": "9%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.45x",
+        "base": "0.65x",
+        "bull": "0.85x"
+      }
+    ],
+    "averages": {
+      "bear": 21.45,
+      "base": 32.07,
+      "bull": 46.63
+    },
+    "common": "Cost of equity = 8.24% + 0.66 × (4.2% + 6.08%) = 15.0%, ±1.5 points. With net debt about nil, WACC equals the cost of equity. 17.577mn shares; NAV Rs 73.64 at 30 Sep 2026. Operating profit taxed at the 2025/26 effective rate of 35.3%."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Cost of equity and WACC (base)",
+    "columnLabel": "Long-run growth (base)",
+    "rows": [
+      "13.5%",
+      "15.0%",
+      "16.5%"
+    ],
+    "columns": [
+      "2%",
+      "3%",
+      "4%"
+    ],
+    "values": [
+      [
+        35.91,
+        33.95,
+        31.56
+      ],
+      [
+        33.68,
+        31.8,
+        29.55
+      ],
+      [
+        31.93,
+        30.15,
+        28.07
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth). Faster growth lowers the value, because each rupee reinvested earns less than the required return. Every cell is about half the Rs 63.90 price; the bigger swing is how much of the group loans is counted (each 25% is about Rs 8.6 a share in that method, Rs 2.2 on fair value)."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 27.03
+      },
+      {
+        "shares": 150,
+        "maxPrice": 25.44
+      },
+      {
+        "shares": 150,
+        "maxPrice": 23.85
+      }
+    ],
+    "averagePrice": 25.6,
+    "totalCost": 12799.5,
+    "note": "About Rs 12,800 in total, against Rs 31,950 at Rs 63.90. Thin trading (453,900 shares traded in 2025/26): use limit orders and expect to wait.",
+    "realism": "Unrealistic. Rs 27 is 58% below the Sep 2026 close; the lows were Rs 60.00 in July–September 2026 and Rs 66.00 in 2025/26, and the lowest March close in ten years was Rs 33.30 (2023). It would take a collapse in tourism or a loss on the group loans."
+  },
+  "changeMyView": {
+    "higher": [
+      "The group loans repaid in cash, or a dividend that pays out the cash the hotel doesn't need",
+      "Group fees cut back toward the management fee alone (the other Rs 103mn of 2025/26 charges were new)",
+      "Return on equity above about 12% for two years with operating cash flow positive",
+      "A clear refurbishment plan that lifts room rates further without big new capital"
+    ],
+    "lower": [
+      "More lending to group companies (receivables rose to Rs 1,092mn at Sep 2026), or any provision against them",
+      "Other operating expenses staying near the first half's level (Rs 138mn for six months against Rs 77mn)",
+      "Weaker tourist arrivals to the Cultural Triangle, or a fall in occupancy from 85%",
+      "A fall in the next revaluation of the buildings and the land lease"
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "reason": "No debt, but returns are well below 15%, there were losses up to 2022/23, and profit hasn't turned into cash: it has gone into loans to group companies.",
+    "assessed": "2026-12-12",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "8.5%",
+        "note": "2025/26 on average equity (company figure 12.64%); 4.7% in 2024/25, 11.6% in 2023/24, losses 2020/21–2022/23; 5.2% for the twelve months to Sep 2026. Last above 15% in 2016/17."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "About nil",
+        "note": "Overdraft Rs 16.0mn and leases Rs 17.9mn against cash Rs 37.3mn (30 Sep 2026). Debt-free apart from the overdraft."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses 2021/22–2022/23",
+        "note": "Losses of Rs 59.8mn and Rs 3.6mn; about a third of 2025/26 profit before tax was interest on group loans."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "No",
+        "note": "Operating cash flow −Rs 160.2mn in 2025/26 and −Rs 59.9mn in 2024/25 against profits of Rs 102.0mn and Rs 48.5mn; Rs 14.99mn in the half to Sep 2026. The money went into loans to group companies; only Rs 10.7mn of the Rs 54.1mn interest on them was received. No dividend since 2017/18."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.66,
+    "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered beta (cash-corrected, January 2026) 0.66, not relevered because net debt is about nil (D/E taken as 0). No local 5-year betas; the share trades thinly. Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "costOfDebt": 0.62,
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Hotel/Gaming beta: Damodaran global sector table, January 2026 (same stand-in as the other CSE hotels on the site)",
+      "Weights: market cap Rs 1.12bn at Rs 63.90 (30 Sep 2026 close), net debt −Rs 3.3mn (30 Sep 2026)",
+      "Cost of debt: interest paid Rs 0.29mn ÷ average borrowings and leases, 2025/26 annual report"
+    ],
+    "note": "Cost of equity 8.24% + 0.66 × 10.28% = 15.0%. The cost of debt (0.62%) is meaningless (the overdraft is used briefly and lease interest is inside lease payments) but has no weight, as net debt is about nil."
+  },
+  "management": {
+    "asOf": "2026-11-11",
+    "source": "Annual Report 2025/26: Chairman's review (p. 6), CEO's review (pp. 7–9), MD&A (pp. 13–16), directors' report (p. 25), notes 16, 28 (pp. 76–85); Interim to 30 Sep 2026",
+    "takeaway": "Management credits pricing and cost control for a better year and promises a soft refurbishment, but sets no figures, pays no dividend and calls the company cash-rich while its cash is lent to group companies.",
+    "said": [
+      {
+        "text": "Occupancy held at 85% and a much higher average room rate lifted revenue 17%; food and beverage grew 26%.",
+        "ref": "pp. 6–7, 14"
+      },
+      {
+        "text": "EBITDA rose to Rs 145.6mn from Rs 75.8mn and profit before tax to Rs 157.6mn.",
+        "ref": "pp. 6–7"
+      },
+      {
+        "text": "Middle East tensions disrupted flights through Dubai and Doha, making travellers more price-conscious.",
+        "ref": "p. 7"
+      },
+      {
+        "text": "Spare cash was invested to earn interest; the company calls itself cash-rich and debt-free.",
+        "ref": "pp. 14–15"
+      },
+      {
+        "text": "Costs rose for energy, food, staff and technology; tighter budget controls were introduced.",
+        "ref": "p. 7"
+      }
+    ],
+    "plans": [
+      {
+        "text": "A soft refurbishment in 2026/27 to improve the guest experience, the brand and the product.",
+        "ref": "p. 15"
+      },
+      {
+        "text": "Keep using dynamic pricing, demand forecasting and online channels to push room rates.",
+        "ref": "p. 8"
+      },
+      {
+        "text": "Grow cultural, wellness and nature tourism, and keep sustainability projects such as bee-keeping.",
+        "ref": "pp. 6, 8"
+      },
+      {
+        "text": "Strengthen ties with tour operators, travel agents and online platforms to keep occupancy stable.",
+        "ref": "p. 15"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Soft refurbishment of the hotel in 2026/27.",
+        "amount": null,
+        "ref": "p. 15"
+      },
+      {
+        "text": "Capex of Rs 34.7mn in 2025/26 (buildings Rs 13.7mn, furniture and equipment Rs 16.2mn, crockery Rs 4.8mn) plus Rs 15.5mn for leased vehicles.",
+        "amount": "Rs 34.7mn in 2025/26",
+        "ref": "pp. 55, 72, 74"
+      },
+      {
+        "text": "Rs 219.2mn of new temporary loans to group companies in 2025/26, mainly Sansun Boutique Hotels.",
+        "amount": "Rs 219.2mn in 2025/26",
+        "ref": "pp. 78, 84"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Soft refurbishment in 2026/27",
+        "result": "Capex Rs 9.5mn in the first half (Rs 13.2mn a year earlier); no commitments disclosed at Sep 2026",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, pp. 5–6"
+      },
+      {
+        "promise": "Cost control and efficiency",
+        "result": "Other operating expenses Rs 138.2mn in the first half against Rs 76.9mn; operating profit down 44% on revenue up 9%",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "'Strong cash flow generation' (MD&A)",
+        "result": "Operating cash flow −Rs 160.2mn in 2025/26 after lending to group companies; Rs 15.0mn in the first half of 2026/27",
+        "status": "missed",
+        "ref": "Annual Report 2025/26, p. 55; interim p. 5"
+      },
+      {
+        "promise": "Stay debt-free",
+        "result": "Only an overdraft (Rs 16.0mn) and leases (Rs 17.9mn) at Sep 2026",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, p. 7 (top 25; the first 20 shown); compared with Annual Report 2025/26, pp. 94–95.",
+    "takeaway": "Serendib Hotels (LOLC/Browns group) controls the company with 64.29%; directors hold no shares. Since March the moves were small: LOLC Finance/R.C.J. Goonewardene sold 100,000 shares and Mrs L.K. Goonewardene bought 58,059.",
+    "groups": [
+      {
+        "name": "Serendib Hotels (LOLC/Browns group)",
+        "pct": 64.29
+      },
+      {
+        "name": "Public",
+        "pct": 35.71
+      }
+    ],
+    "publicFloat": 35.71,
+    "publicHolders": 2163,
+    "publicHoldersPrev": 2090,
+    "directors": [
+      {
+        "name": "W.D.K. Jayawardena (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "K.U. Amarasinghe",
+        "shares": 0
+      },
+      {
+        "name": "D.S.K. Amarasekera",
+        "shares": 0
+      },
+      {
+        "name": "J.M. Swaminathan",
+        "shares": 0
+      },
+      {
+        "name": "S Furkan",
+        "shares": 0
+      },
+      {
+        "name": "T. Dharmarajah",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Serendib Hotels Limited",
+        "shares": 11300770,
+        "pct": 64.29,
+        "change": 0,
+        "note": "Named Serendib Hotels PLC in the annual report, whose top-20 table shows 11,300,700 but whose distribution table shows 11,300,770: taken as unchanged"
+      },
+      {
+        "name": "LOLC Finance Plc/R.C.J.Goonewardene",
+        "shares": 263000,
+        "pct": 1.5,
+        "change": -100000,
+        "note": "'LOC Finance PLC/R C J Goonawardena' in the annual report"
+      },
+      {
+        "name": "Sampath Bank Plc/S.Vasudevan",
+        "shares": 166715,
+        "pct": 0.95,
+        "change": 0
+      },
+      {
+        "name": "Mrs. L.K. Goonewardene",
+        "shares": 158059,
+        "pct": 0.9,
+        "change": 58059
+      },
+      {
+        "name": "Mr. B.Y. Edirisuriya",
+        "shares": 155158,
+        "pct": 0.88,
+        "change": 28336
+      },
+      {
+        "name": "Hatton National Bank Plc/Dawi Investment Trust (Pvt) Ltd",
+        "shares": 153197,
+        "pct": 0.87,
+        "change": -24244
+      },
+      {
+        "name": "Sampath Bank Plc/L.T.R.S.L.Jayawardhana",
+        "shares": 151000,
+        "pct": 0.86,
+        "change": 0,
+        "note": "Listed as L T R S L Jayawardena in March"
+      },
+      {
+        "name": "Mr. G.D.H. Philip",
+        "shares": 146000,
+        "pct": 0.83,
+        "change": 0
+      },
+      {
+        "name": "People'S Leasing & Finance Plc/Dr.H.S.D.Soysa & Mrs.G.Soysa",
+        "shares": 132235,
+        "pct": 0.75,
+        "change": 0
+      },
+      {
+        "name": "Dialog Finance Plc/Fors Investment (Private) Limited",
+        "shares": 119505,
+        "pct": 0.68,
+        "change": 0
+      },
+      {
+        "name": "Mr. W.A. Kelum Kumara",
+        "shares": 102037,
+        "pct": 0.58,
+        "change": 0
+      },
+      {
+        "name": "Hatton National Bank Plc/Weththinge Jinadasa",
+        "shares": 100000,
+        "pct": 0.57,
+        "change": 0,
+        "note": "Listed as HNB PLC/W Jinadasa in March"
+      },
+      {
+        "name": "Mrs. S. Vasudevan",
+        "shares": 100000,
+        "pct": 0.57,
+        "change": 0
+      },
+      {
+        "name": "Mr. M.C. Gamage",
+        "shares": 92532,
+        "pct": 0.53,
+        "change": 794
+      },
+      {
+        "name": "Freudenberg Shipping Agencies Limited",
+        "shares": 92099,
+        "pct": 0.52,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "People'S Leasing & Finance Plc/Mr. K.K.Shujeevan",
+        "shares": 88788,
+        "pct": 0.51,
+        "change": 0
+      },
+      {
+        "name": "Mr. P.R.C. Fernando",
+        "shares": 78000,
+        "pct": 0.44,
+        "change": 5000
+      },
+      {
+        "name": "Mr. A.M.E. Fernando",
+        "shares": 75000,
+        "pct": 0.43,
+        "change": 0
+      },
+      {
+        "name": "Lolc Finance Plc/Guardian Insurance Brokers (Pvt) Ltd",
+        "shares": 70680,
+        "pct": 0.4,
+        "change": 0,
+        "note": "Listed as Guardian Insurance Brokers (Pvt) Ltd in March"
+      },
+      {
+        "name": "Mr C.R. Hapuwala",
+        "shares": 70200,
+        "pct": 0.4,
+        "change": 0
+      }
+    ],
+    "gone": [
+      {
+        "name": "E J De Soysa",
+        "prevShares": 70000,
+        "note": "Still holds 70,000 shares, now 21st"
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim report to September 2026. The interim figures are unaudited, and the analysis price is from 30 Sep 2026, so check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "Summary: Hotel Sigiriya PLC (HSIG.N0000) owns one 78-room hotel at Sigiriya, on leased land. Serendib Hotels, in the LOLC/Browns group, holds 64.29% and also manages it. The hotel had a good 2025/26: occupancy 85%, a 21% higher room rate and EPS of Rs 5.80 (Rs 2.76). But operating cash flow was −Rs 160mn, because the cash was lent to group companies, which owed Rs 676mn at March, about half of equity. Group fees took Rs 156mn of costs. At Rs 63.90 the share is 0.87x NAV and 17x the last twelve months' EPS, return on equity is about 5–8%, and no dividend has been paid since 2017/18. Fair value is about Rs 31.80. Buy at up to Rs 27.03; under Rs 23.85 is a strong buy. Category 3: avoid for now.\n\n**Price and key figures**\nPrice: Rs 63.90, the close on 30 Sep 2026 (interim report). The CSE close wasn't available to this run, so check it live. The share traded between Rs 60.00 and Rs 76.30 in July–September 2026, against Rs 114.50 a year earlier; the 2025/26 range was Rs 66.00–122.00. With 17.577mn shares, the market value is about Rs 1.12bn. 35.7% of the shares are public, and the share trades thinly (453,900 shares in 2025/26).\n\n2025/26 (audited): revenue Rs 732.1mn, up 17%: rooms Rs 546.2mn, food and beverage Rs 144.4mn, spa Rs 33.1mn. Occupancy was 85% (87%) and the average room rate Rs 29,913 (Rs 24,659). Operating profit was Rs 90.5mn (Rs 33.4mn), after administrative costs of Rs 446.4mn. Finance income was Rs 70.6mn: Rs 54.1mn of interest on loans to group companies, Rs 8.4mn on commercial paper, and a Rs 5.7mn exchange gain. Profit before tax was Rs 157.7mn and tax Rs 55.7mn (35%). Profit was Rs 102.0mn, EPS Rs 5.80.\n\nSix months to 30 September 2026 (unaudited): revenue Rs 369.0mn, up 9%, and gross profit Rs 275.0mn (Rs 243.6mn). Other operating expenses rose to Rs 138.2mn (Rs 76.9mn), and the interim doesn't explain why. Operating profit fell to Rs 46.3mn (Rs 82.5mn) and net finance income to Rs 21.2mn (Rs 37.9mn). EPS was Rs 2.69 (Rs 4.80). July–September alone earned Rs 2.47 (Rs 2.11). NAV is Rs 73.64 a share.\n\n**Where the money goes**\nThe hotel makes money, but its cash goes to the group. In 2025/26 receivables rose by Rs 200.9mn and payables fell by Rs 76.2mn, so operating cash flow was −Rs 160.2mn (−Rs 59.9mn the year before). Cash fell from Rs 236.5mn to Rs 53.8mn. At 31 March, group companies owed Rs 676.3mn: Sansun Boutique Hotels Rs 596.1mn, Three Tips Ella Rs 51.1mn and Browns Investments Rs 28.6mn. The company owed group companies Rs 70.2mn, so the net balance is Rs 606.1mn, Rs 34.48 a share. Rs 219.2mn of new \"temporary loans\" were granted in the year. The balances earn interest at the group treasury's commercial-paper rates, but only Rs 10.7mn of interest was received in cash. They're unsecured, and no repayment dates are given. By September, receivables had risen to Rs 1,092mn and payables to Rs 447mn; the interim doesn't say how much of each is group balances.\n\nThe group also charges fees. On top of the Rs 53.0mn management fee to Serendib Leisure Management, Browns Investments charged Rs 30.8mn for treasury and funding, Rs 35.9mn for a financial reporting system (Hyperion), Rs 20.5mn for marketing and Rs 15.4mn for tax advice. Altogether that's Rs 156mn, 21% of revenue. In 2024/25, Rs 90mn of \"shared expenses\" for staff from sister hotels and Rs 17.7mn of consultancy were charged instead. Rs 67.6mn of expenses weren't tax-deductible, which is why tax was 35% of profit.\n\n**Business tests (1 of 4: weak, category 3)**\n- Return on equity of 15% or more: fail. 8.5% in 2025/26 on average equity (the company prints 12.64%), 4.7% in 2024/25, 11.6% in 2023/24, losses 2020/21–2022/23. The twelve months to September: 5.2%.\n- Net debt no more than equity: pass. Only an overdraft (Rs 16.0mn) and leases (Rs 17.9mn) against Rs 37.3mn of cash.\n- Steady profit: fail. Losses in 2021/22 and 2022/23, and about a third of 2025/26 profit before tax was interest on group loans.\n- Profit turns into cash: fail. Operating cash flow has been negative for two years, while profits were Rs 48–102mn. No dividend since 2017/18.\n\nHealth checks: Piotroski 6 of 9 (amber; cash and turnover weaker). Altman Z″ 6.15 (safe: little debt). Beneish M-score −1.29, in the red zone. Profit is far ahead of cash (accruals 15% of assets) because the lending to the group sits in receivables, and the depreciation rate fell after the March 2025 revaluation. That's a reason to read the related-party notes, not a sign of fraud.\n\n**Required return**\nThe cost of equity is 8.24% + 0.66 × (4.2% + 6.08%) = 15.0%: 16.5% bear, 13.5% bull. The beta is Damodaran's global hotel figure, the same stand-in used for the other CSE hotels on the site. There's no net debt, so WACC equals the cost of equity.\n\n**Valuation methods (Rs a share: bear / base / bull → weighted)**\n- NAV multiple: 33.14 / 47.87 / 62.59 → 46.39. That's 0.45x / 0.65x / 0.85x of the Rs 73.64 NAV. The multiples sit below the share's 0.53–1.18x March history, because half the NAV is group loans and the rest is revalued buildings on leased land.\n- Hotel DCF plus the group loans: 25.01 / 37.74 / 57.11 → 37.80. The hotel alone is worth Rs 7.77 / 11.88 / 22.63 a share. After-tax operating profit is Rs 35mn / 47mn / 59mn. Start cash is Rs 33mn / 46mn / 64mn after upkeep capex of Rs 35mn / 33mn / 27mn. Growth is 2/4/6% for five years, then 2/3/4%, with 5/7/9% earned on new capital. 65% of the base hotel value comes after year 5 (74% bull). The net loans of Rs 34.48 a share are added at 50% / 75% / 100%. Their interest is left out of the DCF, so they aren't counted twice.\n- Justified P/E: 12.41 / 18.10 / 28.07 → 18.39. EPS to March 2027 is Rs 3.00 / 3.80 / 4.80, at 4.1x / 4.8x / 5.8x (long-run ROE 5/7/9%). Base EPS is close to the twelve-month run-rate of Rs 3.69. The last quarter × 4 (Rs 9.88) isn't a fair guide: quarters swing with finance income and the season. April–June 2026 earned Rs 0.22, and October 2025–March 2026 only Rs 1.00 in all.\n- Justified price to book: 15.24 / 24.55 / 38.76 → 24.60, i.e. 0.21x / 0.33x / 0.53x book.\nScenario averages are 21.45 / 32.07 / 46.63, and weighted 30/50/20 the fair value is Rs 31.80. The buy price is Rs 27.03 (15% below) and the strong-buy price Rs 23.85 (25% below).\n\nGrowth check: the calculator's \"supported\" 29.9% counts Rs 281mn of working capital as reinvestment. Most of that is lending to group companies, not spending on the hotel. Capex less depreciation alone (Rs 34.7mn against Rs 32.6mn) supports about 0.2%. The growth assumed comes from rupee room rates on the same 78 rooms, and the DCF still charges reinvestment for it. Because new capital earns less than 15%, faster growth lowers the value.\n\nSensitivity: fair value ranges from Rs 28.07 to Rs 35.91 for required returns of 13.5–16.5% and long-run growth of 2–4%. Every cell is about half the price.\n\n**Buy plan (500 shares)**\n- 200 shares at up to Rs 27.03\n- 150 shares at up to Rs 25.44\n- 150 shares at up to Rs 23.85\nThat averages Rs 25.60, about Rs 12,800 in all. Realism: unrealistic. Rs 27 is 58% below the September close. The lowest March close in ten years was Rs 33.30 (2023), and the 2025/26 low was Rs 66.00. Use limit orders; the share trades thinly.\n\n**Management and plans**\nThe Chairman and CEO credit pricing, the food and beverage outlets and cost control. They plan a \"soft refurbishment\" in 2026/27 with no amount given, and promise no dividend. The MD&A calls the company cash-rich, with \"strong cash flow generation\", while operating cash flow was −Rs 160mn and the cash sat in group loans. First-half costs rose sharply, against the cost-control message.\n\n**Shareholders**\nSerendib Hotels holds 64.29%, and the directors hold no shares. The public holds 35.71% (2,163 holders, up from 2,090 in March). Since March, LOLC Finance/R.C.J. Goonewardene sold 100,000 shares, Mrs L.K. Goonewardene bought 58,059, and Freudenberg Shipping Agencies entered the top 20 with 92,099.\n\n**What would change the view**\nHigher: the group loans repaid in cash or paid out as a dividend; group fees cut back; ROE above about 12% with positive operating cash flow.\nLower: more lending to the group or a provision against it; costs staying at the first half's level; weaker arrivals in the Cultural Triangle; a lower revaluation.\n\n**Uncertain**\nThe analysis price is the 30 Sep 2026 close. The interim doesn't split the group balances out of receivables and payables, so the add-on uses March figures. The rise in first-half other operating expenses isn't explained. The beta is a global stand-in."
+}
