@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "SAMP.N0000",
   "localFolder": "sampath bank",
-  "updated": "2026-11-21",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "Sampath bank Annual Report as at 31st December 2025.pdf",
@@ -71,8 +71,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-21",
-      "note": "Redo full: performance highlights (PDF p. 15), ten years at a glance (pp. 524–525), EPS note (p. 410), directors' report (p. 356). Re-read 21 Nov 2026: Chairman's message (PDF pp. 24–27), MD/CEO's review (PDF pp. 28–34) and strategy (PDF pp. 36–37) for the management section."
+      "readOn": "2026-12-12",
+      "note": "Redo full 12 Dec 2026: income statement (PDF p. 371), financial position (PDF pp. 373–374), performance highlights (PDF p. 15), ten years at a glance (PDF pp. 524–525). Management section from the Chairman's message (PDF pp. 24–27), MD/CEO's review (PDF pp. 28–34) and strategy (PDF pp. 36–37), read 21 Nov 2026."
     },
     {
       "file": "reports/SAMP.N0000/2026-05-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-31st-Marc.pdf",
@@ -81,8 +81,8 @@
       "periodEnd": "2026-03-31",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
-      "note": "Commentary, income statement p. 6, balance sheet p. 9, ratios p. 25, note 5."
+      "readOn": "2026-12-12",
+      "note": "Redo full 12 Dec 2026: income statement PDF p. 6 (with the Q1 2025 column), financial position p. 9, changes in equity p. 11, note 1.1 p. 13, note 5 p. 16, shareholders p. 17, ratios p. 25."
     },
     {
       "file": "reports/SAMP.N0000/2026-08-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -91,8 +91,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
-      "note": "Commentary pp. 1–4, income statement p. 6, balance sheet p. 9, ratios p. 25, note 5. Top 20 at 30 Jun 2026 (PDF p. 17) used as the comparison for the shareholder changes."
+      "readOn": "2026-12-12",
+      "note": "Redo full 12 Dec 2026: income statement PDF p. 6 (with the H1 2025 column), financial position p. 9, changes in equity p. 11, note 1.1 p. 13, note 5 p. 16, top 20 p. 17 (the comparison for the shareholder changes), ratios p. 25."
     },
     {
       "file": "reports/SAMP.N0000/2026-11-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -101,11 +101,95 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
-      "note": "Commentary pp. 2–4, income statement p. 5, balance sheet pp. 7–8, notes pp. 15–16, ratios p. 26. Re-read 21 Nov 2026: top 20 shareholders (PDF p. 17), directors' holdings (PDF p. 18)."
+      "readOn": "2026-12-12",
+      "note": "Redo full 12 Dec 2026: commentary pp. 2–4, income statement p. 5 (with the 9M 2025 column), financial position pp. 7–8, changes in equity p. 10, note 1.1 p. 12, notes 5–8 p. 15, note 10 p. 16, top 20 p. 17, directors' holdings p. 18, ratios p. 26."
     }
   ],
   "periods": [
+    {
+      "period": "FY 2021",
+      "periodEnd": "2021-12-31",
+      "months": 12,
+      "type": "annual",
+      "audited": true,
+      "figures": {
+        "netProfitBank": {
+          "value": 12.457,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank profit for the year (the ten-year summary is bank only)"
+        },
+        "profitBeforeTaxBank": {
+          "value": 16.833,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
+        },
+        "epsBank": {
+          "value": 10.62,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, adjusted for the weighted share count"
+        },
+        "dividendPerShare": {
+          "value": 4.25,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Paid in the year, all cash"
+        },
+        "navPerShareBank": {
+          "value": 101.26,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
+        },
+        "roeBank": {
+          "value": 11.05,
+          "unit": "%",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, return on average equity after tax"
+        },
+        "peYearEnd": {
+          "value": 4.78,
+          "unit": "x",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, as printed"
+        },
+        "priceYearEnd": {
+          "value": 52.1,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
+        },
+        "priceLow": {
+          "value": 48.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
+        },
+        "priceHigh": {
+          "value": 250.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
+        },
+        "totalEquityBank": {
+          "value": 118.752,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
+        },
+        "cet1": {
+          "value": 13.95,
+          "unit": "%",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
+        },
+        "totalCapitalRatio": {
+          "value": 17.02,
+          "unit": "%",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
+        }
+      }
+    },
     {
       "period": "FY 2022",
       "periodEnd": "2022-12-31",
@@ -113,78 +197,80 @@
       "type": "annual",
       "audited": true,
       "figures": {
-        "netProfit": {
+        "netProfitBank": {
           "value": 13.134,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank profit for the year (the ten-year summary is bank only)"
+        },
+        "profitBeforeTaxBank": {
+          "value": 15.024,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "eps": {
+        "epsBank": {
           "value": 11.2,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, adjusted for the weighted share count"
         },
         "dividendPerShare": {
           "value": 4.6,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Dividend paid in the year; Rs 3.45 cash"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Paid in the year; cash Rs 3.45"
         },
-        "navPerShare": {
+        "navPerShareBank": {
           "value": 107.77,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "roe": {
+        "roeBank": {
           "value": 10.95,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank, after tax"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, return on average equity after tax"
         },
         "peYearEnd": {
           "value": 2.98,
           "unit": "x",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, as printed"
         },
         "priceYearEnd": {
           "value": 34.2,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "profitBeforeTax": {
-          "value": 15.024,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+        "priceLow": {
+          "value": 26.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "totalEquity": {
+        "priceHigh": {
+          "value": 56.5,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
+        },
+        "totalEquityBank": {
           "value": 126.38,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
         "cet1": {
           "value": 11.92,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
         "totalCapitalRatio": {
           "value": 14.27,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
-        },
-        "priceLow": {
-          "value": 26.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
-        },
-        "priceHigh": {
-          "value": 56.5,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         }
       }
     },
@@ -195,78 +281,80 @@
       "type": "annual",
       "audited": true,
       "figures": {
-        "netProfit": {
+        "netProfitBank": {
           "value": 17.14,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank profit for the year (the ten-year summary is bank only)"
+        },
+        "profitBeforeTaxBank": {
+          "value": 29.76,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "eps": {
+        "epsBank": {
           "value": 14.62,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, adjusted for the weighted share count"
         },
         "dividendPerShare": {
           "value": 5.85,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Dividend paid in the year"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Paid in the year, all cash"
         },
-        "navPerShare": {
+        "navPerShareBank": {
           "value": 126.1,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "roe": {
+        "roeBank": {
           "value": 12.65,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank, after tax"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, return on average equity after tax"
         },
         "peYearEnd": {
           "value": 4.82,
           "unit": "x",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, as printed"
         },
         "priceYearEnd": {
           "value": 70.5,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "profitBeforeTax": {
-          "value": 29.76,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+        "priceLow": {
+          "value": 33.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "totalEquity": {
+        "priceHigh": {
+          "value": 79.2,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
+        },
+        "totalEquityBank": {
           "value": 147.873,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
         "cet1": {
           "value": 16.35,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
         "totalCapitalRatio": {
           "value": 19.56,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
-        },
-        "priceLow": {
-          "value": 33.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
-        },
-        "priceHigh": {
-          "value": 79.2,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         }
       }
     },
@@ -276,105 +364,178 @@
       "months": 12,
       "type": "annual",
       "audited": true,
+      "note": "Comparative column of the 2025 annual report, plus the ten-year summary",
       "figures": {
-        "netProfit": {
+        "netProfitBank": {
           "value": 27.321,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank profit for the year (the ten-year summary is bank only)"
+        },
+        "profitBeforeTaxBank": {
+          "value": 46.722,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "eps": {
+        "epsBank": {
           "value": 23.3,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, adjusted for the weighted share count"
         },
         "dividendPerShare": {
           "value": 9.35,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Dividend paid in the year"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Paid in the year, all cash"
         },
-        "navPerShare": {
+        "navPerShareBank": {
           "value": 142.01,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "roe": {
+        "roeBank": {
           "value": 17.74,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank, after tax"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, return on average equity after tax"
         },
         "peYearEnd": {
           "value": 5.08,
           "unit": "x",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, as printed"
         },
         "priceYearEnd": {
           "value": 118.25,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "profitBeforeTax": {
-          "value": 46.722,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
-          "note": "Bank"
+        "priceLow": {
+          "value": 66.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "totalEquity": {
+        "priceHigh": {
+          "value": 119.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
+        },
+        "totalEquityBank": {
           "value": 166.538,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
         "cet1": {
           "value": 16.75,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
         "totalCapitalRatio": {
           "value": 19.38,
           "unit": "%",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
-        "priceLow": {
-          "value": 66.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
-        },
-        "priceHigh": {
-          "value": 119.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
-        },
-        "netProfitGroup": {
-          "value": 28.703,
+        "netInterestIncome": {
+          "value": 84.662,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group; bank 80.008"
         },
-        "epsGroup": {
-          "value": 24.48,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
-        },
-        "navPerShareGroup": {
-          "value": 151.69,
-          "unit": "Rs",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
-        },
-        "profitBeforeTaxGroup": {
-          "value": 49.188,
+        "feeIncome": {
+          "value": 18.197,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, net fee and commission income"
+        },
+        "derecognitionLoss": {
+          "value": -8.365,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Impact of restructuring Sri Lanka international sovereign bonds"
+        },
+        "revenue": {
+          "value": 94.089,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group total operating income"
         },
         "impairment": {
           "value": -11.871,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group net reversal"
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group; negative = reversal (sovereign bonds −15.787)"
+        },
+        "operatingExpenses": {
+          "value": 42.802,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "taxesOnFinancialServices": {
+          "value": 13.97,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "profitBeforeTax": {
+          "value": 49.188,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "incomeTax": {
+          "value": 20.485,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "netProfit": {
+          "value": 28.703,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group profit for the year, all to equity holders of the bank"
+        },
+        "netProfitOwners": {
+          "value": 28.703,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, equity holders of the bank"
+        },
+        "eps": {
+          "value": 24.48,
+          "unit": "Rs",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, basic/diluted"
+        },
+        "totalEquity": {
+          "value": 177.882,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, financial position (PDF pp. 373–374)",
+          "note": "Group, equity holders of the bank"
+        },
+        "totalAssets": {
+          "value": 1836.995,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, financial position (PDF pp. 373–374)",
+          "note": "Group; bank 1,777.941"
+        },
+        "navPerShare": {
+          "value": 151.69,
+          "unit": "Rs",
+          "source": "Annual Report 2025, financial position (PDF pp. 373–374)",
+          "note": "Group"
+        },
+        "costToIncome": {
+          "value": 44.95,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank, excluding taxes on financial services"
         }
       }
     },
@@ -385,148 +546,312 @@
       "type": "annual",
       "audited": true,
       "figures": {
-        "revenue": {
-          "value": 117.883,
+        "netProfitBank": {
+          "value": 30.211,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group total operating income; bank Rs 109.5bn"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank profit for the year (the ten-year summary is bank only)"
         },
-        "netInterestIncome": {
-          "value": 77.782,
+        "profitBeforeTaxBank": {
+          "value": 49.29,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
           "note": "Bank"
         },
-        "profitBeforeTax": {
-          "value": 53.046,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group; bank Rs 49.29bn"
-        },
-        "taxRate": {
-          "value": 38.6,
-          "unit": "%",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group income tax Rs 20.475bn ÷ profit before income tax Rs 53.046bn (bank 38.7%)"
-        },
-        "netProfit": {
-          "value": 32.571,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group, up 13.5%; bank Rs 30.21bn"
-        },
-        "eps": {
-          "value": 27.77,
+        "epsBank": {
+          "value": 25.76,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group; bank Rs 25.76"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, adjusted for the weighted share count"
         },
         "dividendPerShare": {
           "value": 10.3,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Final for 2025, all cash; payout 40% of bank profit (Rs 12.08bn)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Paid in the year, all cash"
         },
-        "dividendsPaid": {
-          "value": 12.079,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Gross dividend for 2025"
-        },
-        "navPerShare": {
-          "value": 165.23,
+        "navPerShareBank": {
+          "value": 152.53,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group; bank Rs 152.53"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
-        "totalEquity": {
-          "value": 193.764,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group; bank Rs 178.87bn"
-        },
-        "roe": {
+        "roeBank": {
           "value": 17.93,
           "unit": "%",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Bank, after tax"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, return on average equity after tax"
         },
         "peYearEnd": {
           "value": 5.69,
           "unit": "x",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Bank; group 5.28x"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank, as printed"
         },
         "priceYearEnd": {
           "value": 146.5,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
         "priceLow": {
           "value": 99.9,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
         "priceHigh": {
           "value": 156.75,
           "unit": "Rs",
-          "source": "Annual Report 2025, PDF pp. 524–525 (Ten years at a glance, bank)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)"
         },
-        "nim": {
-          "value": 4.11,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26"
-        },
-        "costToIncome": {
-          "value": 42.71,
-          "unit": "%",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Bank, excluding taxes on financial services"
+        "totalEquityBank": {
+          "value": 178.874,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
         "cet1": {
           "value": 14.75,
           "unit": "%",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
         "totalCapitalRatio": {
           "value": 17.65,
           "unit": "%",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
+          "source": "Annual Report 2025, ten years at a glance (PDF pp. 524–525)",
+          "note": "Bank"
         },
-        "stage3Gross": {
-          "value": 8.37,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26",
-          "note": "Gross; the annual report gives the net ratio, 3.31%"
-        },
-        "stage3Coverage": {
-          "value": 60.44,
-          "unit": "%",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)"
-        },
-        "grossLoans": {
-          "value": 1294.141,
+        "revenue": {
+          "value": 117.883,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group; bank Rs 1,223.6bn"
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group total operating income (gross income Rs 232.457bn); bank 109.498"
         },
-        "deposits": {
-          "value": 1683.236,
+        "netInterestIncome": {
+          "value": 83.572,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group; bank Rs 1,647.3bn"
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group; bank 77.782"
+        },
+        "feeIncome": {
+          "value": 22.375,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, net; bank 21.235"
+        },
+        "tradingResult": {
+          "value": 4.255,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group net trading gain"
+        },
+        "capitalGainsSecurities": {
+          "value": 3.969,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, gain on sale of financial assets"
         },
         "impairment": {
           "value": -0.643,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, PDF p. 15 (Performance highlights)",
-          "note": "Group net reversal"
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group; negative = reversal (sovereign bonds charge 1.374; loans −1.061)"
         },
-        "sharesOutstanding": {
-          "value": 1172.7,
-          "unit": "mn",
-          "source": "Annual Report 2025, PDF p. 410 (note 17, EPS)",
-          "note": "1,172,700,760; none issued in 2024–2025"
+        "operatingExpenses": {
+          "value": 50.403,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group; bank 46.768"
+        },
+        "taxesOnFinancialServices": {
+          "value": 15.077,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "profitBeforeTax": {
+          "value": 53.046,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "incomeTax": {
+          "value": 20.475,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group"
+        },
+        "netProfit": {
+          "value": 32.571,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, up 13.5%"
+        },
+        "netProfitOwners": {
+          "value": 32.571,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, equity holders of the bank"
+        },
+        "eps": {
+          "value": 27.77,
+          "unit": "Rs",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Group, basic/diluted"
+        },
+        "totalEquity": {
+          "value": 193.764,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, financial position (PDF pp. 373–374)",
+          "note": "Group, equity holders of the bank"
+        },
+        "totalAssets": {
+          "value": 2064.207,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, financial position (PDF pp. 373–374)",
+          "note": "Group; bank 1,978.253"
+        },
+        "navPerShare": {
+          "value": 165.23,
+          "unit": "Rs",
+          "source": "Annual Report 2025, financial position (PDF pp. 373–374)",
+          "note": "Group"
+        },
+        "cashDividendPerShare": {
+          "value": 10.3,
+          "unit": "Rs",
+          "source": "Annual Report 2025, income statement (PDF p. 371)",
+          "note": "Proposed final for 2025, all cash; gross dividend Rs 12.079bn, payout 39.98% (PDF p. 15)"
+        },
+        "costToIncome": {
+          "value": 42.71,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank, excluding taxes on financial services"
+        },
+        "nim": {
+          "value": 4.11,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Gross": {
+          "value": 8.37,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank, gross (regulatory basis); net 3.31%"
+        },
+        "stage3Net": {
+          "value": 3.31,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank"
+        },
+        "stage3Coverage": {
+          "value": 60.44,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank"
+        },
+        "casaRatio": {
+          "value": 34.66,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank"
+        },
+        "loansToDeposits": {
+          "value": 74.28,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank"
+        },
+        "leverageRatio": {
+          "value": 7.13,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank"
+        },
+        "grossLoans": {
+          "value": 1223.641,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank; group 1,294.141"
+        },
+        "deposits": {
+          "value": 1647.343,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank, deposits from banks and customers; group 1,683.236"
+        },
+        "costOfRisk": {
+          "value": -0.09,
+          "unit": "%",
+          "source": "Annual Report 2025, performance highlights (PDF p. 15)",
+          "note": "Bank"
+        }
+      }
+    },
+    {
+      "period": "Q1 2025",
+      "periodEnd": "2025-03-31",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "note": "Comparative column",
+      "figures": {
+        "revenue": {
+          "value": 29.639,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group total operating income"
+        },
+        "netInterestIncome": {
+          "value": 20.459,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "impairment": {
+          "value": -0.312,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group; reversal"
+        },
+        "profitBeforeTax": {
+          "value": 14.322,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "incomeTax": {
+          "value": 5.397,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "netProfit": {
+          "value": 8.925,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "netProfitOwners": {
+          "value": 8.925,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group, equity holders of the bank"
+        },
+        "eps": {
+          "value": 7.61,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "totalEquity": {
+          "value": 173.064,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 11 (changes in equity, group)",
+          "note": "Group, at 31 Mar 2025"
         }
       }
     },
@@ -540,59 +865,209 @@
         "revenue": {
           "value": 30.802,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, PDF p. 6",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
           "note": "Group total operating income, up 4%"
+        },
+        "netInterestIncome": {
+          "value": 21.836,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group; bank 20.136"
+        },
+        "feeIncome": {
+          "value": 6.429,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group, net"
+        },
+        "impairment": {
+          "value": 4.364,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group charge"
+        },
+        "operatingExpenses": {
+          "value": 13.9,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "taxesOnFinancialServices": {
+          "value": 3.112,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
         },
         "profitBeforeTax": {
           "value": 9.426,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, PDF p. 6",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
           "note": "Group, down 34%"
+        },
+        "incomeTax": {
+          "value": 2.596,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
         },
         "netProfit": {
           "value": 6.83,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, PDF p. 6",
-          "note": "Group, down 23%; impairment Rs 4.36bn vs a Rs 0.31bn reversal"
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group, down 23%"
+        },
+        "netProfitOwners": {
+          "value": 6.83,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group, equity holders of the bank"
         },
         "eps": {
           "value": 5.82,
           "unit": "Rs",
-          "source": "Interim Q1 2026, PDF p. 6",
-          "note": "Group; Q1 2025 Rs 7.61"
+          "source": "Interim Q1 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "totalEquity": {
+          "value": 187.255,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 9 (financial position)",
+          "note": "Group, after the 2025 final dividend"
         },
         "navPerShare": {
           "value": 159.68,
           "unit": "Rs",
-          "source": "Interim Q1 2026, PDF p. 9",
-          "note": "Group; after the 2025 dividend; bank Rs 146.43"
-        },
-        "roe": {
-          "value": 14.05,
-          "unit": "%",
-          "source": "Interim Q1 2026, PDF p. 25",
-          "note": "Bank, annualised"
-        },
-        "nim": {
-          "value": 4.09,
-          "unit": "%",
-          "source": "Interim Q1 2026, PDF p. 25"
+          "source": "Interim Q1 2026, PDF p. 9 (financial position)",
+          "note": "Group; bank 146.43"
         },
         "cet1": {
           "value": 13.17,
           "unit": "%",
-          "source": "Interim Q1 2026, PDF p. 25"
+          "source": "Interim Q1 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "totalCapitalRatio": {
+          "value": 15.79,
+          "unit": "%",
+          "source": "Interim Q1 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "nim": {
+          "value": 4.09,
+          "unit": "%",
+          "source": "Interim Q1 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "roeBank": {
+          "value": 14.05,
+          "unit": "%",
+          "source": "Interim Q1 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank, annualised"
         },
         "costToIncome": {
           "value": 44.99,
           "unit": "%",
-          "source": "Interim Q1 2026, PDF p. 25"
+          "source": "Interim Q1 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Net": {
+          "value": 3.01,
+          "unit": "%",
+          "source": "Interim Q1 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "grossLoans": {
+          "value": 1351.126,
+          "unit": "Rs bn",
+          "source": "Interim Q1 2026, PDF p. 13 (note 1.1)",
+          "note": "Bank; group 1,431.787"
         },
         "priceQuarterEnd": {
           "value": 145.25,
           "unit": "Rs",
-          "source": "Interim Q1 2026, note 5",
-          "note": "Quarter high 167.00, low 144.00"
+          "source": "Interim Q1 2026, PDF p. 16 (note 5)"
+        },
+        "priceHigh": {
+          "value": 167.0,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, PDF p. 16 (note 5)",
+          "note": "Quarter"
+        },
+        "priceLow": {
+          "value": 144.0,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, PDF p. 16 (note 5)",
+          "note": "Quarter"
+        },
+        "publicHolding": {
+          "value": 98.86,
+          "unit": "%",
+          "source": "Interim Q1 2026, PDF p. 17",
+          "note": "48,011 public shareholders"
+        }
+      }
+    },
+    {
+      "period": "H1 2025",
+      "periodEnd": "2025-06-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "note": "Comparative column",
+      "figures": {
+        "revenue": {
+          "value": 58.04,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group total operating income"
+        },
+        "netInterestIncome": {
+          "value": 41.325,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "impairment": {
+          "value": 0.981,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "profitBeforeTax": {
+          "value": 25.958,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "incomeTax": {
+          "value": 10.331,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "netProfit": {
+          "value": 15.627,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "netProfitOwners": {
+          "value": 15.627,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group, equity holders of the bank"
+        },
+        "eps": {
+          "value": 13.33,
+          "unit": "Rs",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "totalEquity": {
+          "value": 177.7,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 11 (changes in equity, group)",
+          "note": "Group, at 30 Jun 2025"
         }
       }
     },
@@ -606,78 +1081,251 @@
         "revenue": {
           "value": 68.134,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026 (H1), PDF p. 6",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
           "note": "Group total operating income, up 17%"
         },
         "netInterestIncome": {
-          "value": 42.797,
+          "value": 46.43,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026 (H1), PDF p. 6",
-          "note": "Bank, up 11%"
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group; bank 42.797"
         },
-        "profitBeforeTax": {
-          "value": 26.623,
+        "feeIncome": {
+          "value": 12.844,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026 (H1), PDF p. 6",
-          "note": "Group, up 3%"
-        },
-        "netProfit": {
-          "value": 17.86,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026 (H1), PDF p. 6",
-          "note": "Group, up 14% (tax down 15% on prior-year assessments)"
-        },
-        "eps": {
-          "value": 15.23,
-          "unit": "Rs",
-          "source": "Interim Q2 2026 (H1), PDF p. 6",
-          "note": "Group; H1 2025 Rs 13.33"
-        },
-        "navPerShare": {
-          "value": 166.78,
-          "unit": "Rs",
-          "source": "Interim Q2 2026 (H1), PDF p. 9",
-          "note": "Group; bank Rs 153.04"
-        },
-        "roe": {
-          "value": 18.91,
-          "unit": "%",
-          "source": "Interim Q2 2026 (H1), PDF p. 25",
-          "note": "Bank, annualised"
-        },
-        "nim": {
-          "value": 4.21,
-          "unit": "%",
-          "source": "Interim Q2 2026 (H1), PDF p. 25"
-        },
-        "costToIncome": {
-          "value": 41.69,
-          "unit": "%",
-          "source": "Interim Q2 2026 (H1), PDF p. 25"
-        },
-        "cet1": {
-          "value": 13.21,
-          "unit": "%",
-          "source": "Interim Q2 2026 (H1), PDF p. 25",
-          "note": "Total capital 15.62%"
-        },
-        "stage3Gross": {
-          "value": 6.54,
-          "unit": "%",
-          "source": "Interim Q2 2026 (H1), PDF p. 25",
-          "note": "Coverage 65.6%"
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group, net"
         },
         "impairment": {
           "value": 4.822,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026 (H1), PDF p. 6",
-          "note": "Group; H1 2025 Rs 0.98bn"
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group charge"
+        },
+        "operatingExpenses": {
+          "value": 28.723,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "taxesOnFinancialServices": {
+          "value": 7.967,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group"
+        },
+        "profitBeforeTax": {
+          "value": 26.623,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group, up 3%"
+        },
+        "incomeTax": {
+          "value": 8.763,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group, down 15%"
+        },
+        "netProfit": {
+          "value": 17.86,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group, up 14%"
+        },
+        "netProfitOwners": {
+          "value": 17.86,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group, equity holders of the bank"
+        },
+        "eps": {
+          "value": 15.23,
+          "unit": "Rs",
+          "source": "Interim Q2 2026, PDF p. 6 (income statement)",
+          "note": "Group; Q2 alone 9.41"
+        },
+        "totalEquity": {
+          "value": 195.585,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 9 (financial position)",
+          "note": "Group"
+        },
+        "navPerShare": {
+          "value": 166.78,
+          "unit": "Rs",
+          "source": "Interim Q2 2026, PDF p. 9 (financial position)",
+          "note": "Group; bank 153.04"
+        },
+        "cet1": {
+          "value": 13.21,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "totalCapitalRatio": {
+          "value": 15.62,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "nim": {
+          "value": 4.21,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "roeBank": {
+          "value": 18.91,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank, annualised"
+        },
+        "costToIncome": {
+          "value": 41.69,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Gross": {
+          "value": 6.54,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Net": {
+          "value": 2.25,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Coverage": {
+          "value": 65.6,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 25 (performance indicators)",
+          "note": "Bank"
+        },
+        "grossLoans": {
+          "value": 1449.406,
+          "unit": "Rs bn",
+          "source": "Interim Q2 2026, PDF p. 13 (note 1.1)",
+          "note": "Bank; group 1,540.394"
         },
         "priceQuarterEnd": {
           "value": 143.25,
           "unit": "Rs",
-          "source": "Interim Q2 2026 (H1), note 5",
-          "note": "Quarter high 150.75, low 137.75"
+          "source": "Interim Q2 2026, PDF p. 16 (note 5)"
+        },
+        "priceHigh": {
+          "value": 150.75,
+          "unit": "Rs",
+          "source": "Interim Q2 2026, PDF p. 16 (note 5)",
+          "note": "Quarter"
+        },
+        "priceLow": {
+          "value": 137.75,
+          "unit": "Rs",
+          "source": "Interim Q2 2026, PDF p. 16 (note 5)",
+          "note": "Quarter"
+        },
+        "publicHolding": {
+          "value": 98.86,
+          "unit": "%",
+          "source": "Interim Q2 2026, PDF p. 17",
+          "note": "52,082 public shareholders"
+        }
+      }
+    },
+    {
+      "period": "9M 2025",
+      "periodEnd": "2025-09-30",
+      "months": 9,
+      "type": "interim",
+      "audited": false,
+      "note": "Comparative column",
+      "figures": {
+        "revenue": {
+          "value": 86.789,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group total operating income (recoveries of written-off loans reclassified into impairment, note 6)"
+        },
+        "netInterestIncome": {
+          "value": 61.424,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group; bank 57.185"
+        },
+        "feeIncome": {
+          "value": 16.431,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, net"
+        },
+        "impairment": {
+          "value": 1.444,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
+        },
+        "operatingExpenses": {
+          "value": 36.348,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
+        },
+        "taxesOnFinancialServices": {
+          "value": 10.964,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
+        },
+        "profitBeforeTax": {
+          "value": 38.033,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
+        },
+        "incomeTax": {
+          "value": 14.884,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
+        },
+        "netProfit": {
+          "value": 23.149,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
+        },
+        "netProfitOwners": {
+          "value": 23.149,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, equity holders of the bank"
+        },
+        "eps": {
+          "value": 19.74,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group; bank 18.30"
+        },
+        "netProfitBank": {
+          "value": 21.456,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Bank"
+        },
+        "totalEquity": {
+          "value": 184.308,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 10 (changes in equity, group)",
+          "note": "Group, at 30 Sep 2025"
+        },
+        "priceQuarterEnd": {
+          "value": 145.25,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, PDF p. 15 (note 5)",
+          "note": "30 Sep 2025"
         }
       }
     },
@@ -691,148 +1339,229 @@
         "revenue": {
           "value": 99.688,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group total operating income, up 15%"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group total operating income, up 15%; bank 92.061"
         },
         "netInterestIncome": {
-          "value": 65.93,
+          "value": 71.696,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Bank, up 15%"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, up 17%; bank 65.930 (+15%)"
         },
-        "operatingExpenses": {
-          "value": 44.403,
+        "feeIncome": {
+          "value": 19.778,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group, up 22%"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, net, up 20%; bank 18.900"
+        },
+        "tradingResult": {
+          "value": -0.761,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Net trading loss; Q3 alone −4.758"
+        },
+        "capitalGainsSecurities": {
+          "value": 1.054,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Gain on derecognition: FVPL 0.074 + FVOCI 0.980 (3.808 a year earlier)"
+        },
+        "otherOperatingIncome": {
+          "value": 7.922,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group net other operating income (mostly exchange), up 315%"
         },
         "impairment": {
           "value": 5.952,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group; 9M 2025 Rs 1.44bn. Bank: loans Rs 8.1bn less Rs 1.3bn reversal on other instruments"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group charge; bank: loans 8.1 less a 1.3 reversal on other instruments (PDF p. 2)"
+        },
+        "operatingExpenses": {
+          "value": 44.403,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, up 22%; bank 40.813"
+        },
+        "taxesOnFinancialServices": {
+          "value": 11.526,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group"
         },
         "profitBeforeTax": {
           "value": 37.807,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group, down 1% (9M 2025 Rs 38.03bn); Q3 Rs 11.18bn, down 7%"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, down 1%; Q3 alone 11.184 (−7%)"
         },
-        "taxRate": {
-          "value": 29.8,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group income tax Rs 11.27bn ÷ Rs 37.81bn; 39.1% a year earlier. Lower on finalised prior-year assessments (amount not disclosed)"
+        "incomeTax": {
+          "value": 11.27,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, down 24%: prior-year tax assessments finalised (PDF p. 3; amount not disclosed)"
         },
         "netProfit": {
           "value": 26.537,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group, up 15%; bank Rs 24.63bn"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, up 15%"
+        },
+        "netProfitOwners": {
+          "value": 26.537,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, equity holders of the bank"
         },
         "eps": {
           "value": 22.63,
           "unit": "Rs",
-          "source": "Interim Q3 2026 (9M), PDF p. 5",
-          "note": "Group; 19.74 a year earlier. Q3 7.40 vs 6.41"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group; bank 21.01"
         },
-        "navPerShare": {
-          "value": 173.18,
+        "epsQuarter": {
+          "value": 7.4,
           "unit": "Rs",
-          "source": "Interim Q3 2026 (9M), PDF p. 8",
-          "note": "Group; bank 158.87. FVOCI reserve fell Rs 5.2bn"
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Group, quarter to 30 Sep 2026 (6.41 a year earlier)"
+        },
+        "netProfitBank": {
+          "value": 24.634,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 5 (income statement)",
+          "note": "Bank, up 15%"
         },
         "totalEquity": {
           "value": 203.094,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 8",
-          "note": "Group; bank Rs 186.30bn"
+          "source": "Interim Q3 2026, PDF pp. 7–8 (financial position)",
+          "note": "Group; bank 186.301. FVOCI reserve fell Rs 5.17bn"
         },
-        "roe": {
-          "value": 18.38,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26",
-          "note": "Bank, annualised"
+        "totalAssets": {
+          "value": 2347.665,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF pp. 7–8 (financial position)",
+          "note": "Group; bank 2,234.836"
         },
-        "nim": {
-          "value": 4.22,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26"
-        },
-        "costToIncome": {
-          "value": 44.33,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26",
-          "note": null
-        },
-        "cet1": {
-          "value": 12.27,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26",
-          "note": "Bank; minimum 8.0%; total capital 15.32% vs 13.5% minimum"
-        },
-        "totalCapitalRatio": {
-          "value": 15.32,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26",
-          "note": "Minimum 13.5%"
-        },
-        "stage3Gross": {
-          "value": 6.07,
-          "unit": "%",
-          "source": "Interim Q3 2026 (9M), PDF p. 26",
-          "note": "Coverage 68.66%; net 1.90%"
+        "navPerShare": {
+          "value": 173.18,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, PDF pp. 7–8 (financial position)",
+          "note": "Group; bank 158.87"
         },
         "grossLoans": {
-          "value": 1496.6,
+          "value": 1496.606,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 2–4 (commentary)",
-          "note": "Bank; up Rs 273bn (22%) in nine months"
+          "source": "Interim Q3 2026, PDF p. 12 (note 1.1)",
+          "note": "Bank, up 22% in nine months; group 1,591.116"
         },
         "deposits": {
           "value": 1830.09,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 7",
-          "note": "Bank, due to depositors"
+          "source": "Interim Q3 2026, PDF pp. 7–8 (financial position)",
+          "note": "Bank, due to depositors; group 1,873.699"
         },
-        "priceQuarterEnd": {
-          "value": 140.0,
-          "unit": "Rs",
-          "source": "Interim Q3 2026 (9M), PDF p. 15 (note 5)",
-          "note": "Q3 range 135.50–144.25"
+        "cet1": {
+          "value": 12.27,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank (minimum 8.0%); group 12.39%"
+        },
+        "totalCapitalRatio": {
+          "value": 15.32,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank (minimum 13.5%); group 15.30%"
+        },
+        "leverageRatio": {
+          "value": 6.59,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank (minimum 3%)"
+        },
+        "lcr": {
+          "value": 174.86,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank, all currency (rupee 220.96%)"
+        },
+        "nim": {
+          "value": 4.22,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank"
+        },
+        "roeBank": {
+          "value": 18.38,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank, annualised"
+        },
+        "costToIncome": {
+          "value": 44.33,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Gross": {
+          "value": 6.07,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Net": {
+          "value": 1.9,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank"
+        },
+        "stage3Coverage": {
+          "value": 68.66,
+          "unit": "%",
+          "source": "Interim Q3 2026, PDF p. 26 (performance indicators)",
+          "note": "Bank"
+        },
+        "dividendsPaid": {
+          "value": 12.079,
+          "unit": "Rs bn",
+          "source": "Interim Q3 2026, PDF p. 10 (changes in equity, group)",
+          "note": "2025 final dividend, cash"
         },
         "tier2Raised": {
           "value": 10.0,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026 (9M), PDF p. 15 (note 8.1)",
-          "note": "Basel III debentures allotted 28 Oct 2026, 12.80–13.00%; plus Rs 10bn green bonds in July"
+          "source": "Interim Q3 2026, PDF p. 15 (note 8.1)",
+          "note": "Basel III debentures allotted 28 Oct 2026, 12.80% (5 years) and 13.00% (7 years); plus Rs 10bn green bonds allotted 28 Jul 2026 (PDF p. 16)"
+        },
+        "sharesOutstanding": {
+          "value": 1172.70076,
+          "unit": "",
+          "source": "Interim Q3 2026, PDF p. 17 (shareholders)",
+          "note": "Millions (1,172,700,760 shares); none issued since 2023"
         },
         "publicHolding": {
           "value": 98.85,
           "unit": "%",
-          "source": "Interim to 30 Sep 2026, PDF p. 17",
-          "note": "55,388 public shareholders (52,082 at 30 Jun 2026)"
-        }
-      }
-    },
-    {
-      "period": "TTM Sep 2026",
-      "periodEnd": "2026-09-30",
-      "months": 12,
-      "type": "interim",
-      "audited": false,
-      "figures": {
-        "eps": {
-          "value": 30.66,
-          "unit": "Rs",
-          "source": "Worked out: 27.77 + 22.63 − 19.74",
-          "note": "Group, as reported; flattered by the lower tax charge"
+          "source": "Interim Q3 2026, PDF p. 17",
+          "note": "55,388 public shareholders"
         },
-        "epsPreTaxBasis": {
-          "value": 27.6,
+        "priceQuarterEnd": {
+          "value": 140.0,
           "unit": "Rs",
-          "source": "Worked out: (53.046 + 37.807 − 38.033) × (1 − 38.6%) ÷ 1,172.7mn",
-          "note": "Group TTM profit before tax taxed at the 2025 rate; an estimate, not a reported figure"
+          "source": "Interim Q3 2026, PDF p. 15 (note 5)"
+        },
+        "priceHigh": {
+          "value": 144.25,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, PDF p. 15 (note 5)",
+          "note": "Quarter"
+        },
+        "priceLow": {
+          "value": 135.5,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, PDF p. 15 (note 5)",
+          "note": "Quarter"
         }
       }
     }
@@ -847,14 +1576,14 @@
     {
       "name": "Cost of equity",
       "value": "Bear 16.9% / Base 15.4% / Bull 13.9%",
-      "reason": "From scripts/reinvestment.py (14 Nov 2026): 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%, ±1.5 points. Replaces the hand-set 20 / 18 / 16.5%.",
-      "since": "2026-11-14"
+      "reason": "From scripts/reinvestment.py (re-run 12 Dec 2026, bond rate unchanged at 12.24%): 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%, ±1.5 points.",
+      "since": "2026-12-12"
     },
     {
       "name": "Growth check",
-      "value": "Assumed 6% / 9% / 11%; supported 11.3% (share of profit kept × ROE, FY 2025: 62.9% × 17.9%). All within 2 pts.",
-      "reason": "From scripts/reinvestment.py on the FY 2025 figures; growth for the next five years.",
-      "since": "2026-11-14"
+      "value": "Assumed 6% / 9% / 11%; supported 11.5% (share of profit kept × ROE, FY 2025: 62.9% × 18.3%). All within 2 pts.",
+      "reason": "From scripts/reinvestment.py on the rebuilt FY 2025 group figures (12 Dec 2026); growth for the next five years. Was 11.3% supported on the earlier record.",
+      "since": "2026-12-12"
     },
     {
       "name": "Scenario weights",
@@ -870,9 +1599,9 @@
     },
     {
       "name": "ROE path (residual income)",
-      "value": "16.5%→14% / 16.5%→16% / 16.5%→18%",
-      "reason": "One starting ROE for every case (scripts/valuation.py takes a single roeStart): 16.5%, the 2026 bank ROE with a normal tax rate (18.4% reported). Moves in a straight line to the long-run ROE over 10 years; then the excess return grows at the long-run rate.",
-      "since": "2026-11-21"
+      "value": "16.7%→14% / 16.7%→16% / 16.7%→18%",
+      "reason": "One starting ROE for every case: the group's twelve-month ROE to September 2026 (18.6%, worked out by scripts/derived.py from netProfitOwners and owners' equity at 30 Sep 2025 and 2026) taxed at the 2025 rate (FY 2025 incomeTax ÷ profitBeforeTax, 38.6%) instead of the twelve months' 31.9%, because the 2026 charge includes a settlement of prior-year assessments (Interim Q3 2026, PDF p. 3). Filled by code through modelInputs.derive (ri.roeStart); replaces the hand-set 16.5%. Moves in a straight line to the long-run ROE over 10 years; then the excess return grows at the long-run rate.",
+      "since": "2026-12-12"
     },
     {
       "name": "Long-term growth",
@@ -883,13 +1612,13 @@
     {
       "name": "2027 EPS × P/E",
       "value": "27 × 4.5 / 30.5 × 5.5 / 33.5 × 6.5",
-      "reason": "2026 pre-tax profit flat; 2027 pre-tax 0% / +10% / +18% with tax back near 38%. Bear 12% below the Rs 30.66 run-rate because the run-rate includes the prior-year tax settlement. P/Es within the 2022–2025 range and below justified P/E.",
+      "reason": "2026 pre-tax profit flat (9M 2026 Rs 37.8bn vs Rs 38.0bn); 2027 pre-tax 0% / +10% / +18% with tax back near the 2025 rate (38.6%). Bear 12% below the Rs 30.66 twelve-month EPS because that includes the prior-year tax settlement (Rs 27.65 at the 2025 tax rate, worked out by code). P/Es within the 2022–2025 range (2.98–5.69x, ten-year summary) and below justified P/E.",
       "since": "2026-11-14"
     },
     {
       "name": "Dividends",
       "value": "Next year Rs 10.0 / 11.3 / 12.4 (37% of 2027 EPS), growing 6% / 9% / 11% for five years, then 5% / 6% / 7%; payout stays 37%",
-      "reason": "After the five growth years the payout becomes 1 − long-run growth ÷ ROE (Damodaran's two-stage dividend model): 64.3% / 62.5% / 61.1%, from long-run growth 5/6/7% and long-run ROE 14/16/18% (the 'Long-run ROE (price to book)' input), on EPS 27/30.5/33.5 (the '2027 EPS × P/E' input). Corrected 2026-11-21: before, the code kept the high-growth payout forever. Earlier reason: Now worked by scripts/valuation.py, whose dividend model can't raise the payout after five years, so the 1 − growth ÷ ROE step-up of 14 November is dropped. Conservative: retained profit beyond growth needs isn't counted (with the step-up the method gave about Rs 194). Dividend growth stays within the 11.3% supported.",
+      "reason": "2025 final Rs 10.30 cash = 37% of group profit (gross Rs 12.079bn ÷ Rs 32.571bn; 39.98% of bank profit, Annual Report 2025 PDF p. 15). Next year 37% of 2027 EPS 27/30.5/33.5. After the five growth years the payout becomes 1 − long-run growth ÷ ROE (Damodaran's two-stage dividend model): 64.3% / 62.5% / 61.1%, from long-run growth 5/6/7% and long-run ROE 14/16/18% (the 'Long-run ROE (price to book)' input). Dividend growth stays within the 11.5% supported. Residual income uses the same 37% payout.",
       "since": "2026-11-21"
     },
     {
@@ -897,18 +1626,24 @@
       "value": "Buy 15% / Strong buy 25%",
       "reason": "The owner's standard.",
       "since": "2026-11-08"
+    },
+    {
+      "name": "Shares",
+      "value": "1,172.70mn",
+      "reason": "1,172,700,760 ordinary shares at 30 Sep 2026 (Interim Q3 2026, PDF p. 17); filled by code (latest.sharesOutstanding).",
+      "since": "2026-12-12"
     }
   ],
   "openQuestions": [
     "Full-year 2026 (due February 2027): final dividend, and whether it stays in cash with CET1 at 12.3%.",
-    "Does the tax rate return to about 38% in 2027, or is part of the 2026 saving lasting?",
+    "Does the tax rate return to about 38.6% in 2027, or is part of the 2026 saving lasting? The size of the prior-year settlement isn't disclosed.",
     "Pre-tax profit growth: flat in nine months of 2026; does it return in Q4 and 2027?",
     "Impairments as the 2026 loan growth (22%) seasons.",
-    "Cost growth (22%) vs income growth (14%).",
+    "Cost growth (22%) vs income growth (14%); cost-to-income 44.3% against management's promise to get below the industry average.",
+    "Capital: the October Rs 10bn Basel III debentures should lift total capital once CBSL approves them as Tier 2.",
     "Beta: recheck in January 2027 with Damodaran's emerging-markets bank beta and three verified local 5-year betas.",
     "Any new taxes on banks in the 2027 budget.",
-    "Cost-to-income: management promises below the industry average in the medium term; 44.3% in nine months of 2026 and rising.",
-    "Shareholders: any change in the four big holders (Vallibel One, Phantom Investments, Mr Y S H I Silva, EPF, about 45% together)."
+    "Shareholders: any change in the four big holders (Vallibel One, Phantom Investments, Mr Y S H I Silva, EPF, about 45% together); Mr Y S H H K Silva joined the board on 28 Oct 2026."
   ],
   "changeLog": [
     {
@@ -970,6 +1705,16 @@
       "strongBuyPrice": 138.55,
       "priceAtTime": 148.25,
       "archive": "research/SAMP.N0000/history/2026-11-21.json"
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo SAMP.N0000 full). Research record rebuilt from the four downloaded CSE reports (Annual Report 2025 and the Q1, H1 and 9M 2026 interims) to the 'report figures only' template, keeping the change log and earlier reports read: group income-statement lines (operating income, impairment, costs, taxes on financial services, profit before tax, income tax, profit), owners' equity at every period end and the 2025 comparative columns (Q1, H1, 9M 2025) stored as their own periods; bank-only ten-year figures renamed (netProfitBank, epsBank, roeBank...). Removed the worked-out figures (TTM Sep 2026 EPS and pre-tax-basis EPS, the FY 2025 and 9M 2026 tax rates); the code now works out twelve-month EPS (Rs 30.66, unchanged) and ROE (18.6%). Residual income now starts at a code-worked 16.7% normal-tax ROE (was hand-set 16.5%); shares and book filled by code. The written analysis now carries the 21 November dividend-model correction (valuation.textFigures removed). Fair value Rs 184.74 → Rs 185.13 (the text had quoted Rs 169); buy Rs 157.36, strong buy Rs 138.85. Business tests 4 of 4; category buy now (the old text said watch list). Gross Stage 3 for March 2026 isn't printed in the Q1 interim, so it isn't recorded.",
+      "fairValue": 185.13,
+      "buyPrice": 157.36,
+      "strongBuyPrice": 138.85,
+      "priceAtTime": 149.5,
+      "archive": "research/SAMP.N0000/history/2026-11-21-2.json"
     }
   ]
 }
