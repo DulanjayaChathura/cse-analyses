@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "ticker": "PEG.N0000",
+  "analysisDate": "2026-12-12",
+  "company": {
+    "name": "Pegasus Hotels of Ceylon PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "PEG.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim to 30 Jun 2026",
+      "Interim to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 18.6,
+    "date": "2026-09-30",
+    "source": "Last traded price on 30 Sep 2026, Interim to 30 Sep 2026, p. 8",
+    "note": "This run couldn't get a CSE close: PEG isn't in the site's price feed yet, and the CSE site was blocked. Web price pages were stale and from before the 1:2 sub-division. The site's daily CSE close replaces this figure once the share is added. The interim's printed market capitalisation (Rs 1,477.4mn) works out at Rs 17.50. July–September 2026 range Rs 17.10–44.00 (the high is from before the sub-division)."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Debt-free hotel on valuable beach land that still doesn't make money",
+    "text": "Pegasus Hotels of Ceylon PLC (PEG.N0000) owns one hotel: the Pegasus Reef at Wattala, on 15 acres of beach just north of Colombo. Carson Cumberbatch owns 89.98% of it, and only 10% is held by the public. In 2025/26 the hotel spent Rs 170mn turning a tired transit hotel into a 'city beach resort': 31 rooms, a new restaurant and a beach bar. The first half of 2026/27 shows it working. Occupancy rose from 51% to 61% and revenue from Rs 403mn to Rs 510mn (+27%), and the loss before tax narrowed from Rs 53.0mn to Rs 13.6mn. But the hotel has lost money in each of the last five years, has paid no dividend in that time, and its return on equity has been negative. At Rs 18.60 (30 Sep 2026, after a 1:2 share split in September) the share is 0.59x its NAV of Rs 31.63, and the company has net cash of Rs 137mn, so it looks cheap on assets. On earnings it isn't: even a full recovery would earn only a few per cent on its revalued land. My methods put fair value at about Rs 6.60. I'd buy at up to about Rs 5.60 and treat under Rs 5 as a strong buy. Category 3: avoid for now."
+  },
+  "valuation": {
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "fairValue": 6.61,
+    "buyPrice": 5.62,
+    "strongBuyPrice": 4.96,
+    "nav": 31.63,
+    "note": "Fair value weights the bear/base/bull averages of four methods 30/50/20: NAV multiple, hotel DCF plus idle land, justified P/E and justified price to book. That's about 0.21x NAV. The DCF, P/E and price to book come from scripts/valuation.py."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, investor information (p. 99) and five-year summary (p. 96)",
+    "note": "No dividend in any of the last five years."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "reason": "No net debt, but the hotel has lost money in each of the last five years, its return on equity has been negative, and it hasn't paid a dividend.",
+    "assessed": "2026-12-12",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "−1%",
+        "note": "2025/26 (company figure); −2% in 2024/25, −4% in 2023/24, −5% and −9% before that. 0.9% for the twelve months to Sep 2026."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net cash",
+        "note": "Cash and fixed deposits Rs 305.7mn against borrowings Rs 168.5mn and no leases (30 Sep 2026)."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Loss every year 2021/22–2025/26",
+        "note": "Losses after tax of Rs 193.6mn, 91.2mn, 99.5mn, 51.3mn and 33.0mn. The twelve months to Sep 2026 show a small profit (Rs 22.4mn), helped by a deferred tax credit."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "No profit, no dividend",
+        "note": "Operating cash flow turned positive (Rs 44.1mn in 2024/25, Rs 97.5mn in 2025/26), helped by Rs 50.8mn more owed to suppliers. But capex of Rs 170.0mn took free cash below zero in 2025/26, and there's been no dividend in five years."
+      }
+    ]
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price (30 Sep 2026)",
+      "value": 18.6,
+      "unit": "Rs",
+      "note": "After the 1:2 sub-division of 18 Sep 2026"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 31.63,
+      "unit": "Rs",
+      "note": "30 Sep 2026"
+    },
+    {
+      "id": "pb",
+      "label": "Price to book",
+      "value": 0.59,
+      "unit": "x"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": 0.27,
+      "unit": "Rs",
+      "note": "Profit Rs 22.4mn on 84.42mn shares. 2025/26 −Rs 0.39 after the split (−Rs 0.78 as printed); six months to Sep 2026 −Rs 0.03"
+    },
+    {
+      "id": "pe",
+      "label": "P/E, last 12 months",
+      "value": 69,
+      "unit": "x",
+      "note": "On a small profit made with the help of a deferred tax credit"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity, last 12 months",
+      "value": 0.9,
+      "unit": "%",
+      "note": "−1% in 2025/26 (company figure)"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt (net cash)",
+      "value": -137,
+      "unit": "Rs mn",
+      "display": "Net cash Rs 137mn",
+      "note": "Cash and deposits Rs 305.7mn less borrowings Rs 168.5mn (30 Sep 2026): Rs 1.63 a share"
+    },
+    {
+      "id": "occupancy",
+      "label": "Occupancy, six months to Sep 2026",
+      "value": 61,
+      "unit": "%",
+      "note": "51% a year earlier; 61% for 2025/26"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share 2025/26",
+      "value": 0,
+      "unit": "Rs",
+      "note": "None in five years"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity (base)",
+      "value": 15.0,
+      "unit": "%"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Refurbishment paying off in the first half",
+      "text": "Six months to Sep 2026: revenue Rs 510.1mn, up 26.6%; occupancy 61% (51%) with all rooms back in service; gross profit up 61% to Rs 162.7mn. The operating loss narrowed to Rs 21.6mn (Rs 60.0mn) and the loss before tax to Rs 13.6mn (Rs 53.0mn). July–September made a pre-tax profit of Rs 6.9mn, against a Rs 20.0mn loss a year earlier."
+    },
+    {
+      "title": "2025/26: another loss, but a smaller one",
+      "text": "Revenue Rs 985.9mn (+1.8%) with room rates up 7% and occupancy 61%. The loss before tax narrowed to Rs 6.0mn (Rs 43.3mn), helped by Rs 21.3mn of interest income and Rs 8.6mn of exchange gains. A Rs 27.1mn deferred tax charge made the loss after tax Rs 33.0mn. Payroll rose 21% to Rs 309.5mn."
+    },
+    {
+      "title": "Land revalued, NAV up",
+      "text": "Land and buildings were revalued at 31 Mar 2026, a gain of Rs 762.0mn before tax. It includes 602 perches of beach that the sea built back up, confirmed by a new survey plan in January 2026. NAV rose to Rs 63.32 (Rs 31.66 after the split), from Rs 51.48."
+    },
+    {
+      "title": "Cash-rich, and a court win on old land",
+      "text": "Cash and deposits Rs 305.7mn against borrowings of Rs 168.5mn at 30 Sep 2026; no leases. A court case over 1,605 perches the government took in 2008 for a fishery harbour ended in the company's favour in February 2026. The claim is Rs 722mn; the books carry Rs 24.8mn."
+    },
+    {
+      "title": "Capex well above depreciation",
+      "text": "Capex was Rs 170.0mn in 2025/26 against depreciation of Rs 61.1mn, with Rs 122.0mn of it on the repositioning programme. It fell to Rs 25.1mn in the half to Sep 2026. The banquet hall upgrade starts later in 2026/27 (capital commitments Rs 42.3mn)."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY 2022",
+      "FY 2023",
+      "FY 2024",
+      "FY 2025",
+      "FY 2026"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          -9,
+          -5,
+          -4,
+          -2,
+          -1
+        ],
+        "notes": [
+          "Company figure (five-year summary, p. 96); group until 2024/25",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "notes": [
+          "Loss",
+          "Loss",
+          "Loss",
+          "Loss",
+          "Loss"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS (before the 2026 split)",
+        "unit": "Rs",
+        "values": [
+          -6.37,
+          -2.82,
+          -2.58,
+          -1.22,
+          -0.78
+        ],
+        "notes": [
+          "Group",
+          "Group",
+          "Group",
+          "Company",
+          "Company; −Rs 0.39 after the split"
+        ]
+      },
+      {
+        "id": "occupancy",
+        "label": "Average occupancy",
+        "unit": "%",
+        "values": [
+          32,
+          29,
+          47,
+          63,
+          61
+        ],
+        "notes": [
+          "",
+          "",
+          "",
+          "Group",
+          ""
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV multiple",
+      "value": 16.92,
+      "reading": "The only method near the price. At 0.55x NAV the land and buildings are worth about Rs 17 a share, but a holder of 500 shares can't sell the land; the hotel has to earn on it."
+    },
+    {
+      "method": "Hotel DCF + idle land",
+      "value": 5.07,
+      "reading": "After upkeep, the hotel's own cash is worth about Rs 4 a share, Rs 1.63 of which is net cash. The bare plots add about Rs 1.60."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 1.14,
+      "reading": "With ROE of about 4% against a 15% required return, earnings justify only about 2x."
+    },
+    {
+      "method": "Justified price to book",
+      "value": 3.31,
+      "reading": "About 0.1x book: what a 3–6% return on Rs 31.63 of book is worth to a shareholder who wants 15%."
+    }
+  ],
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 12.65,
+      "base": 17.4,
+      "bull": 22.14,
+      "weighted": 16.92,
+      "comment": "0.40x / 0.55x / 0.70x NAV of Rs 31.63 (30 Sep 2026, after the 1:2 sub-division). The share traded at 0.44–0.67x NAV at the last five March year ends and at 0.59x on 30 Sep 2026. NAV is mostly land and buildings revalued at 31 Mar 2026 (land Rs 2.23bn at market against a cost of Rs 21mn), net of Rs 663mn of deferred tax on the land gain."
+    },
+    {
+      "id": "sotp",
+      "name": "Sum of the parts (hotel DCF + idle land)",
+      "bear": 2.09,
+      "base": 5.56,
+      "bull": 8.3,
+      "weighted": 5.07,
+      "comment": "Hotel DCF at WACC 16.5% / 15.0% / 13.5% (the same as the cost of equity, because there's no net debt) plus net cash of Rs 137mn: Rs 0.96 / 3.96 / 6.10 a share. Add the idle land at Rs 1.13 / 1.60 / 2.20. Start cash is −Rs 3mn / Rs 35mn / Rs 48mn: operating cash for the twelve months to Sep 2026 (Rs 113mn) less the Rs 18mn of working capital released, less upkeep capex of Rs 99mn / 61mn / 48mn. After-tax operating profit is Rs 14mn / 32mn / 41mn at 30% tax. Growth is 1/3/5%, then 2/3/4%, reinvesting growth ÷ 4/8/12% return on capital. 58% / 67% of the base / bull hotel value comes after year 5; the bear hotel value is below zero. In the bear case, upkeep at the two-year average capex uses up all the cash the hotel makes."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "bear": 0.83,
+      "base": 0.96,
+      "bull": 2.07,
+      "weighted": 1.14,
+      "comment": "EPS to March 2027 of Rs 0.36 / 0.46 / 0.59 × justified P/E of 2.3x / 2.1x / 3.5x (long-run ROE 3 / 4 / 6%, growth 2/3/4%, cost of equity 16.5 / 15.0 / 13.5%). The calculator puts base EPS 32% below its run-rate of Rs 0.68 (latest quarter × 4). That run-rate is inflated: July–September's profit of Rs 14.0mn includes a Rs 7.1mn deferred tax credit. On the Rs 6.9mn pre-tax profit it's Rs 0.23 a share a year. The calculator's twelve-month EPS (−Rs 0.12) mixes figures from before and after the sub-division; profit for the twelve months to Sep 2026 (Rs 22.4mn) is Rs 0.27 a share. The P/E is low because ROE sits far below the cost of equity."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 2.18,
+      "base": 2.64,
+      "bull": 6.66,
+      "weighted": 3.31,
+      "comment": "NAV Rs 31.63 × (ROE − growth) ÷ (cost of equity − growth): ROE 3 / 4 / 6% against 16.5 / 15.0 / 13.5%, so about 0.07x / 0.08x / 0.21x book."
+    }
+  ],
+  "modelsNote": "Growth check: assumed 1% / 3% / 5% against a supported −1.0% (2025/26's loss leaves no supported growth). The growth rests on the repositioning capex already spent and on the recovery the first half shows (occupancy 51% → 61%), and the DCF still charges reinvestment for it. The NAV method is written by hand; the others come from scripts/valuation.py. The methods disagree widely because the land is carried at market value but the hotel earns almost nothing on it.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (= WACC, no net debt)",
+        "bear": "16.5%",
+        "base": "15.0%",
+        "bull": "13.5%"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "−Rs 3mn",
+        "base": "Rs 35mn",
+        "bull": "Rs 48mn"
+      },
+      {
+        "label": "After-tax operating profit",
+        "bear": "Rs 14mn",
+        "base": "Rs 32mn",
+        "bull": "Rs 41mn"
+      },
+      {
+        "label": "Upkeep capex",
+        "bear": "Rs 99mn",
+        "base": "Rs 61mn",
+        "bull": "Rs 48mn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "1% / 2%",
+        "base": "3% / 3%",
+        "bull": "5% / 4%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "4%",
+        "base": "8%",
+        "bull": "12%"
+      },
+      {
+        "label": "Idle land, a share",
+        "bear": "Rs 1.13",
+        "base": "Rs 1.60",
+        "bull": "Rs 2.20"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 0.36",
+        "base": "Rs 0.46",
+        "bull": "Rs 0.59"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "3%",
+        "base": "4%",
+        "bull": "6%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.40x",
+        "base": "0.55x",
+        "bull": "0.70x"
+      }
+    ],
+    "averages": {
+      "bear": 4.44,
+      "base": 6.64,
+      "bull": 9.79
+    },
+    "common": "Cost of equity = 8.24% + 0.66 × (4.2% + 6.08%) = 15.0%, ±1.5 points. With net cash, WACC equals the cost of equity. Net cash Rs 137mn and 84.42mn shares at 30 Sep 2026. Operating profit is taxed at 30%, though no cash tax is paid while the Rs 428mn of tax losses last."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Cost of equity and WACC (base)",
+    "columnLabel": "Long-run growth (base)",
+    "rows": [
+      "13.5%",
+      "15.0%",
+      "16.5%"
+    ],
+    "columns": [
+      "2%",
+      "3%",
+      "4%"
+    ],
+    "values": [
+      [
+        7.69,
+        6.86,
+        5.85
+      ],
+      [
+        7.37,
+        6.61,
+        5.71
+      ],
+      [
+        7.11,
+        6.42,
+        5.62
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth). Faster growth lowers the value, because new capital earns 4–12% against a 13.5–16.5% required return. The NAV method doesn't move."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 5.62
+      },
+      {
+        "shares": 150,
+        "maxPrice": 5.3
+      },
+      {
+        "shares": 150,
+        "maxPrice": 4.96
+      }
+    ],
+    "averagePrice": 5.33,
+    "totalCost": 2663,
+    "note": "About Rs 2,660 in total, against Rs 9,300 at Rs 18.60. Only 10% of the shares are in public hands and trading is thin, so place limit orders and expect to wait.",
+    "realism": "Unrealistic. Rs 5.62 is less than a third of today's Rs 18.60. The lowest price in the last two years was Rs 23.00 before the split (Rs 11.50 after), in 2024/25, and the post-split low to Sep 2026 is Rs 17.10. Getting there would take the recovery failing badly, or a forced sale."
+  },
+  "changeMyView": {
+    "higher": [
+      "Operating profit passing about Rs 100mn a year as the repositioned hotel fills, without help from exchange gains or tax credits",
+      "The Rs 722mn compensation claim for the land taken in 2008 being paid in a meaningful amount, and the cash returned to shareholders",
+      "Sale of the idle plots, or a group deal (merger, buy-out of the 10% minority) at close to NAV",
+      "A dividend policy once losses stop"
+    ],
+    "lower": [
+      "A second half of 2026/27 no better than 2025/26's (pre-tax profit Rs 47mn), meaning the first-half gain was only rooms coming back into service",
+      "The banquet hall programme costing much more than the Rs 42mn committed, with no rise in revenue",
+      "Room rates falling as Colombo hotels and informal operators compete harder",
+      "A lower land valuation at the next revaluation, or Carsons using the hotel's cash elsewhere in the group"
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.66,
+    "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered beta (cash-corrected, January 2026) is 0.66. It isn't relevered because the company has net cash (D/E taken as 0). There are no local 5-year betas, and the share trades very thinly (10% public float). Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "costOfDebt": 9.64,
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Hotel/Gaming beta: Damodaran global sector table, January 2026 (same stand-in as Tangerine Beach Hotels and John Keells Hotels)",
+      "Weights: market cap Rs 1.57bn at Rs 18.60 (last trade 30 Sep 2026), net debt −Rs 137mn (30 Sep 2026)",
+      "Cost of debt: interest paid Rs 18.1mn ÷ average borrowings, 2025/26 annual report"
+    ],
+    "note": "Cost of equity 8.24% + 0.66 × 10.28% = 15.0%. Net debt is negative, so debt carries no weight and WACC equals the cost of equity."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "shares": 84.421,
+    "netDebt": -0.137,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": -0.003,
+        "nopat": 0.014,
+        "growth": 1,
+        "longRun": 2,
+        "roc": 4,
+        "maintenance": 0.099
+      },
+      "base": {
+        "start": 0.035,
+        "nopat": 0.032,
+        "growth": 3,
+        "longRun": 3,
+        "roc": 8,
+        "maintenance": 0.061
+      },
+      "bull": {
+        "start": 0.048,
+        "nopat": 0.041,
+        "growth": 5,
+        "longRun": 4,
+        "roc": 12,
+        "maintenance": 0.048
+      },
+      "addOn": {
+        "bear": 1.13,
+        "base": 1.6,
+        "bull": 2.2
+      },
+      "addOnNote": "Idle land: three bare plots at Wattala (market value Rs 186.0mn at 31 Mar 2026, cost Rs 15.1mn): bear 70% of value less 30% tax on the gain (Rs 1.13 a share), base full value less tax (Rs 1.60), bull full value with the gain sheltered by tax losses (Rs 2.20).",
+      "basis": {
+        "addOn": "valuationInputs: Idle land (add-on)",
+        "roc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 0.36,
+        "roe": 3,
+        "longRun": 2
+      },
+      "base": {
+        "eps": 0.46,
+        "roe": 4,
+        "longRun": 3
+      },
+      "bull": {
+        "eps": 0.59,
+        "roe": 6,
+        "longRun": 4
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027 × P/E",
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "pb": {
+      "book": 31.63,
+      "bear": {
+        "roe": 3,
+        "longRun": 2
+      },
+      "base": {
+        "roe": 4,
+        "longRun": 3
+      },
+      "bull": {
+        "roe": 6,
+        "longRun": 4
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.start": "ttm.cashBeforeInterest + ttm.workingCapitalChange - maintenance",
+      "dcf.base.start": "ttm.cashBeforeInterest + ttm.workingCapitalChange - maintenance",
+      "dcf.bull.start": "ttm.cashBeforeInterest + ttm.workingCapitalChange - maintenance",
+      "dcf.bear.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 0.3)",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.nopat": {
+        "calc": "(ttm.operatingProfit + 0.025) * (1 - 0.3)",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.nopat": {
+        "calc": "(ttm.operatingProfit + 0.038) * (1 - 0.3)",
+        "basis": "valuationInputs: DCF inputs"
+      }
+    }
+  },
+  "management": {
+    "asOf": "2026-11-13",
+    "source": "Annual Report 2025/26: Chairman's statement (pp. 2–3), management discussion (pp. 4–6), directors' report (p. 27), notes 17–18 (pp. 72–74); Interim to 30 Sep 2026, performance review (p. 1)",
+    "takeaway": "Management is spending to turn a fading transit hotel into a city beach resort, and the first half of 2026/27 shows it lifting occupancy and revenue. No profit or dividend target is given.",
+    "said": [
+      {
+        "text": "Occupancy was 61% and revenue Rs 985.9mn in 2025/26; the loss before tax narrowed to Rs 6.0mn and cash profit was Rs 55.1mn.",
+        "ref": "p. 3"
+      },
+      {
+        "text": "Transit demand is fading: expressways, ride-hailing and direct airport transfers mean fewer visitors stop over in Colombo.",
+        "ref": "p. 4"
+      },
+      {
+        "text": "Costs have risen faster than room rates, so the occupancy that once paid well no longer does.",
+        "ref": "p. 5"
+      },
+      {
+        "text": "Informal operators, new Colombo hotels and purpose-built banquet venues are taking guests and events; weddings have got smaller.",
+        "ref": "p. 5"
+      },
+      {
+        "text": "The 2008 land acquisition case was decided in the company's favour in February 2026; the claim is Rs 722mn.",
+        "ref": "pp. 73–74"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Reposition the hotel from a transit property to a city beach resort over three to four years, subject to funding for capex.",
+        "ref": "p. 4"
+      },
+      {
+        "text": "Refurbish the banquet hall next, to win back weddings and corporate events from newer venues.",
+        "ref": "p. 5; Interim to 30 Sep 2026, p. 1"
+      },
+      {
+        "text": "Keep investing in staff pay and retention, which management sees as essential to service standards.",
+        "ref": "p. 6"
+      },
+      {
+        "text": "Sell the bare land at Beach Road, Palliyawatte, to an unrelated buyer (special resolution at the 2026 AGM).",
+        "ref": "p. 27"
+      },
+      {
+        "text": "Near-term outlook cautious: geopolitics, energy and financing costs, and competition may slow revenue growth.",
+        "ref": "p. 6"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Refurbishment and repositioning: 31 rooms upgraded, the 'Sand and Spice' restaurant and the 'Salt Theory' beach bar.",
+        "amount": "Rs 122.0mn of Rs 170.0mn total capex in 2025/26",
+        "ref": "p. 6"
+      },
+      {
+        "text": "Health and safety infrastructure and other upkeep.",
+        "amount": null,
+        "ref": "pp. 5–6"
+      },
+      {
+        "text": "Banquet hall upgrade, starting in the second half of 2026/27.",
+        "amount": "Capital commitments Rs 42.3mn at 30 Sep 2026",
+        "ref": "Interim to 30 Sep 2026, pp. 1, 6"
+      }
+    ],
+    "track": [
+      {
+        "promise": "The refurbishment will lift occupancy, revenue and earnings",
+        "result": "Six months to Sep 2026: occupancy 61% (51%), revenue +26.6% to Rs 510.1mn, loss before tax Rs 13.6mn (Rs 53.0mn)",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 1–2"
+      },
+      {
+        "promise": "Banquet hall refurbishment as the next phase",
+        "result": "Scheduled to begin in the latter part of 2026/27; commitments up from Rs 13.4mn (March) to Rs 42.3mn",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, pp. 1, 6"
+      },
+      {
+        "promise": "Prudent financial management and continued debt repayment",
+        "result": "Borrowings down from Rs 193.3mn (March) to Rs 168.5mn; net cash Rs 137mn",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 3, 5"
+      },
+      {
+        "promise": "Move towards sustained profitability",
+        "result": "July–September 2026 made a pre-tax profit of Rs 6.9mn, but the half was still a Rs 13.6mn loss; judge on the full year",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Win back weddings and events",
+        "result": "MICE kept its momentum, but weddings stayed subdued against standalone banquet venues",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 6–7; compared with the Interim to 30 Jun 2026, p. 6. The June figures are from before the 1:2 sub-division (15 Sep 2026), so changes and the shares of holders who dropped out are shown at twice the June figure. The number 2 holder is printed as two lines (a margin account and a direct holding of Mr. C. Sathkumara) and is combined here.",
+    "takeaway": "Carson Cumberbatch PLC controls the company with 89.98%, under Bukit Darah PLC; the public holds just 10.02%, the minimum for its board. Apart from the split, the top 20 barely moved; the late Mr K.C. Vignarajah's estate sold about 280,000 shares (after the split).",
+    "groups": [
+      {
+        "name": "Carson Cumberbatch PLC",
+        "pct": 89.98
+      },
+      {
+        "name": "Public",
+        "pct": 10.02
+      }
+    ],
+    "publicFloat": 10.02,
+    "publicHolders": 3010,
+    "publicHoldersPrev": 2900,
+    "directors": [
+      {
+        "name": "M. Dayananda (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "K. Selvanathan",
+        "shares": 0
+      },
+      {
+        "name": "M. T. L. Elias",
+        "shares": 0
+      },
+      {
+        "name": "V. R. Wijesinghe",
+        "shares": 0
+      },
+      {
+        "name": "S. Marimuthu",
+        "shares": 800
+      },
+      {
+        "name": "D.R.P. Goonetilleke",
+        "shares": 0
+      },
+      {
+        "name": "A.S. Amaratunga",
+        "shares": 0
+      },
+      {
+        "name": "G. C. Jayaweera",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Carson Cumberbatch PLC A/C No.2",
+        "shares": 75965234,
+        "pct": 89.98,
+        "change": 0
+      },
+      {
+        "name": "Mr. C. Sathkumara (with Merchant Bank of Sri Lanka & Finance PLC/C. Sathkumara)",
+        "shares": 2278464,
+        "pct": 2.7,
+        "change": 28384,
+        "note": "Number 2 is printed as two lines: Merchant Bank of Sri Lanka & Finance PLC/C. Sathkumara 1,383,724 (1.64%) and Mr. C. Sathkumara 894,740 (1.06%); combined here"
+      },
+      {
+        "name": "Mrs. V.R. Jayasinghe",
+        "shares": 597714,
+        "pct": 0.71,
+        "change": 67410
+      },
+      {
+        "name": "Estate of Late Mr. K.C. Vignarajah",
+        "shares": 190852,
+        "pct": 0.23,
+        "change": -279588
+      },
+      {
+        "name": "Mr. M.F.J. Macan Markar",
+        "shares": 142000,
+        "pct": 0.17,
+        "change": 2000
+      },
+      {
+        "name": "Mr. P. Sri Skandarajah",
+        "shares": 140702,
+        "pct": 0.17,
+        "change": 0
+      },
+      {
+        "name": "Mr. A. M. Weerasinghe",
+        "shares": 127776,
+        "pct": 0.15,
+        "change": 0
+      },
+      {
+        "name": "Mr. P. R. Hettiwatta",
+        "shares": 116504,
+        "pct": 0.14,
+        "change": 0
+      },
+      {
+        "name": "Mrs. I.Gwyn (Deceased)",
+        "shares": 110000,
+        "pct": 0.13,
+        "change": 0
+      },
+      {
+        "name": "Mrs. L.A. Jayasinghe",
+        "shares": 100000,
+        "pct": 0.12,
+        "change": 0
+      },
+      {
+        "name": "Mr. K. M. V. J. Senarathne",
+        "shares": 99994,
+        "pct": 0.12,
+        "change": 0
+      },
+      {
+        "name": "Mr. K.C. Jayawardene",
+        "shares": 97906,
+        "pct": 0.12,
+        "change": -8270
+      },
+      {
+        "name": "Mr. R.R. Vithanage",
+        "shares": 95436,
+        "pct": 0.11,
+        "change": 0
+      },
+      {
+        "name": "Mr. K. K. D. Senanayake",
+        "shares": 87500,
+        "pct": 0.1,
+        "change": 0
+      },
+      {
+        "name": "Mr.N.H. Talgaswatte",
+        "shares": 86424,
+        "pct": 0.1,
+        "change": 0
+      },
+      {
+        "name": "Mr. H. A. S. Madanayake",
+        "shares": 80000,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "Mr. B. U. M. De S. Jayasinghe",
+        "shares": 73818,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "Mr. A. Sithampalam",
+        "shares": 60000,
+        "pct": 0.07,
+        "change": 0
+      },
+      {
+        "name": "PMF Finance PLC/D.Amerasinghe",
+        "shares": 60000,
+        "pct": 0.07,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Senakadagala Finance PLC/H.A.S. Priyangani",
+        "shares": 58020,
+        "pct": 0.07,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "Archimedes Consultants (Pvt.) Ltd",
+        "prevShares": 106360
+      },
+      {
+        "name": "Mrs. R.C. Ranasinghe",
+        "prevShares": 58328
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim reports to June and September 2026. The interim figures are unaudited, and the analysis price is from 30 Sep 2026, so check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**Pegasus Hotels of Ceylon PLC (PEG.N0000): first analysis, 12 December 2026**\n\n**Summary**\nPegasus owns one hotel, the Pegasus Reef at Wattala: 15 acres of beach just north of Colombo, plus three bare plots nearby. Carson Cumberbatch PLC owns 89.98% of it (Bukit Darah PLC is the ultimate parent), and the public holds just 10.02%. The hotel has lost money in each of the last five years and has paid no dividend in that time. Management is now repositioning it from a transit hotel into a \"city beach resort\". The first half of 2026/27 shows that working: occupancy rose to 61% from 51%, revenue was up 27%, and the loss before tax fell to Rs 13.6mn from Rs 53.0mn. July–September made a small pre-tax profit.\n\nAt Rs 18.60 (last trade, 30 Sep 2026, after the 1:2 share split of 18 September) the share is 0.59x its NAV of Rs 31.63, and the company has net cash of Rs 137mn. So it looks cheap on assets. But the NAV is mostly land at market value (Rs 2.23bn, cost Rs 21mn), and the hotel earns almost nothing on it. Even if the recovery works, the return on equity stays at a few per cent against the 15% a shareholder should want.\n\nFair value is about Rs 6.61 (30/50/20). The buy price is Rs 5.62 (15% below) and strong buy is Rs 4.96 (25% below), so the price is about 2.8 times fair value. Business tests: 1 of 4 passed (debt only), so the rating is weak. **Category 3: avoid for now.**\n\n**Valuation table (Rs a share)**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV multiple (0.40x / 0.55x / 0.70x) | 12.65 | 17.40 | 22.14 | 16.92 |\n| Hotel DCF + net cash + idle land | 2.09 | 5.56 | 8.30 | 5.07 |\n| Justified P/E | 0.83 | 0.96 | 2.07 | 1.14 |\n| Justified price to book | 2.18 | 2.64 | 6.66 | 3.31 |\n| Average | 4.44 | 6.64 | 9.79 | **6.61** |\n\n**The business and the latest results**\n- 2025/26 (audited): revenue Rs 985.9mn (+1.8%): rooms Rs 438.4mn, food and beverage Rs 523.4mn. Occupancy 61% and room rates up 7%. The operating loss was Rs 18.0mn (Rs 11.6mn). Net finance income was Rs 12.1mn (interest on deposits Rs 21.3mn, exchange gains Rs 8.6mn, interest cost Rs 17.9mn). That left a loss before tax of Rs 6.0mn (Rs 43.3mn). A Rs 27.1mn deferred tax charge took the loss after tax to Rs 33.0mn: Rs 0.78 a share as printed, Rs 0.39 after the split.\n- Payroll rose 21% to Rs 309.5mn, and management says costs have outrun room rates. Selling costs fell to Rs 55.8mn (Rs 70.0mn).\n- Six months to Sep 2026 (unaudited): revenue Rs 510.1mn (+26.6%), gross profit Rs 162.7mn (+61%), operating loss Rs 21.6mn (Rs 60.0mn), loss before tax Rs 13.6mn (Rs 53.0mn). An Rs 11.0mn deferred tax credit cut the loss after tax to Rs 2.6mn (−Rs 0.03 a share). July–September alone made a pre-tax profit of Rs 6.9mn, against a Rs 20.0mn loss.\n- October–March is the stronger half. In 2025/26 it made Rs 47.0mn before tax against a Rs 53.0mn loss in April–September.\n- Twelve months to Sep 2026: revenue Rs 1.09bn, operating profit Rs 20.4mn, profit Rs 22.4mn (Rs 0.27 a share), ROE 0.9%.\n\n**Balance sheet**\nCash and fixed deposits were Rs 305.7mn at 30 Sep 2026 against borrowings of Rs 168.5mn (fixed-rate Sampath Bank loans) and no leases: net cash Rs 137mn, Rs 1.63 a share. Land and buildings were revalued at 31 Mar 2026, adding Rs 762.0mn before tax. The revaluation includes 602 perches of beach that the sea rebuilt by natural accretion, confirmed by a UDA survey plan in January 2026. The equity of Rs 2.67bn sits after a Rs 861mn deferred tax liability, mostly the tax on the land gain if the land were ever sold. Tax losses of Rs 428mn are carried forward, so no cash tax is likely for some years.\n\nTwo items sit outside the hotel. First, three bare plots (Rs 186mn at market) earn nothing, and the sale of the Beach Road plot was put to the 2026 AGM. Second, a 2008 government acquisition of 1,605 perches for a fishery harbour: the claim is Rs 722mn, the court case ended in the company's favour in February 2026, and the books carry only Rs 24.8mn. Payment is uncertain in amount and timing, so it isn't in the valuation. It is the biggest upside to watch.\n\n**Methods and assumptions**\n- **Required return.** 8.24% risk-free rate (12.24% bond less a 4.0% default spread) + beta 0.66 × (4.2% + 6.08%) = 15.0%, with 16.5% bear and 13.5% bull. The beta is Damodaran's global hotel figure; there are no usable local betas for a share this thinly traded. With net cash, WACC equals the cost of equity.\n- **NAV multiple.** 0.40x / 0.55x / 0.70x of Rs 31.63. The share traded at 0.44–0.67x NAV at the last five year ends.\n- **Hotel DCF plus idle land.** Start cash is the twelve months' operating cash (Rs 113mn, before interest, which sits in financing) less the Rs 18mn of working capital released, less upkeep capex of Rs 99mn / 61mn / 48mn. That gives −Rs 3mn / Rs 35mn / Rs 48mn. Upkeep capex is two-year average capex / depreciation / 2025/26 capex less the Rs 122mn repositioning spend. After-tax operating profit is Rs 14mn / 32mn / 41mn. Growth is 1/3/5% for five years, then 2/3/4%, with reinvestment of growth ÷ 4/8/12% return on new capital. The hotel plus net cash is worth Rs 0.96 / 3.96 / 6.10 a share. In base and bull, 58% and 67% of the hotel value comes after year 5; in the bear case the hotel's own value is below zero. The idle land adds Rs 1.13 / 1.60 / 2.20.\n- **Justified P/E.** EPS to March 2027 of Rs 0.36 / 0.46 / 0.59: the first half plus a second half making Rs 47mn / 59mn / 75mn before tax, taxed at 30%. On a long-run ROE of 3 / 4 / 6% and growth of 2/3/4%, the justified P/E is about 2–3.5x. The calculator flags base EPS as 32% below the run-rate (latest quarter × 4 = Rs 0.68). That quarter's profit was half deferred tax credit, though; on pre-tax profit it's about Rs 0.23 a share a year. Its twelve-month EPS mixes figures from before and after the split.\n- **Justified price to book.** (ROE − g) ÷ (cost of equity − g) = 0.07x / 0.08x / 0.21x of book.\n- **Growth check.** The supported growth is −1.0%, because 2025/26 was a loss. The assumed 1/3/5% rests on capex already spent (rooms, restaurant, beach bar) and on the occupancy recovery already showing. New capital is charged for in the DCF, and because it earns less than the required return, faster growth lowers the value.\n- **No dividend model.** There's been no dividend in five years.\n- **Ratio checks.** Beta, cost of equity (15.0%) and cost of debt (9.64%, within the house range) are normal. ROE far below 15% is the core problem. Upkeep capex at 1.6x depreciation in the bear case is above the usual 0.8–1.3 range: the two-year average includes the refurbishment year, so it's a deliberately harsh case.\n\n**Sensitivity**\nFair value runs from Rs 5.62 to Rs 7.69 across ±1.5 points of required return and ±1 point of long-run growth. Faster growth lowers it.\n\n**Health checks**\nPiotroski 6 of 9 (amber), Altman Z″ 2.2 (grey zone), Beneish −2.67 (no sign of earnings manipulation). They are warnings only.\n\n**Business tests (1 of 4)**\n- Return on equity of 15% or more: fail (−1% in 2025/26, negative for five years).\n- Net debt no more than equity: pass (net cash).\n- Steady profit: fail (a loss every year from 2021/22 to 2025/26).\n- Profit turning into cash: fail. Operating cash turned positive, but capex took free cash below zero, and there's no dividend.\n\n**500-share buy plan**\n200 shares at up to Rs 5.62, 150 at up to Rs 5.30 and 150 at up to Rs 4.96: an average of about Rs 5.33, about Rs 2,660 in all. This is unrealistic. The buy price is under a third of today's price, and the lowest price in two years was Rs 11.50 (split-adjusted). With only 10% of the shares in public hands, trading is thin.\n\n**What would change the view**\nHigher:\n- operating profit passing about Rs 100mn a year without help from exchange gains or tax credits;\n- the Rs 722mn compensation claim paid in a meaningful amount and returned to shareholders;\n- sale of the idle plots, or a buy-out of the minority near NAV;\n- a dividend.\n\nLower:\n- a second half of 2026/27 no better than last year's;\n- the banquet hall costing much more without new revenue;\n- room rates falling under competition;\n- a lower land valuation.\n\n**Management**\nThe Chairman and the managers (Carsons Management Services) present 2025/26 as a year of reinvestment. They plan a three-to-four-year repositioning, depending on funding, with the banquet hall next. The near-term outlook is cautious. No profit or dividend target is given.\n\n**Uncertain**\n- The price is the last trade on 30 Sep 2026, because no CSE close was available to this run. The interim's printed market capitalisation implies Rs 17.50.\n- The 31 Mar 2026 price is printed as Rs 38.40 (investor information) and Rs 38.90 (five-year summary).\n- Figures for 2021/22–2023/24 are the group's, including the Equity Hotels subsidiary sold in March 2025.\n- The annual report's per-share figures are from before the split.\n- Room numbers and average room rates in rupees aren't disclosed. R&D isn't disclosed."
+}
