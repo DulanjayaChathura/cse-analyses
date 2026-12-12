@@ -47,6 +47,7 @@ Record these from every annual report, in Rs bn, so capex, growth and R&D can be
 - `workingCapitalChange`: the increase in working capital (stock, receivables less payables) in the year, from the cash flow statement. Positive means cash was tied up; negative means cash was released.
 - `acquisitions`: cash paid for subsidiaries, associates or other business stakes, net of cash acquired.
 - `operatingProfit`: profit from operations, before finance costs and tax.
+  Some income statements (Jetwing hotels) print no such line: they print "profit from operations before the following items" (before depreciation), then depreciation and amortisation. Store those two printed lines as `profitBeforeDepreciation` and `depreciationAmortisation` and leave `operatingProfit` out; `scripts/derived.py` takes one from the other.
 - `taxRate`: the effective tax rate, in %.
 - `totalEquity`: equity attributable to the owners of the company.
 - `capexBooked`: additions to property, plant and equipment and intangible assets in the year (the asset notes). It can differ from `capexPaid` when capex is paid later.

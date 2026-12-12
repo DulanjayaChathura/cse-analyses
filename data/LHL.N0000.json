@@ -1,0 +1,1006 @@
+{
+  "schemaVersion": 1,
+  "ticker": "LHL.N0000",
+  "company": {
+    "name": "The Lighthouse Hotel PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "LHL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "analysisDate": "2026-12-12",
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim reports to 30 Jun 2026 and 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 65.4,
+    "date": "2026-11-19",
+    "source": "Halo Technologies market page (web search, 12 Dec 2026), quote for 19 Nov 2026",
+    "note": "The CSE close wasn't available to this run: LHL isn't yet in the site's price feed and the CSE site was blocked. The site's daily CSE close replaces this figure once the share is added. Last trade Rs 62.10 on 30 Sep 2026 (Interim to 30 Sep 2026, p. 14); six-month range to September Rs 61.00–84.00; 2025/26 range Rs 57.00–98.00 (Annual Report 2025/26, p. 134). The web page gave a 52-week range of Rs 60.00–87.80."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A well-placed Galle hotel group priced for far better returns than it earns",
+    "text": "The Lighthouse Hotel PLC (LHL.N0000), run by Jetwing and 44% owned by Jetwing companies, owns Jetwing Lighthouse and Jetwing Kurulubedda near Galle, Hotel J Unawatuna, and since April 2025 Mask & Tide in Ambalangoda. 2025/26 revenue rose 10% to Rs 1.61bn and profit was Rs 207mn (Rs 4.51 a share, Rs 5.07 a year earlier); the six months to September 2026 broke even (a Rs 1.7mn loss) as costs rose faster than revenue. It pays Rs 3.00 a share, a 4.6% yield at about Rs 65.40, and debt is modest (net debt 0.17x equity). But return on equity has been 6–8% at best, against a 15.8% required return, and the group lost money in four of the last seven years. The methods average about Rs 23; even the NAV method alone gives about Rs 47. I'd buy only at up to about Rs 19.60 and treat under Rs 17.30 as a strong buy, prices it hasn't seen since COVID. Category 3: avoid for now."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "Modest debt and real cash flow, but return on equity has never reached 10% in ten years and the group lost money from 2019/20 to 2022/23.",
+    "assessed": "2026-12-12",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "6% (2025/26)",
+        "note": "Company's figures 8% (2024/25) and 6% (2025/26) (Annual Report 2025/26, p. 6); about 6% in 2023/24 and under 5% in the pre-2019 good years (ten-year summary, pp. 136–137). 5.3% over the 12 months to Sep 2026."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.17x",
+        "note": "30 Sep 2026: borrowings Rs 552mn (loans and overdrafts; non-current Rs 162mn, current Rs 391mn) less cash Rs 26mn = Rs 526mn, against equity of Rs 3.17bn (Interim to 30 Sep 2026, p. 3). Up from Rs 294mn in March after a new Rs 100mn loan and the dividend."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses 2019/20–2022/23",
+        "note": "Profit after tax Rs −96mn (2019/20), −197mn, −78mn, −120mn (2022/23), then +176mn, +233mn, +207mn (pp. 136–137). 2025/26 included a Rs 12mn bargain-purchase gain. Six months to Sep 2026: a Rs 1.7mn loss."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Operating cash Rs 370mn (2025/26)",
+        "note": "Operating cash Rs 370mn against profit Rs 207mn (Rs 350mn against Rs 233mn in 2024/25) (p. 79); cash after upkeep (Rs 251mn) covered the Rs 138mn dividend 1.8 times. Six months to Sep 2026: operating cash −Rs 42mn after Rs 117mn of tax paid."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.74,
+    "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered, cash-corrected beta 0.66 (web-search extract, January 2026; his emerging-markets file couldn't be opened), relevered for net debt of 0.175x market value at 30% tax: 0.66 × (1 + 0.7 × 0.175) = 0.74. No local 5-year betas found; the share trades thinly.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 17.3,
+      "base": 15.8,
+      "bull": 14.3
+    },
+    "costOfDebt": 11.04,
+    "wacc": {
+      "bear": 15.7,
+      "base": 14.4,
+      "bull": 13.1
+    },
+    "debtWeight": 14.9,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: interest paid Rs 25.3mn ÷ average borrowings (Annual Report 2025/26, pp. 79, 109)",
+      "Beta: Damodaran Hotel/Gaming unlevered beta 0.66 (web-search extract, January 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.74 × (4.2% + 6.08%) = 15.8%; bear +1.5, bull −1.5 points. WACC weights the cost of equity 85.1% and the after-tax cost of debt 14.9% (market cap Rs 3.01bn at Rs 65.40, net debt Rs 0.53bn)."
+  },
+  "valuation": {
+    "fairValue": 23.06,
+    "buyPrice": 19.6,
+    "strongBuyPrice": 17.29,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 68.94,
+    "note": "Fair value averages five methods (NAV multiple, whole-company DCF, justified P/E on normalised EPS, dividend discount model, justified price to book), each weighted bear 30 / base 50 / bull 20: about 0.33x NAV. All but NAV come from scripts/valuation.py."
+  },
+  "dividend": {
+    "perShare": 3.0,
+    "label": "final for 2025/26",
+    "source": "Annual Report 2025/26, p. 135; paid 7 Jul 2026 (Interim to 30 Sep 2026, p. 11)",
+    "note": "Rs 3.00 for 2024/25 too; none for 2018/19–2023/24 (ten-year summary, pp. 136–137). No interim has been declared for 2026/27."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 68.94,
+      "unit": "Rs",
+      "note": "30 Sep 2026 (Rs 71.98 in March)"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.95,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 17.8,
+      "unit": "x",
+      "note": "Trailing EPS Rs 3.67 (12 months to Sep 2026)"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 6,
+      "unit": "%",
+      "note": "2025/26 (company's figure); 5.3% over the 12 months to Sep 2026"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 4.6,
+      "unit": "%",
+      "note": "Rs 3.00 for 2025/26"
+    },
+    {
+      "id": "netDebtEquity",
+      "label": "Net debt / equity",
+      "value": 0.17,
+      "unit": "x",
+      "note": "Rs 526mn, 30 Sep 2026; no leases"
+    },
+    {
+      "id": "revenueGrowth",
+      "label": "Revenue growth",
+      "value": 13,
+      "unit": "%",
+      "note": "Six months to Sep 2026 (Rs 653mn); +20% in July–September"
+    },
+    {
+      "id": "occupancy",
+      "label": "Occupancy",
+      "value": 48,
+      "unit": "%",
+      "note": "Group average 2025/26; room rate up 8%"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Required return",
+      "value": 15.8,
+      "unit": "%",
+      "note": "Beta 0.74"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 3.0,
+      "unit": "Rs bn",
+      "display": "~Rs 3.0bn"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Revenue up, profit flat in the half",
+      "text": "Six months to Sep 2026: revenue Rs 652.6mn (+13%), with July–September up 20% to Rs 386.3mn (Mask & Tide was due to reopen in July after its upgrade; the interim doesn't confirm it). Cost of sales rose 29% and administration 17%, so profit before depreciation fell to Rs 87.0mn (Rs 115.1mn) and the half lost Rs 1.7mn (Rs 0.04 a share) against a Rs 37.0mn profit (Rs 0.80) a year earlier, which included a Rs 12.2mn bargain-purchase gain."
+    },
+    {
+      "title": "2025/26: a good year, slightly lower profit",
+      "text": "Revenue Rs 1.61bn (+10%): rooms +5% on an 8% higher room rate, food and beverage +23%; occupancy 48%. Profit before tax Rs 354mn (Rs 360mn) and after tax Rs 207mn (Rs 233mn), EPS Rs 4.51 (Rs 5.07), as tax rose to Rs 147mn and Mask & Tide lost money while closed for renovation."
+    },
+    {
+      "title": "Mask & Tide bought and rebuilt",
+      "text": "Dream Beach Resort (Hotel J Ambalangoda) was bought for Rs 347.8mn in April 2025 and relaunched as Mask & Tide in December 2025; a second upgrade with more rooms ran from May to July 2026. Borrowings rose from Rs 147mn (March 2025) to Rs 552mn (September 2026)."
+    },
+    {
+      "title": "Cash tighter",
+      "text": "Operating cash was −Rs 42mn in the half after Rs 117mn of tax paid and Rs 67mn less owed to suppliers; overdrafts net of cash reached Rs 305mn. The Rs 3.00 dividend (Rs 138mn) was still paid in July."
+    },
+    {
+      "title": "Health checks",
+      "text": "Piotroski 5/9, Altman Z″ 2.7 (safe), Beneish −1.14 (red zone): the asset-quality signal jumps because other assets went from almost nothing to Rs 12mn (new Oracle software), and leverage rose with the acquisition loan; neither suggests doctored profits."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          -1.7,
+          -2.6,
+          3.82,
+          5.07,
+          4.51,
+          3.67
+        ],
+        "notes": [
+          "Loss year",
+          "Loss year",
+          null,
+          null,
+          "Includes a Rs 12mn bargain-purchase gain",
+          "Trailing, to Sep 2026"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          null,
+          null,
+          6.2,
+          8,
+          6,
+          5.3
+        ],
+        "notes": [
+          "Loss",
+          "Loss",
+          "Profit Rs 175.9mn on average equity (pp. 136–137)",
+          "Company's figure (p. 6)",
+          "Company's figure (p. 6)",
+          "12 months to Sep 2026 (derived.py)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          9.92,
+          11.46,
+          14.46,
+          17.8
+        ],
+        "notes": [
+          "Loss",
+          "Loss",
+          "Company's figure (p. 136)",
+          "Company's figure",
+          "Company's figure",
+          "At Rs 65.40 on trailing EPS"
+        ]
+      },
+      {
+        "id": "revenue",
+        "label": "Revenue",
+        "unit": "Rs bn",
+        "values": [
+          0.43,
+          0.73,
+          1.36,
+          1.46,
+          1.61,
+          1.68
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "12 months to Sep 2026"
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          68.38,
+          60.31,
+          63.7,
+          70.4,
+          71.98,
+          68.94
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "30 Sep 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 68.94",
+      "reading": "The price is about 0.95x NAV, close to the highest since 2017. NAV includes freehold land at fair value (Rs 2.12bn) less Rs 562mn of deferred tax on its revaluation; the buildings are at cost. The NAV-multiple method gives Rs 38–59."
+    },
+    {
+      "method": "Return on equity",
+      "value": "6%",
+      "reading": "2025/26 (8% in 2024/25), against a 15.8% required return. Even the best pre-2019 years earned under 5%."
+    },
+    {
+      "method": "P/E",
+      "value": "17.8x",
+      "reading": "On trailing EPS of Rs 3.67. A business earning 7% on equity with 4% long-run growth justifies about 3.6x."
+    },
+    {
+      "method": "Dividends",
+      "value": "4.6% yield",
+      "reading": "Rs 3.00 a share for two years, 66% of 2025/26 profit and covered 1.8x by cash after upkeep; the model values that stream at about Rs 19 in the base case."
+    },
+    {
+      "method": "DCF",
+      "value": "Rs 21.04 (base)",
+      "reading": "Cash before interest after upkeep of about Rs 266mn a year supports a firm value of about Rs 1.5bn; returns on new capital (7%) below WACC (14.4%) mean growth adds little."
+    },
+    {
+      "method": "Required return",
+      "value": "15.8%",
+      "reading": "Beta 0.74: a hotel business (0.66) relevered for modest debt."
+    }
+  ],
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 37.92,
+      "base": 48.26,
+      "bull": 58.6,
+      "weighted": 47.23,
+      "comment": "NAV Rs 68.94 × 0.55x / 0.70x / 0.85x. The share traded at 0.40–0.91x NAV at March year-ends since 2022 (0.95x now); below recent multiples because ROE is about half the required return."
+    },
+    {
+      "id": "dcf",
+      "name": "Cash-flow DCF (whole company)",
+      "bear": 4.15,
+      "base": 21.04,
+      "bull": 32.42,
+      "weighted": 18.25,
+      "comment": "Start cash Rs 0.19bn / 0.27bn / 0.27bn (2025/26 operating cash plus after-tax interest, less upkeep), growth 2% / 5% / 8% for five years then 3% / 4% / 5%, return on new capital 5% / 7% / 9%, at WACC 15.7% / 14.4% / 13.1%, less net debt Rs 0.53bn. 45% / 67% / 80% of the value comes after year 5 (bull over 75%: it rests on long-run growth)."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (normalised EPS)",
+      "bear": 8.39,
+      "base": 13.44,
+      "bull": 21.51,
+      "weighted": 13.54,
+      "comment": "Normalised EPS Rs 3.00 / 3.70 / 4.50 × justified P/E (long-run ROE 5% / 7% / 9%, growth 3% / 4% / 5%, cost of equity 17.3% / 15.8% / 14.3%), about 2.8–4.8x. Base EPS at the Rs 3.67 run-rate; bear 18% below it because the Chairman expects costs to rise significantly with little revenue upside (Annual Report 2025/26, p. 9)."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend discount model",
+      "bear": 12.43,
+      "base": 18.91,
+      "bull": 27.5,
+      "weighted": 18.68,
+      "comment": "Dividend Rs 2.50 / 3.00 / 3.00 growing 2% / 5% / 8% for five years, then 3% / 4% / 5% with payout 1 − g ÷ ROE, at the cost of equity. Dividend growth is below the 11.9% supported rate."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 9.64,
+      "base": 17.53,
+      "bull": 29.65,
+      "weighted": 17.59,
+      "comment": "NAV Rs 68.94 × (ROE − g) ÷ (cost of equity − g), long-run ROE 5% / 7% / 9%. Book value earning less than the required return is worth less than book."
+    }
+  ],
+  "modelsNote": "Five methods, averaged; DCF, P/E, dividend model and price to book from scripts/valuation.py. Growth check: assumed 2% / 5% / 8% for five years; supported 11.9% (reinvestment rate 185% × return on capital 6.4%), all within the 2-point limit; the supported rate is flattered by the one-off Rs 341mn acquisition, and without it would be about 1.6%, so base and bull lean on dollar room rates, 48% occupancy and Mask & Tide's extra rooms. Cost of debt 11.0% (interest paid ÷ average borrowings), within the house range. Long-run growth (3–5%) is below the 12.24% bond yield and WACC. Ratios outside the usual ranges: none besides ROE (below 15%, so the business test fails).",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 17.3,
+      "base": 15.8,
+      "bull": 14.3
+    },
+    "wacc": {
+      "bear": 15.7,
+      "base": 14.4,
+      "bull": 13.1
+    },
+    "debtWeight": 14.9,
+    "shares": 46.0,
+    "netDebt": 0.526,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.192,
+        "nopat": 0.196,
+        "growth": 2,
+        "longRun": 3,
+        "roc": 5,
+        "maintenance": 0.193
+      },
+      "base": {
+        "start": 0.266,
+        "nopat": 0.196,
+        "growth": 5,
+        "longRun": 4,
+        "roc": 7,
+        "maintenance": 0.119
+      },
+      "bull": {
+        "start": 0.266,
+        "nopat": 0.196,
+        "growth": 8,
+        "longRun": 5,
+        "roc": 9,
+        "maintenance": 0.119
+      },
+      "basis": {
+        "growth": "valuationInputs: Growth check",
+        "roc": "valuationInputs: Return on new capital",
+        "longRun": "valuationInputs: Long-term growth",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 3.0,
+        "roe": 5,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 3.7,
+        "roe": 7,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 4.5,
+        "roe": 9,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: Normalised EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 2.5,
+        "eps": 3.0,
+        "growth": 2,
+        "roe": 5,
+        "longRun": 3
+      },
+      "base": {
+        "dividend": 3.0,
+        "eps": 3.7,
+        "growth": 5,
+        "roe": 7,
+        "longRun": 4
+      },
+      "bull": {
+        "dividend": 3.0,
+        "eps": 4.5,
+        "growth": 8,
+        "roe": 9,
+        "longRun": 5
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "eps": "valuationInputs: Normalised EPS",
+        "growth": "valuationInputs: Dividend growth",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 68.94,
+      "bear": {
+        "roe": 5,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 7,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": "annual.cashBeforeInterest - maintenance.bear",
+      "dcf.base.start": "annual.cashBeforeInterest - maintenance.base",
+      "dcf.bull.start": "annual.cashBeforeInterest - maintenance.bull"
+    }
+  },
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "17.3%",
+        "base": "15.8%",
+        "bull": "14.3%"
+      },
+      {
+        "label": "WACC",
+        "bear": "15.7%",
+        "base": "14.4%",
+        "bull": "13.1%"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "Rs 0.19bn",
+        "base": "Rs 0.27bn",
+        "bull": "Rs 0.27bn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "2% / 3%",
+        "base": "5% / 4%",
+        "bull": "8% / 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "5%",
+        "base": "7%",
+        "bull": "9%"
+      },
+      {
+        "label": "Normalised EPS (2026/27)",
+        "bear": "Rs 3.00",
+        "base": "Rs 3.70",
+        "bull": "Rs 4.50"
+      },
+      {
+        "label": "Dividend next year",
+        "bear": "Rs 2.50",
+        "base": "Rs 3.00",
+        "bull": "Rs 3.00"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "5%",
+        "base": "7%",
+        "bull": "9%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.55x",
+        "base": "0.70x",
+        "bull": "0.85x"
+      }
+    ],
+    "averages": {
+      "bear": 14.51,
+      "base": 23.84,
+      "bull": 33.94
+    },
+    "common": "Cost of equity = 8.24% + 0.74 × (4.2% + 6.08%) = 15.8%, ±1.5 points. WACC weights it 85.1% against the after-tax cost of debt (11.04% × (1 − 41.4%)) at 14.9%. Net debt Rs 0.53bn and 46.0mn shares at 30 Sep 2026. Upkeep capex Rs 0.19bn (2025/26 capex booked, including refurbishment) in bear, Rs 0.12bn (2025/26 depreciation) in base and bull. After-tax operating profit Rs 0.20bn (12 months to Sep 2026)."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Base NAV multiple (bear and bull ±0.15x)",
+    "columnLabel": "Base long-run ROE (bear and bull ±2 points)",
+    "rows": [
+      "0.55x",
+      "0.70x",
+      "0.85x",
+      "1.00x"
+    ],
+    "columns": [
+      "6%",
+      "7%",
+      "9%",
+      "11%"
+    ],
+    "values": [
+      [
+        18.82,
+        20.99,
+        24.63,
+        27.8
+      ],
+      [
+        20.89,
+        23.06,
+        26.7,
+        29.86
+      ],
+      [
+        22.96,
+        25.13,
+        28.77,
+        31.93
+      ],
+      [
+        25.03,
+        27.19,
+        30.84,
+        34.0
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Even valuing the shares at 1.0x NAV and assuming an 11% long-run ROE (above anything in ten years), the fair value is about Rs 34, about half today's price. What would close the gap is a return on equity well into double figures."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 23.06
+      },
+      {
+        "shares": 150,
+        "maxPrice": 19.6
+      },
+      {
+        "shares": 150,
+        "maxPrice": 17.29
+      }
+    ],
+    "averagePrice": 20.29,
+    "totalCost": 10145.5,
+    "note": "About Rs 10,150 in total, against Rs 32,700 at Rs 65.40.",
+    "realism": "Unrealistic. Rs 19.60 is under a third of today's price. The lowest March year-end prices in ten years were Rs 24.00 (2020) and Rs 27.30 (2023), in the worst of COVID and the economic crisis; the low in the last six reported months was Rs 61.00. Only another collapse in tourism would bring these prices."
+  },
+  "changeMyView": {
+    "higher": [
+      "Return on equity above 10% for two years without one-off gains, for instance from Mask & Tide filling its new rooms.",
+      "Occupancy well above 48% with room rates holding, lifting profit before depreciation above Rs 600mn.",
+      "A revaluation of the buildings or a sale of land that shows a much higher NAV, with a plan to use it.",
+      "Borrowings back below Rs 300mn with the dividend kept at Rs 3.00.",
+      "A lower hotel beta from Damodaran's emerging-markets file."
+    ],
+    "lower": [
+      "The second half of 2026/27 not recovering the first half's weakness: costs up 17–29% against revenue up 13%.",
+      "A dividend cut, or a dividend paid on borrowed money.",
+      "Middle East flight disruption hurting the winter season the Chairman is counting on.",
+      "More acquisitions paid with debt at returns below the cost of capital.",
+      "The trade-licence claim (Rs 30.1mn contingent) going against the group."
+    ]
+  },
+  "management": {
+    "asOf": "2026-12-12",
+    "source": "Annual Report 2025/26: Chairman's statement (pp. 8–9), financial review (pp. 14–15), notes (pp. 110, 117, 125); checked against the interims to June and September 2026. Printed page numbers.",
+    "takeaway": "Management is betting on Mask & Tide and upgrades at Jetwing Lighthouse, paid partly with new loans, but warned that 2026/27 costs would rise sharply; the first half bore that out with a small loss.",
+    "said": [
+      {
+        "text": "Group revenue rose 10% to Rs 1.61bn; the company's own profit before tax rose 5% to Rs 369mn, held back by higher taxes and costs.",
+        "ref": "Annual Report 2025/26, p. 8"
+      },
+      {
+        "text": "January and February were very strong; March brought cancellations as Middle East flight disruption hit key markets, and Cyclone Ditwah also caused damage.",
+        "ref": "Annual Report 2025/26, p. 8"
+      },
+      {
+        "text": "Hotel J Unawatuna dipped on weak local demand; Mask & Tide lost money while closed for renovation, as expected.",
+        "ref": "Annual Report 2025/26, p. 8"
+      },
+      {
+        "text": "Expects operating costs to rise significantly with only marginal revenue upside in summer 2026; more hopeful about the winter season.",
+        "ref": "Annual Report 2025/26, p. 9"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Reopen Mask & Tide in July 2026 after further upgrades, with more rooms and better public areas, aiming to be a leading three-star beach hotel on the south coast.",
+        "ref": "Annual Report 2025/26, p. 8"
+      },
+      {
+        "text": "Build a new pool at Jetwing Lighthouse to create a new room category.",
+        "ref": "Annual Report 2025/26, p. 8"
+      },
+      {
+        "text": "Sharpen food and beverage (Nihal's relaunched as Pan Asian, upgraded fine dining).",
+        "ref": "Annual Report 2025/26, p. 8"
+      },
+      {
+        "text": "Position each hotel in a Jetwing brand tier (luxury, premium, select, essentials) to target the right guests and prices.",
+        "ref": "Annual Report 2025/26, p. 9"
+      },
+      {
+        "text": "Roll out further Oracle systems (OPERA Cloud, Simphony, Fusion ERP) for control and efficiency.",
+        "ref": "Annual Report 2025/26, p. 9"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Bought Dream Beach Resort (Pvt) Ltd, owner of Mask & Tide, Ambalangoda.",
+        "amount": "Rs 347.8mn, April 2025",
+        "ref": "Annual Report 2025/26, p. 125"
+      },
+      {
+        "text": "Property, plant and equipment additions, mostly the Mask & Tide refurbishment.",
+        "amount": "Rs 193mn in 2025/26",
+        "ref": "Annual Report 2025/26, pp. 15, 93"
+      },
+      {
+        "text": "Capital spending approved by the Board but not yet contracted.",
+        "amount": "Rs 95.6mn at March 2026",
+        "ref": "Annual Report 2025/26, p. 117"
+      },
+      {
+        "text": "New bank term loans to fund it.",
+        "amount": "Rs 150mn (2025/26) and Rs 100mn (April–September 2026)",
+        "ref": "Annual Report 2025/26, p. 110; Interim to 30 Sep 2026, p. 9"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Mask & Tide to reopen in July 2026 with more rooms.",
+        "result": "July–September revenue rose 20% to Rs 386.3mn and PPE purchases were Rs 130mn in the half; the interim doesn't say whether the hotel reopened on time.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 4, 9"
+      },
+      {
+        "promise": "Operating costs to rise significantly in 2026/27.",
+        "result": "Six months to Sep 2026: cost of sales +29%, administration +17%, against revenue +13%; profit before depreciation down 24%.",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, p. 4"
+      },
+      {
+        "promise": "The Mask & Tide acquisition to support future growth.",
+        "result": "Group revenue +13% in the half, but profit fell from Rs 37.0mn to a Rs 1.7mn loss; one season is too early to judge.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 4"
+      },
+      {
+        "promise": "Stronger winter-season demand if aviation stabilises.",
+        "result": "October–March results not yet out.",
+        "status": "too-early",
+        "ref": "Annual Report 2025/26, p. 9"
+      },
+      {
+        "promise": "New pool and room category at Jetwing Lighthouse.",
+        "result": "No progress reported in the interims.",
+        "status": "too-early",
+        "ref": "Annual Report 2025/26, p. 8"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, p. 14 (top 20, public holding, directors); 30 June list from the Interim to 30 Jun 2026, p. 13. The September report is a scan; names and figures were read from the page image.",
+    "takeaway": "Jetwing companies hold 44.4% and the Cooray family directors a further 6.9%, so the Jetwing group controls the company; Mercantile Investments (16.8%), Suhada Gas Distributors (10.8%, bought in 2025/26) and the EPF (10.0%) are the other big holders. Nothing moved in the September quarter apart from a 1,404-share sale.",
+    "groups": [
+      {
+        "name": "Jetwing companies",
+        "pct": 44.37
+      },
+      {
+        "name": "Mercantile Investments and Finance PLC",
+        "pct": 16.82
+      },
+      {
+        "name": "Suhada Gas Distributors",
+        "pct": 10.81
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "pct": 10.0
+      },
+      {
+        "name": "Cooray family (directors)",
+        "pct": 6.87
+      },
+      {
+        "name": "Others",
+        "pct": 11.13
+      }
+    ],
+    "publicFloat": 19.9,
+    "publicHolders": 1621,
+    "publicHoldersPrev": 1590,
+    "directors": [
+      {
+        "name": "N.T.M.S. Cooray",
+        "shares": 1395695
+      },
+      {
+        "name": "N.J.H.M. Cooray (Chairman)",
+        "shares": 1354695
+      },
+      {
+        "name": "M.P.D. Cooray",
+        "shares": 400000
+      },
+      {
+        "name": "N.J.D.M. Cooray",
+        "shares": 10000
+      },
+      {
+        "name": "C.S.R.S. Anthony",
+        "shares": 1000
+      }
+    ],
+    "top": [
+      {
+        "name": "JETWING HOTELS MANAGEMENT SERVICES (PVT) LTD",
+        "shares": 18970440,
+        "pct": 41.24,
+        "change": 0,
+        "new": false,
+        "note": "Jetwing group (managing agent's group)"
+      },
+      {
+        "name": "MERCANTILE INVESTMENTS AND FINANCE PLC",
+        "shares": 7736677,
+        "pct": 16.82,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "SUHADA GAS DISTRIBUTORS (PVT) LTD",
+        "shares": 4973042,
+        "pct": 10.81,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "EMPLOYEE'S PROVIDENT FUND",
+        "shares": 4600000,
+        "pct": 10.0,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MISS NAWALAGE THERESE MANOURI SHIROMAL COORAY",
+        "shares": 1395695,
+        "pct": 3.03,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. NAWALAGE JOSEPH HIRAN MAHINDA COORAY",
+        "shares": 1354695,
+        "pct": 2.94,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "FERN HOLDINGS (PRIVATE) LIMITED",
+        "shares": 971960,
+        "pct": 2.11,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "JETWING TRAVELS (PVT) LTD",
+        "shares": 840200,
+        "pct": 1.83,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "J.B. COCOSHELL (PVT) LTD",
+        "shares": 752955,
+        "pct": 1.64,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "JETWING ECO HOLIDAYS (PVT) LTD",
+        "shares": 595984,
+        "pct": 1.3,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "THE NUWARA ELIYA HOTELS COMPANY PLC",
+        "shares": 520123,
+        "pct": 1.13,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. MUTUTANTRIGE PARAKRAMA DEVAKA COORAY",
+        "shares": 400000,
+        "pct": 0.87,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. DEREK JOSEPH DE SILVA WIJEYERATNE",
+        "shares": 347200,
+        "pct": 0.75,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. IVAN ARLEN RANDOLPH PERERA",
+        "shares": 100000,
+        "pct": 0.22,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. SUNIL MENDIS",
+        "shares": 100000,
+        "pct": 0.22,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "SAMPATH BANK PLC/MR. ABISHEK SITHAMPALAM",
+        "shares": 96296,
+        "pct": 0.21,
+        "change": -1404,
+        "new": false
+      },
+      {
+        "name": "UNION INVESTMENTS (PRIVATE) LIMITED",
+        "shares": 90000,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "DPMC ASSETLINE HOLDINGS (PVT) LTD ACCOUNT NO. 01",
+        "shares": 64283,
+        "pct": 0.14,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "SAMPATH BANK PLC/ANDARADENIYA ESTATE PRIVATE LIMITED",
+        "shares": 64000,
+        "pct": 0.14,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "SAMPATH BANK PLC/A.SITHAMPALAM",
+        "shares": 60700,
+        "pct": 0.13,
+        "change": null,
+        "new": true,
+        "note": "Same 60,700 shares as 'MR. ARUNASALAM SITHAMPALAM' in the June list, now shown through a Sampath Bank account; probably the same holder, but not stated"
+      }
+    ],
+    "gone": [
+      {
+        "name": "MR. ARUNASALAM SITHAMPALAM",
+        "prevShares": 60700
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "This is analysis, not personal financial advice. Figures come from the company's published reports; check the latest price and announcements before buying."
+  },
+  "fullText": "Summary: The Lighthouse Hotel PLC (LHL.N0000) owns Jetwing Lighthouse (85 rooms, Galle) and Jetwing Kurulubedda (6 rooms, inland from Galle), and through subsidiaries Hotel J Unawatuna (31 rooms and 22 dorm beds) and, since April 2025, Mask & Tide in Ambalangoda. Jetwing Hotels runs the hotels for a fee (Rs 89.5mn in 2025/26), and Jetwing companies own 44.4%. 2025/26 profit was Rs 207mn (Rs 4.51 a share), the six months to September 2026 a Rs 1.7mn loss. At about Rs 65.40 the share is 0.95x its NAV of Rs 68.94 and 17.8x trailing earnings, with a 4.6% dividend yield. Against the site's 15.8% required return, the five methods value it at about Rs 23; I'd buy only at up to about Rs 19.60 and treat under Rs 17.30 as a strong buy. Category 3: avoid for now (2 of 4 business tests).\n\nPrice and key figures\nPrice: about Rs 65.40, a web quote for 19 Nov 2026 (Halo Technologies); the CSE close wasn't available to this run, so please check it live. The last trade on 30 Sep 2026 was Rs 62.10; it traded Rs 61.00–84.00 in April–September 2026 and Rs 57.00–98.00 in 2025/26.\nSix months to 30 September 2026 (group, unaudited): revenue Rs 652.6mn (+13%); July–September Rs 386.3mn (+20%), April–June Rs 266.4mn (+4%). Cost of sales +29% and administration +17%, so profit before depreciation fell to Rs 87.0mn (Rs 115.1mn). Depreciation Rs 62.1mn, finance cost Rs 16.5mn (Rs 11.6mn). Profit before tax Rs 9.6mn (Rs 58.3mn, including a Rs 12.2mn bargain-purchase gain); tax Rs 11.4mn; loss Rs 1.7mn, Rs 0.04 a share (profit Rs 0.80). April–June lost Rs 0.56 a share; July–September earned Rs 0.52 (Rs 0.65).\nYear to March 2026 (audited): revenue Rs 1.61bn (+10%): rooms Rs 904mn (+5%, room rate +8%), food and beverage Rs 517mn (+23%), other Rs 189mn. Occupancy 48%; 70% of guests foreign. Profit before depreciation Rs 487mn (Rs 471mn); depreciation Rs 121mn; finance cost Rs 25mn; profit before tax Rs 354mn (Rs 360mn); tax Rs 147mn (41%: 30% current tax plus deferred tax); profit Rs 207mn (Rs 233mn), EPS Rs 4.51 (Rs 5.07). (The June interim reprints the year as Rs 208.0mn and EPS Rs 4.52, with tax Rs 146.0mn; the audited figures are used here.)\nTrailing 12 months: EPS Rs 3.67 (Rs 4.51 − Rs 0.80 + Rs −0.04); return on equity 5.3%.\nTen years: profit of Rs 103–137mn a year in 2016/17–2018/19, losses from 2019/20 to 2022/23 (Easter attacks, COVID, the economic crisis), then Rs 176mn, Rs 233mn and Rs 207mn. Return on equity has stayed under 10% throughout.\nBalance sheet (30 Sep 2026): equity Rs 3.17bn, NAV Rs 68.94 a share (Rs 71.98 in March). Property, plant and equipment Rs 4.47bn, with freehold land at fair value (Rs 2.12bn in March) and buildings at cost; deferred tax Rs 690mn, Rs 562mn of it on the land revaluation. Borrowings Rs 552mn (term loans and overdrafts), cash Rs 26mn: net debt Rs 526mn, 0.17x equity. No lease liabilities. Current liabilities exceed current assets (Rs 646mn against Rs 228mn).\nCash: 2025/26 operating cash Rs 370mn; capex Rs 204mn (PPE Rs 193mn, software Rs 11mn); the acquisition Rs 341mn; dividends Rs 138mn; net new borrowing Rs 70mn. Six months to September 2026: operating cash −Rs 42mn (after Rs 117mn of tax paid), PPE Rs 130mn, new loan Rs 100mn, dividend Rs 138mn.\n\nBusiness tests (2 of 4: weak)\nReturn on equity: fail. 6% in 2025/26 and 8% in 2024/25; under 10% in every year of the ten-year summary.\nDebt: pass. Net debt Rs 526mn, 0.17x equity, though it has risen from Rs 92mn in March 2025.\nSteady profit: fail. Losses in 2019/20–2022/23; a small loss in the latest half.\nCash: pass. Operating cash comfortably above profit in 2024/25 and 2025/26, and cash after upkeep covered the dividend 1.8 times.\nHealth checks (scripts/scores.py, 2025/26): Piotroski 5 of 9 (amber); Altman Z″ 2.7 (safe); Beneish M −1.14 (red zone). The Beneish warning comes from asset quality (other assets grew from Rs 2.3mn to Rs 11.8mn, mostly new Oracle software, so the ratio jumps on a near-zero base) and leverage (liabilities rose with the acquisition loan and its deferred tax). Receivables, margins and accruals look normal; I don't read it as a sign of doctored profits.\n\nRequired return\nBeta 0.74 (provisional): Damodaran's hotel unlevered beta 0.66, relevered for net debt of 0.175x market value. Cost of equity 8.24% + 0.74 × (4.2% + 6.08%) = 15.8% (bear 17.3%, bull 14.3%). Cost of debt 11.0% (interest paid ÷ average borrowings); WACC 14.4% (bear 15.7%, bull 13.1%).\n\nGrowth, capex and reinvestment\nCapex booked Rs 193mn against depreciation of Rs 119mn in 2025/26; with the Rs 341mn acquisition, reinvestment was 185% of after-tax operating profit, and at a 6.4% return on capital that supports 11.9% growth. Without the acquisition it would be about 1.6%. The year's high capex was mostly growth (the Mask & Tide rebuild), judged on its return, which so far is negative. The calculator warns that net debt rose by more than half the year's capex: the spending was largely borrowed. Assumed growth: 2% / 5% / 8% for five years, then 3% / 4% / 5%.\n\nValuation (Rs a share: bear / base / bull → weighted)\nNAV multiple (0.55x / 0.70x / 0.85x of Rs 68.94): 37.92 / 48.26 / 58.60 → 47.23.\nWhole-company DCF: 4.15 / 21.04 / 32.42 → 18.25. Start cash Rs 0.19bn / 0.27bn / 0.27bn, return on new capital 5% / 7% / 9%, WACC 15.7% / 14.4% / 13.1%, less net debt Rs 0.53bn; 45% / 67% / 80% of the value comes after year 5.\nP/E on normalised EPS (Rs 3.00 / 3.70 / 4.50, justified P/E about 2.8–4.8x): 8.39 / 13.44 / 21.51 → 13.54.\nDividend model (Rs 2.50 / 3.00 / 3.00): 12.43 / 18.91 / 27.50 → 18.68.\nJustified price to book (long-run ROE 5% / 7% / 9%): 9.64 / 17.53 / 29.65 → 17.59.\nAverage of the methods: bear 14.51, base 23.84, bull 33.94; weighted 30/50/20: fair value Rs 23.06. Buy price (15% below) Rs 19.60; strong buy (25% below) Rs 17.29.\nSensitivity: even at 1.0x NAV and an 11% long-run ROE, the fair value is about Rs 34.\n\nBuy plan (500 shares)\n200 shares up to Rs 23.06, 150 up to Rs 19.60, 150 up to Rs 17.29: average Rs 20.29, about Rs 10,150. Unrealistic: the price hasn't been near these levels since March 2020 (Rs 24.00) and March 2023 (Rs 27.30).\n\nManagement and plans\nMask & Tide was rebuilt and relaunched in December 2025, closed again for upgrades from May 2026 and due to reopen in July 2026 with more rooms; a new pool and room category are planned at Jetwing Lighthouse. The Chairman warned that 2026/27 costs would rise significantly with little revenue upside in summer, and the first half bore that out. Capex approved but not contracted: Rs 95.6mn.\n\nShareholders\nJetwing companies 44.4%, Mercantile Investments and Finance 16.8%, Suhada Gas Distributors 10.8% (new in 2025/26), EPF 10.0%, Cooray family directors 6.9%. Public float 19.9% (1,621 holders); the share trades thinly (145,608 shares in six months).\n\nWhat would change the view\nHigher: ROE above 10% for two years; occupancy well above 48%; borrowings back under Rs 300mn with the dividend intact. Lower: no second-half recovery; a dividend cut or a dividend paid from borrowing; more debt-funded acquisitions.\n\nUncertain or not found: a current CSE closing price (web quote used); Damodaran's emerging-markets hotel beta (global figure used); 2024/25 capex booked (the earlier annual report wasn't read); whether Mask & Tide reopened on time; room nights and room rate in rupees by hotel (not printed)."
+}

@@ -10,6 +10,9 @@ Definitions (amounts in Rs bn unless the figure is per share or %):
                        + purchaseBiological (plantations' field development, when printed)
   netDebt            = borrowings + leaseLiabilities − cash                         (CLAUDE.md)
   taxRate            = incomeTax ÷ profitBeforeTax × 100
+  operatingProfit    = profitBeforeDepreciation − depreciationAmortisation, only when the income
+                       statement prints no operating profit line but a "profit from operations before
+                       depreciation" line and then depreciation (e.g. Jetwing hotels); a printed line wins
   ebitda             = operatingProfit + depreciationAmortisation (else + depreciation)
   freeCashFlow       = operatingCashFlow − capexPaid − leasePrincipal
   cashBeforeInterest = operatingCashFlow + interestPaid × (1 − tax rate of the latest annual period;
@@ -91,6 +94,10 @@ class Record:
         v = self.raw(p, key)
         if v is not None and key not in WORKED_OUT:
             return v
+        if key == "operatingProfit":
+            # some statements print profit from operations before depreciation, then depreciation
+            pbd, da = self.raw(p, "profitBeforeDepreciation"), self.get(p, "depreciationAmortisation")
+            return pbd - da if None not in (pbd, da) else None
         if key == "capexPaid":
             a, b = self.raw(p, "purchasePPE"), self.raw(p, "purchaseIntangibles")
             c = self.raw(p, "purchaseBiological") or 0.0   # plantations: field development (bearer plants)
@@ -111,7 +118,7 @@ class Record:
             t, pbt = self.raw(p, "incomeTax"), self.raw(p, "profitBeforeTax")
             return t / pbt * 100 if None not in (t, pbt) and pbt else None
         if key == "ebitda":
-            op = self.raw(p, "operatingProfit")
+            op = self.get(p, "operatingProfit")
             da = self.raw(p, "depreciationAmortisation")
             da = da if da is not None else self.raw(p, "depreciation")
             return op + da if None not in (op, da) else v
@@ -271,6 +278,11 @@ def augment(record):
     rec = Record(out)
     for p in rec.periods:
         figs = p.setdefault("figures", {})
+        if "operatingProfit" not in figs:
+            v = rec.get(p, "operatingProfit")
+            if v is not None:
+                figs["operatingProfit"] = {"value": round(v, 6), "unit": "Rs bn",
+                                           "source": "derived.py (operatingProfit: profit before depreciation less depreciation)"}
         for key in WORKED_OUT[:-1]:
             if key in figs and key not in ("capexPaid",):
                 continue
