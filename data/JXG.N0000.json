@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "ticker": "JXG.N0000",
+  "analysisDate": "2026-12-12",
+  "company": {
+    "name": "Janashakthi PLC",
+    "sector": "Diversified financials (life insurance, primary dealing and investment banking, finance)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "JXG.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Year to 31 March 2026",
+    "periodEnd": "2026-03-31",
+    "audited": true,
+    "sources": [
+      "Annual Report 2025/26 (audited; published 9 December 2026, the first as a listed company)"
+    ]
+  },
+  "price": {
+    "value": 9.6,
+    "date": "2026-11-17",
+    "source": "Web: Financial Chronicle (srilankachronicle.com) report of 17 Nov 2026, seen through web search",
+    "note": "The share isn't yet in the site's price file and the CSE couldn't be reached from this run; the next site build replaces this with the latest CSE close. IPO price Rs 10.00 (April 2026); closed Rs 13.70 on its first day (Daily FT); Rs 10.00 at the end of September 2026 (EconomyNext). No trading range is printed in the annual report, as the shares listed after the year end."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A holding company whose subsidiaries are worth more than its own share, but whose own returns are poor and debt is heavy",
+    "text": "Janashakthi PLC (JXG) is the holding company of the Schaffter family's financial group. It owns 77.58% of Janashakthi Insurance (JINS, life insurance), 76.57% of First Capital Holdings (CFVF, the largest primary dealer, stockbroking and unit trusts) and 93.44% of Janashakthi Finance (BFN, leasing and gold loans). It listed through a Rs 5bn IPO at Rs 10 a share in April 2026 (500mn new shares, 2,300mn in all).\n\nIn 2025/26 profit to shareholders fell 76% to Rs 648mn (Rs 0.28 a share on today's 2,300mn shares; the printed EPS of Rs 0.70 uses a weighted 925mn shares). The year before, Rs 2,676mn (restated down from Rs 3,155mn), was lifted by bond gains after the debt restructuring. The holding company itself owed Rs 17.4bn and paid Rs 2.3bn of interest, which ate most of the Rs 4.2bn its subsidiaries paid up. Return on equity was 6.4%, and the accounts were late and restated.\n\nAt Rs 9.60 the share is 1.45x book after the IPO (Rs 6.62). The stakes at today's market prices, less the holding company's debt, come to about Rs 13.30 a share, so the market already takes off about 28%. But this site's own fair values for JINS and First Capital are well below their market prices, and on the group's own earnings the share needs a long-run ROE of about 22.5% to be worth Rs 9.60. Four methods put fair value at **Rs 4.13**, so the share is more than twice its value: overpriced. Buy at up to **Rs 3.51**, strong buy under **Rs 3.10**. It fails all four business tests, so it's \"avoid for now\". It would be worth more if First Capital's bond income recovers, the IPO money buys a profitable insurer at a fair price, and the holding company's debt comes down."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 0,
+    "outOf": 4,
+    "reason": "Returns are low and swing with bond prices, the holding company borrows heavily, and almost none of the subsidiaries' cash reached shareholders in 2025/26.",
+    "assessed": "2026-12-12",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "28% then 6%",
+        "note": "Owners' ROE (worked out on average equity): 27.9% in 2024/25 (restated; lifted by Rs 3.5bn of bond gains after the debt restructuring) and 6.4% in 2025/26. Only two audited years are published. After the IPO, book value is 49% bigger, so the same profit is a lower return."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity (holding company)",
+        "pass": false,
+        "value": "1.67x at March 2026; about 0.83x after the IPO",
+        "note": "Holding company borrowings Rs 15.35bn + debentures Rs 2.03bn + overdraft Rs 0.51bn − cash Rs 0.78bn = Rs 17.10bn against Rs 10.23bn of equity (p. 94; worked out). The IPO brings Rs 4.48bn more cash and Rs 5bn of equity (about 0.83x), but Rs 3.5bn of it is earmarked for buying businesses (an Rs 5.2bn insurer deal was signed), which would take it back near 1x. Group borrowings excluding repos and deposits are Rs 47.4bn net of cash, 3x total equity; repos (Rs 44.1bn) fund the primary dealer's bonds, which is normal for a dealer."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Profit down 76%; prior year restated",
+        "note": "Profit to shareholders Rs 2,676mn (2024/25, restated from Rs 3,155mn) then Rs 648mn (2025/26). First Capital's result swings with bond prices: fair value gains of Rs 3.5bn in 2024/25 became a Rs 0.5bn loss. No five-year record is published, and both earlier years were restated for errors (note 65)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "No dividend in 2025/26",
+        "note": "Subsidiaries paid the holding company Rs 4.17bn (Rs 5.16bn a year earlier) against its Rs 2.93bn share of their profit, but it paid Rs 2.30bn of interest and its own operating cash flow was −Rs 6.05bn. No dividend to shareholders in 2025/26; Rs 1.94bn was paid in 2024/25, before the listing (p. 103)."
+      }
+    ]
+  },
+  "valuation": {
+    "fairValue": 4.13,
+    "buyPrice": 3.51,
+    "strongBuyPrice": 3.1,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 6.62,
+    "note": "Fair value weights each method's bear/base/bull 30/50/20 and averages four: a sum of the parts of the listed stakes (by hand) and justified P/B, justified P/E and residual income (scripts/valuation.py, cost of equity 17.4%). NAV is pro forma: owners' equity Rs 10.23bn at March 2026 plus the Rs 5bn IPO, over 2,300mn shares (issue costs not stated). No DCF: a group of an insurer, a dealer and a lender is valued on its equity."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "none for 2025/26",
+    "source": "Annual Report 2025/26, statement of cash flows (p. 103)",
+    "note": "No dividend paid or declared for 2025/26. Rs 1,940mn was paid in 2024/25, while the company was unlisted (no per-share figure printed)."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share (after IPO)",
+      "value": 6.62,
+      "unit": "Rs",
+      "note": "Pro forma: Rs 10.23bn + Rs 5bn IPO over 2,300mn shares (worked out); Rs 5.68 on 1,800mn shares at March 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.45,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 34.1,
+      "unit": "x",
+      "note": "Rs 9.60 ÷ Rs 0.28 (2025/26 profit to shareholders over 2,300mn shares, worked out); 13.7x on the printed EPS of Rs 0.70"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 6.4,
+      "unit": "%",
+      "note": "2025/26, on average owners' equity (worked out); 27.9% in 2024/25"
+    },
+    {
+      "id": "lookThrough",
+      "label": "Look-through value of stakes",
+      "value": 13.32,
+      "unit": "Rs",
+      "note": "Listed stakes at market (JINS Rs 37.00, CFVF Rs 42.50 on 11 Dec 2026; BFN at its 31 March value) less holding-company net liabilities after the IPO, per share (worked out)"
+    },
+    {
+      "id": "gearing",
+      "label": "Holding company net debt to equity",
+      "value": 1.67,
+      "unit": "x",
+      "note": "March 2026; about 0.83x after the IPO cash (worked out)"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 0,
+      "unit": "%",
+      "note": "No dividend for 2025/26"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 22.08,
+      "unit": "Rs bn",
+      "note": "2,300mn shares × Rs 9.60"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Profit down 76% after a bond-driven year",
+      "text": "Profit to shareholders Rs 648mn (Rs 2,676mn restated in 2024/25). First Capital swung from Rs 3.5bn of fair value gains to a Rs 0.5bn loss; its segment profit fell to Rs 1.02bn from Rs 4.60bn."
+    },
+    {
+      "title": "Insurance carried the year",
+      "text": "Janashakthi Insurance's segment made Rs 2.18bn after tax (Rs 3.18bn a year earlier). Its own year to December 2025: premiums up 31% to Rs 8.6bn, profit above Rs 3.4bn, capital adequacy 284% (CEO's review, p. 32)."
+    },
+    {
+      "title": "The holding company's interest bill",
+      "text": "The holding company paid Rs 2.30bn of interest on about Rs 17.4bn of debt; its own segment lost Rs 1.52bn. Subsidiaries paid it Rs 4.17bn of dividends."
+    },
+    {
+      "title": "Rs 5bn IPO after the year end",
+      "text": "500mn shares at Rs 10, listed 29 April 2026: Rs 3.5bn for general insurance, microfinance and finance, Rs 1bn to repay debt, Rs 0.5bn overseas. In August it agreed to buy Continental Insurance Lanka from Melstacorp for Rs 5.2bn, subject to approval."
+    },
+    {
+      "title": "Late and restated accounts",
+      "text": "Signed only on 16 November 2026, after Janashakthi Finance found errors in its own books. 2024/25 profit to shareholders was cut by Rs 480mn and March 2025 total equity by Rs 1.42bn."
+    },
+    {
+      "title": "EPS printed on the wrong share count",
+      "text": "The printed EPS of Rs 0.70 divides by a weighted 925mn shares, though the 2.84-for-1 subdivision gave 1,800mn shares and isn't applied to the comparative. On 1,800mn shares it's about Rs 0.36; on today's 2,300mn, Rs 0.28."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2024/25",
+      "2025/26"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS (on 2,300mn shares)",
+        "unit": "Rs",
+        "values": [
+          1.16,
+          0.28
+        ],
+        "notes": [
+          "Rs 2,676mn ÷ 2,300mn, worked out; printed Rs 4.22 on 634mn pre-split shares",
+          "Rs 648mn ÷ 2,300mn, worked out; printed Rs 0.70"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          27.9,
+          6.4
+        ],
+        "notes": [
+          "Restated; average owners' equity, worked out",
+          "Worked out"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year-end)",
+        "unit": "x",
+        "values": [
+          null,
+          null
+        ],
+        "notes": [
+          "Not listed",
+          "Not listed until April 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 6.62",
+      "reading": "Pro forma after the IPO; 1.45x at Rs 9.60. Subsidiaries are carried at their book value, which is well below their market value."
+    },
+    {
+      "method": "Sum of the parts",
+      "value": "Rs 6.41–11.73",
+      "reading": "Rs 13.32 with the stakes at market and no discount; Rs 6.41 at this site's own fair values for JINS and First Capital. Weighted Rs 8.95."
+    },
+    {
+      "method": "Return on equity",
+      "value": "6.4% to 27.9%",
+      "reading": "Two very different years; base case 12% through the cycle on the larger post-IPO book."
+    },
+    {
+      "method": "P/E",
+      "value": "34x trailing",
+      "reading": "On today's share count; the next year starts low because First Capital's bond book is volatile and the IPO money hasn't been put to work."
+    },
+    {
+      "method": "Dividends",
+      "value": "None",
+      "reading": "No dividend for 2025/26 and no stated policy; not modelled. Residual income assumes 30% paid out."
+    },
+    {
+      "method": "Residual income",
+      "value": "Rs 2.52",
+      "reading": "Book plus returns above the 17.4% required return; the ROE has to rise from 6.4% just to reach it."
+    }
+  ],
+  "models": [
+    {
+      "id": "sotp",
+      "name": "Sum of the parts (look-through)",
+      "bear": 6.41,
+      "base": 9.36,
+      "bull": 11.73,
+      "weighted": 8.95,
+      "comment": "By hand. Stakes: JINS 504.4mn shares, CFVF 235.0mn, BFN 196.0mn (p. 138), less holding-company net liabilities of Rs 5.82bn after the IPO (other assets Rs 8.10bn, liabilities Rs 18.40bn excluding IPO money pending allotment, plus Rs 4.48bn of IPO cash still to come). Bear: JINS and CFVF at this site's own fair values (Rs 16.06, Rs 19.82), BFN at its 31 March value (Rs 7.80bn). Base: all at market (JINS Rs 37.00, CFVF Rs 42.50 on 11 Dec 2026; BFN at 31 March) less a 25% holding discount; bull 10% discount. No discount gives Rs 13.32."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 1.91,
+      "base": 3.48,
+      "bull": 6.69,
+      "weighted": 3.65,
+      "comment": "Book Rs 6.62 × (ROE − growth) ÷ (cost of equity − growth): long-run ROE 9% / 12% / 16%, growth 5% / 6% / 7%, cost of equity 18.9% / 17.4% / 15.9%."
+    },
+    {
+      "id": "pe",
+      "name": "Justified P/E",
+      "bear": 0.16,
+      "base": 1.32,
+      "bull": 3.48,
+      "weighted": 1.4,
+      "comment": "2026/27 EPS Rs 0.05 / 0.30 / 0.55 at the justified forward P/E (1 − g ÷ ROE) ÷ (cost of equity − g). Base sits above Rs 0.28, the 2025/26 profit on 2,300mn shares; the calculator's run-rate (Rs 0.70) uses the printed EPS, which divides by a weighted 925mn shares, so it overstates. Bear allows for First Capital's bond losses continuing (press reports of a September-quarter loss weren't checked against a report)."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 1.35,
+      "base": 2.34,
+      "bull": 4.72,
+      "weighted": 2.52,
+      "comment": "Book Rs 6.62; ROE moves from 6.4% (2025/26) to 9% / 12% / 16% over ten years, 30% paid out, then excess returns grow at 5% / 6% / 7%. Below book because the ROE stays under the 17.4% required return in all but the bull case."
+    }
+  ],
+  "modelsNote": "A holding company of financial businesses, so it's valued on equity: a sum of the parts of the listed stakes by hand, and justified P/B, justified P/E and residual income from scripts/valuation.py at the 17.4% cost of equity. No DCF and no dividend model (no dividend for 2025/26 and no stated policy). Growth check: all of 2025/26's profit kept × 6.6% ROE supports 6.6% growth; the 5% / 6% / 7% long-run growth is within 2 points of it and below the 12.24% bond yield. Ratio check (docs/ratio-ranges.md): beta 0.89 and cost of equity 17.4% in range; ROE below 15% explained above. Base EPS is far below the calculator's Rs 0.70 run-rate only because the printed EPS uses a weighted 925mn shares; on 2,300mn shares 2025/26 earned Rs 0.28. The two kinds of method disagree: the sum of the parts uses the market's prices for the subsidiaries, the other three the group's own returns.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "18.9%",
+        "base": "17.4%",
+        "bull": "15.9%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "12%",
+        "bull": "16%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "5%",
+        "base": "6%",
+        "bull": "7%"
+      },
+      {
+        "label": "2026/27 EPS",
+        "bear": "Rs 0.05",
+        "base": "Rs 0.30",
+        "bull": "Rs 0.55"
+      },
+      {
+        "label": "Subsidiaries in the sum of the parts",
+        "bear": "Site fair values (JINS, CFVF)",
+        "base": "Market less 25%",
+        "bull": "Market less 10%"
+      },
+      {
+        "label": "Payout (residual income)",
+        "bear": "30%",
+        "base": "30%",
+        "bull": "30%"
+      }
+    ],
+    "averages": {
+      "bear": 2.46,
+      "base": 4.13,
+      "bull": 6.66
+    },
+    "common": "Risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 0.89 × (4.2% + 6.08% country premium) = 17.4%. Book Rs 6.62 a share after the IPO; 2,300mn shares; group figures attributable to shareholders."
+  },
+  "sensitivity": {
+    "title": "Justified price to book, Rs per share",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "15.9%",
+      "17.4%",
+      "18.9%"
+    ],
+    "columns": [
+      "9%",
+      "12%",
+      "16%"
+    ],
+    "values": [
+      [
+        2.01,
+        4.01,
+        6.69
+      ],
+      [
+        1.74,
+        3.48,
+        5.81
+      ],
+      [
+        1.54,
+        3.08,
+        5.13
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Growth 6% throughout. Rs 9.60 needs a long-run ROE of about 22.5% at a 17.4% cost of equity, above every year but the bond-gain year 2024/25."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 4.13
+      },
+      {
+        "shares": 150,
+        "maxPrice": 3.51
+      },
+      {
+        "shares": 150,
+        "maxPrice": 3.1
+      }
+    ],
+    "averagePrice": 3.64,
+    "totalCost": 1817.5,
+    "note": "About Rs 1,820 in total, against Rs 4,800 at Rs 9.60.",
+    "realism": "Unrealistic for now: Rs 3.51 is about 63% below Rs 9.60 and far below the Rs 10 IPO price; the share has traded only since April 2026, and the lowest level found was about Rs 9.50 (October–November 2026). It would take continued losses at First Capital or a broad sell-off. Don't chase it; the sum of the parts suggests the share holds up better than the earnings methods say."
+  },
+  "changeMyView": {
+    "higher": [
+      "First Capital back to Rs 3bn+ a year after tax as bond yields fall, without new holding-company borrowing.",
+      "Holding-company debt cut well below Rs 12bn and interest below Rs 1.2bn a year.",
+      "An insurer (Continental or another) bought at or below book and adding profit in its first year.",
+      "A stated dividend policy and a first dividend as a listed company.",
+      "Two years of group ROE above 15% on the post-IPO book."
+    ],
+    "lower": [
+      "More losses at First Capital (press reports a loss in the September 2026 quarter).",
+      "IPO money spent on acquisitions at high prices, or funded with new debt.",
+      "Further restatements or late accounts.",
+      "JINS or CFVF share prices falling towards this site's fair values, which would cut the look-through value to about Rs 6.40."
+    ]
+  },
+  "notes": {
+    "disclaimer": "This is analysis, not personal financial advice. Figures come from the company's published reports; check them before acting."
+  },
+  "requiredReturn": {
+    "beta": 0.89,
+    "betaBasis": "Provisional. Holding company of three financial subsidiaries, weighted by the quoted value of each stake at 31 March 2026: Janashakthi Insurance 51.5% (Damodaran Insurance (Life) 0.80), First Capital 29.8% (Brokerage & Investment Banking 0.98), Janashakthi Finance 18.7% (Financial Svcs. Non-bank 0.97); levered sector betas, not relevered (financial companies). No local 5-year beta: listed only since April 2026. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 18.9,
+      "base": 17.4,
+      "bull": 15.9
+    },
+    "costOfDebt": null,
+    "wacc": null,
+    "debtWeight": null,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran's January 2026 global sector betas (web-search extracts used across this site), weighted by stake values, Annual Report 2025/26 pp. 137–138"
+    ],
+    "note": "Cost of equity = 8.24% + 0.89 × (4.2% + 6.08%) = 17.4%; bear +1.5, bull −1.5 points. No WACC: valued on equity as a financial group. The holding company's own debt isn't in the beta (financial-company rule), one reason the bear case uses 18.9%."
+  },
+  "management": {
+    "asOf": "2026-12-12",
+    "source": "Annual Report 2025/26: Group Chairman's message (pp. 26–29), Group CEO's review (pp. 30–33), IPO pages (p. 14) and events after the year (note 59, p. 207)",
+    "takeaway": "Management wants to grow by buying into general insurance and microfinance with the IPO money, but the holding company first has to bring down its debt, and the accounts came out late and restated.",
+    "said": [
+      {
+        "text": "Revenue up 21% to Rs 29.9bn; profit after tax down to Rs 1.59bn from Rs 4.69bn, mainly losses in First Capital's fixed income portfolio",
+        "ref": "p. 28"
+      },
+      {
+        "text": "The fall reflects the end of the exceptional gains from the debt restructuring in 2024/25",
+        "ref": "p. 30"
+      },
+      {
+        "text": "Janashakthi Insurance: premiums up 31% to Rs 8.6bn, profit above Rs 3.4bn, capital adequacy 284%",
+        "ref": "p. 32"
+      },
+      {
+        "text": "First Capital: largest of five primary dealers, about 5% of stockbroking, about 10,000 new clients; profit before tax down 47% to Rs 3.55bn",
+        "ref": "p. 32"
+      },
+      {
+        "text": "The report is late (Janashakthi Finance's audit issues and extra audit care in the first listed year); they don't expect it to recur",
+        "ref": "p. 26"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Use the IPO money to re-enter general insurance and enter microfinance and wider non-bank finance",
+        "ref": "pp. 28, 33"
+      },
+      {
+        "text": "Expand regionally, in South Asia and selected African markets",
+        "ref": "p. 28"
+      },
+      {
+        "text": "Reduce and optimise holding-company debt before the next phase of expansion",
+        "ref": "pp. 28–29"
+      },
+      {
+        "text": "Review pricing and funding for inflation and rupee pressure; tighten fraud controls and cyber security",
+        "ref": "p. 28"
+      },
+      {
+        "text": "Keep acquisitions as a main growth pillar, brownfield and greenfield",
+        "ref": "pp. 30, 32"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Expansion into general insurance, microfinance and non-bank finance",
+        "amount": "Rs 3.5bn of IPO proceeds",
+        "ref": "p. 207"
+      },
+      {
+        "text": "Repaying holding-company borrowings",
+        "amount": "Rs 1.0bn of IPO proceeds",
+        "ref": "p. 207"
+      },
+      {
+        "text": "Overseas expansion",
+        "amount": "Rs 0.5bn of IPO proceeds",
+        "ref": "p. 207"
+      },
+      {
+        "text": "Continental Insurance Lanka from Melstacorp, 100% in three stages (81%, 9%, 10%), subject to the regulator",
+        "amount": "Rs 5.2bn (agreed 13 Aug 2026)",
+        "ref": "p. 207"
+      },
+      {
+        "text": "Property, equipment and software across the group",
+        "amount": "Rs 0.71bn paid in 2025/26",
+        "ref": "p. 103"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Publish the annual report within three months of the year end (the group's own standard)",
+        "result": "Signed on 16 Nov 2026 and published 9 Dec 2026, over eight months after the year end and past the statutory deadline",
+        "status": "missed",
+        "ref": "pp. 26, 95"
+      },
+      {
+        "promise": "Repay Rs 1bn of holding-company debt from the IPO",
+        "result": "No report after the IPO has been read yet",
+        "status": "too-early",
+        "ref": "p. 207"
+      },
+      {
+        "promise": "Re-enter general insurance",
+        "result": "Continental Insurance deal signed in August 2026, awaiting approval at the report date (4 Dec 2026). Press reports say it has since fallen through; not yet in a report",
+        "status": "too-early",
+        "ref": "p. 207"
+      }
+    ]
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.9,
+      "base": 17.4,
+      "bull": 15.9
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 2300,
+    "netDebt": null,
+    "pb": {
+      "book": 6.62,
+      "bear": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "valuationInputs: Book value per share after the IPO",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 0.05,
+        "roe": 9,
+        "longRun": 5
+      },
+      "base": {
+        "eps": 0.3,
+        "roe": 12,
+        "longRun": 6
+      },
+      "bull": {
+        "eps": 0.55,
+        "roe": 16,
+        "longRun": 7
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 6.62,
+      "payout": 30,
+      "roeStart": 6.446,
+      "bear": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "valuationInputs: Book value per share after the IPO",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "fullText": "**Janashakthi PLC (JXG.N0000): first analysis, 12 December 2026**\n\n**Summary.** Janashakthi PLC is the listed holding company of the Janashakthi group: 77.58% (effective) of Janashakthi Insurance (life insurance), 76.57% of First Capital Holdings (primary dealer, stockbroking, unit trusts, advisory) and 93.44% of Janashakthi Finance (leasing, gold loans, deposits). It listed on 29 April 2026 after a Rs 5bn IPO of 500mn shares at Rs 10, so 2,300mn shares are now in issue. At Rs 9.60 (17 November 2026, from a press report; the CSE couldn't be reached) fair value is **Rs 4.13**, buy price **Rs 3.51**, strong buy **Rs 3.10**. It fails all four business tests: category 3, avoid for now.\n\n**The year to March 2026.** Revenue rose 21% to Rs 29.9bn, but profit to shareholders fell 76% to Rs 648mn. The year before (Rs 2,676mn, restated from Rs 3,155mn) was lifted by Rs 3.5bn of bond gains after Sri Lanka's debt restructuring; this year First Capital booked a Rs 0.5bn fair value loss and its segment profit fell to Rs 1.02bn from Rs 4.60bn. Life insurance earned Rs 2.18bn after tax, Janashakthi Finance about Rs 0.17bn, and the holding company's own segment lost Rs 1.52bn, mostly interest. Owners' ROE was 6.4% (27.9% the year before).\n\n**EPS.** The printed EPS (Rs 0.70) divides by a weighted 925mn shares, although the 2.84-for-1 subdivision of 31 December 2025 should apply to the whole year (and to the comparative, still shown on 634mn shares). On 1,800mn shares 2025/26 earned about Rs 0.36; on the 2,300mn in issue now, Rs 0.28. At Rs 9.60 that is a trailing P/E of about 34x.\n\n**The holding company.** At March 2026 it owed Rs 15.35bn of loans, Rs 2.03bn of debentures and a Rs 0.51bn overdraft against Rs 0.78bn of cash: net debt Rs 17.10bn, 1.67x its Rs 10.23bn of equity. It paid Rs 2.30bn of interest and received Rs 4.17bn of dividends from subsidiaries. The IPO adds Rs 4.48bn of cash still to come in (Rs 0.52bn had arrived by March) and Rs 5bn of equity, about 0.83x pro forma, but only Rs 1bn is for repaying debt; Rs 3.5bn is for buying or building businesses (an Rs 5.2bn deal for Continental Insurance was signed in August 2026, subject to approval) and Rs 0.5bn for overseas expansion.\n\n**Accounts quality.** The report came out over eight months after the year end. Janashakthi Finance found errors in its own books (unreconciled balances, leases, a deferred tax asset, impairment), and the group found a 2018 consolidation entry booked twice and First Capital's gains on group shares not eliminated. 2024/25 profit to shareholders was cut by Rs 480mn and total equity at March 2025 by Rs 1.42bn.\n\n**Valuation.**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Sum of the parts | 6.41 | 9.36 | 11.73 | 8.95 |\n| Justified P/B | 1.91 | 3.48 | 6.69 | 3.65 |\n| Justified P/E | 0.16 | 1.32 | 3.48 | 1.40 |\n| Residual income | 1.35 | 2.34 | 4.72 | 2.52 |\n| **Average** | 2.46 | 4.13 | 6.66 | **4.13** |\n\n- Cost of equity 17.4% (beta 0.89 from the three businesses' sector betas, weighted by stake value); bear 18.9%, bull 15.9%.\n- Book Rs 6.62 a share after the IPO (Rs 10.23bn + Rs 5bn, over 2,300mn shares; issue costs not stated).\n- Long-run ROE 9% / 12% / 16%: below the 2024/25 bond-gain year, above 2025/26. The base assumes insurance keeps earning about Rs 2–3bn a year, First Capital recovers part of the way, and the IPO money earns something.\n- Long-run growth 5% / 6% / 7%; supported growth 6.6% (all profit kept × ROE). All within 2 points, below the 12.24% bond yield.\n- 2026/27 EPS Rs 0.05 / 0.30 / 0.55. The base is just above the 2025/26 profit on today's share count.\n- Sum of the parts: the listed stakes (JINS 504.4mn shares, CFVF 235.0mn, BFN 196.0mn) less holding-company net liabilities of Rs 5.82bn after the IPO. At market prices with no discount it's Rs 13.32. Bear uses this site's own fair values for JINS (Rs 16.06) and CFVF (Rs 19.82); base takes 25% off market value, bull 10%. BFN is at its 31 March 2026 value in all three, as no current price was found.\n\n**Why the methods disagree.** The market prices JINS and First Capital at about twice their book value, and this site thinks both are overpriced. The group's own earnings, about 6% on book last year, don't justify more than about half of book at a 17.4% required return. The sum of the parts shows what the share might fetch while the subsidiaries' prices hold; the other three show what the earnings support. Rs 9.60 needs a long-run ROE of about 22.5%.\n\n**Buy plan for 500 shares.** 200 at up to Rs 4.13, 150 at up to Rs 3.51, 150 at up to Rs 3.10: average Rs 3.64, about Rs 1,820. Unrealistic for now: the share has stayed around Rs 9.50–14.80 since listing.\n\n**What would change the view.** Higher: First Capital back above Rs 3bn a year, holding-company debt cut well below Rs 12bn, an insurer bought at or below book, a dividend policy, two years of ROE above 15%. Lower: more bond losses (press reports a September-quarter loss, not yet checked against a report), acquisitions at high prices or on new debt, more restatements, or JINS and CFVF falling towards this site's fair values.\n\n**Not available.** No top-20 shareholders or public holding (not listed at March 2026), no five- or ten-year summary, no current price for Janashakthi Finance, no IPO costs. Only one annual report was read; the June and September 2026 interim reports weren't part of this request.",
+  "directorsHoldings": {
+    "asOf": "2026-03-31",
+    "source": "Annual Report 2025/26, annual report of the Board (p. 74): directors' holdings only. The report prints no top-20 list or public holding, because the shares weren't listed at 31 March 2026; the next interim report should have one.",
+    "note": "Before the IPO three directors held 95mn of the 1,800mn shares (5.3%); the rest of the owners aren't named in the report. The IPO sold 500mn new shares (22% of the 2,300mn now in issue) to the public. The full Shareholders section will be added from the first interim report that prints a top-20 list.",
+    "directors": [
+      {
+        "name": "Chandana L. de Silva (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "Ramesh Schaffter (Managing Director/Group CEO)",
+        "shares": 25000000
+      },
+      {
+        "name": "Prakash Schaffter (Deputy Chairman)",
+        "shares": 30000000
+      },
+      {
+        "name": "Manjula Mathews",
+        "shares": 40000000
+      },
+      {
+        "name": "Saliya Wickramasuriya",
+        "shares": 0
+      },
+      {
+        "name": "Piranavan Sivagananathan",
+        "shares": 0
+      },
+      {
+        "name": "Minette Perera",
+        "shares": 0
+      },
+      {
+        "name": "Vishnu Balachandran",
+        "shares": 0
+      }
+    ]
+  }
+}
