@@ -1,0 +1,951 @@
+{
+  "schemaVersion": 1,
+  "ticker": "AHPL.N0000",
+  "company": {
+    "name": "Asian Hotels and Properties PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "AHPL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "analysisDate": "2026-12-12",
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Integrated Annual Report 2025/26",
+      "Interim reports to 30 Jun 2026 and 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 46.9,
+    "date": "2026-09-30",
+    "source": "Last traded price on 30 Sep 2026, Interim to 30 Sep 2026, p. 11",
+    "note": "The CSE close wasn't available to this run (AHPL isn't yet in the site's price feed, the CSE site was blocked, and web quotes were undated); the site's daily CSE close replaces this figure once the share is added. July–September 2026 range Rs 45.00–53.00; April–June Rs 50.00–57.80; Rs 67.00 a year earlier. 2025/26 range Rs 49.00–73.00 (p. 285)."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Prime Colombo land behind a hotel that barely earns anything",
+    "text": "Asian Hotels and Properties PLC (AHPL.N0000), 78.56% owned by John Keells Holdings, owns Cinnamon Grand Colombo and the Crescat Boulevard mall on Galle Road, and controls Cinnamon Lakeside through its 43.41% stake in Trans Asia Hotels PLC. 2025/26 was its best year since 2019, yet profit for shareholders was only Rs 132.5mn (Rs 0.30 a share), a 0.4% return on equity, and the six months to September 2026 lost Rs 0.94 a share (Rs 0.48 a year earlier). At Rs 46.90 the share is 0.68x its NAV of Rs 69.37, most of which is revalued land (Cinnamon Grand's land alone is valued at Rs 26.6bn). Debt is low. But the business has not earned more than about 7% on equity in ten years, and against a 15.4% required return the methods value it at about Rs 13.80; even the NAV method alone gives about Rs 41. I'd buy only at up to about Rs 11.70 and treat under Rs 10.30 as a strong buy, prices far below anything it has traded at. Category 3: avoid for now."
+  },
+  "valuation": {
+    "fairValue": 13.77,
+    "buyPrice": 11.7,
+    "strongBuyPrice": 10.33,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 69.37,
+    "note": "Fair value averages four methods (NAV multiple, whole-company DCF, justified P/E on normalised EPS, justified price to book), each weighted bear 30 / base 50 / bull 20: about 0.20x NAV. DCF, P/E and price to book come from scripts/valuation.py."
+  },
+  "dividend": {
+    "perShare": 0.5,
+    "label": "final for 2025/26",
+    "source": "Annual Report 2025/26, p. 17 (Chairperson's message); paid June 2026 (Interim to 30 Sep 2026, p. 11)",
+    "note": "Rs 0.50 for 2024/25 as well; none for 2020/21–2023/24 (p. 282). Paid although the company alone made a loss in 2025/26."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 69.37,
+      "unit": "Rs",
+      "note": "30 Sep 2026 (Rs 70.80 in March)"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.68,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": null,
+      "unit": "x",
+      "display": "n/m",
+      "note": "Trailing EPS a loss of Rs 0.16"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 0.4,
+      "unit": "%",
+      "note": "2025/26 (company's figure 0.43%); a loss over the 12 months to Sep 2026"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 1.1,
+      "unit": "%",
+      "note": "Rs 0.50 for 2025/26"
+    },
+    {
+      "id": "netDebtEquity",
+      "label": "Net debt / equity",
+      "value": 0.07,
+      "unit": "x",
+      "note": "Rs 2.24bn including Rs 0.40bn of leases, 30 Sep 2026"
+    },
+    {
+      "id": "revenueGrowth",
+      "label": "Revenue growth",
+      "value": 2,
+      "unit": "%",
+      "note": "Six months to Sep 2026 (Rs 5.25bn)"
+    },
+    {
+      "id": "occupancy",
+      "label": "Occupancy (Cinnamon Grand)",
+      "value": 68,
+      "unit": "%",
+      "note": "2025/26, on the 242 rooms in use (61%); room rate USD 91 (USD 103)"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Required return",
+      "value": 15.4,
+      "unit": "%",
+      "note": "Beta 0.70"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 20.8,
+      "unit": "Rs bn",
+      "display": "~Rs 20.8bn"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Six months to 30 September 2026 (group, unaudited)",
+      "text": "Revenue up 2% to Rs 5.25bn, but costs rose faster: selling costs +47%, other operating costs +36%, administration +5%. Operating loss Rs 359mn (Rs 8mn); loss attributable Rs 415mn, Rs 0.94 a share (Rs 214mn, Rs 0.48). April–June lost Rs 0.71 a share (Rs 0.41); July–September Rs 0.23 (Rs 0.08)."
+    },
+    {
+      "title": "2025/26: best year since 2019, still a tiny return",
+      "text": "Revenue up 10% to Rs 11.43bn; operating profit Rs 655mn (Rs 450mn); EBITDA Rs 1.57bn. Profit Rs 411mn, but Rs 278mn went to Trans Asia's minority shareholders, leaving Rs 132.5mn, Rs 0.30 a share (loss Rs 0.10). It includes a Rs 238mn investment-property revaluation gain, mostly at Trans Asia."
+    },
+    {
+      "title": "Half the rooms out of use",
+      "text": "Cinnamon Grand ran with only 242 of its 501 rooms for most of the last two years; occupancy of those rose to 68% (61%) while the room rate fell to USD 91 (USD 103) as new Colombo hotels opened. The report doesn't say why the rest were closed or when they return."
+    },
+    {
+      "title": "Land-rich, lightly borrowed",
+      "text": "NAV Rs 69.37 a share. Cinnamon Grand's land and buildings are valued at Rs 26.6bn, the investment properties at Rs 6.0bn; deferred tax of Rs 10.5bn is already deducted. Net debt only Rs 2.24bn (overdrafts Rs 1.45bn), 0.07x equity."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          -1.15,
+          null,
+          -0.05,
+          -0.1,
+          0.3,
+          -0.16
+        ],
+        "notes": [
+          "Loss year",
+          "Loss of Rs 277.6mn; the ten-year review prints 0.63 without a minus sign",
+          "Loss year",
+          "Loss year",
+          "Includes a share of a revaluation gain",
+          "Trailing, to Sep 2026"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          -1.62,
+          -0.92,
+          -0.07,
+          -0.15,
+          0.43,
+          null
+        ],
+        "notes": [
+          "Company's figure (p. 11)",
+          null,
+          null,
+          null,
+          null,
+          "Loss over the 12 months"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          179.73,
+          null
+        ],
+        "notes": [
+          "Loss",
+          "Loss",
+          "Loss",
+          "Loss",
+          "Company's figure (p. 282)",
+          "Loss"
+        ]
+      },
+      {
+        "id": "revenue",
+        "label": "Revenue",
+        "unit": "Rs bn",
+        "values": [
+          4.09,
+          8.42,
+          10.77,
+          10.36,
+          11.43,
+          null
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          71.43,
+          65.21,
+          67.64,
+          68.9,
+          70.8,
+          69.37
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "30 Sep 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 69.37",
+      "reading": "The price is 0.68x NAV. Most of it is revalued freehold land on Galle Road, Colombo 3, net of Rs 10.5bn deferred tax; the NAV multiple method gives Rs 31–52."
+    },
+    {
+      "method": "Return on equity",
+      "value": "0.4%",
+      "reading": "2025/26, the best in seven years, against a 15.4% required return. The best in ten years was about 7% (2016/17)."
+    },
+    {
+      "method": "P/E",
+      "value": "n/m",
+      "reading": "Trailing EPS is a loss of Rs 0.16. A business earning 4% on equity justifies only about 2x normalised earnings."
+    },
+    {
+      "method": "Dividends",
+      "value": "1.1% yield",
+      "reading": "Rs 0.50 for 2025/26, covered about twice by group cash after upkeep, but the company itself made a loss; much of the group's cash comes from Trans Asia, whose minorities get their share first."
+    },
+    {
+      "method": "DCF",
+      "value": "Rs 5.20 (base)",
+      "reading": "The hotels' cash before interest (Rs 0.59bn a year after upkeep) supports a firm value of only about Rs 4.5bn, a sixth of the book value."
+    },
+    {
+      "method": "Required return",
+      "value": "15.4%",
+      "reading": "Beta 0.70: a hotel business (0.66) relevered for very little debt."
+    }
+  ],
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 31.22,
+      "base": 41.62,
+      "bull": 52.03,
+      "weighted": 40.58,
+      "comment": "NAV Rs 69.37 × 0.45x / 0.60x / 0.75x. The share traded at 0.52–0.90x NAV at March year-ends since 2022 (0.68x now); a discount because ROE is far below the required return and the land isn't for sale while John Keells controls it."
+    },
+    {
+      "id": "dcf",
+      "name": "Cash-flow DCF (whole company)",
+      "bear": 2.03,
+      "base": 5.2,
+      "bull": 8.6,
+      "weighted": 4.93,
+      "comment": "Start cash Rs 0.51bn / 0.59bn / 0.59bn (2025/26 operating cash plus after-tax interest, less upkeep), growth 0% / 3% / 6% for five years then 2% / 3% / 4%, return on new capital 4% / 6% / 8%, at WACC 15.8% / 14.4% / 13.1%, less net debt Rs 2.24bn. 47–69% of the value comes after year 5. Trans Asia's minority shareholders' share is not deducted (the reports don't split cash by hotel), so this overstates AHPL's part."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (normalised EPS)",
+      "bear": 0.22,
+      "base": 0.81,
+      "bull": 3.46,
+      "weighted": 1.16,
+      "comment": "Normalised EPS Rs 0.10 / 0.40 / 0.80 × justified P/E (long-run ROE 3% / 4% / 7%, growth 2% / 3% / 4%, cost of equity 16.9% / 15.4% / 13.9%), about 2–4x. The base EPS is above the trailing loss of Rs 0.16 because the half-year to September is the off-season."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 4.66,
+      "base": 5.59,
+      "bull": 21.02,
+      "weighted": 8.4,
+      "comment": "NAV Rs 69.37 × (ROE − g) ÷ (cost of equity − g), long-run ROE 3% / 4% / 7%. Book value earning less than the required return is worth less than book."
+    }
+  ],
+  "modelsNote": "Four methods, averaged; DCF, P/E and price to book from scripts/valuation.py. Growth check: assumed 0% / 3% / 6% for five years; supported −0.9% (capex below depreciation in 2025/26, return on capital 1.2% on revalued assets). Base and bull are more than 2 points above: depreciation is charged on buildings revalued to Rs 13.5bn (cost Rs 5.3bn), so capex below it doesn't mean the hotel is shrinking; growth is in rupees with room rates set in dollars; and 259 rooms are idle, so revenue can grow without new building. The DCF still charges growth ÷ return on capital as reinvestment. Cost of debt 8.8% (interest paid ÷ average debt and leases), within the house range. Long-run growth (2–4%) is below the 12.24% bond yield and WACC.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "16.9%",
+        "base": "15.4%",
+        "bull": "13.9%"
+      },
+      {
+        "label": "WACC",
+        "bear": "15.8%",
+        "base": "14.4%",
+        "bull": "13.1%"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "Rs 0.51bn",
+        "base": "Rs 0.59bn",
+        "bull": "Rs 0.59bn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "0% / 2%",
+        "base": "3% / 3%",
+        "bull": "6% / 4%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "4%",
+        "base": "6%",
+        "bull": "8%"
+      },
+      {
+        "label": "Normalised EPS",
+        "bear": "Rs 0.10",
+        "base": "Rs 0.40",
+        "bull": "Rs 0.80"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "3%",
+        "base": "4%",
+        "bull": "7%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.45x",
+        "base": "0.60x",
+        "bull": "0.75x"
+      }
+    ],
+    "averages": {
+      "bear": 9.53,
+      "base": 13.31,
+      "bull": 21.28
+    },
+    "common": "Cost of equity = 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%, ±1.5 points. WACC weights it 90.3% against the after-tax cost of debt (8.82% × (1 − 41.1%)) at 9.7%. Net debt Rs 2.24bn and 442.775mn shares at 30 Sep 2026. Upkeep capex Rs 0.87bn (two-year average capex booked) in bear, Rs 0.78bn (2025/26 PPE depreciation) in base and bull."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Base NAV multiple (bear and bull ±0.15x)",
+    "columnLabel": "Base long-run ROE",
+    "rows": [
+      "0.45x",
+      "0.60x",
+      "0.75x",
+      "0.90x"
+    ],
+    "columns": [
+      "3%",
+      "4%",
+      "6%",
+      "8%"
+    ],
+    "values": [
+      [
+        10.37,
+        11.17,
+        12.66,
+        14.12
+      ],
+      [
+        12.97,
+        13.77,
+        15.26,
+        16.72
+      ],
+      [
+        15.57,
+        16.37,
+        17.87,
+        19.32
+      ],
+      [
+        18.17,
+        18.97,
+        20.47,
+        21.92
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Even valuing the shares at 0.90x NAV and assuming an 8% long-run ROE (above anything since 2017), the fair value is about Rs 22, under half today's price. What would close the gap is a sale or development of the land, which the controlling shareholder hasn't proposed."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 13.77
+      },
+      {
+        "shares": 150,
+        "maxPrice": 11.7
+      },
+      {
+        "shares": 150,
+        "maxPrice": 10.33
+      }
+    ],
+    "averagePrice": 12.12,
+    "totalCost": 6058.5,
+    "note": "About Rs 6,060 in total, against Rs 23,450 at Rs 46.90.",
+    "realism": "Unrealistic. Rs 11.70 is a quarter of today's Rs 46.90; the lowest price in the last two years was Rs 45.00 (July–September 2026) and the lowest March year-end price in five years was Rs 37.00 (2022, after COVID). Only a lasting collapse in Colombo tourism or a forced sale would bring these prices."
+  },
+  "changeMyView": {
+    "higher": [
+      "All 501 rooms back in use, with occupancy holding near 68% and the room rate recovering above USD 100.",
+      "Return on equity above 5% without revaluation gains for two years.",
+      "A plan to sell, lease or develop part of the Galle Road land, unlocking value the hotel doesn't earn.",
+      "Costs growing slower than revenue again (selling and other costs rose 36–47% in the half).",
+      "A lower hotel beta from Damodaran's emerging-markets file."
+    ],
+    "lower": [
+      "Another loss-making year: the half to September lost twice as much as a year earlier.",
+      "Room rates falling further as new Colombo hotels open.",
+      "The Middle East conflict keeping long-haul tourists away through the winter season.",
+      "A big refurbishment of the closed rooms funded with debt.",
+      "Dividends kept up while the company itself makes losses."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim reports to June and September 2026. The interim figures are unaudited, and the analysis price is from 30 Sep 2026, so check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "Low debt and real cash flow, but returns have been near zero for seven years and the owners' share has been a loss in five of the last six years.",
+    "assessed": "2026-12-12",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "0.4% (2025/26)",
+        "note": "Company's figures: −1.62% (2021/22), −0.92%, −0.07%, −0.15%, 0.43% (2025/26) (p. 11); a loss over the 12 months to Sep 2026. Equity is mostly revalued land, so even the 2016/17 peak was about 7%."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.07x",
+        "note": "30 Sep 2026: short-term borrowings Rs 0.65bn + overdrafts Rs 1.45bn + leases Rs 0.40bn − cash Rs 0.26bn = Rs 2.24bn, against owners' equity of Rs 30.71bn. Overdrafts are rolled over rather than repaid."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses 2019/20–2024/25",
+        "note": "Profit attributable: Rs −510mn (2021/22), −278mn, −20mn, −45mn, +133mn (2025/26, including a share of a revaluation gain) (p. 282); a Rs 415mn loss in the six months to Sep 2026."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Operating cash Rs 1.25bn (2025/26)",
+        "note": "Operating cash flow Rs 1.25bn against profit of Rs 0.41bn (Rs 1.58bn against Rs 0.09bn in 2024/25), because depreciation is large; cash after upkeep covered 2025/26 dividends about twice. Six months to Sep 2026: Rs 0.27bn of operating cash despite the loss."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.7,
+    "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered, cash-corrected beta 0.66 (web-search extract, January 2026; his emerging-markets file couldn't be opened), relevered for net debt of 0.09x equity at market value (including minorities at book): 0.66 × (1 + 0.7 × 0.09) = 0.70. No local 5-year betas found; the share trades thinly.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.9,
+      "base": 15.4,
+      "bull": 13.9
+    },
+    "costOfDebt": 8.82,
+    "wacc": {
+      "bear": 15.8,
+      "base": 14.4,
+      "bull": 13.1
+    },
+    "debtWeight": 9.7,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: interest paid Rs 0.205bn ÷ average borrowings and leases (Annual Report 2025/26, pp. 231, 234, 253)",
+      "Beta: Damodaran Hotel/Gaming unlevered beta 0.66 (web-search extract, January 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%; bear +1.5, bull −1.5 points. WACC weights the cost of equity 90.3% and the after-tax cost of debt 9.7% (market cap Rs 20.77bn at Rs 46.90, net debt Rs 2.24bn)."
+  },
+  "management": {
+    "asOf": "2026-12-12",
+    "source": "Annual Report 2025/26: Chairperson's message (pp. 14–17), business strategy (pp. 48–55), financial capital (pp. 56–62), manufactured capital (pp. 63–68); checked against the interims to June and September 2026. Printed page numbers.",
+    "takeaway": "Management talks of its best year in years and of growth from India and local guests, but it gives no plan or date for the 259 idle rooms at Cinnamon Grand, and the first half of 2026/27 lost twice as much as a year earlier.",
+    "said": [
+      {
+        "text": "Best result in recent years: profit after tax Rs 410.9mn (+382%) on revenue up 10%, helped by tourism's recovery and cost cuts made the year before.",
+        "ref": "Annual Report 2025/26, pp. 14–15"
+      },
+      {
+        "text": "Cinnamon Grand's occupancy rose to 68% (61%), counted on the 242 of 501 rooms it operated for most of both years; the room rate fell to USD 91 (USD 103) as new Colombo hotels added rooms.",
+        "ref": "Annual Report 2025/26, p. 15"
+      },
+      {
+        "text": "Arrivals fell 19.7% in March 2026 after the Middle East conflict disrupted flights, hurting long-haul markets.",
+        "ref": "Annual Report 2025/26, pp. 14–15"
+      },
+      {
+        "text": "Rs 0.50 final dividend described as a fair and sustainable return.",
+        "ref": "Annual Report 2025/26, p. 17"
+      },
+      {
+        "text": "Ageing buildings need continuous refurbishment; capital spending needs are named as a key risk.",
+        "ref": "Annual Report 2025/26, pp. 61, 68"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Build demand from India and from Sri Lankan guests to offset weak long-haul markets.",
+        "ref": "Annual Report 2025/26, p. 17"
+      },
+      {
+        "text": "Targeted refurbishments and better facilities, food and events to lift room rates and other income.",
+        "ref": "Annual Report 2025/26, pp. 49, 68"
+      },
+      {
+        "text": "More direct bookings (Cinnamon DISCOVERY, price match) and data-led pricing to cut reliance on any one channel.",
+        "ref": "Annual Report 2025/26, pp. 15–16, 50"
+      },
+      {
+        "text": "Link the hotel and Crescat Boulevard more closely to raise footfall (up 17% last year; 79% of the mall's 66 outlets let).",
+        "ref": "Annual Report 2025/26, pp. 66–68"
+      },
+      {
+        "text": "Possibly refinance on cheaper terms for refurbishment, given lower interest rates.",
+        "ref": "Annual Report 2025/26, p. 61"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Property, plant and equipment upgrades in 2025/26 (Rs 972mn the year before).",
+        "amount": "Rs 360mn in 2025/26 (company)",
+        "ref": "Annual Report 2025/26, pp. 12, 49"
+      },
+      {
+        "text": "Crescat Boulevard upkeep and refurbishment.",
+        "amount": "Rs 3mn in 2025/26",
+        "ref": "Annual Report 2025/26, p. 66"
+      },
+      {
+        "text": "Marketing and promotion of the Cinnamon Grand brand.",
+        "amount": "Rs 26.8mn in 2025/26",
+        "ref": "Annual Report 2025/26, p. 50"
+      },
+      {
+        "text": "No amount or timetable given for bringing the closed rooms back or for any larger project.",
+        "amount": null,
+        "ref": "Annual Report 2025/26, pp. 15, 68"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Grow demand from India and local guests to offset weaker long-haul travel (2026/27).",
+        "result": "Revenue up 2% to Rs 5.25bn in the six months to September, +3% in July–September, despite the conflict.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Keep cost discipline and efficiency gains.",
+        "result": "Selling costs rose 47%, other operating costs 36% and administration 5% against revenue up 2%; the operating loss grew to Rs 359mn (Rs 8mn).",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Look ahead to 2026/27 with optimism.",
+        "result": "Loss attributable Rs 415mn in the half, almost twice last year's Rs 214mn.",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Pay a fair and sustainable dividend.",
+        "result": "Rs 0.50 paid in June 2026 (Rs 221mn), although the company alone lost Rs 362mn in the half.",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, pp. 3, 7"
+      },
+      {
+        "promise": "Targeted refurbishments to keep the hotel competitive.",
+        "result": "Capex Rs 172mn in the half (Rs 231mn a year earlier); no project named yet.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 8"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 10–11 (public holding, directors, top 20); 30 June list from the same report and the Interim to 30 Jun 2026, p. 11. Mr M. Hishan Singhawansa's holding is printed blank in both columns, so he is left out of the directors' list.",
+    "takeaway": "John Keells Holdings controls the company with 78.56%, unchanged; the Employees' Provident Fund holds 9.95%. Directors own almost nothing (10,600 shares). Moves in the quarter were small: J.B. Cocoshell bought 344,537 shares.",
+    "groups": [
+      {
+        "name": "John Keells Holdings PLC",
+        "pct": 78.56
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "pct": 9.95
+      },
+      {
+        "name": "Public (other)",
+        "pct": 11.49
+      }
+    ],
+    "publicFloat": 21.44,
+    "publicHolders": 3908,
+    "publicHoldersPrev": 3874,
+    "directors": [
+      {
+        "name": "K N J Balendra (Chairperson)",
+        "shares": 0
+      },
+      {
+        "name": "J G A Cooray",
+        "shares": 10600
+      },
+      {
+        "name": "J Durairatnam",
+        "shares": 0
+      },
+      {
+        "name": "A S De Zoysa",
+        "shares": 0
+      },
+      {
+        "name": "C L P Gunawardane",
+        "shares": 0
+      },
+      {
+        "name": "A Nanayakkara",
+        "shares": 0
+      },
+      {
+        "name": "N N Mawilmada",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "John Keells Holdings PLC",
+        "shares": 347824192,
+        "pct": 78.56,
+        "change": 0,
+        "new": false,
+        "note": "Parent"
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 44077530,
+        "pct": 9.95,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Bank of Ceylon A/C Ceybank Unit Trust",
+        "shares": 5344657,
+        "pct": 1.21,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "J.B.Cocoshell (Pvt) Ltd",
+        "shares": 3986651,
+        "pct": 0.9,
+        "change": 344537,
+        "new": false
+      },
+      {
+        "name": "M.N.Wijesuriya",
+        "shares": 3653298,
+        "pct": 0.83,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Dr. S. Yaddehige",
+        "shares": 3415200,
+        "pct": 0.77,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/ARRC Capital (Pvt) Ltd",
+        "shares": 3322260,
+        "pct": 0.75,
+        "change": 36478,
+        "new": false
+      },
+      {
+        "name": "Bank of Ceylon-No. 2 A/C (BOC PTF)",
+        "shares": 2481053,
+        "pct": 0.56,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Bank of Ceylon-No. 1 Account",
+        "shares": 1781733,
+        "pct": 0.4,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Merchant Bank of Sri Lanka & Finance PLC/S.A.A.Hasitha",
+        "shares": 1499900,
+        "pct": 0.34,
+        "change": -100,
+        "new": false
+      },
+      {
+        "name": "Commercial Bank of Ceylon PLC/A.N.Weerakkody",
+        "shares": 1116647,
+        "pct": 0.25,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Peoples' Leasing and Finance PLC/L.P.Hapangama",
+        "shares": 815682,
+        "pct": 0.18,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Employee Trust Fund Board",
+        "shares": 767478,
+        "pct": 0.17,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Akbar Brothers (Pvt) Ltd A/C No 1",
+        "shares": 740000,
+        "pct": 0.17,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Sampath Bank PLC/Anadaradeniya Estate Private Limited",
+        "shares": 733712,
+        "pct": 0.17,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. M. Mannawarajan",
+        "shares": 650124,
+        "pct": 0.15,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Richard Pieris & Co Ltd - Account No. 01",
+        "shares": 639400,
+        "pct": 0.14,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Commercial Bank of Ceylon PLC/W.Jinadasa",
+        "shares": 600000,
+        "pct": 0.14,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Bank of Ceylon A/C Cey bank Century Growth Fund",
+        "shares": 494502,
+        "pct": 0.11,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Merchant Bank of Sri Lanka & Finance PLC/D.Weerasinghe",
+        "shares": 451622,
+        "pct": 0.1,
+        "change": -39880,
+        "new": false
+      }
+    ],
+    "gone": []
+  },
+  "fullText": "Summary: Asian Hotels and Properties PLC (AHPL.N0000), 78.56% owned by John Keells Holdings, owns Cinnamon Grand Colombo and the Crescat Boulevard mall on Galle Road, Colombo 3, and controls Cinnamon Lakeside through its 43.41% stake in Trans Asia Hotels PLC (consolidated as a subsidiary). 2025/26 was its best year since 2019, yet profit for shareholders was only Rs 132.5mn (Rs 0.30 a share), a 0.4% return on equity; the six months to September 2026 lost Rs 0.94 a share (Rs 0.48). At Rs 46.90 the share is 0.68x its NAV of Rs 69.37, most of it revalued land. Debt is low (net debt 0.07x equity). Against the site's 15.4% required return the methods value it at about Rs 13.80; the NAV method alone gives about Rs 41. I'd buy only at up to about Rs 11.70 and treat under Rs 10.30 as a strong buy. Category 3: avoid for now (2 of 4 business tests).\n\nPrice and key figures\nPrice: Rs 46.90, the last trade on 30 Sep 2026 (interim report). The CSE close wasn't available to this run; please check it live. It traded between Rs 45.00 and Rs 53.00 in July–September 2026 and Rs 50.00–57.80 in April–June; it was Rs 67.00 a year earlier and ranged Rs 49.00–73.00 in 2025/26.\nSix months to 30 September 2026 (group, unaudited): revenue Rs 5.25bn, up 2%; gross profit down 1%. Selling costs +47%, other operating costs +36%, administration +5%. Operating loss Rs 359mn (Rs 8mn); net finance cost Rs 107mn; loss Rs 485mn, of which Rs 415mn (Rs 0.94 a share) is the owners' (Rs 214mn, Rs 0.48). April–June lost Rs 0.71 a share (Rs 0.41); July–September Rs 0.23 (Rs 0.08). The leisure segment lost Rs 486mn before tax; property (Crescat) made Rs 19mn.\nYear to March 2026 (audited): revenue Rs 11.43bn (+10%), food and beverage 52%, rooms 29%; operating profit Rs 655mn (Rs 450mn); EBITDA Rs 1.57bn (16% margin); investment-property revaluation gain Rs 238mn; profit before tax Rs 698mn; tax Rs 287mn (current tax only Rs 141mn: the company pays 2% of turnover under its BOI agreement, and Trans Asia used up its tax losses). Profit Rs 411mn, of which Trans Asia's minorities took Rs 278mn; owners Rs 132.5mn, Rs 0.30 a share (loss Rs 0.10). The company on its own lost Rs 7mn.\nTrailing 12 months: EPS a loss of about Rs 0.16 (Rs 0.30 for 2025/26 less this half's Rs 0.94 loss plus last year's Rs 0.48).\nCinnamon Grand: occupancy 68% (61%) on the 242 of its 501 rooms that operated for most of the year; room rate USD 91 (USD 103). The hotel's own pre-tax profit was Rs 80mn (Rs 42mn) (p. 283). Its best years earned Rs 1.3–1.9bn before tax (2016/17–2017/18).\nBalance sheet (30 Sep 2026): owners' equity Rs 30.71bn, NAV Rs 69.37 a share (Rs 70.80 in March). Cinnamon Grand's land and buildings are valued at Rs 26.6bn (land at cost Rs 0.47bn, buildings at cost Rs 5.30bn) and investment property at Rs 6.0bn; deferred tax of Rs 10.5bn is already deducted. Short-term borrowings Rs 0.65bn, overdrafts Rs 1.45bn, leases Rs 0.40bn, cash Rs 0.26bn: net debt Rs 2.24bn, 0.07x equity. Minority interests Rs 4.09bn. Current liabilities exceed current assets (current ratio 0.34), a normal pattern for a hotel funded by rolling overdrafts.\nCash flow: 2025/26 operating cash Rs 1.25bn (Rs 1.58bn), capex Rs 0.56bn (Rs 1.23bn), lease principal Rs 0.10bn, dividends Rs 0.22bn to shareholders and Rs 0.19bn to Trans Asia's minorities. Half-year: operating cash Rs 0.27bn (Rs 0.26bn), capex Rs 0.17bn, dividends Rs 0.22bn; overdrafts up Rs 0.05bn.\nDividend: Rs 0.50 for 2025/26 (Rs 0.50 for 2024/25, none for the four years before), paid June 2026; 1.1% yield.\n\nMethods (Rs per share, bear / base / bull, weighted 30/50/20)\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV multiple (0.45x / 0.60x / 0.75x) | 31.22 | 41.62 | 52.03 | 40.58 |\n| Whole-company DCF | 2.03 | 5.20 | 8.60 | 4.93 |\n| P/E on normalised EPS | 0.22 | 0.81 | 3.46 | 1.16 |\n| Justified price to book | 4.66 | 5.59 | 21.02 | 8.40 |\n| Fair value (average) | | | | 13.77 |\n\nBuy price Rs 11.70 (fair value less 15%); strong buy Rs 10.33 (less 25%).\n\nWhy so far below the price and NAV\nThe hotel group earns almost nothing on the value of its land. Book equity is Rs 30.7bn, but operating profit after tax is a few hundred million rupees in a good year. At a 15.4% required return, assets earning 3–7% are worth only a fraction of book, which is what the price-to-book, P/E and DCF methods say (Rs 1–9 a share). The NAV method gives the land more credit (Rs 31–52), because the land is real and prime; but John Keells controls the company and has not proposed selling or redeveloping it, so shareholders don't get that value unless the hotel earns it. The market already prices the share at 0.68x NAV; this analysis says that is still too high for the returns.\n\nRequired return\nBeta 0.70: Damodaran's global hotel unlevered beta 0.66, relevered for net debt of only 0.09x market value (provisional; his emerging-markets file couldn't be opened). Cost of equity 8.24% + 0.70 × (4.2% + 6.08%) = 15.4% (bear 16.9%, bull 13.9%). Cost of debt 8.8%; WACC 14.4% (13.1–15.8%).\n\nReinvestment and growth\nSupported growth −0.9%: 2025/26 capex (Rs 0.56bn) was below depreciation (Rs 0.78bn) and return on capital was 1.2% on revalued assets. Assumed growth 0% / 3% / 6%: base and bull are above the supported rate because depreciation is inflated by revaluation (buildings at Rs 13.5bn against Rs 5.3bn cost), room rates are set in dollars, and 259 rooms are idle. Capex fell from Rs 1.23bn to Rs 0.56bn while profit rose: the calculator warns that the cash gain may not last, and the report names no refurbishment budget. Upkeep capex is taken as Rs 0.78–0.87bn. Dividend cover after upkeep was about 2x in 2025/26.\nDCF: start cash Rs 0.51bn / 0.59bn / 0.59bn (operating cash plus after-tax interest, less upkeep), return on new capital 4% / 6% / 8%, long-run growth 2% / 3% / 4%. 47–69% of the value comes after year 5. The minority shareholders of Trans Asia own part of these cash flows; the reports don't split cash by hotel, so they are not deducted, which flatters this method.\nP/E: normalised EPS Rs 0.10 / 0.40 / 0.80 (2025/26 was Rs 0.30 with a share of a revaluation gain; the trailing figure is a Rs 0.16 loss because April–September is the off-season and the conflict cut arrivals). Justified P/E about 2–4x.\n\nBusiness tests (2 of 4): return on equity fails (0.4%); debt passes (0.07x); steady profit fails (owners' losses in five of the last six years); cash passes (operating cash well above profit).\nHealth checks: Piotroski 7 of 9 (green), Altman Z″ 2.06 (grey zone, from the thin working capital), Beneish −2.48 (no sign of manipulation).\n\nBuy plan for 500 shares\n200 at up to Rs 13.77, 150 at up to Rs 11.70, 150 at up to Rs 10.33: average about Rs 12.12, about Rs 6,060. Unrealistic: the lowest price in two years was Rs 45.00 and the lowest March year-end price in five years Rs 37.00.\n\nWhat would change the view\nHigher: all 501 rooms back in use with the rate above USD 100; ROE above 5% without revaluation gains; a plan to sell or develop part of the land; costs growing slower than revenue.\nLower: another loss-making year; room rates falling further as new hotels open; the Middle East conflict lasting through the winter; debt-funded refurbishment; dividends paid out of losses.\n\nUncertain or missing\n- The price is the 30 Sep 2026 last trade; no reliable current quote was found.\n- The report doesn't say why only 242 of Cinnamon Grand's 501 rooms operated, or when the rest return.\n- No local 5-year beta; the beta is a provisional stand-in.\n- Trans Asia's minority interest isn't deducted in the DCF; Trans Asia's own market price couldn't be checked.\n- The ten-year review prints 2022/23 EPS as 0.63 without a minus sign although the year was a loss; it's left blank.",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.9,
+      "base": 15.4,
+      "bull": 13.9
+    },
+    "wacc": {
+      "bear": 15.8,
+      "base": 14.4,
+      "bull": 13.1
+    },
+    "debtWeight": 9.7,
+    "shares": 442.775,
+    "netDebt": 2.236,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.505,
+        "nopat": 0.179,
+        "growth": 0,
+        "longRun": 2,
+        "roc": 4,
+        "maintenance": 0.866
+      },
+      "base": {
+        "start": 0.592,
+        "nopat": 0.179,
+        "growth": 3,
+        "longRun": 3,
+        "roc": 6,
+        "maintenance": 0.779
+      },
+      "bull": {
+        "start": 0.592,
+        "nopat": 0.179,
+        "growth": 6,
+        "longRun": 4,
+        "roc": 8,
+        "maintenance": 0.779
+      },
+      "basis": {
+        "growth": "valuationInputs: Growth check",
+        "roc": "valuationInputs: Return on new capital",
+        "longRun": "valuationInputs: Long-term growth",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 0.1,
+        "roe": 3,
+        "longRun": 2
+      },
+      "base": {
+        "eps": 0.4,
+        "roe": 4,
+        "longRun": 3
+      },
+      "bull": {
+        "eps": 0.8,
+        "roe": 7,
+        "longRun": 4
+      },
+      "basis": {
+        "eps": "valuationInputs: Normalised EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 69.37,
+      "bear": {
+        "roe": 3,
+        "longRun": 2
+      },
+      "base": {
+        "roe": 4,
+        "longRun": 3
+      },
+      "bull": {
+        "roe": 7,
+        "longRun": 4
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": "annual.cashBeforeInterest - maintenance.bear",
+      "dcf.base.start": "annual.cashBeforeInterest - maintenance.base",
+      "dcf.bull.start": "annual.cashBeforeInterest - maintenance.bull"
+    }
+  }
+}
