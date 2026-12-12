@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "ACL.N0000",
   "localFolder": "ACL cabel",
-  "updated": "2026-11-21",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "Annual Report 2024,25.pdf",
@@ -31,8 +31,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-21",
-      "note": "Downloaded from the CSE for /redo ACL.N0000 full. Re-read in full for the rebuild: statements (pp. 120–125), notes 4–12, 26, 32, 38–39 (pp. 148–183), Decade at a Glance (p. 192). Page numbers are the printed ones. Same report as the laptop copy read on 11 Nov. Re-read in full for the /redo full of 21 Nov 2026."
+      "readOn": "2026-12-12",
+      "note": "Downloaded from the CSE for /redo ACL.N0000 full. Re-read in full for the rebuild: statements (pp. 120–125), notes 4–12, 26, 32, 38–39 (pp. 148–183), Decade at a Glance (p. 192). Page numbers are the printed ones. Same report as the laptop copy read on 11 Nov. Re-read in full for the /redo full of 21 Nov 2026. Re-read on 12 Dec 2026 for the /redo full: statement of profit or loss (p. 120) and financial position (p. 122) for the health-check lines, and Decade at a Glance (p. 192) for 2023/24."
     },
     {
       "file": "Interim Financial Statements for the Quarter ended 31st December 2025.pdf",
@@ -71,8 +71,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
-      "note": "Downloaded from the CSE for a Telegram request. Quarter EPS Rs 2.04; six months Rs 4.61. Page numbers are the printed ones (group P&L p. 1, balance sheet p. 4, cash flow p. 7, notes pp. 8–9, shareholders p. 10). Re-read on 17 Nov 2026 for the full rebuild; figures confirmed. Re-read in full for the /redo full of 21 Nov 2026."
+      "readOn": "2026-12-12",
+      "note": "Downloaded from the CSE for a Telegram request. Quarter EPS Rs 2.04; six months Rs 4.61. Page numbers are the printed ones (group P&L p. 1, balance sheet p. 4, cash flow p. 7, notes pp. 8–9, shareholders p. 10). Re-read on 17 Nov 2026 for the full rebuild; figures confirmed. Re-read in full for the /redo full of 21 Nov 2026. Checked again on 12 Dec 2026 (/redo full); figures confirmed, interest paid still not split out."
     }
   ],
   "periods": [
@@ -286,6 +286,42 @@
           "unit": "%",
           "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
           "note": "Company's ratio"
+        },
+        "totalAssets": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
+          "note": "Not printed: the ten-year summary gives PPE, each other non-current asset line and current assets separately, with no total and no single 'other non-current assets' line. Left null rather than added up."
+        },
+        "ppe": {
+          "value": 6.238948,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
+          "note": null
+        },
+        "currentAssets": {
+          "value": 28.271239,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
+          "note": null
+        },
+        "currentLiabilities": {
+          "value": 5.394657,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
+          "note": null
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.86707,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
+          "note": null
+        },
+        "statedCapital": {
+          "value": 0.299488,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, Decade at a Glance (p. 192)",
+          "note": null
         }
       }
     },
@@ -480,6 +516,90 @@
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, cash flow statement (p. 125)",
           "note": "Lease payments"
+        },
+        "totalAssets": {
+          "value": 43.653798,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "currentAssets": {
+          "value": 33.69255,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "currentLiabilities": {
+          "value": 5.753613,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.880098,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "longTermBorrowings": {
+          "value": 0.120728,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Non-current borrowings 0.120319 + non-current lease liabilities 0.000409"
+        },
+        "receivables": {
+          "value": 7.319316,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Trade and other receivables (current)"
+        },
+        "tradeReceivables": {
+          "value": 7.319316,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Trade and other receivables"
+        },
+        "inventory": {
+          "value": 12.46512,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "retainedEarnings": {
+          "value": 25.554256,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "ppe": {
+          "value": 6.125116,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Comparative column"
+        },
+        "longTermInvestments": {
+          "value": 0.787746,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Equity instruments at FVOCI"
+        },
+        "statedCapital": {
+          "value": 0.299488,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "distributionCosts": {
+          "value": 1.784081,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of profit or loss (p. 120)",
+          "note": "Comparative column"
+        },
+        "administrativeCosts": {
+          "value": 1.147672,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of profit or loss (p. 120)",
+          "note": "Comparative column"
         }
       }
     },
@@ -746,6 +866,78 @@
           "unit": "Rs bn",
           "source": "Annual Report 2025/26, cash flow statement (p. 125)",
           "note": "Lease payments"
+        },
+        "totalAssets": {
+          "value": 52.842938,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "currentAssets": {
+          "value": 41.943943,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "currentLiabilities": {
+          "value": 7.639147,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "nonCurrentLiabilities": {
+          "value": 2.225791,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "longTermBorrowings": {
+          "value": 0.090186,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Non-current borrowings 0.071712 + non-current lease liabilities 0.018474"
+        },
+        "receivables": {
+          "value": 10.854053,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Trade and other receivables (current)"
+        },
+        "retainedEarnings": {
+          "value": 31.555269,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "ppe": {
+          "value": 6.265953,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Property, plant and equipment; capital work in progress (0.290) is a separate line"
+        },
+        "longTermInvestments": {
+          "value": 0.842365,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": "Equity instruments at FVOCI; the Rs 0.051bn non-current fixed deposit is a separate line, not included"
+        },
+        "statedCapital": {
+          "value": 0.299488,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 122)",
+          "note": null
+        },
+        "distributionCosts": {
+          "value": 1.802705,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of profit or loss (p. 120)",
+          "note": null
+        },
+        "administrativeCosts": {
+          "value": 1.292339,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, statement of profit or loss (p. 120)",
+          "note": null
         }
       }
     },
@@ -1236,7 +1428,7 @@
     {
       "name": "WACC",
       "value": "Bear 22.7% / Base 21.3% / Bull 19.9%",
-      "reason": "From scripts/reinvestment.py (21 Nov 2026): cost of equity 23.5% / 22.0% / 20.5%, cost of debt 7.11% (interest paid 0.128 ÷ average borrowings and leases, FY 2026; AWPLR-linked short-term loans, below the calculator's usual range), tax 30.8%, debt weight 4.1% (net debt Rs 3.0bn = borrowings 5.049 + leases 0.027 − cash 2.080 at 30 Sep 2026, against market cap Rs 70.3bn at Rs 97.80). Unit trusts and deposits are no longer netted off debt here; they are valued in the DCF's add-on instead.",
+      "reason": "From scripts/reinvestment.py (12 Dec 2026; same as 21 Nov): cost of equity 23.5% / 22.0% / 20.5%, cost of debt 7.11% (interest paid 0.128 ÷ average borrowings and leases, FY 2026; AWPLR-linked short-term loans, below the calculator's usual range), tax 30.8%, debt weight 4.2% (net debt Rs 3.0bn = borrowings 5.049 + leases 0.027 − cash 2.080 at 30 Sep 2026, against market cap Rs 68.9bn at Rs 95.90, CSE close 11 Dec 2026). Unit trusts and deposits are no longer netted off debt here; they are valued in the DCF's add-on instead.",
       "since": "2026-11-21"
     },
     {
@@ -1331,7 +1523,8 @@
     "Exchange gains and losses: Rs 590mn gain in Q1, Rs 144mn loss in Q2; how big is the swing next quarter?",
     "Beta: in January 2027 replace the global Electrical Equipment stand-in (1.34) with Damodaran's emerging-markets figure, and look for three local 5-year betas.",
     "Shareholding: the Madanayake family's 62.08% is now all in Mr H.A.S. (Suren) Madanayake's name (U.G. and N.C. Madanayake held 38.15% and 1.72% in March). Check the annual report for the reason.",
-    "Interim cash flow shows interest net (received less paid) inside operating cash: record interest paid if the next interim splits it out, so the twelve-month cash before interest can be worked out."
+    "Interim cash flow shows interest net (received less paid) inside operating cash: record interest paid if the next interim splits it out, so the twelve-month cash before interest can be worked out.",
+    "Health checks: Piotroski F-score needs 2023/24 total assets, which the 2025/26 ten-year summary doesn't print; take it from the 2024/25 annual report's statement of financial position (or the 2026/27 report's summary) at the next full read. Beneish is red on accruals only: does operating cash catch up with profit as copper stock is sold?"
   ],
   "changeLog": [
     {
@@ -1373,6 +1566,16 @@
       "strongBuyPrice": 28.23,
       "priceAtTime": 97.8,
       "archive": "research/ACL.N0000/history/2026-11-17.json"
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "Annual Report 2025/26 and interim to 30 Sep 2026 (CSE copies)",
+      "summary": "Requested from Telegram (/redo ACL.N0000 full). Rebuilt from the same two reports as on 21 November. Added the health-check lines for FY 2026 and FY 2025 (total, current and non-current assets and liabilities, long-term borrowings incl. non-current leases, receivables, retained earnings, PPE, FVOCI investments, stated capital, distribution and administrative costs; FY 2025 inventory) and FY 2024 PPE, current assets and liabilities, non-current liabilities and stated capital from the ten-year summary. FY 2024 total assets isn't printed (only its parts), so it is null and the Piotroski F-score can't be worked out. Altman Z″ 11.3 (safe); Beneish M −1.52 (warning zone, on accruals only: profit Rs 7.28bn vs operating cash Rs 1.44bn in FY 2026, the copper stock and receivables build). No figure changed, no restatements, no valuation input changed; bond rate still 12.24%. WACC debt weight 4.1% → 4.2% at the lower price, WACC unchanged. Fair value Rs 37.64 (unchanged), buy Rs 31.99, strong buy Rs 28.23; price Rs 95.90 (CSE close 11 Dec 2026). Business tests 3 of 4 (fails cash), category 2 watch list, unchanged. Management and shareholder sections kept (same reports).",
+      "fairValue": 37.64,
+      "buyPrice": 31.99,
+      "strongBuyPrice": 28.23,
+      "priceAtTime": 95.9,
+      "archive": "research/ACL.N0000/history/2026-11-21.json"
     }
   ]
 }
