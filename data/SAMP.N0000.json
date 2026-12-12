@@ -12,40 +12,40 @@
       "label": "Voting"
     }
   ],
-  "analysisDate": "2026-11-21",
+  "analysisDate": "2026-12-12",
   "resultsCovered": {
     "label": "Nine months to 30 September 2026",
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual report 2025",
+      "Annual Report 2025",
       "Interim financial statements to 31 Mar, 30 Jun and 30 Sep 2026"
     ]
   },
   "price": {
-    "value": 148.25,
-    "date": "2026-11-20",
+    "value": 149.5,
+    "date": "2026-12-11",
     "source": "CSE closing price",
-    "note": "Rs 154.00 on 13 November; closed Rs 140.00 on 30 September 2026. 2026 range to September Rs 135.50 (July–September low) to Rs 167.00 (January–March high), from the interim reports."
+    "note": "Rs 148.25 on 20 November; closed Rs 140.00 on 30 September 2026. 2026 range to September Rs 135.50 (July–September low) to Rs 167.00 (January–March high), from the interim reports."
   },
   "summary": {
-    "verdict": "fair",
-    "headline": "A good bank just above the buy price: Rs 148 against a Rs 144 buy price; rebuilt from the reports with management plans and shareholders added",
-    "text": "Sampath Bank (SAMP.N0000) is a well-run, well-capitalised bank, and at Rs 148.25 it sits about 3% above my buy price of Rs 144. This full rebuild re-read the four CSE reports and leaves the valuation unchanged: nine-month group profit rose 15% to Rs 26.5bn (EPS Rs 22.63), but profit before tax was flat (−1%) because the growth came from a one-off lower tax charge; loans grew 22% and Stage 3 loans fell to 6.07%. It trades at 0.86x group NAV of Rs 173.18, 4.8x trailing earnings (5.4x with a normal tax rate) and a 6.9% dividend yield. Fair value stays about Rs 169. New in this version: management's plans (double-digit loan growth, cost-to-income below the industry average, above-industry ROE) and the shareholder list (no controlling owner; four holders own about 45%). Management has already raised the full Rs 20bn of Tier 2 and green bonds it planned, but cost-to-income is rising (44.3%), not falling. Buy up to Rs 144; Rs 127 or less is a strong buy. Main risks: capital (CET1 12.27%), impairments as the new loans season, and a provisional beta to check in January."
+    "verdict": "buy",
+    "headline": "A good bank below the buy price: Rs 149.50 against a Rs 157 buy price; rebuilt from the reports, fair value Rs 185",
+    "text": "Sampath Bank (SAMP.N0000) is a well-run, well-capitalised bank, and at Rs 149.50 it is about 5% below my buy price of Rs 157 and 19% below fair value of about Rs 185. This full rebuild re-read the four CSE reports and stored every figure as printed, so the code now works out trailing figures itself. Nine-month group profit rose 15% to Rs 26.5bn (EPS Rs 22.63), but profit before tax was flat (−1%): the growth came from a lower tax charge as prior-year assessments were settled. Loans grew 22% and Stage 3 loans fell to 6.07%. The share trades at 0.86x group NAV of Rs 173.18, 4.9x trailing earnings (5.4x with a normal tax rate) and a 6.9% dividend yield. Fair value is Rs 185, up from the Rs 169 the old text quoted: the 21 November formula fix to the dividend model (payout rising to 1 − growth ÷ ROE after five years) is now in the written analysis, and residual income starts from a code-worked 16.7% normal-tax ROE. Buy up to Rs 157; Rs 139 or less is a strong buy. Main risks: capital (CET1 12.27%), impairments as the new loans season, rising costs and a provisional beta to check in January."
   },
   "quality": {
     "rating": "good",
     "passed": 4,
     "outOf": 4,
     "reason": "A strong bank: ROE near 18% for three years, capital above minimums, profit every year and a steady cash dividend.",
-    "assessed": "2026-11-21",
+    "assessed": "2026-12-12",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": true,
         "value": "About 18%",
-        "note": "Bank: 17.7% (2024), 17.9% (2025), 18.4% for nine months of 2026 (about 16.5% with a normal tax rate); 11–13% in 2022–2023."
+        "note": "Bank: 17.7% (2024), 17.9% (2025), 18.4% for nine months of 2026. Group, twelve months to September 2026 (worked out by code): 18.6%, about 16.7% with the 2025 tax rate. 11–13% in 2022–2023."
       },
       {
         "id": "debt",
@@ -94,9 +94,9 @@
     "note": "Cost of equity = 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%; bear +1.5, bull −1.5 points. No WACC: a bank's debt is its raw material, so it is valued on equity (P/B, P/E, dividends, residual income)."
   },
   "valuation": {
-    "fairValue": 184.74,
-    "buyPrice": 157.03,
-    "strongBuyPrice": 138.55,
+    "fairValue": 185.13,
+    "buyPrice": 157.36,
+    "strongBuyPrice": 138.85,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -107,19 +107,12 @@
       "bull": 20
     },
     "nav": 173.18,
-    "note": "Fair value weights the bear/base/bull values of the four methods 30/50/20 and averages them (Rs 169.4, about 0.98x group NAV). All four are now worked by scripts/valuation.py from modelInputs. Corrected 2026-11-21: the dividend model now uses Damodaran's stable payout (1 − g ÷ ROE) after year 5, with EPS from the P/E method and the long-run ROE the other methods use; fair value Rs 169 → Rs 184.74.",
-    "textFigures": {
-      "fairValue": 169,
-      "buyPrice": 144,
-      "strongBuyPrice": 127,
-      "asOf": "2026-11-21",
-      "why": "the dividend model was corrected to Damodaran's two-stage form (after year 5 the payout becomes 1 − long-run growth ÷ ROE)"
-    }
+    "note": "Fair value weights the bear/base/bull values of the four methods 30/50/20 and averages them (Rs 185.13, about 1.07x group NAV), all worked by scripts/valuation.py from modelInputs. The dividend model uses Damodaran's two-stage form (payout 1 − g ÷ ROE after five years)."
   },
   "dividend": {
     "perShare": 10.3,
     "label": "final for 2025 (cash)",
-    "source": "Annual Report 2025, PDF p. 15",
+    "source": "Annual Report 2025, PDF p. 371 (income statement)",
     "note": "Paid once a year after the annual results; no interim declared for 2026."
   },
   "keyMetrics": [
@@ -135,21 +128,21 @@
       "label": "Price to NAV",
       "value": 0.86,
       "unit": "x",
-      "note": "Group NAV; 0.93x bank NAV"
+      "note": "Group NAV; 0.94x bank NAV"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 4.8,
+      "value": 4.9,
       "unit": "x",
-      "note": "Group EPS Rs 30.66; 5.4x on Rs 27.6 with a normal tax rate"
+      "note": "Group EPS Rs 30.66 (twelve months to September); 5.4x on Rs 27.65 with the 2025 tax rate"
     },
     {
       "id": "roe",
       "label": "Return on equity (9M 2026)",
       "value": 18.38,
       "unit": "%",
-      "note": "Bank, annualised; flattered by the lower tax charge"
+      "note": "Bank, annualised; group 18.6% for the twelve months to September (16.7% at the 2025 tax rate)"
     },
     {
       "id": "dividendYield",
@@ -196,10 +189,10 @@
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 174,
+      "value": 175,
       "unit": "Rs bn",
-      "display": "~Rs 174bn",
-      "note": "1,172.7m shares at Rs 148.25"
+      "display": "~Rs 175bn",
+      "note": "1,172.7m shares at Rs 149.50"
     }
   ],
   "highlights": [
@@ -261,14 +254,14 @@
           4.82,
           5.08,
           5.69,
-          5.41
+          5.25
         ],
         "notes": [
           "Year-end",
           "Year-end",
           "Year-end",
           "Year-end",
-          "Trailing bank EPS Rs 28.47, at Rs 154"
+          "Trailing bank EPS Rs 28.47, at Rs 149.50"
         ]
       },
       {
@@ -280,14 +273,14 @@
           0.56,
           0.83,
           0.96,
-          0.97
+          0.94
         ],
         "notes": [
           "Year-end",
           "Year-end",
           "Year-end",
           "Year-end",
-          "Bank NAV Rs 158.87, at Rs 154"
+          "Bank NAV Rs 158.87, at Rs 149.50"
         ]
       }
     ]
@@ -305,8 +298,8 @@
     },
     {
       "method": "P/E",
-      "value": "4.8x",
-      "reading": "On trailing group EPS of Rs 30.66 (5.4x on Rs 27.6 with a normal tax rate). Bank year-end P/E 3.0–5.7x in 2022–2025."
+      "value": "4.9x",
+      "reading": "On trailing group EPS of Rs 30.66 (5.4x on Rs 27.65 with the 2025 tax rate). Bank year-end P/E 3.0–5.7x in 2022–2025."
     },
     {
       "method": "Dividends",
@@ -346,7 +339,7 @@
       "base": 167.75,
       "bull": 217.75,
       "weighted": 163.88,
-      "comment": "2027 EPS Rs 27 / 30.5 / 33.5 × 4.5 / 5.5 / 6.5. EPS assumes a normal ~38% tax rate again, so the bear case is 12% below the Rs 30.66 run-rate, which is flattered by the 2026 tax settlement. The P/Es are within the bank's 2022–2025 range and below the justified 5.7x / 7.1x / 9.5x."
+      "comment": "2027 EPS Rs 27 / 30.5 / 33.5 × 4.5 / 5.5 / 6.5. EPS assumes a normal ~38.6% tax rate again (2025), so the bear case is 12% below the Rs 30.66 run-rate, which is flattered by the 2026 tax settlement (Rs 27.65 at the 2025 rate). The P/Es are within the bank's 2022–2025 range and below the justified 5.7x / 7.1x / 9.5x."
     },
     {
       "id": "ddm",
@@ -355,19 +348,19 @@
       "base": 192.09,
       "bull": 303.14,
       "weighted": 193.89,
-      "comment": "Next year's dividend Rs 10.0 / 11.3 / 12.4 (37% of 2027 EPS, as now: 40% of bank profit), growing with profit at 6% / 9% / 11% for five years (capped at the 11.3% supported), then 5% / 6% / 7%, at the cost of equity. The payout stays at 37%, so profit kept beyond what growth needs isn't counted: a conservative, dividends-as-paid view. If the payout rose to 1 − growth ÷ ROE (about 63%) after five years, as the 14 November version assumed, this method would give about Rs 194 and fair value about Rs 185."
+      "comment": "Next year's dividend Rs 10.0 / 11.3 / 12.4 (37% of 2027 EPS, as now: 40% of bank profit), growing with profit at 6% / 9% / 11% for five years (capped at the 11.5% supported), then 5% / 6% / 7%, at the cost of equity. After year 5 the payout becomes 1 − long-run growth ÷ ROE (64% / 63% / 61%), Damodaran's stable payout, on 2027 EPS Rs 27 / 30.5 / 33.5 and long-run ROE 14% / 16% / 18%."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 132.48,
-      "base": 190.58,
-      "bull": 297.65,
-      "weighted": 194.56,
-      "comment": "Used instead of a cash-flow DCF, which doesn't suit a bank. Book Rs 173.18 plus profit above the cost of equity: ROE moves in a straight line from 16.5% (2026 with a normal tax rate) to 14% / 16% / 18% over ten years, 37% payout, then the excess return grows at 5% / 6% / 7%."
+      "bear": 133.66,
+      "base": 192.13,
+      "bull": 299.89,
+      "weighted": 196.14,
+      "comment": "Used instead of a cash-flow DCF, which doesn't suit a bank. Book Rs 173.18 plus profit above the cost of equity: ROE moves in a straight line from 16.7% (the group's twelve-month ROE to September, 18.6%, at the 2025 tax rate; worked out by code) to 14% / 16% / 18% over ten years, 37% payout, then the excess return grows at 5% / 6% / 7%."
     }
   ],
-  "modelsNote": "A bank's cash flows are mostly lending and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, alongside P/E and dividends, all at the 15.4% cost of equity (16.9% / 13.9% bear / bull) and all worked by scripts/valuation.py. Growth check: assumed 6% / 9% / 11% a year for the next five years against 11.3% supported (63% of profit kept × 17.9% ROE); all within 2 points. Long-run growth 5–7% stays below the 12.24% bond yield, and needs 33–39% of profit kept. The dividend model is the lowest because it keeps today's 37% payout.",
+  "modelsNote": "A bank's cash flows are mostly lending and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, alongside P/E and dividends, all at the 15.4% cost of equity (16.9% / 13.9% bear / bull) and all worked by scripts/valuation.py. Growth check: assumed 6% / 9% / 11% a year for the next five years against 11.5% supported (62.9% of 2025 profit kept × 18.3% ROE); all within 2 points. Long-run growth 5–7% stays below the 12.24% bond yield, and needs 33–39% of profit kept. P/E is the lowest method because it uses P/Es near the bank's own history rather than justified ones.",
   "scenarios": {
     "assumptions": [
       {
@@ -384,9 +377,9 @@
       },
       {
         "label": "Return on equity path (residual income)",
-        "bear": "16.5% falling to 14%",
-        "base": "16.5% falling to 16%",
-        "bull": "16.5% rising to 18%"
+        "bear": "16.7% falling to 14%",
+        "base": "16.7% falling to 16%",
+        "bull": "16.7% rising to 18%"
       },
       {
         "label": "Profit and dividend growth, next five years",
@@ -407,10 +400,10 @@
         "bull": "33.5 × 6.5"
       },
       {
-        "label": "Payout",
-        "bear": "37%",
-        "base": "37%",
-        "bull": "37%"
+        "label": "Payout (growth years → later)",
+        "bear": "37% → 64%",
+        "base": "37% → 63%",
+        "bull": "37% → 61%"
       },
       {
         "label": "Next year's dividend",
@@ -420,11 +413,11 @@
       }
     ],
     "averages": {
-      "bear": 117.9,
-      "base": 168.6,
-      "bull": 248.9
+      "bear": 127.6,
+      "base": 184.1,
+      "bull": 274.2
     },
-    "common": "Cost of equity from the house formula (risk-free 8.24% + beta 0.70 × 10.28% equity premium). 2027 EPS assumes the tax rate returns to about 38% (2025: 38.6%) and pre-tax profit grows about 10% from a flat 2026 (bear: flat; bull: +18%). Shares 1,172.7m, none issued in 2024–2025."
+    "common": "Cost of equity from the house formula (risk-free 8.24% + beta 0.70 × 10.28% equity premium). 2027 EPS assumes the tax rate returns to about 38.6% (2025) and pre-tax profit grows about 10% from a flat 2026 (bear: flat; bull: +18%). Shares 1,172.7m, none issued since 2023."
   },
   "sensitivity": {
     "title": "Residual income base case, Rs per share",
@@ -442,47 +435,47 @@
     ],
     "values": [
       [
-        191.6,
-        237.2,
-        287.7
+        193.2,
+        239.1,
+        289.8
       ],
       [
-        155.8,
-        190.6,
-        228.9
+        157.2,
+        192.1,
+        230.7
       ],
       [
-        130.5,
-        157.7,
-        187.7
+        131.6,
+        159.0,
+        189.2
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Today's Rs 148.25 is close to a 16.9% cost of equity with a 14% long-run ROE (residual income), and on price to book it implies a long-run ROE of about 14%, below the 16–18% of the last three years."
+    "note": "Today's Rs 149.50 is close to a 16.9% cost of equity with a 14% long-run ROE (residual income), and on price to book it implies a long-run ROE of about 14%, below the 16–18% of the last three years."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 144
+        "maxPrice": 157
       },
       {
         "shares": 150,
-        "maxPrice": 136
+        "maxPrice": 149
       },
       {
         "shares": 150,
-        "maxPrice": 127
+        "maxPrice": 139
       }
     ],
-    "averagePrice": 136.5,
-    "totalCost": 68250,
-    "note": "About Rs 68,250 in total, against Rs 74,125 for 500 shares at Rs 148.25.",
-    "realism": "Rs 144 needs a 3% fall from Rs 148.25 and has traded this year; Rs 136 (an 8% fall) is just above the 2026 low of Rs 135.50 (July–September). Rs 127 (a 14% fall) is below anything traded in 2026, so the last tier may not fill."
+    "averagePrice": 149.2,
+    "totalCost": 74600,
+    "note": "About Rs 74,600 in total, against Rs 74,750 for 500 shares at Rs 149.50.",
+    "realism": "The first two tiers can be bought now: Rs 149.50 is below the Rs 157 buy price. Rs 139 (a 7% fall) is the strong-buy level and has traded this year: the July–September low was Rs 135.50."
   },
   "changeMyView": {
     "higher": [
@@ -493,7 +486,7 @@
       "A cash dividend of Rs 12+ for 2026."
     ],
     "lower": [
-      "A beta check in January that raises the cost of equity (each 1.5 points is worth about Rs 30–35 a share).",
+      "A beta check in January that raises the cost of equity (each 1.5 points is worth about Rs 33–35 a share on residual income).",
       "Capital used up by fast loan growth: smaller cash dividends, a scrip dividend or a rights issue (CET1 is 12.27%).",
       "A provisioning cycle as the 2026 loan growth seasons.",
       "The tax rate not returning to normal, or new taxes on banks.",
@@ -503,16 +496,16 @@
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2025 annual report and the 2026 interim reports to September 2026. The interim figures are unaudited, the beta is provisional, and the price is the CSE close of 20 November 2026, so check it before ordering. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025 annual report and the 2026 interim reports to September 2026. The interim figures are unaudited, the beta is provisional, and the price is the CSE close of 11 December 2026, so check it before ordering. This is analysis, not personal financial advice."
   },
   "Decision box": {
-    "Verdict": "Watch list: Rs 148.25 is 12% below fair value of Rs 169 but about 3% above the Rs 144 buy price.",
-    "Expected yearly return at Rs 148.25": "About 17% a year if the price stays near 0.86x book: dividend 6.9% plus book growth of about 10%. More if the price moves towards fair value.",
+    "Verdict": "Buy now: Rs 149.50 is 19% below fair value of Rs 185 and about 5% below the Rs 157 buy price.",
+    "Expected yearly return at Rs 149.50": "About 17% a year if the price stays near 0.86x book: dividend 6.9% plus book growth of about 10%. More if the price moves towards fair value.",
     "Compared with": "10-year government bond 12.24%; cost of equity 15.4%.",
-    "Downside / upside": "Bear case Rs 118 (−20%); bull case Rs 249 (+68%).",
+    "Downside / upside": "Bear case Rs 128 (−15%); bull case Rs 274 (+83%).",
     "What the price assumes": "At 0.86x NAV, with 6% long-run growth and a 15.4% cost of equity, a long-run ROE of about 14%: below the 16–18% of the last three years.",
-    "Confidence": "Medium: price to book, P/E and residual income agree (Rs 168–191 base); the dividend model is lower (Rs 132) because it keeps today's payout. The beta is provisional and 2026 profit growth is mostly a tax saving.",
-    "Margin of safety": "Not yet: wait for Rs 144 or lower."
+    "Confidence": "Medium: price to book, dividends and residual income agree (Rs 184–192 base); the P/E method is lower (Rs 168). The beta is provisional and 2026 profit growth is mostly a tax saving.",
+    "Margin of safety": "Yes for the first tiers: the price is below the Rs 157 buy price; Rs 139 or lower is a strong buy."
   },
   "Business and moat": {
     "What it does": "A Sri Lankan commercial bank with 230 branches, Rs 1.5tn of loans and Rs 1.83tn of deposits (bank, September 2026). Subsidiaries include Siyapatha Finance (leasing), Sampath Centre (property), Sampath Securities and Sampath Information Solutions; a wealth-management company is being set up.",
@@ -520,7 +513,7 @@
     "Growth": "Loans grew 31% (net) in 2025 and 22% (gross) in nine months of 2026, faster than deposits; capital is the limit."
   },
   "Accounting quality": {
-    "Underlying earnings": "The 2026 tax charge is low (29.8% of pre-tax profit against 39.1%) because prior-year assessments were finalised; the amount isn't disclosed. Taxed at the 2025 rate, trailing group EPS would be about Rs 27.6 against Rs 30.66 reported (my estimate).",
+    "Underlying earnings": "The 2026 tax charge is low (29.8% of nine-month pre-tax profit against 39.1%) because prior-year assessments were finalised; the amount isn't disclosed. Taxed at the 2025 rate (38.6%), trailing group EPS would be about Rs 27.65 against Rs 30.66 reported (worked out by code from the twelve months' tax and pre-tax profit).",
     "One-offs": "2024 profit included an Rs 11.7bn impairment reversal; 2026 includes Rs 1.3bn of reversals on dollar bonds.",
     "Presentation": "Recoveries of written-off loans are now netted within impairment (comparatives reclassified; profit unaffected).",
     "Other comprehensive income": "The FVOCI reserve fell Rs 5.2bn in nine months as bond prices fell; it goes straight to equity, not profit."
@@ -536,14 +529,14 @@
     "Today": "With CET1 at 12.27% before such a shock, a repeat would probably mean a scrip dividend or a rights issue, and the share price could halve. The bank would very likely stay profitable."
   },
   "Investment case and sell rules": {
-    "Why own it": "A well-run bank with ROE near 18%, falling bad loans, a 6.7% cash dividend, at below book value.",
+    "Why own it": "A well-run bank with ROE near 18%, falling bad loans, a 6.9% cash dividend, at below book value.",
     "The case is broken if": "ROE falls below 14% for a full year, Stage 3 rises back above 8%, or capital forces a rights issue at a low price.",
-    "Sell triggers": "Price more than 30% above fair value (above Rs 220); the case breaks; or a clearly better opportunity appears."
+    "Sell triggers": "Price more than 30% above fair value (above Rs 240); the case breaks; or a clearly better opportunity appears."
   },
   "Suggested Telegram alerts (not set; needs your approval)": {
-    "Buy": "Rs 144 or lower",
-    "Strong buy": "Rs 127 or lower",
-    "Sell trigger": "Rs 220 or higher"
+    "Buy": "Rs 157 or lower",
+    "Strong buy": "Rs 139 or lower",
+    "Sell trigger": "Rs 240 or higher"
   },
   "Key ratios (five-year trend)": {
     "Return on equity (bank)": "2021 11.1% · 2022 11.0% · 2023 12.7% · 2024 17.7% · 2025 17.9% · 9M 2026 18.4%",
@@ -555,13 +548,14 @@
     "Dividend per share": "2021 4.25 · 2022 4.60 · 2023 5.85 · 2024 9.35 · 2025 10.30"
   },
   "What this analysis doesn't cover": [
-    "Damodaran's sector-beta pages and the local beta pages couldn't be opened in this run (blocked by the network settings); the beta of 0.70 rests on web-search extracts and should be rechecked in January 2027.",
-    "The amount of the prior-year tax settlement isn't disclosed, so the normal-tax EPS of about Rs 27.6 is my estimate.",
+    "Damodaran's sector-beta pages and the local beta pages couldn't be opened in earlier runs; the beta of 0.70 rests on web-search extracts and should be rechecked in January 2027.",
+    "The amount of the prior-year tax settlement isn't disclosed, so the normal-tax ROE (16.7%) and EPS (Rs 27.65) apply the 2025 tax rate to the twelve months' pre-tax profit.",
     "Peer banks (COMB, HNB) weren't compared in this run.",
     "Sampath gives no 2027 profit guidance; management's targets are directional (double-digit loan growth, cost-to-income below the industry average) without figures.",
-    "The industry's cost-to-income and ROE aren't in the reports read, so the 'below industry' and 'above industry' promises can't yet be checked."
+    "The industry's cost-to-income and ROE aren't in the reports read, so the 'below industry' and 'above industry' promises can't yet be checked.",
+    "Gross Stage 3 for March 2026 isn't printed in the Q1 interim (only the net 3.01%)."
   ],
-  "fullText": "Summary: Sampath Bank (SAMP.N0000) is a well-run, well-capitalised bank, and at Rs 148.25 it sits about 3% above my buy price of Rs 144. This full rebuild re-read the four CSE reports and leaves the valuation unchanged: nine-month group profit rose 15% to Rs 26.5bn (EPS Rs 22.63), but profit before tax was flat (−1%) because the growth came from a one-off lower tax charge; loans grew 22% and Stage 3 loans fell to 6.07%. It trades at 0.86x group NAV of Rs 173.18, 4.8x trailing earnings (5.4x with a normal tax rate) and a 6.9% dividend yield. Fair value stays about Rs 169. New in this version: management's plans (double-digit loan growth, cost-to-income below the industry average, above-industry ROE) and the shareholder list (no controlling owner; four holders own about 45%). Management has already raised the full Rs 20bn of Tier 2 and green bonds it planned, but cost-to-income is rising (44.3%), not falling. Buy up to Rs 144; Rs 127 or less is a strong buy. Main risks: capital (CET1 12.27%), impairments as the new loans season, and a provisional beta to check in January.\n\nPrice and key figures\nPrice: Rs 148.25, the CSE close on 20 November 2026 (Rs 154.00 on 13 November). It closed September at Rs 140.00; the 2026 range to September is Rs 135.50–167.00.\nNine months to September 2026 (group, unaudited): profit before tax Rs 37.8bn (−1%); income tax Rs 11.3bn (−24%); profit after tax Rs 26.5bn (+15%); EPS Rs 22.63 against Rs 19.74. Third quarter: pre-tax −7%, after-tax +15%.\nDrivers: net interest income +15% (margin 4.22%), fees +21%, exchange income +67%; bond-sale gains down; costs +22% (cost-to-income 44.3%); loan impairments Rs 8.1bn against Rs 2.3bn.\nBalance sheet: gross loans Rs 1.50tn (+22%), deposits Rs 1.83tn, gross Stage 3 6.07% (coverage 68.7%), CET1 12.27%, total capital 15.32%. Rs 10bn green bonds (July) and Rs 10bn Basel III debentures (October).\n2025 (group): profit Rs 32.6bn, EPS Rs 27.77, dividend Rs 10.30, NAV Rs 165.23; bank ROE 17.9%.\n\nRequired return\nCost of equity = 8.24% risk-free (12.24% bond less 4.0% default spread) + 0.70 beta × (4.2% + 6.08%) = 15.4%; bear 16.9%, bull 13.9%. The bond rate hasn't moved since 14 November. The beta is provisional (web-search extracts; Damodaran's site couldn't be opened): refresh in January.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 131.0 | 184.2 | 276.1 | 186.6\nP/E method | 121.5 | 167.8 | 217.8 | 163.9\nDividend model | 86.5 | 131.7 | 204.0 | 132.6\nResidual income | 132.5 | 190.6 | 297.7 | 194.6\nAverage | 117.9 | 168.6 | 248.9 | 169\n\nWhat changed in the earlier redo (21 November)\nNo new report; the record's figures were re-checked and the brief re-applied. All four methods are now worked by scripts/valuation.py, so the site's What if? panel can redo them. Two changes follow from that. The dividend model keeps the 37% payout throughout (the formula can't raise it after five years), which cuts it from Rs 194 to Rs 133; with the payout rising to about 63%, fair value would be about Rs 185. Residual income now starts every case at the same 16.5% ROE (2026 with a normal tax rate) instead of 15% / 17% / 18.5%. Price Rs 154 → Rs 148.25. Fair value Rs 186 → Rs 169, buy Rs 158 → Rs 144, strong buy Rs 139 → Rs 127.\n\nAssumptions (bear / base / bull)\nCost of equity 16.9% / 15.4% / 13.9%; long-run ROE 14% / 16% / 18%; ROE path from 16.5% to 14% / 16% / 18%; growth for five years 6% / 9% / 11% (supported 11.3%); long-run growth 5% / 6% / 7%; 2027 EPS 27 × 4.5 / 30.5 × 5.5 / 33.5 × 6.5; next year's dividend Rs 10.0 / 11.3 / 12.4, 37% payout.\n\nBusiness tests: 4 of 4 passed; a good business but above the buy price: watch list (category 2, from buy now).\n\n500-share plan\n200 shares up to Rs 144, 150 up to Rs 136, 150 up to Rs 127: about Rs 68,250 in total. Rs 127 is below the 2026 low so far.\n\nManagement and plans (Annual Report 2025)\nNew MD/CEO Sanjaya Gunawardana (since September 2025) runs the EvolveX five-year plan (2024–2028). Short term: double-digit loan growth and capital comfortably above the minimums. Medium term: double-digit SME and retail growth and cost-to-income below the industry average. Long term: above-industry ROE. Promises vs delivery so far: loan growth done (+22% in nine months); the Rs 20bn of Tier 2 and green bonds done (Rs 10bn each in July and October); capital still above minimums but total capital is only 1.8 points above its 13.5% minimum; cost-to-income moving the wrong way (44.3% against 42.7% for 2025).\n\nShareholders (30 September 2026)\nNo controlling shareholder: Vallibel One 14.95%, Phantom Investments 10.00%, Mr Y S H I Silva 9.98%, EPF 9.97%; public holding 98.85% with 55,388 public shareholders (52,082 in June). In the quarter Ayenka Holdings sold 3.6m shares and Mr W Jinadasa 3.0m; the ETF bought 1.0m; Namunukula Plantations entered the top 20 and Tundra Shikari Global left it. Directors hold 744,333 shares (0.06%).\n\nWhat changed in this full rebuild (21 November)\nThe four CSE reports (Annual Report 2025 and the March, June and September 2026 interims) were re-read; the record's key figures (9M profit, EPS, NAV, ROE, capital ratios) were checked against them and needed no correction. The calculator gives the same cost of equity (15.4%) and growth check (11.3% supported), and the price is still the Rs 148.25 close of 20 November, so fair value (Rs 169), buy (Rs 144) and strong buy (Rs 127) are unchanged. Added: the Management and plans and Shareholders sections.",
+  "fullText": "Summary: Sampath Bank (SAMP.N0000) is a well-run, well-capitalised bank, and at Rs 149.50 it is about 5% below my buy price of Rs 157 and 19% below fair value of about Rs 185. Nine-month group profit rose 15% to Rs 26.5bn (EPS Rs 22.63), but profit before tax was flat (−1%): the growth came from a lower tax charge as prior-year assessments were settled. Loans grew 22% and Stage 3 loans fell to 6.07%. It trades at 0.86x group NAV of Rs 173.18, 4.9x trailing earnings (5.4x with a normal tax rate) and a 6.9% dividend yield. Buy up to Rs 157; Rs 139 or less is a strong buy. Main risks: capital (CET1 12.27%), impairments as the new loans season, rising costs and a provisional beta.\n\nPrice and key figures\nPrice: Rs 149.50, the CSE close on 11 December 2026 (Rs 148.25 on 20 November). It closed September at Rs 140.00; the 2026 range to September is Rs 135.50–167.00.\nNine months to September 2026 (group, unaudited): total operating income Rs 99.7bn (+15%); profit before tax Rs 37.8bn (−1%); income tax Rs 11.3bn (−24%); profit after tax Rs 26.5bn (+15%); EPS Rs 22.63 against Rs 19.74. Third quarter: pre-tax −7%, after-tax +15%.\nTwelve months to September 2026 (group, worked out by code): profit Rs 36.0bn, EPS Rs 30.66, ROE 18.6% on average equity; at the 2025 tax rate, ROE 16.7% and EPS Rs 27.65.\nDrivers: bank net interest income +15% (margin 4.22%), fees +21%, exchange income +67%; bond-sale gains down to Rs 1.1bn from Rs 3.8bn; costs +22% (cost-to-income 44.3%); loan impairments Rs 8.1bn against Rs 2.3bn, partly offset by a Rs 1.3bn reversal on dollar bonds.\nBalance sheet: gross loans Rs 1.50tn (+22%), deposits Rs 1.83tn (+12%), gross Stage 3 6.07% (coverage 68.7%), CET1 12.27%, total capital 15.32% (minimum 13.5%). Rs 10bn green bonds (July) and Rs 10bn Basel III debentures (October).\n2025 (group): profit Rs 32.6bn, EPS Rs 27.77, dividend Rs 10.30 cash, NAV Rs 165.23; bank ROE 17.9%.\n\nRequired return\nCost of equity = 8.24% risk-free (12.24% bond less 4.0% default spread) + 0.70 beta × (4.2% + 6.08%) = 15.4%; bear 16.9%, bull 13.9%. The bond rate hasn't moved since October. The beta is provisional (web-search extracts): refresh in January.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 131.0 | 184.2 | 276.1 | 186.6\nP/E method | 121.5 | 167.8 | 217.8 | 163.9\nDividend model | 124.1 | 192.1 | 303.1 | 193.9\nResidual income | 133.7 | 192.1 | 299.9 | 196.1\nAverage | 127.6 | 184.1 | 274.2 | 185.1\nFair value Rs 185.13; buy (−15%) Rs 157.36; strong buy (−25%) Rs 138.85.\n\nWhat changed in this full rebuild (12 December)\nThe four CSE reports (Annual Report 2025 and the March, June and September 2026 interims) were re-read and the research record rebuilt to the 'report figures only' template: group income-statement lines and owners' equity at every period end, with the 2025 comparative columns (Q1, H1, 9M) as their own periods. The hand-worked twelve-month EPS and tax-rate figures were removed; the code now works them out (EPS Rs 30.66, the same). The written analysis now carries the 21 November dividend-model correction (fair value Rs 169 in the old text → Rs 185). Residual income starts at 16.7% (code-worked: twelve-month ROE at the 2025 tax rate) instead of a hand-set 16.5%. Other assumptions unchanged. Price Rs 148.25 → Rs 149.50.\n\nAssumptions (bear / base / bull)\nCost of equity 16.9% / 15.4% / 13.9%; long-run ROE 14% / 16% / 18%; ROE path from 16.7% to 14% / 16% / 18%; growth for five years 6% / 9% / 11% (supported 11.5%); long-run growth 5% / 6% / 7%; 2027 EPS 27 × 4.5 / 30.5 × 5.5 / 33.5 × 6.5; next year's dividend Rs 10.0 / 11.3 / 12.4, 37% payout, then 64% / 63% / 61% after five years.\n\nBusiness tests: 4 of 4 passed; a good business at or below the buy price: buy now (category 1). The old text said watch list; the site has shown buy now since the 21 November correction raised the buy price to Rs 157.\n\n500-share plan\n200 shares up to Rs 157, 150 up to Rs 149, 150 up to Rs 139: about Rs 74,600 in total. The first two tiers can fill at today's price; Rs 139 needs a 7% fall and has traded this year (low Rs 135.50).\n\nManagement and plans (Annual Report 2025)\nMD/CEO Sanjaya Gunawardana runs the EvolveX five-year plan (2024–2028). Short term: double-digit loan growth and capital comfortably above the minimums. Medium term: double-digit SME and retail growth and cost-to-income below the industry average. Long term: above-industry ROE. Promises vs delivery so far: loan growth done (+22% in nine months); the Rs 20bn of Tier 2 and green bonds done; capital still above minimums but total capital only 1.8 points above its 13.5% minimum; cost-to-income moving the wrong way (44.3% against 42.7% for 2025).\n\nShareholders (30 September 2026)\nNo controlling shareholder: Vallibel One 14.95%, Phantom Investments 10.00%, Mr Y S H I Silva 9.98%, EPF 9.97%; public holding 98.85% with 55,388 public shareholders (52,082 in June). Directors hold 744,333 shares (0.06%).\n\nWhat would change the view\nHigher: pre-tax profit growing again; impairments settling as the 2026 loans season; lower rates; cost growth slowing; a 2026 cash dividend of Rs 12 or more. Lower: a higher beta in January; capital squeezed by loan growth (scrip dividend or rights issue); a provisioning cycle; the tax rate not returning to normal or new bank taxes; costs outrunning income; stress in government bonds.\n",
   "modelInputs": {
     "costOfEquity": {
       "bear": 16.9,
@@ -570,7 +564,7 @@
     },
     "wacc": null,
     "debtWeight": null,
-    "shares": 1172.7,
+    "shares": 1172.701,
     "netDebt": null,
     "pb": {
       "book": 173.18,
@@ -585,6 +579,11 @@
       "bull": {
         "roe": 18,
         "longRun": 7
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE (price to book)",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: 9M 2026.navPerShare"
       }
     },
     "pe": {
@@ -599,6 +598,10 @@
       "bull": {
         "eps": 33.5,
         "pe": 6.5
+      },
+      "basis": {
+        "eps": "valuationInputs: 2027 EPS × P/E",
+        "pe": "valuationInputs: 2027 EPS × P/E"
       }
     },
     "ddm": {
@@ -625,15 +628,18 @@
         "roe": 18
       },
       "basis": {
+        "dividend": "valuationInputs: Dividends",
+        "growth": "valuationInputs: Growth check",
         "eps": "valuationInputs: 2027 EPS × P/E",
-        "roe": "valuationInputs: Long-run ROE (price to book)"
+        "roe": "valuationInputs: Long-run ROE (price to book)",
+        "longRun": "valuationInputs: Long-term growth"
       }
     },
     "ri": {
       "years": 10,
       "book": 173.18,
       "payout": 37,
-      "roeStart": 16.5,
+      "roeStart": 16.744,
       "bear": {
         "roe": 14,
         "longRun": 5
@@ -645,11 +651,26 @@
       "bull": {
         "roe": 18,
         "longRun": 7
+      },
+      "basis": {
+        "payout": "valuationInputs: Dividends",
+        "roe": "valuationInputs: ROE path (residual income)",
+        "roeStart": "valuationInputs: ROE path (residual income)",
+        "longRun": "valuationInputs: Long-term growth"
       }
+    },
+    "derive": {
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": {
+        "calc": "ttm.roe * (1 - annual.taxRate / 100) / (1 - ttm.incomeTax / ttm.profitBeforeTax)",
+        "basis": "valuationInputs: ROE path (residual income)"
+      },
+      "shares": "latest.sharesOutstanding"
     }
   },
   "management": {
-    "asOf": "2026-11-21",
+    "asOf": "2026-12-12",
     "source": "Annual Report 2025: Chairman's message (PDF pp. 24–27), Managing Director/CEO's review (PDF pp. 28–34) and Our Strategy (PDF pp. 36–37); progress from the interim to 30 Sep 2026",
     "takeaway": "A new CEO is growing loans fast (27% in 2025, 22% more in nine months of 2026) under the EvolveX plan; the price is thinner capital headroom and higher costs, so the test is whether ROE stays near 18% as the new loans season.",
     "said": [
