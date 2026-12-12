@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "CIC.N0000",
   "localFolder": "cic",
-  "updated": "2026-11-15",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "cic Annual Report 2025.pdf",
@@ -52,6 +52,36 @@
       "type": "interim",
       "audited": false,
       "readOn": "2026-11-08"
+    },
+    {
+      "file": "reports/CIC.N0000/2026-06-05_annual_Annual-Report-as-at-31st-March-2026.pdf",
+      "title": "Annual Report 2025/26",
+      "period": "FY 2026",
+      "periodEnd": "2026-03-31",
+      "type": "annual",
+      "audited": true,
+      "readOn": "2026-12-12",
+      "note": "Read in full for /redo CIC full: statements (PDF pp. 234–240), segments (pp. 260–261), PPE, work-in-progress, associates and borrowings notes (pp. 275, 280, 293–296, 304–305), ten-year summary (pp. 334–335), Chairman's message and CEO's review (pp. 20–26). Page numbers are PDF pages (printed page + 2)."
+    },
+    {
+      "file": "reports/CIC.N0000/2026-07-31_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
+      "title": "Interim to 30 Jun 2026",
+      "period": "Q1 FY2027",
+      "periodEnd": "2026-06-30",
+      "type": "interim",
+      "audited": false,
+      "readOn": "2026-12-12",
+      "note": "Statements (PDF pp. 3–6), John Keells note (p. 9), shareholders (pp. 10–11)."
+    },
+    {
+      "file": "reports/CIC.N0000/2026-11-06_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
+      "title": "Interim to 30 Sep 2026",
+      "period": "H1 FY2027",
+      "periodEnd": "2026-09-30",
+      "type": "interim",
+      "audited": false,
+      "readOn": "2026-12-12",
+      "note": "Statements (PDF pp. 4–7), segments (p. 8), notes (pp. 9–10), shareholders (pp. 11–12)."
     }
   ],
   "periods": [
@@ -85,6 +115,18 @@
           "unit": "x",
           "source": "Annual Report 2024/25, PDF p. 264 (multi-year summary; per-share ÷5 for the split)",
           "note": "Voting"
+        },
+        "revenue": {
+          "value": 41.76,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 335 (ten-year group performance)",
+          "note": "Turnover"
+        },
+        "netProfitOwners": {
+          "value": 3.684,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 335 (ten-year group performance)",
+          "note": "Profit attributable to equity holders"
         }
       }
     },
@@ -118,6 +160,18 @@
           "unit": "x",
           "source": "Annual Report 2024/25, PDF p. 264 (multi-year summary; per-share ÷5 for the split)",
           "note": "Voting"
+        },
+        "revenue": {
+          "value": 68.275,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)",
+          "note": "Turnover"
+        },
+        "netProfitOwners": {
+          "value": 7.801,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)",
+          "note": "Profit attributable to equity holders"
         }
       }
     },
@@ -151,6 +205,41 @@
           "unit": "x",
           "source": "Annual Report 2024/25, PDF p. 264 (multi-year summary; per-share ÷5 for the split)",
           "note": "Voting"
+        },
+        "revenue": {
+          "value": 76.424,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)",
+          "note": "Turnover"
+        },
+        "netProfitOwners": {
+          "value": 9.743,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)",
+          "note": "Profit attributable to equity holders; includes the one-off gain on starting to equity-account John Keells"
+        },
+        "ppe": {
+          "value": 12.608,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)",
+          "note": "Property, plant & equipment"
+        },
+        "totalEquity": {
+          "value": 34.893,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 238 (group statement of changes in equity, balance at 1 April 2024)",
+          "note": "Equity attributable to owners; non-controlling interest 5.102"
+        },
+        "statedCapital": {
+          "value": 1.008,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)"
+        },
+        "totalAssets": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 334 (ten-year group performance)",
+          "note": "Not printed: the ten-year summary gives net current assets, not current assets, so total assets can't be added up"
         }
       }
     },
@@ -165,7 +254,7 @@
           "value": 2.87,
           "unit": "Rs",
           "source": "Annual Report 2024/25, PDF p. 264 (multi-year summary; per-share ÷5 for the split)",
-          "note": "Split-adjusted"
+          "note": "Split-adjusted; Annual Report 2025/26 p. 234 prints the same Rs 2.87 after the split"
         },
         "dividendPerShare": {
           "value": 0.5,
@@ -183,7 +272,236 @@
           "value": 8.17,
           "unit": "x",
           "source": "Annual Report 2024/25, PDF p. 264 (multi-year summary; per-share ÷5 for the split)",
-          "note": "Voting"
+          "note": "Voting, from the 2024/25 report. The 2025/26 ten-year summary prints 40.83x for 2025 (pre-split price over post-split EPS), not used"
+        },
+        "revenue": {
+          "value": 83.292,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "grossProfit": {
+          "value": 22.222,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "distributionCosts": {
+          "value": 7.673,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Selling expenses; comparative column"
+        },
+        "administrativeCosts": {
+          "value": 4.199,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "General and administrative expenses; comparative column"
+        },
+        "operatingProfit": {
+          "value": 10.777,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Results from operating activities (before net finance cost and the share of associates); comparative column"
+        },
+        "financeIncome": {
+          "value": 0.409,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "financeCosts": {
+          "value": 2.367,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "shareOfAssociates": {
+          "value": 0.898,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Share of profit of equity-accounted investees (mainly John Keells); comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 9.211,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Continuing operations; includes the 0.946 loss on dilution of the John Keells stake and the 0.440 gain on bargain purchase; comparative column"
+        },
+        "incomeTax": {
+          "value": 2.877,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "netProfit": {
+          "value": 6.629,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Profit for the year including non-controlling interests; comparative column"
+        },
+        "netProfitOwners": {
+          "value": 5.442,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "operatingCashFlow": {
+          "value": 3.69,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Net cash inflow from operating activities, after interest and tax paid; comparative column"
+        },
+        "interestPaid": {
+          "value": 2.361,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Inside operating activities; comparative column",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 1.837,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Additions to property, plant & equipment 1.194 and to capital work-in-progress 0.643 (cash flow lines); comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0002,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Additions to intangible assets Rs 0.2mn; comparative column"
+        },
+        "depreciation": {
+          "value": 0.913,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 240",
+          "note": "Depreciation on property, plant & equipment; right-of-use amortisation 0.104, intangible amortisation 0.027 and biological asset amortisation 0.637 are separate lines; comparative column"
+        },
+        "workingCapitalChange": {
+          "value": 4.6,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 240",
+          "note": "Cash tied up: receivables +3.564, inventories +2.682, less payables +1.646 (the three working-capital lines); comparative column"
+        },
+        "dividendsPaid": {
+          "value": 0.948,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Dividends paid to equity holders of the parent; comparative column"
+        },
+        "leasePrincipal": {
+          "value": 0.064,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Lease rental payments; comparative column"
+        },
+        "totalAssets": {
+          "value": 89.456,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "currentAssets": {
+          "value": 44.517,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Including assets held for sale and for distribution; comparative column"
+        },
+        "currentLiabilities": {
+          "value": 37.857,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "nonCurrentLiabilities": {
+          "value": 5.172,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "longTermBorrowings": {
+          "value": 1.901,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236",
+          "note": "Non-current loans and borrowings (bank loans 1.488 and lease liabilities 0.413, note 33.1, PDF p. 304); comparative column"
+        },
+        "receivables": {
+          "value": 11.988,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Trade receivables; comparative column"
+        },
+        "retainedEarnings": {
+          "value": 35.29,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 238",
+          "note": "Group retained earnings; comparative column"
+        },
+        "ppe": {
+          "value": 14.053,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "statedCapital": {
+          "value": 1.008,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "totalEquity": {
+          "value": 40.12,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Equity attributable to owners; non-controlling interest 6.307; comparative column"
+        },
+        "minorityInterest": {
+          "value": 6.307,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Comparative column, Annual Report 2025/26"
+        },
+        "cash": {
+          "value": 5.045,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Cash and cash equivalents; bank deposits 1.683 current + 0.0003 non-current separate; comparative column"
+        },
+        "bankDeposits": {
+          "value": 1.683,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Deposits with banks (current: fixed deposits, treasury bills, repos over three months); comparative column"
+        },
+        "borrowings": {
+          "value": 27.776,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 304-305",
+          "note": "Bank loans 1.848 (note 33.2), bank overdrafts 1.369 and short-term loans 24.559 (note 33.4); leases separate; comparative column"
+        },
+        "leaseLiabilities": {
+          "value": 0.459,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 305",
+          "note": "Lease liability at the end of the year, note 33.3; comparative column"
+        },
+        "capexBooked": {
+          "value": 1.837,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 275, 280",
+          "note": "Additions to freehold PPE 1.174 (note 16) and to capital work-in-progress 0.643 (note 18); leasehold additions 0.020 left out (mostly right-of-use); comparative column"
+        },
+        "acquisitions": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "No subsidiary bought (cash flow statement). The 4.259 spent on more John Keells shares is recorded as associateInvestment: a financial stake, valued separately; comparative column"
+        },
+        "associateInvestment": {
+          "value": 4.259,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Further investment in associate (John Keells shares); comparative column"
         }
       }
     },
@@ -197,58 +515,643 @@
         "revenue": {
           "value": 91.754,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)",
-          "note": "Up 10%"
+          "source": "Annual Report 2025/26, PDF p. 234"
+        },
+        "grossProfit": {
+          "value": 24.088,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234"
+        },
+        "distributionCosts": {
+          "value": 8.412,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Selling expenses"
+        },
+        "administrativeCosts": {
+          "value": 4.574,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "General and administrative expenses"
+        },
+        "operatingProfit": {
+          "value": 11.897,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Results from operating activities (before net finance cost and the share of associates)"
+        },
+        "financeIncome": {
+          "value": 0.361,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234"
+        },
+        "financeCosts": {
+          "value": 2.663,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234"
+        },
+        "shareOfAssociates": {
+          "value": 1.63,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Share of profit of equity-accounted investees: John Keells and others 1.025, AkzoNobel Paints Lanka (in industrial solutions) 0.606 (segment note, PDF p. 261)"
+        },
+        "profitBeforeTax": {
+          "value": 11.418,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Continuing operations; includes the 0.215 gain on bargain purchase and 0.022 loss on dilution of the John Keells stake"
+        },
+        "incomeTax": {
+          "value": 3.173,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234"
         },
         "netProfit": {
+          "value": 8.254,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Profit for the year including non-controlling interests"
+        },
+        "netProfitOwners": {
           "value": 6.905,
           "unit": "Rs bn",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)",
-          "note": "Attributable to shareholders; up 27%"
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Attributable to equity holders; non-controlling interests 1.348"
         },
         "eps": {
           "value": 3.64,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)"
+          "source": "Annual Report 2025/26, PDF p. 234",
+          "note": "Basic and diluted, after the 1-for-5 split"
         },
         "dividendPerShare": {
           "value": 0.5,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)"
+          "source": "Annual Report 2025/26, PDF p. 22 (Chairman's message); Interim to 30 Sep 2026, PDF p. 9 (note 7)",
+          "note": "Final for 2025/26, same for voting and non-voting; paid in the half to Sep 2026 (Rs 947.7mn)"
         },
         "navPerShare": {
           "value": 24.37,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)"
+          "source": "Annual Report 2025/26, PDF p. 236"
         },
         "roe": {
           "value": 15,
           "unit": "%",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)"
-        },
-        "debtToEquity": {
-          "value": 0.56,
-          "unit": "x",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)",
-          "note": "Total debt Rs 30.2bn"
+          "source": "Annual Report 2025/26, PDF p. 16 (group financial highlights)",
+          "note": "As the company prints it"
         },
         "peYearEnd": {
           "value": 8.21,
           "unit": "x",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)",
+          "source": "Annual Report 2025/26, PDF p. 334",
           "note": "Voting; non-voting 6.59x"
         },
         "priceYearEnd": {
           "value": 29.9,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)",
+          "source": "Annual Report 2025/26, PDF p. 16 (group financial highlights)",
           "note": "Voting; non-voting Rs 24.00"
         },
         "sharesOutstanding": {
           "value": 1895.4,
-          "unit": "mn",
-          "source": "Annual Report 2025/26, PDF p. 16 (Group financial highlights)",
-          "note": "1,458.0mn voting + 437.4mn non-voting"
+          "unit": "",
+          "source": "Annual Report 2025/26, PDF p. 334; Interim to 30 Sep 2026, PDF p. 10 (note 6)",
+          "note": "1,458.0mn voting + 437.4mn non-voting (class X) (millions)"
+        },
+        "operatingCashFlow": {
+          "value": 5.454,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Net cash inflow from operating activities, after interest and tax paid. The ten-year summary prints 5.535"
+        },
+        "interestPaid": {
+          "value": 2.663,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 2.214,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Additions to property, plant & equipment 1.435 and to capital work-in-progress 0.779 (cash flow lines); right-of-use additions 0.017 left out"
+        },
+        "purchaseIntangibles": {
+          "value": 0.023,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Additions to intangible assets"
+        },
+        "depreciation": {
+          "value": 1.068,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 240",
+          "note": "Depreciation on property, plant & equipment; right-of-use amortisation 0.112, intangible amortisation 0.029 and biological asset amortisation 0.462 are separate lines (biological purchases 0.549 and their amortisation are left out of capex and depreciation alike: breeder flocks and crops used up within a cycle)"
+        },
+        "workingCapitalChange": {
+          "value": 3.219,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 240",
+          "note": "Cash tied up: receivables +2.444, inventories +1.410, less payables +0.635 (the three working-capital lines)"
+        },
+        "dividendsPaid": {
+          "value": 0.948,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Dividends paid to equity holders of the parent; subsidiaries also paid 0.385 to minorities"
+        },
+        "leasePrincipal": {
+          "value": 0.069,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Lease rental payments"
+        },
+        "totalAssets": {
+          "value": 99.747,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235"
+        },
+        "currentAssets": {
+          "value": 47.81,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Including assets held for sale (0.188) and for distribution (0.078)"
+        },
+        "currentLiabilities": {
+          "value": 40.138,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236",
+          "note": "Including liabilities held for distribution"
+        },
+        "nonCurrentLiabilities": {
+          "value": 5.824,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236"
+        },
+        "longTermBorrowings": {
+          "value": 2.219,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236",
+          "note": "Non-current loans and borrowings: bank loans 1.738 and lease liabilities 0.481 (note 33.1, PDF p. 304)"
+        },
+        "receivables": {
+          "value": 14.237,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Trade receivables; other assets 4.105 separate"
+        },
+        "inventories": {
+          "value": 21.322,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235"
+        },
+        "retainedEarnings": {
+          "value": 41.4,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 238",
+          "note": "Group retained earnings"
+        },
+        "ppe": {
+          "value": 15.726,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235"
+        },
+        "statedCapital": {
+          "value": 1.008,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 236"
+        },
+        "totalEquity": {
+          "value": 46.192,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Equity attributable to owners"
+        },
+        "minorityInterest": {
+          "value": 7.593,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235"
+        },
+        "investmentsInAssociates": {
+          "value": 34.787,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Equity-accounted investees, mostly John Keells"
+        },
+        "longTermInvestments": {
+          "value": 0.0004,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Equity investments at fair value through OCI 0.0002 and non-current bank deposits 0.0003 (both lines tiny)"
+        },
+        "cash": {
+          "value": 4.628,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Cash and cash equivalents"
+        },
+        "bankDeposits": {
+          "value": 2.8,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 235",
+          "note": "Deposits with banks (current: fixed deposits, treasury bills, repos over three months)"
+        },
+        "borrowings": {
+          "value": 29.553,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 304-305",
+          "note": "Bank loans 2.302 (note 33.2: 1.738 non-current + 0.564 current), bank overdrafts 0.739, short-term loans 26.422 and money market borrowings 0.090 (note 33.4); leases separate. The bank loan of the holding company (1.487) is secured on John Keells shares (note 33.5)"
+        },
+        "leaseLiabilities": {
+          "value": 0.612,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 305",
+          "note": "Lease liability at the end of the year, note 33.3"
+        },
+        "capexBooked": {
+          "value": 2.204,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 275, 280",
+          "note": "Additions to freehold PPE 1.425 (note 16) and to capital work-in-progress 0.779 (note 18); 1.203 moved from work-in-progress into PPE isn't counted twice; leasehold additions 0.010 and right-of-use 0.340 left out"
+        },
+        "impairment": {
+          "value": 0.037,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 275",
+          "note": "PPE impairment written off against cost (note 16)"
+        },
+        "licenceAmortisation": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 240",
+          "note": "None: CIC has no licences or spectrum"
+        },
+        "growthCapexNamed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 25 (CEO's review)",
+          "note": "Not given as an amount: a second rice milling line (to 1,100 MT a month), feed mill expansion, new breeder houses and a broiler farm bought, and specialty packaging capacity are named without figures. No capital commitments at year end (note 39, PDF p. 309)"
+        },
+        "acquisitions": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "No subsidiary bought (cash flow statement). The 4.117 spent on more John Keells shares is recorded as associateInvestment: a financial stake, valued separately"
+        },
+        "associateInvestment": {
+          "value": 4.117,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 239",
+          "note": "Further investment in associate (John Keells shares)"
+        },
+        "jkhSharesHeld": {
+          "value": 1424.332,
+          "unit": "",
+          "source": "Annual Report 2025/26, PDF p. 293 (note 23)",
+          "note": "John Keells shares held by the group (902.87mn by the company, 5.12%); carried at equity-accounted book value, not market price (millions)"
+        },
+        "akzoNobelNetAssets": {
+          "value": 2.33,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 296 (note 23.8)",
+          "note": "Net assets of AkzoNobel Paints Lanka (100% basis); CIC holds 49.37% of its ordinary shares and all its non-voting shares (note 23, PDF p. 293)"
+        },
+        "jkhProfit": {
+          "value": 22.082,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 296 (note 23.8)",
+          "note": "John Keells Holdings' profit after tax for its year (100% basis)"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26",
+          "note": "Not disclosed"
+        },
+        "rdCapitalised": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26",
+          "note": "Not disclosed"
+        },
+        "rdAsset": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26",
+          "note": "Not disclosed"
+        },
+        "segmentProfitOwners": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 260-261 (note 5)",
+          "note": "Profit attributable to owners by segment (printed): crop solutions 2.493, agri produce 0.037, livestock 1.436, industrial solutions 1.354 (includes the AkzoNobel share), health & personal care 1.966, others −0.380 (head office finance costs, John Keells share 1.025). Kept as a note; no total stored"
+        },
+        "contractedCapex": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025/26, PDF p. 309 (note 39)",
+          "note": "No capital commitments approved or contracted at year end"
+        }
+      }
+    },
+    {
+      "period": "Q1 FY2026",
+      "periodEnd": "2025-06-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 21.441,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3",
+          "note": "Comparative column"
+        },
+        "grossProfit": {
+          "value": 5.449,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3",
+          "note": "Comparative column"
+        },
+        "operatingProfit": {
+          "value": 2.839,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 1.223,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 0.65,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, PDF p. 3",
+          "note": "Comparative column"
+        },
+        "totalEquity": {
+          "value": 41.4,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 4",
+          "note": "Comparative column (30 Jun 2025)"
+        }
+      }
+    },
+    {
+      "period": "H1 FY2026",
+      "periodEnd": "2025-09-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 41.639,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "grossProfit": {
+          "value": 11.205,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "distributionCosts": {
+          "value": 3.901,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "administrativeCosts": {
+          "value": 1.972,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "operatingProfit": {
+          "value": 5.709,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "financeIncome": {
+          "value": 0.12,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "financeCosts": {
+          "value": 1.173,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "shareOfAssociates": {
+          "value": 0.275,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 4.943,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 1.696,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 3.251,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 2.601,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 1.37,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "totalEquity": {
+          "value": 41.891,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5",
+          "note": "Comparative column (30 Sep 2025)"
+        },
+        "operatingCashFlow": {
+          "value": -5.121,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Comparative column"
+        },
+        "interestPaid": {
+          "value": 1.145,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Comparative column",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 1.544,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Additions to PPE and right-of-use 1.002 and to capital work-in-progress 0.542; comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 0.002,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Comparative column"
+        },
+        "depreciation": {
+          "value": 0.517,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Comparative column"
+        },
+        "workingCapitalChange": {
+          "value": 9.154,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Cash tied up: inventories +5.244, receivables +2.425 and payables −1.485; comparative column"
+        },
+        "dividendsPaid": {
+          "value": 0.948,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Comparative column"
+        }
+      }
+    },
+    {
+      "period": "Q2 FY2026",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 20.198,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "grossProfit": {
+          "value": 5.756,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "operatingProfit": {
+          "value": 2.87,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 1.378,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 0.73,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Comparative column"
+        }
+      }
+    },
+    {
+      "period": "Q1 FY2027",
+      "periodEnd": "2026-06-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 22.029,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3"
+        },
+        "grossProfit": {
+          "value": 6.008,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3"
+        },
+        "operatingProfit": {
+          "value": 3.2,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3",
+          "note": "Operating profit (before net finance cost and associates)"
+        },
+        "shareOfAssociates": {
+          "value": 0.083,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3"
+        },
+        "profitBeforeTax": {
+          "value": 2.757,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3"
+        },
+        "netProfitOwners": {
+          "value": 1.508,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 3"
+        },
+        "eps": {
+          "value": 0.8,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, PDF p. 3"
+        },
+        "totalEquity": {
+          "value": 47.875,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 4",
+          "note": "Equity attributable to owners"
+        },
+        "navPerShare": {
+          "value": 25.26,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, PDF p. 4"
+        },
+        "operatingCashFlow": {
+          "value": 2.022,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 6"
+        },
+        "investmentsInAssociates": {
+          "value": 35.399,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 4"
+        },
+        "jkhStakeBook": {
+          "value": 33.362,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, PDF p. 9 (note 12)",
+          "note": "Net assets of John Keells attributable to the CIC group after dilution"
+        },
+        "priceQuarterEnd": {
+          "value": 31.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, PDF p. 8 (note 3)",
+          "note": "Voting; non-voting Rs 26.30. Quarter range voting Rs 29.60–35.70, non-voting Rs 23.80–28.50"
         }
       }
     },
@@ -262,70 +1165,228 @@
         "revenue": {
           "value": 42.915,
           "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "grossProfit": {
+          "value": 11.693,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "distributionCosts": {
+          "value": 4.026,
+          "unit": "Rs bn",
           "source": "Interim to 30 Sep 2026, PDF p. 4",
-          "note": "Up 3%"
+          "note": "Selling expenses"
+        },
+        "administrativeCosts": {
+          "value": 2.16,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "operatingProfit": {
+          "value": 5.86,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Results from operating activities"
+        },
+        "financeIncome": {
+          "value": 0.123,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "financeCosts": {
+          "value": 1.448,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "shareOfAssociates": {
+          "value": 0.673,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Mainly John Keells"
+        },
+        "profitBeforeTax": {
+          "value": 5.351,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Includes the 0.159 gain on bargain purchase and 0.016 loss on dilution (John Keells)"
+        },
+        "incomeTax": {
+          "value": 1.558,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
         },
         "netProfit": {
+          "value": 3.794,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "netProfitOwners": {
           "value": 3.166,
           "unit": "Rs bn",
           "source": "Interim to 30 Sep 2026, PDF p. 4",
-          "note": "Attributable; up 22%"
+          "note": "Non-controlling interest 0.628"
         },
         "eps": {
           "value": 1.67,
           "unit": "Rs",
-          "source": "Interim to 30 Sep 2026, PDF p. 4",
-          "note": "H1 FY2026 Rs 1.37"
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
         },
         "navPerShare": {
           "value": 25.52,
           "unit": "Rs",
           "source": "Interim to 30 Sep 2026, PDF p. 5"
         },
-        "associatesProfit": {
-          "value": 0.673,
+        "totalEquity": {
+          "value": 48.366,
           "unit": "Rs bn",
-          "source": "Interim to 30 Sep 2026, PDF p. 4",
-          "note": "Mainly John Keells; Rs 275mn a year earlier"
+          "source": "Interim to 30 Sep 2026, PDF p. 5",
+          "note": "Equity attributable to owners"
         },
-        "netFinanceCost": {
-          "value": 1.325,
+        "minorityInterest": {
+          "value": 8.096,
           "unit": "Rs bn",
-          "source": "Interim to 30 Sep 2026, PDF p. 4",
-          "note": "Up 26%"
+          "source": "Interim to 30 Sep 2026, PDF p. 5"
+        },
+        "totalAssets": {
+          "value": 108.583,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5"
+        },
+        "inventories": {
+          "value": 28.156,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5",
+          "note": "Up from 21.322 at March"
+        },
+        "receivables": {
+          "value": 14.0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5",
+          "note": "Trade receivables"
+        },
+        "investmentsInAssociates": {
+          "value": 36.105,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5"
+        },
+        "cash": {
+          "value": 3.897,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5",
+          "note": "Cash and cash equivalents"
+        },
+        "bankDeposits": {
+          "value": 3.278,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 5",
+          "note": "Deposits with bank (current)"
         },
         "borrowings": {
           "value": 35.045,
           "unit": "Rs bn",
           "source": "Interim to 30 Sep 2026, PDF p. 5",
-          "note": "Current Rs 33.07bn + non-current Rs 1.97bn"
+          "note": "Loans and borrowings, non-current 1.972 + current 33.073, INCLUDING lease liabilities (the interim doesn't split them out); short-term borrowings alone 32.198 (cash flow note B, PDF p. 7)"
         },
-        "jkhStakeBook": {
-          "value": 33.362,
+        "operatingCashFlow": {
+          "value": -2.39,
           "unit": "Rs bn",
-          "source": "Interim to 30 Sep 2026, PDF p. 10",
-          "note": "Share of JKH net assets at 30 Jun 2026"
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Net cash outflow from operating activities: inventories rose 7.47"
+        },
+        "interestPaid": {
+          "value": 1.448,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.942,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Additions to PPE and right-of-use assets 0.645 and to capital work-in-progress 0.297"
+        },
+        "purchaseIntangibles": {
+          "value": 0.003,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7"
+        },
+        "depreciation": {
+          "value": 0.598,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Depreciation of PPE; right-of-use 0.077, intangibles 0.010 and biological assets 0.297 separate"
+        },
+        "workingCapitalChange": {
+          "value": 6.421,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Cash tied up: inventories +7.471 and receivables +0.748, less payables +1.798"
+        },
+        "dividendsPaid": {
+          "value": 0.948,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Final 2025/26 dividend Rs 0.50"
+        },
+        "associateInvestment": {
+          "value": 0.985,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 7",
+          "note": "Additional investment in associate (John Keells shares)"
+        },
+        "sharesOutstanding": {
+          "value": 1895.4,
+          "unit": "",
+          "source": "Interim to 30 Sep 2026, PDF p. 10 (note 6)",
+          "note": "1,458.0mn voting + 437.4mn non-voting (millions)"
         },
         "priceQuarterEnd": {
           "value": 27.8,
           "unit": "Rs",
-          "source": "Interim to 30 Sep 2026, PDF p. 9",
-          "note": "Voting; non-voting Rs 22.90; H1 range Rs 27.00–32.00"
+          "source": "Interim to 30 Sep 2026, PDF p. 9 (note 3)",
+          "note": "Voting; non-voting Rs 22.90. The note prints the half's range as Rs 27.00–32.00 (voting) and Rs 22.60–26.30 (non-voting), which looks like the quarter only: the June interim printed a Rs 35.70 high"
         }
       }
     },
     {
-      "period": "12 months to Sep 2026",
+      "period": "Q2 FY2027",
       "periodEnd": "2026-09-30",
-      "months": 12,
-      "type": "ttm",
+      "months": 3,
+      "type": "interim",
       "audited": false,
       "figures": {
+        "revenue": {
+          "value": 20.885,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4",
+          "note": "Three months to 30 Sep 2026"
+        },
+        "grossProfit": {
+          "value": 5.685,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "operatingProfit": {
+          "value": 2.66,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "shareOfAssociates": {
+          "value": 0.591,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
+        "netProfitOwners": {
+          "value": 1.658,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
+        },
         "eps": {
-          "value": 3.94,
+          "value": 0.87,
           "unit": "Rs",
-          "source": "Worked out from recorded figures: FY 2026 EPS Rs 3.64 (Annual Report 2025/26, p. 16) + H1 FY2027 Rs 1.67 − H1 FY2026 Rs 1.37 (Interim to 30 Sep 2026, p. 4)",
-          "note": "Trailing 12 months; same figure as the earlier analysis used"
+          "source": "Interim to 30 Sep 2026, PDF p. 4"
         }
       }
     }
@@ -333,15 +1394,21 @@
   "valuationInputs": [
     {
       "name": "Beta",
-      "value": "1.08 (provisional)",
-      "reason": "8 steps, 15 Nov 2026. (1) Business: a Sri Lankan group with four operating segments (agri solutions: fertiliser, crop protection, seeds; livestock solutions: feed and poultry; industrial solutions: paints and chemicals; health and personal care) plus an equity-accounted stake of about 6% in John Keells. The record has no segment profit split, so the four segments are weighted equally; the John Keells stake (about 21% of H1 FY2027 profit, Rs 0.67bn of Rs 3.17bn) is a diversified group itself and is assumed to have the same beta. (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: his site is blocked by this run's network settings. Stand-ins from web-search extracts of his global sector table, unlevered and cash-corrected: Farming/Agriculture 0.49 (date not shown), Food Processing 0.56 (January 2026), Chemical (Diversified) 0.91 (date not shown), Drugs (Pharmaceutical) 1.00 (as used for HHL, date not shown). Average (0.49 + 0.56 + 0.91 + 1.00) ÷ 4 = 0.74. (3) Relevered with debt to market value 0.66 and the standard 30% tax: 0.74 × (1 + 0.7 × 0.66) = 1.08. The debt is GROSS borrowings Rs 35.0bn (30 Sep 2026) because cash isn't in the record, against market value Rs 52.9bn (1,458.0mn voting × Rs 28.80 + 437.4mn non-voting × Rs 25.00, CSE close 13 Nov 2026); net debt would give a somewhat lower beta. (4) Local 5-year betas: none found. Simply Wall St 0.19 (no period stated) and TradingView 1.32 (1-year, ignored); stockanalysis.com couldn't be opened. Fewer than 3 usable sources. (5) Higher of 1.08 and (no local figure) = 1.08. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's emerging-markets file, segment profit weights and cash (a /redo CIC full would record them).",
-      "since": "2026-11-15"
+      "value": "0.99 (provisional)",
+      "reason": "8 steps, 12 Dec 2026 (/redo CIC full). (1) Business: a Sri Lankan group of five operating segments plus an equity-accounted 8% stake in John Keells (1,424.3mn shares, Annual Report 2025/26, PDF p. 293). Weighted by 2025/26 profit attributable to owners as printed in the segment note (PDF pp. 260–261): crop solutions (fertiliser, crop protection, seeds) Rs 2.493bn, agri produce 0.037, livestock (feed, poultry) 1.436, industrial solutions (chemicals, packaging, AkzoNobel share) 1.354, health & personal care (pharma, Link herbal) 1.966; total 7.286 = 87.7%; and the John Keells and other associates' share inside 'Others' 1.025 = 12.3% (the loss-making head office costs in Others aren't weighted). (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: pages.stern.nyu.edu is refused by this run's network settings. Stand-ins, the same as elsewhere on this site (web-search extracts of his global tables, unlevered and cash-corrected): Farming/Agriculture 0.49 for crop solutions and agri produce (as ELPL, TAFL); livestock half farming, half Food Processing 0.56 = 0.525 (as BFL); Chemical (Diversified) 0.91 for industrial solutions; Drugs (Pharmaceutical) 1.00 for health (as HHL). Operating weighted unlevered beta 0.713. (3) Relevered with net debt Rs 27.87bn at 30 Sep 2026 (loans and borrowings including leases 35.045 − cash 3.897 − bank deposits 3.278, Interim to 30 Sep 2026, PDF p. 5) ÷ market value Rs 49.85bn (1,458.0mn voting × Rs 27.20 + 437.4mn non-voting × Rs 23.30, CSE close 11 Dec 2026) = 0.56, at the operating businesses' 32.4% tax rate (tax 3.173 ÷ profit before tax less associates 9.788, PDF p. 234): 0.713 × (1 + 0.676 × 0.56) = 0.98. The John Keells share at this site's John Keells levered beta 1.01 (JKH analysis, 4 Dec 2026). Weighted 87.7/12.3: 0.99. (4) Local 5-year betas: none could be opened (CSE data and broker sites are refused from this run); the earlier run found only Simply Wall St 0.19 (no period) and TradingView 1.32 (1-year, ignored). Fewer than 3 usable sources. (5) Higher of 0.99 and (no local figure) = 0.99. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Was 1.08: segment profit weights replace equal weights, and net debt (cash and deposits now recorded) replaces gross borrowings. Refresh in January 2027 with Damodaran's file and three local 5-year betas.",
+      "since": "2026-12-12"
     },
     {
       "name": "Cost of equity",
-      "value": "Bear 20.8% / Base 19.3% / Bull 17.8%",
-      "reason": "From scripts/reinvestment.py (15 Nov 2026): 8.24% + 1.08 × (4.2% + 6.08%) = 19.3%, ±1.5 points. Replaces the hand-set 20 / 18 / 16.5%.",
-      "since": "2026-11-15"
+      "value": "Bear 19.9% / Base 18.4% / Bull 16.9%",
+      "reason": "From scripts/reinvestment.py, 12 Dec 2026: 8.24% + 0.99 × (4.2% + 6.08%) = 18.4%, ±1.5 points. Was 19.3% (beta 1.08).",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "WACC",
+      "value": "Bear 15.5% / Base 14.5% / Bull 13.5%",
+      "reason": "From scripts/reinvestment.py, 12 Dec 2026: cost of debt 9.12% (interest paid 2.663bn ÷ average borrowings and leases at March 2025 and 2026, Annual Report 2025/26, PDF pp. 239, 304–305), effective tax 27.8%, debt weight 33.1% (net debt Rs 25.5bn at March 2026 against Rs 51.6bn market value at the voting price). First worked out now that interest paid and cash are recorded.",
+      "since": "2026-12-12"
     },
     {
       "name": "Scenario weights",
@@ -350,68 +1417,93 @@
       "since": "2026-11-08"
     },
     {
-      "name": "Long-run ROE (price to book)",
-      "value": "13% / 15% / 17%",
-      "reason": "Reported ROE 14–15% in the last two years.",
-      "since": "2026-11-08"
-    },
-    {
-      "name": "ROE path (residual income)",
-      "value": "15%→12% / 16%→15% / 17% held",
-      "reason": "Over 10 years, then held. Payout 15%.",
-      "since": "2026-11-08"
-    },
-    {
-      "name": "Long-term growth",
-      "value": "5% / 6% / 7%",
-      "reason": "Roughly nominal GDP growth.",
-      "since": "2026-11-08"
-    },
-    {
-      "name": "EPS to March 2027 × P/E",
-      "value": "3.6 × 3.9 / 4.2 × 4.5 / 4.5 × 5.4 (justified forward P/E)",
-      "reason": "Justified P/E = (1 − g ÷ ROE) ÷ (r − g) at the new cost of equity, replacing the market's 6 / 8 / 10x, which implied more value than ROE below the required return supports. Base EPS 6.6% above the Rs 3.94 run-rate.",
-      "since": "2026-11-15"
-    },
-    {
-      "name": "Methods used",
-      "value": "Justified P/B, justified P/E, residual income",
-      "reason": "Dividend model left out (payout only 14%); whole-company DCF not used: much profit is the non-cash JKH share, and capex, depreciation, cash and interest paid aren't recorded.",
-      "since": "2026-11-15"
-    },
-    {
       "name": "Margins of safety",
       "value": "Buy 15% / Strong buy 25%",
       "reason": "The owner's standard.",
       "since": "2026-11-08"
     },
     {
-      "name": "WACC",
-      "value": null,
-      "reason": "Not worked out (15 Nov 2026): interest paid and cash aren't in the research record, so neither cost of debt nor net debt is known. No DCF is used.",
-      "since": "2026-11-15"
+      "name": "Methods used",
+      "value": "Sum of the parts (operating DCF + associates), justified P/E, justified P/B, residual income",
+      "reason": "Now that capex, depreciation, working capital, cash and interest paid are recorded (/redo CIC full, 12 Dec 2026), the operating businesses get a whole-company DCF, with John Keells added at market-based values instead of book. Dividend model left out: the payout is only 14% of profit.",
+      "since": "2026-12-12"
     },
     {
-      "name": "Growth check",
-      "value": "Assumed 9.6% / 12.6% / 14.5% (earnings growth over five years implied by the residual income ROE paths); supported 12.9% (86.3% of profit kept × 15.0% ROE, FY 2026). All within 2 pts. Capex-based check not possible: capex and depreciation not recorded.",
-      "reason": "From scripts/reinvestment.py on the record's FY 2026 figures.",
-      "since": "2026-11-15"
+      "name": "Owners' share of the operating businesses",
+      "value": "85%",
+      "reason": "2025/26 segment profit after tax of the five operating segments Rs 8.537bn (crop 2.922, agri produce 0.054, livestock 1.576, industrial 1.828, health 2.158), of which attributable to owners Rs 7.286bn (2.493 + 0.037 + 1.436 + 1.354 + 1.966) = 85.3% (Annual Report 2025/26, PDF pp. 260–261). The rest belongs to minorities in Chemanex, CIC Feeds, Link and other subsidiaries.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "Net debt for the DCF",
+      "value": "Rs 27.87bn (30 Sep 2026), all of it",
+      "reason": "Loans and borrowings including leases 35.045 less cash 3.897 and current bank deposits 3.278 (fixed deposits, treasury bills, repos), Interim to 30 Sep 2026, PDF p. 5. The whole group figure is taken off the owners' share of the operating DCF, not 85% of it: two-thirds of the debt (Rs 23.7bn) sits in the holding company, which is wholly the owners', and part of it bought the John Keells shares. This overstates the owners' debt by roughly Rs 1.2bn (minorities' share of subsidiary net debt), so it errs low.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "After-tax operating profit (start)",
+      "value": "Owners' 85% of 12 months' operating profit after 32.4% tax; bear 10% lower, bull 5% higher",
+      "reason": "Results from operating activities over the 12 months to Sep 2026: 11.897 (2025/26) + 5.860 (H1 2026/27) − 5.709 (H1 2025/26) = Rs 12.05bn (Annual Report 2025/26, PDF p. 234; Interim to 30 Sep 2026, PDF p. 4); taxed at the operating rate (income tax 3.173 ÷ profit before tax less associates 9.788 = 32.4%); owners' 85%. Bear 10% lower: crop solutions' results fell 27% in the half and the second quarter's group operating profit was down 7%; bull 5% higher: livestock, industrial and health grew 10–47%.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "Cash after maintenance capex (start)",
+      "value": "After-tax operating profit + owners' 85% of (depreciation − maintenance capex)",
+      "reason": "Cash before interest and growth spending, built from operating profit rather than operating cash flow because CIC's cash flow swings with fertiliser and feed stocks (inventories up Rs 7.5bn in the half to Sep 2026, Interim to 30 Sep 2026, PDF p. 7); the working capital that growth needs is taken off each year as reinvestment. Maintenance capex from the calculator's range (bear 2.02 = average capex booked; base 1.07 = depreciation; bull 1.03).",
+      "since": "2026-12-12"
     },
     {
       "name": "Maintenance capex basis",
-      "value": null,
-      "reason": "Not set: capex and depreciation aren't in the record (a /redo CIC full would add them).",
-      "since": "2026-11-15"
+      "value": "depreciation",
+      "reason": "CIC gives no maintenance/growth split. The calculator's range: bear Rs 2.02bn (average capex booked 2024/25–2025/26), base Rs 1.07bn (PPE depreciation 2025/26, Annual Report 2025/26, PDF p. 240), bull Rs 1.03bn (depreciation less impairment). Capex of Rs 2.2bn in 2025/26 was about twice depreciation; the CEO's review names a second rice mill line, feed mill expansion, breeder houses, a broiler farm and packaging capacity (PDF p. 25), so most of the excess is growth.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "Associates (add-on)",
+      "value": "John Keells at this site's buy price Rs 6.30 / fair value Rs 7.42 / CSE close Rs 18.70, plus AkzoNobel Paints Lanka at book",
+      "reason": "1,424.3mn John Keells shares held at 31 Mar 2026 (Annual Report 2025/26, PDF p. 293; the Rs 0.98bn of shares bought in the half to Sep 2026 is left out because the number isn't printed) × this site's John Keells buy price (bear), fair value (base, both from the JKH analysis of 4 Dec 2026) and the CSE close of 11 Dec 2026 (bull). AkzoNobel Paints Lanka at 49.37% of its Rs 2.330bn net assets (PDF pp. 293, 296) in every case. Per CIC share: Rs 5.34 / 6.18 / 14.66. Book value of the John Keells stake is Rs 33.4bn (Rs 17.60 a share), far above both.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "EPS to March 2027",
+      "value": "Rs 3.71 / 4.05 / 4.28",
+      "reason": "H1 2026/27 EPS Rs 1.67 (Interim to 30 Sep 2026, PDF p. 4) plus the second half of 2025/26 (Rs 3.64 − 1.37 = Rs 2.27) changed by −10% / +5% / +15%. Run-rate Rs 3.94 (12 months to Sep 2026); the base is 2.8% above it, the bear 5.8% below: crop solutions are weaker and finance costs rose 24% in the half.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "Long-run ROE",
+      "value": "13% / 15% / 17%",
+      "reason": "Group ROE 15% printed for 2025/26 (Annual Report 2025/26, PDF p. 16) and 16.6% over the 12 months to Sep 2026 (derived.py); 2024/25 about 14%. The John Keells stake (book Rs 33.4bn earning about 3%) holds the group ROE down. Unchanged since 8 Nov 2026.",
+      "since": "2026-11-08"
+    },
+    {
+      "name": "Long-term growth",
+      "value": "5% / 6% / 7%",
+      "reason": "Roughly Sri Lanka's nominal GDP growth; below the 12.24% 10-year bond yield. Unchanged.",
+      "since": "2026-11-08"
+    },
+    {
+      "name": "ROE path (residual income)",
+      "value": "From 16.6% to 13% / 15% / 17% over 10 years; payout 15%",
+      "reason": "Starts at the 12-month ROE of 16.6% (derived.py) and moves to the long-run ROE; payout 15% (Rs 0.50 dividend on Rs 3.64 EPS is 14%). Was 15%→12% / 16%→15% / 17% held: now starts at the recorded 12-month ROE.",
+      "since": "2026-12-12"
+    },
+    {
+      "name": "Growth check",
+      "value": "Assumed 3% / 6% / 8% (operating businesses, five years); supported 6.9% (reinvestment 50.7% of after-tax operating profit × 13.6% return on capital, 2025/26). All within 2 pts.",
+      "reason": "From scripts/reinvestment.py, 12 Dec 2026. Return on new capital in the DCF 12 / 14 / 16% around the calculator's 13.6%. The P/E, P/B and residual income methods use long-run growth 5 / 6 / 7% with ROE 13 / 15 / 17% (share of profit kept 86% × ROE 15% = 12.9% supports it).",
+      "since": "2026-12-12"
     }
   ],
   "openQuestions": [
-    "Record the missing reinvestment figures (capex, depreciation, working capital, cash, interest paid and its section, segment profit) with a /redo CIC full, then rework the beta (segment weights, net debt), WACC and a capex-based growth check.",
-    "Refresh the beta in January 2027 with Damodaran's emerging-markets file and local 5-year betas if any can be found.",
-    "Does agri solutions recover in the second half (results down 27% in H1)?",
-    "Do finance costs keep rising faster than profit?",
-    "How much of profit growth comes from the John Keells share versus CIC's own businesses?",
-    "Does the non-voting discount (about 18%) persist?",
-    "Any change to the dividend payout (Rs 0.50 for three years)?"
+    "Do inventories (Rs 28.2bn at September) and short-term borrowings (Rs 33.1bn current) come down after the Maha season, as management's working-capital promise implies?",
+    "Does agri solutions recover in the second half (results −27% in H1)? Watch fertiliser prices and any subsidy changes.",
+    "Finance costs rose 24% in H1 while operating profit grew 3%: does interest cover keep falling?",
+    "How many John Keells shares were bought with the Rs 0.98bn spent in H1 (the add-on uses the March count)? Does CIC keep borrowing to buy more?",
+    "Any acquisition in agri processing, and at what price?",
+    "Record total assets for 2023/24 from the 2024/25 annual report so the Piotroski F-score can be worked out.",
+    "Refresh the beta in January 2027 with Damodaran's emerging-markets file and three local 5-year betas.",
+    "Does the non-voting discount (about 14%) persist? Any change to the Rs 0.50 dividend?"
   ],
   "changeLog": [
     {
@@ -433,6 +1525,16 @@
       "strongBuyPrice": 12.5,
       "priceAtTime": 28.8,
       "archive": "research/CIC.N0000/history/2026-11-08.json"
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "H1 FY2027 (to Sep 2026); Annual Report 2025/26 read in full",
+      "summary": "Requested from Telegram (/redo CIC.N0000 full). Research record rebuilt from the downloaded 2025/26 annual report and the June and September 2026 interims, keeping the earlier change log, reportsRead and the 2022–2025 per-share history: full income statement, balance sheet and cash flow lines for FY 2025, FY 2026, Q1/H1/Q2 of both years (comparative columns as their own periods), the reinvestment figures (capex, depreciation, working capital, interest paid in operating cash flow, borrowings, leases, cash, bank deposits, capex booked), the health-check lines, segment profit and the John Keells holding. The worked-out '12 months to Sep 2026' period was deleted (derived.py works it out). Beta 1.08 → 0.99 (segment profit weights and net debt instead of equal weights and gross borrowings); cost of equity 19.3% → 18.4%; WACC 14.5% worked out for the first time. Methods: a sum of the parts (operating DCF, owners' 85%, less all group net debt, plus John Keells at this site's JKH buy price / fair value / CSE close and AkzoNobel at book) is added to the justified P/E, justified P/B and residual income. New management and shareholders sections. Business tests 3 of 4, unchanged; category unchanged (watch list). Health checks: Altman Z″ 3.71 (safe), Beneish −2.15 (borderline, all eight checks normal), Piotroski not possible (FY 2024 total assets not printed). Fair value Rs 16.60 → 18.17, buy Rs 14.10 → 15.45, strong buy Rs 12.50 → 13.63.",
+      "fairValue": 18.17,
+      "buyPrice": 15.45,
+      "strongBuyPrice": 13.63,
+      "priceAtTime": 27.2,
+      "archive": "research/CIC.N0000/history/2026-11-15.json"
     }
   ]
 }

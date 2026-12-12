@@ -3,7 +3,7 @@
   "ticker": "CIC.N0000",
   "company": {
     "name": "CIC Holdings PLC",
-    "sector": "Diversified (agri, livestock, industrial, health)",
+    "sector": "Diversified (crop solutions, livestock, industrial, health; John Keells stake)",
     "fiscalYearEnd": "03-31"
   },
   "shareClasses": [
@@ -16,30 +16,33 @@
       "label": "Non-voting"
     }
   ],
-  "analysisDate": "2026-11-15",
+  "analysisDate": "2026-12-12",
   "resultsCovered": {
     "label": "Six months to 30 September 2026",
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Research record (annual reports 2024/25 and 2025/26; interim reports to 31 Mar, 30 Jun and 30 Sep 2026)"
+      "Annual Report 2025/26 (reports/CIC.N0000/2026-06-05_annual_Annual-Report-as-at-31st-March-2026.pdf)",
+      "Interim to 30 Jun 2026",
+      "Interim to 30 Sep 2026",
+      "Research record (earlier years from the 2024/25 annual report)"
     ]
   },
   "price": {
-    "value": 28.8,
-    "date": "2026-11-13",
-    "source": "CSE closing price",
-    "note": "Non-voting (CIC.X0000) Rs 25.00, same day. April–September 2026 range (voting): Rs 27.00–32.00. Per-share figures are after the 1-for-5 split of October 2025."
+    "value": 27.2,
+    "date": "2026-12-11",
+    "source": "CSE closing price (generated/prices.json)",
+    "note": "Non-voting (CIC.X0000) Rs 23.30, same day. Voting range April–September 2026: Rs 27.00–35.70 (non-voting Rs 22.60–28.50). Per-share figures are after the 1-for-5 split of October 2025."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "Both share classes are well above fair value at a 19.3% required return; the non-voting share is the cheaper way in",
-    "text": "CIC Holdings (CIC.N0000 voting, CIC.X0000 non-voting) is a decent, growing group, but both share classes are priced well above what its returns support. Redone with the beta-based required return now used for every company: a beta of 1.08 (provisional) gives a cost of equity of 19.3%, against the 18% set by hand before, and the P/E method now uses a justified P/E instead of the market's 8x. Returns on equity of 15–16% are below that 19.3%, so the methods put fair value at about Rs 16.60 (0.65x NAV of Rs 25.52), down from Rs 22.60. At Rs 28.80 the voting share is about 73% above it; the non-voting share at Rs 25.00, with the same dividends and earnings, is 13% cheaper but still about 50% above. I'd buy at up to about Rs 14.10 and treat under Rs 12.50 as a strong buy. Still a 'good' business (3 of 4 tests): watch list."
+    "headline": "Fair value up to about Rs 18.20 with full figures and John Keells at market-based values, but both share classes are still well above it",
+    "text": "CIC Holdings (CIC.N0000 voting, CIC.X0000 non-voting) is a sound, growing group of farm-input, livestock, industrial and health businesses that also owns about 8% of John Keells. Rebuilt from the full 2025/26 annual report and both 2026/27 interims, the analysis now values the operating businesses with a whole-company DCF and adds the John Keells stake at market-based values instead of book. The beta falls to 0.99 (segment profit weights and net debt now recorded), giving a cost of equity of 18.4%. Fair value rises from Rs 16.60 to about **Rs 18.20** (0.71x NAV of Rs 25.52). At Rs 27.20 the voting share is about 50% above it; the non-voting share at Rs 23.30, with the same dividends, is about 28% above. I'd buy at up to **Rs 15.45** and treat under **Rs 13.65** as a strong buy. Still a 'good' business (3 of 4 tests): watch list."
   },
   "valuation": {
-    "fairValue": 16.6,
-    "buyPrice": 14.1,
-    "strongBuyPrice": 12.5,
+    "fairValue": 18.17,
+    "buyPrice": 15.45,
+    "strongBuyPrice": 13.63,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -50,13 +53,13 @@
       "bull": 20
     },
     "nav": 25.52,
-    "note": "Fair value weights the bear/base/bull averages of three methods (justified P/B, justified P/E, residual income) 30/50/20: Rs 11.7 / 16.8 / 23.6, giving Rs 16.60 (0.65x NAV). All use the cost of equity from the beta (19.3% base). The same levels apply to both share classes."
+    "note": "Fair value weights the bear/base/bull averages of four methods (sum of the parts with an operating DCF and John Keells at market-based values, justified P/E, justified P/B, residual income) 30/50/20: Rs 11.8 / 18.1 / 28.0, giving Rs 18.17 (0.71x NAV). Discount rates come from the beta: cost of equity 18.4%, WACC 14.5%. The same levels apply to both share classes."
   },
   "dividend": {
     "perShare": 0.5,
-    "label": "for 2025/26",
-    "source": "Annual Report 2025/26, PDF p. 16",
-    "note": "Same for voting and non-voting shares"
+    "label": "final for 2025/26",
+    "source": "Annual Report 2025/26, PDF p. 22; Interim to 30 Sep 2026, PDF p. 9 (note 7)",
+    "note": "Same for voting and non-voting shares; Rs 0.50 for each of the last three years (split-adjusted). No interim declared for 2026/27 by September."
   },
   "keyMetrics": [
     {
@@ -64,88 +67,100 @@
       "label": "NAV per share (group)",
       "value": 25.52,
       "unit": "Rs",
-      "note": "30 Sep 2026; about Rs 17.60 is the John Keells stake"
+      "note": "30 Sep 2026; about Rs 22 with John Keells at the market price instead of book"
     },
     {
       "id": "pnav",
       "label": "Price to NAV (voting)",
-      "value": 1.13,
+      "value": 1.07,
       "unit": "x",
-      "note": "Non-voting 0.98x"
+      "note": "Non-voting 0.91x"
     },
     {
       "id": "pe",
       "label": "P/E (trailing, voting)",
-      "value": 7.3,
+      "value": 6.9,
       "unit": "x",
-      "note": "Trailing EPS Rs 3.94; non-voting 6.3x"
+      "note": "Trailing EPS Rs 3.94; non-voting 5.9x"
     },
     {
       "id": "costOfEquity",
       "label": "Cost of equity",
-      "value": 19.3,
+      "value": 18.4,
       "unit": "%",
-      "note": "Beta 1.08 (provisional); bear 20.8%, bull 17.8%"
+      "note": "Beta 0.99 (provisional); WACC 14.5%"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 15,
+      "value": 16.6,
       "unit": "%",
-      "note": "Year to March 2026"
+      "note": "12 months to Sep 2026, on average equity; 15% printed for 2025/26"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield (voting)",
       "value": 1.8,
       "unit": "%",
-      "note": "Rs 0.50 a year; non-voting 2.0%"
+      "note": "Rs 0.50 a year; non-voting 2.1%"
     },
     {
       "id": "payout",
       "label": "Payout ratio",
       "value": 14,
-      "unit": "%"
+      "unit": "%",
+      "note": "2025/26"
+    },
+    {
+      "id": "netDebtEquity",
+      "label": "Net debt to equity",
+      "value": 0.58,
+      "unit": "x",
+      "note": "Rs 27.9bn at 30 Sep 2026; 2.1x 12-month EBITDA"
+    },
+    {
+      "id": "jkhStake",
+      "label": "John Keells stake at market",
+      "value": 26.6,
+      "unit": "Rs bn",
+      "note": "1,424mn shares × Rs 18.70 = Rs 14.05 a CIC share; book about Rs 33.4bn"
     },
     {
       "id": "nvDiscount",
       "label": "Non-voting discount",
-      "value": 13,
+      "value": 14,
       "unit": "%",
       "note": "Same dividends and earnings"
     },
     {
-      "id": "debtEquity",
-      "label": "Debt to equity",
-      "value": 56,
-      "unit": "%",
-      "note": "March 2026"
-    },
-    {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 53,
+      "value": 49.8,
       "unit": "Rs bn",
-      "display": "~Rs 53bn",
-      "note": "Both classes, 13 Nov 2026"
+      "display": "~Rs 50bn",
+      "note": "Both classes, 11 Dec 2026"
     }
   ],
   "highlights": [
     {
       "title": "Six months to 30 September 2026 (group, unaudited)",
-      "text": "Revenue rose 3% to Rs 42.9bn and profit attributable to shareholders rose 22% to Rs 3.17bn. EPS was Rs 1.67 against Rs 1.37."
+      "text": "Revenue rose 3% to Rs 42.9bn and profit attributable to shareholders rose 22% to Rs 3.17bn (EPS Rs 1.67 against Rs 1.37). Operating profit grew only 3% to Rs 5.86bn; most of the rise came from John Keells (share of associates Rs 673mn against Rs 275mn) and lower tax."
     },
     {
-      "title": "By segment",
-      "text": "Livestock results rose 31%, industrial 47% and health and personal care 10%. Agri solutions fell: revenue down 12%, results down 27%."
+      "title": "Second quarter weaker underneath",
+      "text": "In July–September operating profit fell 7% to Rs 2.66bn and gross profit 1%, while finance costs rose 31%. Owners' profit still rose 20% to Rs 1.66bn on the John Keells share (Rs 591mn) and a lower tax charge."
     },
     {
-      "title": "John Keells and finance costs",
-      "text": "The share of associates' profit, mainly John Keells, rose to Rs 673mn from Rs 275mn. Net finance costs rose 26% to Rs 1.33bn as borrowing grew."
+      "title": "By segment (half year)",
+      "text": "Agri solutions fell (revenue −12%, results −27% to Rs 1.63bn). Livestock (+31%), industrial (+47%) and health and personal care (+10%) grew."
     },
     {
-      "title": "Year to March 2026",
-      "text": "Revenue Rs 91.8bn (up 10%), profit attributable Rs 6.91bn (up 27%), EPS Rs 3.64, ROE 15%, NAV Rs 24.37. Dividend Rs 0.50."
+      "title": "Stocks and debt up",
+      "text": "Inventories rose from Rs 21.3bn to Rs 28.2bn in six months and operating cash flow was −Rs 2.39bn (−Rs 5.12bn a year earlier). Borrowings reached Rs 35.0bn; net debt Rs 27.9bn, 0.58x equity. Another Rs 985mn went on John Keells shares."
+    },
+    {
+      "title": "Year to March 2026 (audited)",
+      "text": "Revenue Rs 91.8bn (+10%), operating profit Rs 11.9bn (+10%), profit attributable Rs 6.91bn (+27%), EPS Rs 3.64. Capex Rs 2.2bn against depreciation Rs 1.07bn; Rs 4.1bn spent on John Keells shares. Dividend Rs 0.50 (14% of profit)."
     }
   ],
   "history": {
@@ -173,10 +188,10 @@
         "notes": [
           "Year to March",
           null,
-          "Includes one-off JKH gain",
+          "Includes the one-off gain on starting to equity-account John Keells",
+          "After a Rs 0.95bn loss on dilution of the John Keells stake",
           null,
-          null,
-          "Trailing 12 months"
+          "Trailing 12 months to Sep 2026"
         ]
       },
       {
@@ -189,7 +204,7 @@
           2.74,
           8.17,
           8.21,
-          7.3
+          6.9
         ],
         "notes": [
           "Year-end",
@@ -197,7 +212,7 @@
           "Year-end",
           "Year-end",
           "Year-end",
-          "Trailing, at Rs 28.80"
+          "Trailing, at Rs 27.20"
         ]
       },
       {
@@ -220,6 +235,27 @@
           null,
           "30 Sep 2026"
         ]
+      },
+      {
+        "id": "revenue",
+        "label": "Revenue",
+        "unit": "Rs bn",
+        "values": [
+          41.76,
+          68.27,
+          76.42,
+          83.29,
+          91.75,
+          93.03
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "12 months to Sep 2026"
+        ]
       }
     ]
   },
@@ -227,247 +263,896 @@
     {
       "method": "NAV",
       "value": "Rs 25.52",
-      "reading": "Voting share 1.13x NAV, non-voting 0.98x. About Rs 17.60 of NAV is the John Keells stake at book value. With ROE below the 19.3% cost of equity, the methods value the shares below book."
+      "reading": "Voting share 1.07x NAV, non-voting 0.91x. About Rs 17.60 of NAV is the John Keells stake at book; at John Keells' Rs 18.70 market price it is worth about Rs 14.05, so NAV with the stake at market is about Rs 22."
     },
     {
       "method": "Return on equity",
-      "value": "15%",
-      "reading": "Year to March 2026 (14% the year before); about 16.5% over the last 12 months."
+      "value": "16.6%",
+      "reading": "12 months to Sep 2026 on average equity (15% printed for 2025/26, about 14.5% in 2024/25). The John Keells stake earns only about 3% on its book value and holds the group ROE down; the operating businesses earn about 14% on capital by the calculator's measure."
     },
     {
       "method": "P/E",
-      "value": "7.3x",
-      "reading": "On trailing EPS of Rs 3.94 (voting; non-voting 6.3x). Year-end P/E: 8.2x (2026), 8.2x (2025), 2.7x (2024), 3.5x (2023). The justified P/E at a 19.3% cost of equity is only about 4.5x forward."
+      "value": "6.9x",
+      "reading": "On trailing EPS of Rs 3.94 (voting; non-voting 5.9x). The justified P/E at an 18.4% cost of equity is about 4.8x forward, so even this low P/E is above what returns of 15% support."
     },
     {
       "method": "Dividends",
       "value": "1.8% yield",
-      "reading": "Rs 0.50 a year, about 14% of profit (1.7% yield voting, 2.0% non-voting). Most profit is kept for investment. A dividend model gives Rs 3.3 / 4.0 / 5.0, not used."
+      "reading": "Rs 0.50 a year, 14% of profit (2.1% yield on the non-voting share). Cash after maintenance capex covers it about 4.6 times, so it's safe, but a dividend model would badly understate a company that keeps 86% of its profit; not used."
+    },
+    {
+      "method": "DCF (operating businesses)",
+      "value": "Rs 11.68 base",
+      "reading": "Owners' share of the five operating businesses at a 14.5% WACC, less the whole group's net debt. With John Keells and AkzoNobel added, the sum of the parts gives Rs 7.27 / 17.87 / 35.46."
     },
     {
       "method": "Debt",
-      "value": "56% of equity",
-      "reading": "Rs 30.2bn at March 2026. Net finance costs rose 26% in the half."
+      "value": "0.58x equity",
+      "reading": "Net debt Rs 27.9bn at Sep 2026 (2.1x 12-month EBITDA). Short-term loans finance seasonal stocks and the John Keells purchases; finance costs rose 24% in the half."
     },
     {
       "method": "Required return",
-      "value": "19.3%",
-      "reading": "Cost of equity from the beta (1.08, provisional): 8.24% + 1.08 × (4.2% + 6.08%). WACC not worked out: cash and interest paid aren't in the record."
+      "value": "18.4%",
+      "reading": "Cost of equity from the beta (0.99, provisional): 8.24% + 0.99 × (4.2% + 6.08%). WACC 14.5% (cost of debt 9.1%, debt weight 33%)."
     }
   ],
   "models": [
     {
-      "id": "pb",
-      "name": "Justified price to book",
-      "bear": 12.9,
-      "base": 17.3,
-      "bull": 23.6,
-      "weighted": 17.2,
-      "comment": "(ROE − g) ÷ (r − g) × NAV Rs 25.52: 0.51x / 0.68x / 0.93x. Below book because ROE (13–17%) is under the 17.8–20.8% cost of equity."
+      "id": "sotp",
+      "name": "Sum of the parts (operating DCF + John Keells)",
+      "bear": 7.27,
+      "base": 17.87,
+      "bull": 35.46,
+      "weighted": 18.21,
+      "comment": "The five operating businesses valued as a whole at WACC (15.5 / 14.5 / 13.5%): owners' 85% of 12 months' after-tax operating profit (Rs 6.2 / 6.9 / 7.3bn), growing 3 / 6 / 8% for five years with reinvestment of growth ÷ 12 / 14 / 16% return on capital, then 4 / 5 / 6%; less the whole group's net debt of Rs 27.9bn at 30 Sep 2026. That part is worth Rs 1.93 / 11.68 / 20.80 a share; about 68% of the base DCF value (76% in the bull case) comes after the five growth years. John Keells added at this site's buy price, fair value and the CSE close (Rs 6.30 / 7.42 / 18.70 a JKH share), plus AkzoNobel Paints Lanka at book: Rs 5.34 / 6.18 / 14.66 a share."
     },
     {
       "id": "pe",
-      "name": "P/E method (justified P/E)",
-      "bear": 14.0,
-      "base": 18.9,
-      "bull": 24.5,
-      "weighted": 18.5,
-      "comment": "EPS to March 2027 (Rs 3.60 / 4.20 / 4.50) × justified forward P/E 3.9x / 4.5x / 5.4x (payout 1 − g ÷ ROE, over r − g). Base EPS is 6.6% above the Rs 3.94 run-rate. Replaces the market's 6 / 8 / 10x, which implied more than CIC's returns support."
+      "name": "P/E (justified)",
+      "bear": 15.32,
+      "base": 19.6,
+      "bull": 25.43,
+      "weighted": 19.48,
+      "comment": "EPS to March 2027 Rs 3.71 / 4.05 / 4.28 (run-rate Rs 3.94: base 2.8% above it) × justified forward P/E from long-run ROE 13 / 15 / 17% and growth 5 / 6 / 7% at the cost of equity: 4.1x / 4.8x / 5.9x."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 13.7,
+      "base": 18.52,
+      "bull": 25.78,
+      "weighted": 18.53,
+      "comment": "NAV Rs 25.52 × (ROE − g) ÷ (cost of equity − g): 0.54x / 0.73x / 1.01x. Below book because ROE of 13–17% is under the 16.9–19.9% cost of equity."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 8.2,
-      "base": 14.2,
-      "bull": 22.6,
-      "weighted": 14.1,
-      "comment": "Book value plus profit earned above the required return; strict while ROE is below 19.3%. ROE path 15%→12% / 16%→15% / 17% held over 10 years, payout 15%."
+      "bear": 10.85,
+      "base": 16.23,
+      "bull": 25.51,
+      "weighted": 16.47,
+      "comment": "Book Rs 25.52 plus profit earned above the cost of equity; ROE moves from the 12-month 16.6% to 13 / 15 / 17% over ten years, 15% payout."
     }
   ],
-  "modelsNote": "All three methods use the cost of equity from the beta (19.3% base, ±1.5 points). Growth check: the residual income paths imply earnings growth of about 9.6% / 12.6% / 14.5% a year over five years, against 12.9% supported (86% of profit kept × 15% ROE); all within 2 points. A dividend model (Rs 3.3 / 4.0 / 5.0) badly understates a company that pays out only 14% of profit, so it isn't in the average. A whole-company DCF isn't used: much of profit is the non-cash John Keells share, and capex, depreciation, cash and interest paid aren't in the research record (a /redo CIC full would add them).",
+  "modelsNote": "Two businesses in one share, so a sum of the parts replaces a plain DCF: the five operating businesses are valued as a whole company at WACC (owners' 85% share, less the whole group's net debt at 30 September 2026), and the John Keells stake is added at market-based values (this site's John Keells buy price, fair value and the CSE close) instead of its Rs 33bn book value. P/E, justified P/B and residual income work on group figures, which include CIC's share of John Keells' profit. Growth check: assumed 3% / 6% / 8% for the operating businesses against 6.9% supported (2025/26 reinvestment of 50.7% of after-tax operating profit × 13.6% return on capital); all within 2 points. Long-run growth (4–7%) stays below the 12.24% bond yield and below WACC. A dividend model isn't used (14% payout). Ratios checked against docs/ratio-ranges.md: beta, cost of equity and WACC are inside their ranges; net debt is 2.1x EBITDA; maintenance capex in the base case equals depreciation. Over 75% of the bull DCF value comes after year five.",
   "scenarios": {
     "assumptions": [
       {
-        "label": "Cost of equity (beta 1.08)",
-        "bear": "20.8%",
-        "base": "19.3%",
-        "bull": "17.8%"
+        "label": "Cost of equity (beta 0.99)",
+        "bear": "19.9%",
+        "base": "18.4%",
+        "bull": "16.9%"
       },
       {
-        "label": "Long-run ROE (price to book)",
-        "bear": "13%",
-        "base": "15%",
-        "bull": "17%"
+        "label": "WACC (operating DCF)",
+        "bear": "15.5%",
+        "base": "14.5%",
+        "bull": "13.5%"
       },
       {
-        "label": "Return on equity path",
-        "bear": "15% falling to 12%",
-        "base": "16% falling to 15%",
-        "bull": "17% held"
+        "label": "After-tax operating profit, owners' share",
+        "bear": "Rs 6.2bn (10% lower)",
+        "base": "Rs 6.9bn",
+        "bull": "Rs 7.3bn (5% higher)"
       },
       {
-        "label": "Long-term growth",
-        "bear": "5%",
-        "base": "6%",
-        "bull": "7%"
+        "label": "Operating growth, five years / after",
+        "bear": "3% / 4%",
+        "base": "6% / 5%",
+        "bull": "8% / 6%"
       },
       {
-        "label": "Earnings growth, next five years",
-        "bear": "9.6%",
-        "base": "12.6%",
-        "bull": "14.5%"
+        "label": "Return on new capital",
+        "bear": "12%",
+        "base": "14%",
+        "bull": "16%"
       },
       {
-        "label": "EPS to March 2027 × justified P/E",
-        "bear": "3.60 × 3.9",
-        "base": "4.20 × 4.5",
-        "bull": "4.50 × 5.4"
+        "label": "John Keells share price used",
+        "bear": "Rs 6.30 (site buy price)",
+        "base": "Rs 7.42 (site fair value)",
+        "bull": "Rs 18.70 (CSE close)"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 3.71",
+        "base": "Rs 4.05",
+        "bull": "Rs 4.28"
+      },
+      {
+        "label": "Long-run ROE / growth",
+        "bear": "13% / 5%",
+        "base": "15% / 6%",
+        "bull": "17% / 7%"
       }
     ],
     "averages": {
-      "bear": 11.7,
-      "base": 16.8,
-      "bull": 23.6
+      "bear": 11.79,
+      "base": 18.06,
+      "bull": 28.05
     },
-    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% 10-year bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 1.08 (provisional: Damodaran global sector betas for agriculture, food processing, chemicals and pharma averaged to 0.74 unlevered, relevered with gross borrowings because cash isn't recorded). In the base case, the second half grows about 10% on last year's, giving EPS of about Rs 4.20 for the year to March 2027. Long-term growth stays below the 12.24% bond yield, and needs 40% of profit reinvested at a 15% ROE."
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% 10-year bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.99 (provisional: Damodaran global sector betas weighted by 2025/26 segment profit, relevered with net debt). Maintenance capex: bear Rs 2.02bn (average capex booked), base Rs 1.07bn (depreciation), bull Rs 1.03bn. The bear case also reflects agri solutions' 27% fall in the half and rising finance costs; the base assumes the second half earns about 5% more than last year's."
   },
   "sensitivity": {
-    "title": "Residual income base case, Rs per share",
-    "rowLabel": "Cost of equity",
-    "columnLabel": "Long-run ROE",
+    "title": "Sum of the parts, base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "John Keells share price",
     "rows": [
-      "17.8%",
-      "19.3%",
-      "20.8%"
+      "13.5%",
+      "14.5%",
+      "15.5%"
     ],
     "columns": [
-      "12%",
-      "15%",
-      "18%"
+      "Rs 7.42 (site fair value)",
+      "Rs 12.00",
+      "Rs 18.70 (CSE close)"
     ],
     "values": [
       [
-        11.6,
-        17.3,
-        24.2
+        21.1,
+        24.5,
+        29.6
       ],
       [
-        9.6,
-        14.2,
-        19.7
+        17.9,
+        21.3,
+        26.3
       ],
       [
-        8.2,
-        11.9,
-        16.3
+        15.3,
+        18.7,
+        23.7
       ]
     ],
     "base": {
       "row": 1,
-      "column": 1
+      "column": 0
     },
-    "note": "On book value, the voting price (Rs 28.80) needs a cost of equity of about 16% and a long-run ROE of about 17%; the non-voting price (Rs 25.00) about 16.5–17% and 17%. That would need a beta near 0.75–0.85."
+    "note": "Each Rs 1 on John Keells' share price adds about Rs 0.75 to CIC's value; each point off WACC adds about Rs 3. Even with John Keells at its market price and a 13.5% WACC, the method gives Rs 29.60, only just above the voting price."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 16.5
+        "maxPrice": 18.0
       },
       {
         "shares": 150,
-        "maxPrice": 14.1
+        "maxPrice": 15.45
       },
       {
         "shares": 150,
-        "maxPrice": 12.5
+        "maxPrice": 13.6
       }
     ],
-    "averagePrice": 14.58,
-    "totalCost": 7290,
-    "note": "About Rs 7,290 in total, against Rs 14,400 for voting shares at Rs 28.80 or Rs 12,500 for non-voting at Rs 25.00. Prices apply to either share class; the non-voting share (CIC.X0000) has the same dividends and earnings, so buy that one.",
-    "realism": "Not realistic soon. The voting share's low in April–September 2026 was Rs 27.00; the non-voting share at Rs 25.00 would need to fall about 34% to reach the first tier (Rs 16.50) and 44% to reach the buy price. It would take a broad market fall, or lower interest rates cutting the required return."
+    "averagePrice": 15.92,
+    "totalCost": 7958,
+    "note": "About Rs 7,960 in total, against Rs 13,600 for voting shares at Rs 27.20 or Rs 11,650 for non-voting at Rs 23.30. Prices apply to either share class; the non-voting share (CIC.X0000) has the same dividends and earnings, so buy that one.",
+    "realism": "Not realistic soon. The non-voting share's low this financial year is Rs 22.60; it would need to fall about 23% to reach the first tier (Rs 18.00) and 34% to reach the buy price. The voting share's low was Rs 27.00. It would take a broad market fall, a slump in John Keells, or lower interest rates cutting the required return."
   },
   "changeMyView": {
     "higher": [
-      "Agri solutions recovering after a 27% fall in results.",
-      "Livestock, industrial and health growth continuing.",
-      "John Keells' profits rising: CIC's share is now a large part of earnings.",
-      "A higher dividend payout.",
-      "Lower interest rates or a lower beta: each point off the cost of equity adds roughly Rs 2 to the value.",
-      "Fuller figures (cash, capex, segment profit) from a /redo CIC full, which may lower the provisional beta."
+      "John Keells' share price rising: each Rs 1 adds about Rs 0.75 to CIC's value.",
+      "Agri solutions recovering after a 27% fall in half-year results.",
+      "Livestock, industrial and health growth continuing (results up 10–47% in the half).",
+      "Inventories and short-term debt coming down after the season, cutting finance costs.",
+      "Lower interest rates or a lower beta: each point off WACC adds about Rs 3.",
+      "A higher dividend payout."
     ],
     "lower": [
-      "Rising debt and finance costs (up 26% in the half).",
-      "Weather, fertiliser prices or policy changes hurting agri solutions.",
-      "John Keells' share price staying below the book value CIC carries the stake at.",
-      "A weaker rupee raising imported raw material costs.",
+      "Inventories staying high and borrowings rising further (Rs 35.0bn at September; finance costs up 24%).",
+      "Weather, fertiliser prices, subsidies or policy changes hurting crop solutions.",
+      "John Keells' price falling, or more borrowed money going into its shares.",
+      "A weaker rupee raising imported raw material costs (the CEO expects the Middle East war to bite in 2026/27).",
       "The controlling shareholder's interests differing from minority shareholders'."
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the research record (annual reports to March 2025 and March 2026 and interim reports to September 2026), redone on 15 November 2026 with the beta-based required return. The interim figures are unaudited and the beta is provisional, so check the price before ordering. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the annual report to March 2026 and the interim reports to June and September 2026 (unaudited), redone in full on 12 December 2026. The beta is provisional and the John Keells values come from this site's own John Keells analysis, so check the prices before ordering. This is analysis, not personal financial advice."
   },
-  "fullText": "Summary: CIC Holdings (CIC.N0000 voting, CIC.X0000 non-voting) is a decent, growing group, but both share classes are priced well above what its returns support. Redone with the beta-based required return now used for every company: a beta of 1.08 (provisional) gives a cost of equity of 19.3%, against the 18% set by hand before, and the P/E method now uses a justified P/E instead of the market's 8x. Returns on equity of 15–16% are below that 19.3%, so the methods put fair value at about Rs 16.60 (0.65x NAV of Rs 25.52), down from Rs 22.60. At Rs 28.80 the voting share is about 73% above it; the non-voting share at Rs 25.00, with the same dividends and earnings, is 13% cheaper but still about 50% above. I'd buy at up to about Rs 14.10 and treat under Rs 12.50 as a strong buy. Still a 'good' business (3 of 4 tests): watch list.\n\nPrice and key figures\nPrice: voting Rs 28.80 and non-voting Rs 25.00 (CSE closing price, 13 November 2026). Please check them live. In April–September 2026 the voting share traded between Rs 27.00 and Rs 32.00, and it closed the year to March 2026 at Rs 29.90. All per-share figures are after the 1-for-5 share split of October 2025.\nSix months to 30 September 2026 (group, unaudited): revenue rose 3% to Rs 42.9bn and profit attributable to shareholders rose 22% to Rs 3.17bn. EPS was Rs 1.67 against Rs 1.37, so trailing 12-month EPS is Rs 3.94.\nWhat drove it: livestock solutions (results up 31%), industrial solutions (up 47%) and health and personal care (up 10%) grew, while agri solutions fell (revenue down 12%, results down 27%). The share of associates' profit, mainly John Keells, rose to Rs 673mn from Rs 275mn. Net finance costs rose 26% to Rs 1.33bn.\nYear to March 2026 (group): revenue Rs 91.8bn (up 10%), profit attributable Rs 6.91bn (up 27%), EPS Rs 3.64 (Rs 2.87), ROE 15%, NAV Rs 24.37, dividend Rs 0.50 (14% of profit). Debt Rs 30.2bn, 56% of equity; Rs 35.0bn at September 2026.\nJohn Keells: CIC equity-accounts its effective holding of about 6% of John Keells Holdings. Its share of JKH's net assets was Rs 33.4bn at 30 June 2026, about Rs 17.60 of CIC's Rs 25.52 NAV per share, carried at book value, not JKH's market price.\n\nWhat changed in this redo\nThe required return now comes from the beta, as for every company. Beta 1.08 (provisional) gives a cost of equity of 19.3% (bear 20.8%, bull 17.8%), against 18% (20% / 16.5%) set by hand before. The P/E method now uses the justified P/E (about 4.5x forward in the base case) instead of the 6 / 8 / 10x the market has paid, because at ROE below the required return the market's multiple implies more value than CIC's returns support. Business tests unchanged (3 of 4); category unchanged (watch list).\n\nRequired return\nCost of equity = risk-free 8.24% (12.24% 10-year bond less 4.0% default spread) + beta 1.08 × (mature premium 4.2% + country premium 6.08%) = 19.3%.\nBeta, step by step: CIC has four operating segments (agri, livestock, industrial, health and personal care) and a John Keells stake. With no segment profit split in the record, I averaged Damodaran's global unlevered, cash-corrected betas for Farming/Agriculture 0.49, Food Processing 0.56, Chemical (Diversified) 0.91 and Drugs (Pharmaceutical) 1.00: 0.74. His emerging-markets file couldn't be opened in this run, so these are web-search extracts and not all are confirmed as January 2026. Relevered with gross borrowings of Rs 35.0bn against a market value of Rs 52.9bn (cash isn't in the record, so this overstates debt a little) at 30% tax: 1.08. No local 5-year beta was found (Simply Wall St 0.19 with no period; TradingView's 1.32 is a 1-year figure). It's provisional; refresh in January 2027.\nWACC isn't worked out: interest paid and cash aren't in the record, and no DCF is used.\n\nMethods\nNAV (Rs 25.52): voting 1.13x, non-voting 0.98x.\nReturn on equity: 15% for the year to March 2026 and about 16% over the last 12 months; 14% in the year to March 2025.\nP/E: 7.3x trailing EPS of Rs 3.94 (voting), 6.3x (non-voting). Year-end P/E (voting): 8.2x (2026), 8.2x (2025), 2.7x (2024), 3.5x (2023), 3.9x (2022).\nDividends: Rs 0.50 a year, a 1.7% yield (2.0% non-voting), about 14% of profit.\nJustified price to book: (ROE − g) ÷ (r − g) = 0.51x / 0.68x / 0.93x NAV: Rs 12.9 / 17.3 / 23.6, weighted Rs 17.2.\nP/E method: EPS to March 2027 of Rs 3.60 / 4.20 / 4.50 × justified P/E 3.9x / 4.5x / 5.4x: Rs 14.0 / 18.9 / 24.5, weighted Rs 18.5. The base EPS is 6.6% above the Rs 3.94 run-rate.\nResidual income: Rs 8.2 / 14.2 / 22.6, weighted Rs 14.1.\nDividend model: Rs 3.3 / 4.0 / 5.0 (not used in the fair value).\n\nGrowth check: the residual income paths imply earnings growth of about 9.6% / 12.6% / 14.5% a year over the next five years. CIC keeps 86% of its profit and earns 15% on equity, which supports 12.9%, so all three are within 2 points. Long-run growth of 5–7% stays below the 12.24% bond yield and needs about 40% of profit reinvested at a 15% ROE. A capex-based check isn't possible: capex and depreciation aren't in the record.\nCIC keeps about 86% of its profit, so a dividend model badly understates it. A whole-company DCF isn't used: much of profit is its share of John Keells, which isn't paid in cash, and the record has no capex, depreciation, cash or interest paid (a /redo CIC full would add them). All three methods value CIC below book because ROE of 15–16% is under the 19.3% required return.\n\nAssumptions (bear / base / bull)\nCost of equity: 20.8% / 19.3% / 17.8%.\nLong-run ROE (price to book): 13% / 15% / 17%.\nROE path (residual income): 15% falling to 12% / 16% falling to 15% / 17% held; payout 15%.\nLong-term growth: 5% / 6% / 7%.\nEPS for the year to March 2027 × justified P/E: 3.60 × 3.9 / 4.20 × 4.5 / 4.50 × 5.4.\nAverage of the three methods: Rs 11.7 / Rs 16.8 / Rs 23.6.\n\nFair value and buy price\nFair value: weighting 30/50/20 gives about Rs 16.60 (0.65x NAV), down from Rs 22.60. The voting share at Rs 28.80 is about 73% above it; the non-voting share at Rs 25.00 is about 50% above it.\nBuy price: a 15% margin of safety gives Rs 14.10, and 25% gives Rs 12.50. The same levels apply to the non-voting share, which has the same economic rights; it's the cheaper way in.\nPlan for 500 shares: 200 at up to Rs 16.50, 150 at up to Rs 14.10 and 150 at up to Rs 12.50. That averages about Rs 14.58, about Rs 7,290, against Rs 12,500 for non-voting shares at Rs 25.00.\nRealism: not realistic soon. The non-voting share would need to fall about 34% to reach the first tier and 44% to reach the buy price; the voting share's low in April–September 2026 was Rs 27.00. It would take a broad market fall, or lower interest rates cutting the required return.\n\nSensitivity (residual income base case, Rs per share)\nCost of equity 17.8%: 11.6 / 17.3 / 24.2 for long-run ROE of 12% / 15% / 18%.\nCost of equity 19.3%: 9.6 / 14.2 / 19.7.\nCost of equity 20.8%: 8.2 / 11.9 / 16.3.\nOn book value, today's voting price needs a cost of equity of about 16% and a long-run ROE of about 17%, which would need a beta near 0.75.\n\nBusiness tests (3 of 4, good)\nReturn on equity 15%: pass, only just. Debt 0.56x equity: pass. Steady profit: pass, though uneven (EPS Rs 1.94 to Rs 5.14 over five years). Profit into cash and dividends: fail (14% paid out; part of profit is the John Keells share). Category unchanged: watch list.\n\nWhat would change my view\nSupports a higher value: agri solutions recovering; livestock, industrial and health growth continuing; John Keells' profits rising; a higher dividend payout; lower interest rates or a lower beta (each point off the cost of equity adds roughly Rs 2); fuller figures from a /redo CIC full.\nSupports a lower value: rising debt and finance costs; weather, fertiliser prices or policy changes hurting agri solutions; John Keells' share price staying below the book value CIC carries it at; a weaker rupee raising imported raw material costs; the controlling shareholder's interests differing from minority shareholders'.\n\nThese are my estimates from the research record, redone on 15 November 2026. The interim figures are unaudited and the beta is provisional, so check the price before ordering. This is analysis, not personal financial advice.",
+  "fullText": "Summary: CIC Holdings (CIC.N0000 voting, CIC.X0000 non-voting) is a sound, growing group of farm-input, livestock, industrial and health businesses that also owns about 8% of John Keells. Rebuilt from the full 2025/26 annual report and both 2026/27 interims, the analysis now values the operating businesses with a whole-company DCF and adds the John Keells stake at market-based values instead of book. The beta falls to 0.99 (segment profit weights and net debt now recorded), giving a cost of equity of 18.4%. Fair value rises from Rs 16.60 to about Rs 18.20 (0.71x NAV of Rs 25.52). At Rs 27.20 the voting share is about 50% above it; the non-voting share at Rs 23.30, with the same dividends, is about 28% above. I'd buy at up to Rs 15.45 and treat under Rs 13.65 as a strong buy. Still a 'good' business (3 of 4 tests): watch list.\n\nPrice and key figures\nPrice: voting Rs 27.20 and non-voting Rs 23.30 (CSE closing price, 11 December 2026). Please check them live. Between April and September 2026 the voting share traded between Rs 27.00 and Rs 35.70 (non-voting Rs 22.60–28.50). All per-share figures are after the 1-for-5 split of October 2025.\nSix months to 30 September 2026 (group, unaudited): revenue up 3% to Rs 42.9bn, operating profit up 3% to Rs 5.86bn, profit attributable to shareholders up 22% to Rs 3.17bn, EPS Rs 1.67 (Rs 1.37). Trailing 12-month EPS is Rs 3.94.\nUnderneath, the second quarter was weaker: operating profit fell 7% to Rs 2.66bn and finance costs rose 31%; owners' profit still rose 20% because the share of John Keells' profit jumped to Rs 591mn and tax fell.\nBy segment (half year): agri solutions revenue −12%, results −27% (Rs 1.63bn); livestock results +31% (Rs 1.52bn); industrial +47% (Rs 1.02bn); health and personal care +10% (Rs 1.43bn).\nBalance sheet: inventories rose from Rs 21.3bn to Rs 28.2bn in six months (seasonal fertiliser and feed stocks, but 11% above a year earlier) and operating cash flow was −Rs 2.39bn. Borrowings including leases Rs 35.0bn; net debt Rs 27.9bn after Rs 7.2bn of cash and deposits, 0.58x equity. Another Rs 985mn went on John Keells shares.\nYear to March 2026 (audited): revenue Rs 91.8bn (+10%), operating profit Rs 11.9bn (+10%), share of associates Rs 1.63bn, profit attributable Rs 6.91bn (+27%), EPS Rs 3.64, NAV Rs 24.37, dividend Rs 0.50 (14% of profit). Operating cash flow Rs 5.45bn after Rs 2.66bn of interest and Rs 3.34bn of tax; capex Rs 2.2bn against depreciation of Rs 1.07bn; Rs 4.12bn spent on John Keells shares.\nJohn Keells: the group holds 1,424mn John Keells shares (about 8%; 23.9% of the votes through a proxy agreement), equity-accounted at Rs 33.4bn (Rs 17.60 a CIC share). At John Keells' Rs 18.70 market price they're worth Rs 26.6bn (Rs 14.05 a share), so NAV with the stake at market is about Rs 22.\n\nWhat changed in this full redo\nThe research record was rebuilt from the full 2025/26 annual report and both 2026/27 interims, so capex, depreciation, working capital, cash, borrowings, interest paid, segment profit and the health-check lines are now recorded. That allows a whole-company DCF of the operating businesses, with the John Keells stake added at market-based values (a sum of the parts), and a proper beta: weighted by segment profit and relevered with net debt, it falls from 1.08 to 0.99, so the cost of equity falls from 19.3% to 18.4%. Fair value rises from Rs 16.60 to Rs 18.17. Business tests unchanged (3 of 4); category unchanged (watch list).\n\nManagement and plans\nThe Chairman and CEO describe a year in which all five segments grew, and a plan to move beyond farm inputs into processing, branded food and exports (rice, Samahan, seeds), with acquisitions sought in agri processing. They warn that 2026/27 will be turbulent and promise close control of working capital. So far: livestock, industrial and health are delivering; crop solutions fell sharply in the half, and stocks and borrowings rose rather than fell. No acquisition yet. The money in 2025/26 went into a second rice milling line, feed mill and breeder capacity, packaging capacity and systems (no amounts given), and Rs 4.12bn into John Keells shares.\n\nShareholders\nPaints & General Industries holds 53.31% of the voting shares (unchanged); EPF 9.06% of voting and 12.70% of non-voting shares. In the September quarter the Employees Trust Fund bought 1.9mn voting and 2.5mn non-voting shares, while JB Vantage Value Equity Fund sold 3.7mn of its 7.0mn non-voting shares. Public holders rose to 11,582 (voting) from 10,521. Directors own almost nothing.\n\nRequired return\nCost of equity = risk-free 8.24% (12.24% 10-year bond less 4.0% default spread) + beta 0.99 × (mature premium 4.2% + country premium 6.08%) = 18.4% (bear 19.9%, bull 16.9%).\nBeta, step by step: the five operating segments weighted by 2025/26 owners' profit (crop solutions Rs 2.49bn, livestock 1.44bn, industrial 1.35bn, health 1.97bn, agri produce 0.04bn) with Damodaran's global sector betas (Farming/Agriculture 0.49, farming/food processing 0.525, Chemical (Diversified) 0.91, Drugs 1.00): 0.71 unlevered. Relevered at net debt to market value 0.56 and 32.4% tax: 0.98. John Keells' share (12% of profit) at this site's John Keells beta 1.01. Blend 0.99. His emerging-markets file and local 5-year betas couldn't be reached from this run, so it's provisional; refresh in January 2027.\nWACC 14.5% (bear 15.5%, bull 13.5%): cost of debt 9.1% (interest paid ÷ average borrowings and leases), 27.8% tax, 33% debt weight.\n\nMethods\nNAV (Rs 25.52): voting 1.07x, non-voting 0.91x.\nReturn on equity: 16.6% over the 12 months to September 2026 (15% printed for 2025/26).\nP/E: 6.9x trailing EPS of Rs 3.94 (voting), 5.9x (non-voting). Year-end P/E (voting): 8.2x (2026), 8.2x (2025), 2.7x (2024), 3.5x (2023), 3.9x (2022).\nDividends: Rs 0.50 a year, 1.8% yield (2.1% non-voting), 14% of profit; cash after maintenance capex covers it about 4.6 times.\nSum of the parts: the operating businesses' DCF (owners' 85%, less the whole group's net debt) Rs 1.93 / 11.68 / 20.80 a share, plus John Keells and AkzoNobel Rs 5.34 / 6.18 / 14.66: Rs 7.27 / 17.87 / 35.46, weighted Rs 18.21. About 68% of the base DCF value comes after the five growth years (76% in the bull case, over the 75% guide: the bull case leans on long-run growth of 6%).\nP/E method: EPS to March 2027 of Rs 3.71 / 4.05 / 4.28 × justified P/E 4.1x / 4.8x / 5.9x: Rs 15.32 / 19.60 / 25.43, weighted Rs 19.48. The base EPS is 2.8% above the Rs 3.94 run-rate.\nJustified price to book: 0.54x / 0.73x / 1.01x NAV: Rs 13.70 / 18.52 / 25.78, weighted Rs 18.53.\nResidual income: Rs 10.85 / 16.23 / 25.51, weighted Rs 16.47.\nDividend model: not used (payout 14%).\n\nReinvestment and growth\nCapex booked in 2025/26 was Rs 2.2bn against depreciation of Rs 1.07bn, so about half was growth (rice milling, feed and breeder capacity, packaging), judged on its return. Working capital took another Rs 3.2bn. Reinvestment was 50.7% of after-tax operating profit at a 13.6% return on capital, which supports 6.9% growth; the 3% / 6% / 8% assumed for the operating businesses are all within 2 points. Long-run growth of 4–6% (DCF) and 5–7% (P/E, P/B, residual income) stays below the 12.24% bond yield and WACC. Warning: net debt rose by more than half of the year's capex, so spending (and the John Keells purchases) is largely borrowed. No R&D is disclosed.\n\nHealth checks\nAltman Z″ 3.71 (safe). Beneish M −2.15 (borderline zone, but all eight checks look normal). Piotroski F-score can't be worked out: total assets for 2023/24 aren't printed in the 2025/26 report.\n\nAssumptions (bear / base / bull)\nCost of equity 19.9% / 18.4% / 16.9%; WACC 15.5% / 14.5% / 13.5%.\nOwners' after-tax operating profit Rs 6.2bn / 6.9bn / 7.3bn; growth 3% / 6% / 8% for five years, then 4% / 5% / 6%; return on new capital 12% / 14% / 16%.\nJohn Keells price Rs 6.30 / 7.42 / 18.70.\nEPS to March 2027 Rs 3.71 / 4.05 / 4.28; long-run ROE 13% / 15% / 17%; long-term growth 5% / 6% / 7%.\nAverage of the four methods: Rs 11.79 / 18.06 / 28.05.\n\nFair value and buy price\nFair value: weighting 30/50/20 gives Rs 18.17 (0.71x NAV), up from Rs 16.60. The voting share at Rs 27.20 is about 50% above it; the non-voting share at Rs 23.30 about 28% above.\nBuy price: a 15% margin of safety gives Rs 15.45, and 25% gives Rs 13.63. The same levels apply to the non-voting share, which has the same economic rights; it's the cheaper way in.\nPlan for 500 shares: 200 at up to Rs 18.00, 150 at up to Rs 15.45 and 150 at up to Rs 13.60. That averages about Rs 15.92, about Rs 7,960 in total.\nRealism: not realistic soon. The non-voting share would need to fall about 23% to reach the first tier and 34% to reach the buy price; its low this financial year is Rs 22.60. It would take a broad market fall, a slump in John Keells or lower interest rates.\n\nSensitivity (sum of the parts, base case, Rs per share)\nWACC 13.5%: 21.1 / 24.5 / 29.6 with John Keells at Rs 7.42 / 12.00 / 18.70.\nWACC 14.5%: 17.9 / 21.3 / 26.3.\nWACC 15.5%: 15.3 / 18.7 / 23.7.\nEach Rs 1 on John Keells' price adds about Rs 0.75; each point off WACC about Rs 3.\n\nBusiness tests (3 of 4, good)\nReturn on equity 16.6%: pass, only just. Net debt 0.58x equity: pass. Steady profit: pass (profit every year, though uneven from John Keells accounting). Profit into cash and dividends: fail (operating cash about 60% of profit over two years; 14% paid out). Category unchanged: watch list.\n\nWhat would change my view\nSupports a higher value: John Keells' price rising; agri solutions recovering; livestock, industrial and health growth continuing; stocks and short-term debt coming down; lower interest rates or a lower beta; a higher payout.\nSupports a lower value: stocks and borrowings rising further; weather, fertiliser prices or policy hurting crop solutions; John Keells falling or more borrowing to buy its shares; a weaker rupee; the controlling shareholder's interests differing from minorities'.\n\nThese are my estimates from the annual report to March 2026 and the interim reports to September 2026 (unaudited), redone in full on 12 December 2026. The beta is provisional, so check the price before ordering. This is analysis, not personal financial advice.",
   "quality": {
     "rating": "good",
     "passed": 3,
     "outOf": 4,
-    "reason": "A decent business with moderate debt, but only just good enough on returns and it pays out little.",
+    "reason": "A sound business with moderate debt and steady profits, but returns only just clear the bar and too little profit turns into cash.",
+    "assessed": "2026-12-12",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": true,
-        "value": "15%",
-        "note": "Only just meets the test: 15% in 2025/26 (about 16% over the last 12 months), 14% the year before."
+        "value": "16.6%",
+        "note": "12 months to Sep 2026 (15% printed for 2025/26, about 14.5% in 2024/25). Only just: the low-earning John Keells stake holds it down."
       },
       {
         "id": "debt",
         "label": "Net debt no more than equity",
         "pass": true,
-        "value": "0.56x equity",
-        "note": "Finance costs are rising."
+        "value": "0.58x equity",
+        "note": "Net debt Rs 27.9bn at Sep 2026, 2.1x EBITDA; up as stocks built and John Keells shares were bought."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year",
-        "note": "Uneven, though: EPS between Rs 1.94 and Rs 5.14 over five years."
+        "note": "Owners' profit Rs 3.7bn to Rs 9.7bn over 2022–2026; uneven because of John Keells accounting gains and losses (2024 and 2025)."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": false,
-        "value": "14% paid out",
-        "note": "Investing heavily, and part of profit is its share of John Keells, which isn't cash."
+        "value": "About 60% of profit",
+        "note": "Operating cash flow was Rs 9.1bn against Rs 14.9bn of profit over 2024/25–2025/26 (part of profit is the non-cash John Keells share; stocks absorb cash), and only 14% is paid out."
       }
-    ],
-    "assessed": "2026-11-15"
+    ]
   },
   "requiredReturn": {
-    "beta": 1.08,
-    "betaBasis": "Provisional. Damodaran global unlevered, cash-corrected sector betas (web-search extracts; his emerging-markets file couldn't be opened in this run): Farming/Agriculture 0.49, Food Processing 0.56, Chemical (Diversified) 0.91, Drugs (Pharmaceutical) 1.00, averaged equally (no segment profit split in the record) = 0.74; relevered at gross borrowings Rs 35.0bn ÷ market value Rs 52.9bn = 0.66 and 30% tax = 1.08. No local 5-year beta found (Simply Wall St 0.19 with no period; TradingView 1.32 is 1-year, ignored). Refresh in January 2027.",
+    "beta": 0.99,
+    "betaBasis": "Provisional. Damodaran global unlevered, cash-corrected sector betas (his emerging-markets file couldn't be opened): Farming/Agriculture 0.49 (crop solutions, agri produce), farming and Food Processing 0.525 (livestock), Chemical (Diversified) 0.91 (industrial), Drugs (Pharmaceutical) 1.00 (health), weighted by 2025/26 owners' segment profit = 0.713; relevered at net debt Rs 27.87bn ÷ market value Rs 49.85bn = 0.56 and 32.4% tax = 0.98. John Keells' share (12.3% of profit) at this site's JKH beta 1.01. Blend 0.99. No local 5-year beta found. Refresh in January 2027.",
     "riskFree": 8.24,
     "matureERP": 4.2,
     "countryPremium": 6.08,
     "costOfEquity": {
-      "bear": 20.8,
-      "base": 19.3,
-      "bull": 17.8
+      "bear": 19.9,
+      "base": 18.4,
+      "bull": 16.9
     },
-    "costOfDebt": null,
-    "wacc": null,
-    "debtWeight": null,
-    "asOf": "2026-11-15",
+    "costOfDebt": 9.12,
+    "wacc": {
+      "bear": 15.5,
+      "base": 14.5,
+      "bull": 13.5
+    },
+    "debtWeight": 33.1,
+    "asOf": "2026-12-12",
     "sources": [
-      "10-year rupee bond 12.24%: Cbonds (13 Oct 2026)",
-      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
       "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
-      "Market value: 1,458.0mn voting × Rs 28.80 + 437.4mn non-voting × Rs 25.00 (CSE close 13 Nov 2026); borrowings Rs 35.0bn (Interim to 30 Sep 2026, p. 5)"
+      "Cost of debt: interest paid Rs 2.663bn ÷ average borrowings and leases (Annual Report 2025/26, PDF pp. 239, 304–305)",
+      "Market value: 1,458.0mn voting × Rs 27.20 + 437.4mn non-voting × Rs 23.30 (CSE close 11 Dec 2026)"
     ],
-    "note": "Cost of equity = 8.24% + 1.08 × (4.2% + 6.08%) = 19.3%; bear +1.5, bull −1.5 points. Inside the 12–22% range for CSE shares, towards the high end because the beta is relevered with gross borrowings (cash isn't recorded) and uses global sector betas. WACC isn't worked out: interest paid and cash aren't in the research record, and no DCF is used."
+    "note": "Cost of equity = 8.24% + 0.99 × (4.2% + 6.08%) = 18.4%; bear +1.5, bull −1.5 points. WACC from scripts/reinvestment.py: cost of debt 9.12%, effective tax 27.8%, debt weight 33.1% (net debt at March 2026 against the voting price for all shares; the September figure and the non-voting price give a slightly higher weight). Was 19.3% (beta 1.08) on 15 Nov 2026."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 19.9,
+      "base": 18.4,
+      "bull": 16.9
+    },
+    "wacc": {
+      "bear": 15.5,
+      "base": 14.5,
+      "bull": 13.5
+    },
+    "debtWeight": 33.1,
+    "shares": 1895.4,
+    "netDebt": 27.87,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 5.488,
+        "nopat": 6.229,
+        "growth": 3,
+        "longRun": 4,
+        "roc": 12,
+        "maintenance": 2.021
+      },
+      "base": {
+        "start": 6.99,
+        "nopat": 6.921,
+        "growth": 6,
+        "longRun": 5,
+        "roc": 14,
+        "maintenance": 1.068
+      },
+      "bull": {
+        "start": 7.367,
+        "nopat": 7.267,
+        "growth": 8,
+        "longRun": 6,
+        "roc": 16,
+        "maintenance": 1.031
+      },
+      "addOn": {
+        "bear": 5.341,
+        "base": 6.183,
+        "bull": 14.659
+      },
+      "addOnNote": "John Keells Holdings (1,424.3mn shares held at 31 Mar 2026) at this site's John Keells buy price Rs 6.30 (bear), fair value Rs 7.42 (base) and the CSE close Rs 18.70 (bull), plus AkzoNobel Paints Lanka at 49.37% of its Rs 2.33bn net assets (Rs 0.61 a share): Rs 5.34 / 6.18 / 14.66 a share. The DCF itself is the owners' 85% of the five operating businesses, less the whole group's net debt at 30 Sep 2026.",
+      "basis": {
+        "start": "valuationInputs: Cash after maintenance capex (start)",
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-term growth",
+        "roc": "valuationInputs: Growth check",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Associates (add-on)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 3.71,
+        "roe": 13,
+        "longRun": 5
+      },
+      "base": {
+        "eps": 4.05,
+        "roe": 15,
+        "longRun": 6
+      },
+      "bull": {
+        "eps": 4.28,
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 25.52,
+      "bear": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 15,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 25.52,
+      "payout": 15,
+      "roeStart": 16.553,
+      "bear": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 15,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 17,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "payout": "valuationInputs: ROE path (residual income)",
+        "roeStart": "valuationInputs: ROE path (residual income)",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": {
+        "calc": "latest.borrowings - latest.cash - latest.bankDeposits",
+        "basis": "valuationInputs: Net debt for the DCF"
+      },
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "ttm.operatingProfit * (1 - annual.incomeTax / (annual.profitBeforeTax - annual.shareOfAssociates)) * 0.85 * 0.9",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.base.nopat": {
+        "calc": "ttm.operatingProfit * (1 - annual.incomeTax / (annual.profitBeforeTax - annual.shareOfAssociates)) * 0.85",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bull.nopat": {
+        "calc": "ttm.operatingProfit * (1 - annual.incomeTax / (annual.profitBeforeTax - annual.shareOfAssociates)) * 0.85 * 1.05",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bear.start": {
+        "calc": "nopat + (ttm.depreciationAmortisation - maintenance) * 0.85",
+        "basis": "valuationInputs: Cash after maintenance capex (start)"
+      },
+      "dcf.base.start": {
+        "calc": "nopat + (ttm.depreciationAmortisation - maintenance) * 0.85",
+        "basis": "valuationInputs: Cash after maintenance capex (start)"
+      },
+      "dcf.bull.start": {
+        "calc": "nopat + (ttm.depreciationAmortisation - maintenance) * 0.85",
+        "basis": "valuationInputs: Cash after maintenance capex (start)"
+      },
+      "dcf.addOn.bear": {
+        "calc": "(annual.jkhSharesHeld * 6.3 / 1000 + annual.akzoNobelNetAssets * 0.4937) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Associates (add-on)"
+      },
+      "dcf.addOn.base": {
+        "calc": "(annual.jkhSharesHeld * 7.42 / 1000 + annual.akzoNobelNetAssets * 0.4937) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Associates (add-on)"
+      },
+      "dcf.addOn.bull": {
+        "calc": "(annual.jkhSharesHeld * 18.7 / 1000 + annual.akzoNobelNetAssets * 0.4937) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Associates (add-on)"
+      },
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, PDF pp. 11–12 (top 20 voting and non-voting holders, public holding, directors), compared with the Interim to 30 Jun 2026, PDF pp. 10–11. `top` is the voting (ordinary) list; the non-voting list is in `topNonVoting`.",
+    "takeaway": "Paints & General Industries controls CIC with 53.31% of the voting shares, unchanged; the EPF is the next largest holder (9.06% voting, 12.70% non-voting). The only big move in the quarter: JB Vantage Value Equity Fund sold more than half its non-voting shares (3.7mn), while the Employees Trust Fund bought 1.9mn voting and 2.5mn non-voting shares.",
+    "groups": [
+      {
+        "name": "Paints & General Industries (parent)",
+        "pct": 53.31
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "pct": 9.06
+      },
+      {
+        "name": "Public (other)",
+        "pct": 37.63
+      }
+    ],
+    "publicFloat": 46.69,
+    "publicHolders": 11582,
+    "publicHoldersPrev": 10521,
+    "directors": [
+      {
+        "name": "Mr. R.S. Captain",
+        "shares": 1600
+      },
+      {
+        "name": "Mr. R.S. Captain (non-voting)",
+        "shares": 2780
+      },
+      {
+        "name": "Mr. M.P. Jayawardena (non-voting)",
+        "shares": 25000
+      }
+    ],
+    "top": [
+      {
+        "name": "Paints & General Industries Limited",
+        "shares": 777206980,
+        "pct": 53.31,
+        "change": 0,
+        "new": false,
+        "note": "Parent company; also holds 3.32% of the non-voting shares"
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "shares": 132089460,
+        "pct": 9.06,
+        "change": 0,
+        "new": false,
+        "note": "Spelt \"Employee's Provident Fund\" in the June list; same holder. Also holds 12.70% of the non-voting shares"
+      },
+      {
+        "name": "Sampath Bank PLC / Chacra Capital Holdings (Private) Limited",
+        "shares": 65524800,
+        "pct": 4.49,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Union Assurance PLC - Universal Life Fund",
+        "shares": 20872419,
+        "pct": 1.43,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC / ARRC Capital (Private) Limited",
+        "shares": 14988890,
+        "pct": 1.03,
+        "change": 54142,
+        "new": false
+      },
+      {
+        "name": "Ranavav Holdings (Private) Limited",
+        "shares": 14220315,
+        "pct": 0.98,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Asia Securities (Private) Limited - Trading Account",
+        "shares": 13035192,
+        "pct": 0.89,
+        "change": 849519,
+        "new": false
+      },
+      {
+        "name": "Mr. M.A. Yaseen",
+        "shares": 12932739,
+        "pct": 0.89,
+        "change": -67261,
+        "new": false
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 12105993,
+        "pct": 0.83,
+        "change": 1907538,
+        "new": false
+      },
+      {
+        "name": "Mr. H. Yusoof",
+        "shares": 10194862,
+        "pct": 0.7,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "ISP Securities Limited",
+        "shares": 9553410,
+        "pct": 0.66,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Dr. H.R. Wickremesinghe and Mr. V.K. Wickremasinghe (Deceased)",
+        "shares": 8761210,
+        "pct": 0.6,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "S.K. Wickremesinghe Trust (Guarantee) Limited",
+        "shares": 8718560,
+        "pct": 0.6,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Colombo Fort Investments PLC",
+        "shares": 6225000,
+        "pct": 0.43,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Ms. L.K. Goonewardena",
+        "shares": 6025600,
+        "pct": 0.41,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "DFCC Bank PLC/ Mr. P. Muralitharan",
+        "shares": 5876643,
+        "pct": 0.4,
+        "change": 217643,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/ JN Lanka Holdings Company (Private) Limited",
+        "shares": 5760860,
+        "pct": 0.4,
+        "change": 650000,
+        "new": false
+      },
+      {
+        "name": "Ms. N.K.R.H. De Silva",
+        "shares": 5678500,
+        "pct": 0.39,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/ Mr. P.A. De Silva",
+        "shares": 5030492,
+        "pct": 0.35,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Amana Bank PLC/ Hi-Line Trading (Private) Limited",
+        "shares": 5024285,
+        "pct": 0.34,
+        "change": 0,
+        "new": false
+      }
+    ],
+    "gone": [],
+    "topNonVoting": [
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 55568480,
+        "pct": 12.7,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Sampath Bank PLC/ Chacra Capital Holdings (Private) Limited",
+        "shares": 30921400,
+        "pct": 7.07,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Paints & General Industries Limited",
+        "shares": 14526020,
+        "pct": 3.32,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. H. Yusoof",
+        "shares": 10167530,
+        "pct": 2.32,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/ Mr. W.G.U.I. Ranaweera",
+        "shares": 9523630,
+        "pct": 2.18,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. P. Ramesh & Mrs. D. Ramesh",
+        "shares": 9100000,
+        "pct": 2.08,
+        "change": 100000,
+        "new": false
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 7520907,
+        "pct": 1.72,
+        "change": 2513134,
+        "new": false
+      },
+      {
+        "name": "DFCC Bank PLC/ Mr. P. Muralitharan",
+        "shares": 6200443,
+        "pct": 1.42,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC - NDB Wealth Growth and Income Fund",
+        "shares": 6150000,
+        "pct": 1.41,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. P.G.N.D. Gunathilake",
+        "shares": 5000000,
+        "pct": 1.14,
+        "change": 150000,
+        "new": false
+      },
+      {
+        "name": "Union Assurance PLC - Universal Life Fund",
+        "shares": 4786650,
+        "pct": 1.09,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Bank of Ceylon A/C NDB Wealth Growth Fund",
+        "shares": 4663338,
+        "pct": 1.07,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "GF Capital Global Limited",
+        "shares": 4053080,
+        "pct": 0.93,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC/ ARRC Capital (Private) Limited",
+        "shares": 3584085,
+        "pct": 0.82,
+        "change": -355654,
+        "new": false
+      },
+      {
+        "name": "Deutsche Bank AG as Trustee for JB Vantage Value Equity Fund",
+        "shares": 3268338,
+        "pct": 0.75,
+        "change": -3704399,
+        "new": false
+      },
+      {
+        "name": "Ranavav Holdings (Private) Limited",
+        "shares": 3071645,
+        "pct": 0.7,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "HNB Investment Bank (Private) Limited/ Mr. H.A.R. Pieris",
+        "shares": 2650000,
+        "pct": 0.61,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Jafferjee Brothers Exports (Private) Limited",
+        "shares": 2496842,
+        "pct": 0.57,
+        "change": -3158,
+        "new": false
+      },
+      {
+        "name": "Sakuvi Investment Trust (Private) Limited",
+        "shares": 2421000,
+        "pct": 0.55,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. P. Muralitharan",
+        "shares": 2410000,
+        "pct": 0.55,
+        "change": null,
+        "new": true
+      }
+    ],
+    "goneNonVoting": [
+      {
+        "name": "DFCC Bank PLC A/C 1",
+        "prevShares": 2547855
+      }
+    ],
+    "note": "Voting figures; the public holds 46.69% of the voting shares (11,582 holders, 10,521 in June) and 96.62% of the non-voting shares (8,185 holders, 7,716 in June). Public figures include the EPF. No voting holder joined or left the top 20 in the quarter."
+  },
+  "management": {
+    "asOf": "2026-12-12",
+    "source": "Annual Report 2025/26: Chairman's message (PDF pp. 20–22) and Group CEO's review (pp. 23–26); delivery checked against the Interim to 30 Sep 2026",
+    "takeaway": "Management wants CIC to move beyond farm inputs into processed, branded food and exports, but in 2025/26 the money mostly went into stocks, steady capacity additions and more John Keells shares, largely on short-term borrowing.",
+    "said": [
+      {
+        "text": "All five segments grew: group revenue up 10% to Rs 91.75bn and profit up 25%, despite cyclone Ditwah and trade disruption.",
+        "ref": "Annual Report 2025/26, PDF p. 21"
+      },
+      {
+        "text": "Crop solutions, 41% of revenue, grew 12% to Rs 37.36bn and kept its lead in core products.",
+        "ref": "Annual Report 2025/26, PDF p. 24"
+      },
+      {
+        "text": "Health and personal care was helped by Link Natural's exports; Samahan's export sales rose about 62%.",
+        "ref": "Annual Report 2025/26, PDF p. 25"
+      },
+      {
+        "text": "Sri Lanka faces a turbulent second half of 2026; a long Middle East war would hit 2026/27 harder through costs and sourcing.",
+        "ref": "Annual Report 2025/26, PDF p. 22, 24"
+      },
+      {
+        "text": "Dividend Rs 0.50 a share (14% payout); the 1-for-5 split was meant to widen access and liquidity.",
+        "ref": "Annual Report 2025/26, PDF p. 22"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Shift into agri processing and branded consumer products, including acquisitions such as dehydrated fruit.",
+        "ref": "Annual Report 2025/26, PDF p. 24–25"
+      },
+      {
+        "text": "Defend fertiliser margins with own blends and compound formulations rather than straight fertiliser.",
+        "ref": "Annual Report 2025/26, PDF p. 24"
+      },
+      {
+        "text": "Grow exports: rice into SPAR South Africa and the US, hybrid seeds to Bangladesh, more Samahan abroad.",
+        "ref": "Annual Report 2025/26, PDF p. 25"
+      },
+      {
+        "text": "Manage working capital closely and cut costs while 2026/27 stays uncertain.",
+        "ref": "Annual Report 2025/26, PDF p. 26"
+      },
+      {
+        "text": "Expand only where projects meet the group's investment thresholds.",
+        "ref": "Annual Report 2025/26, PDF p. 22"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Second rice milling line, taking capacity to 1,100 MT a month (low-GI and health rice).",
+        "amount": null,
+        "ref": "Annual Report 2025/26, PDF p. 25"
+      },
+      {
+        "text": "Livestock: larger feed mill, new breeder houses and an additional broiler farm bought.",
+        "amount": null,
+        "ref": "Annual Report 2025/26, PDF p. 25"
+      },
+      {
+        "text": "Capacity in specialty packaging (industrial solutions).",
+        "amount": null,
+        "ref": "Annual Report 2025/26, PDF p. 24"
+      },
+      {
+        "text": "Systems: SAP upgrade and RISE with SAP preparation, Power BI, HR system, cyber security.",
+        "amount": null,
+        "ref": "Annual Report 2025/26, PDF p. 25"
+      },
+      {
+        "text": "More John Keells shares (cash flow statement).",
+        "amount": "Rs 4.12bn in 2025/26; Rs 0.98bn in April–September 2026",
+        "ref": "Annual Report 2025/26, PDF p. 239; Interim to 30 Sep 2026, PDF p. 7"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Manage working capital proactively (2025/26 report)",
+        "result": "Inventories rose from Rs 21.3bn (March) to Rs 28.2bn (September), 11% above a year earlier on 3% higher revenue; operating cash flow −Rs 2.39bn (−Rs 5.12bn a year earlier) and borrowings Rs 35.0bn.",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, PDF pp. 5, 7"
+      },
+      {
+        "promise": "Hold crop solutions' lead through value-added blends",
+        "result": "Agri solutions revenue −12% and results −27% (Rs 1.63bn) in the half.",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, PDF p. 8"
+      },
+      {
+        "promise": "Livestock capacity to support volume growth",
+        "result": "Livestock revenue +12%, results +31% to Rs 1.52bn in the half.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 8"
+      },
+      {
+        "promise": "Industrial volumes and packaging capacity",
+        "result": "Industrial revenue +35%, results +47% to Rs 1.02bn in the half.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 8"
+      },
+      {
+        "promise": "Health and personal care exports",
+        "result": "Segment revenue +6%, results +10% to Rs 1.43bn; exports not split out in the interim.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 8"
+      },
+      {
+        "promise": "Acquisitions in agri processing",
+        "result": "No business bought in April–September 2026 (cash flow statement).",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, PDF p. 7"
+      }
+    ]
   }
 }
