@@ -99,6 +99,10 @@ class Record:
             # not printed (a ten-year summary often gives only its parts): the parts of any balance
             # sheet, non-current plus current assets (LKAS 1 / IAS 1), when all three are printed
             parts = [self.raw(p, k) for k in ("ppe", "otherNonCurrentAssets", "currentAssets")]
+            if None not in parts:
+                return sum(parts)
+            # or the summary prints non-current assets as one line beside current assets
+            parts = [self.raw(p, k) for k in ("nonCurrentAssets", "currentAssets")]
             return sum(parts) if None not in parts else None
         if key == "netDebt":
             b, l, c = self.raw(p, "borrowings"), self.raw(p, "leaseLiabilities"), self.raw(p, "cash")

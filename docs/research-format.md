@@ -69,7 +69,7 @@ Saved assumptions (`valuationInputs`) that go with them:
 Record these printed lines from every annual report's statement of financial position (both the year and its comparative column), so `scripts/scores.py` can work out the Piotroski F-score, Altman Z″-score and Beneish M-score. Total assets for the year before the comparative comes from the ten-year summary. Like every figure, each one is the line as printed, with its report and page; `null` with a note if the report doesn't print it.
 
 - `totalAssets`, `currentAssets`, `currentLiabilities`, `nonCurrentLiabilities`: the statement's subtotals.
-- `otherNonCurrentAssets`: only when a year's total assets isn't printed (a ten-year summary often splits assets into PPE, "non-current assets other than PPE" and current assets). Store `ppe`, `otherNonCurrentAssets` and `currentAssets` as printed and leave `totalAssets` `null`; `scripts/scores.py` adds the three up. A printed total always wins.
+- `otherNonCurrentAssets`: only when a year's total assets isn't printed (a ten-year summary often splits assets into PPE, "non-current assets other than PPE" and current assets). Store `ppe`, `otherNonCurrentAssets` and `currentAssets` as printed and leave `totalAssets` `null`; `scripts/scores.py` adds the three up. When the summary prints non-current assets as one line instead, store it as `nonCurrentAssets` beside `currentAssets`, and the two are added up. A printed total always wins.
 - `longTermBorrowings`: the non-current borrowings line(s), including non-current lease or Ijara payables. Name the lines in `note`.
 - `receivables`: trade and other receivables (current).
 - `retainedEarnings`: retained earnings (accumulated profit) in equity.

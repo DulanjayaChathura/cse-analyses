@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "VPEL.N0000",
   "localFolder": null,
-  "updated": "2026-11-21",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "reports/VPEL.N0000/2026-06-05_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -12,7 +12,7 @@
       "type": "annual",
       "audited": true,
       "readOn": "2026-11-21",
-      "note": "Page numbers are the printed ones (PDF page minus 4). FY2017-FY2024 figures from its Ten Years Financial Summary (p. 187)."
+      "note": "Page numbers are the printed ones (PDF page minus 4). FY2017-FY2024 figures from its Ten Years Financial Summary (p. 187). Re-read 12 Dec 2026 (/redo full) for the balance-sheet health-check lines."
     },
     {
       "file": "reports/VPEL.N0000/2026-08-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -22,7 +22,7 @@
       "type": "interim",
       "audited": false,
       "readOn": "2026-11-21",
-      "note": "Read for the quarter and the June shareholder list; its figures are inside H1 FY2027 (Q1 = H1 less Q2), so not stored as a separate period."
+      "note": "Read for the quarter and the June shareholder list; its figures are inside H1 FY2027 (Q1 = H1 less Q2), so not stored as a separate period. Re-read 12 Dec 2026 (/redo full) for the balance-sheet health-check lines."
     },
     {
       "file": "reports/VPEL.N0000/2026-11-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -32,7 +32,7 @@
       "type": "interim",
       "audited": false,
       "readOn": "2026-11-21",
-      "note": "Page numbers are the printed ones (PDF page minus 1)."
+      "note": "Page numbers are the printed ones (PDF page minus 1). Re-read 12 Dec 2026 (/redo full) for the balance-sheet health-check lines."
     }
   ],
   "periods": [
@@ -528,6 +528,27 @@
           "unit": "",
           "source": "Annual Report 2025/26, p. 163",
           "note": "Millions"
+        },
+        "totalAssets": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 187 (Ten Years Financial Summary)",
+          "note": "Not printed; the summary prints non-current assets and current assets, which derived.py adds up"
+        },
+        "nonCurrentAssets": {
+          "value": 1908.79,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 187 (Ten Years Financial Summary)"
+        },
+        "currentAssets": {
+          "value": 1004.034,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 187 (Ten Years Financial Summary)"
+        },
+        "currentLiabilities": {
+          "value": 393.532,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 187 (Ten Years Financial Summary)"
         }
       }
     },
@@ -728,6 +749,70 @@
           "value": 82.9,
           "unit": "GWh",
           "source": "Annual Report 2025/26, p. 21"
+        },
+        "administrativeExpenses": {
+          "value": 191.676882,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142"
+        },
+        "administrativeCosts": {
+          "value": 191.676882,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": "Administrative expenses; no distribution cost line"
+        },
+        "otherOperatingExpenses": {
+          "value": 11.876671,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142"
+        },
+        "totalAssets": {
+          "value": 3139.221436,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)"
+        },
+        "currentAssets": {
+          "value": 1064.040367,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)"
+        },
+        "currentLiabilities": {
+          "value": 213.369187,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)"
+        },
+        "nonCurrentLiabilities": {
+          "value": 320.306889,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)"
+        },
+        "longTermBorrowings": {
+          "value": 38.804799,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)",
+          "note": "Non-current lease liabilities; no loans at 31 March 2025"
+        },
+        "receivables": {
+          "value": 102.936185,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)",
+          "note": "Trade and other receivables"
+        },
+        "retainedEarnings": {
+          "value": 1252.560268,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)"
+        },
+        "ppe": {
+          "value": 1913.794778,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)",
+          "note": "Capital work in progress 103.595 is a separate line"
+        },
+        "statedCapital": {
+          "value": 1174.365278,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144 (comparative column)"
         }
       }
     },
@@ -982,6 +1067,60 @@
           "unit": "Rs",
           "source": "Annual Report 2025/26, p. 193",
           "note": "High 18.40, low 11.60, close 14.90 for the year"
+        },
+        "totalAssets": {
+          "value": 5174.009952,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144"
+        },
+        "currentAssets": {
+          "value": 1346.587801,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144"
+        },
+        "currentLiabilities": {
+          "value": 353.904098,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1321.608178,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144"
+        },
+        "longTermBorrowings": {
+          "value": 1192.374691,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144",
+          "note": "Non-current lines: interest bearing loans and borrowings 1,157.446 and lease liabilities 34.929"
+        },
+        "receivables": {
+          "value": 254.735793,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144",
+          "note": "Trade and other receivables; tax receivables 18.862 and related parties 1.154 are separate lines"
+        },
+        "retainedEarnings": {
+          "value": 2067.550971,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144"
+        },
+        "ppe": {
+          "value": 3523.574334,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144",
+          "note": "Capital work in progress 8.871 is a separate line"
+        },
+        "statedCapital": {
+          "value": 1174.365278,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 144"
+        },
+        "administrativeCosts": {
+          "value": 218.985813,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": "Administrative expenses; no distribution cost line"
         }
       }
     },
@@ -1354,14 +1493,14 @@
     {
       "name": "Cost of equity",
       "value": "Bear 15.7% / Base 14.2% / Bull 12.7%",
-      "reason": "From scripts/reinvestment.py (21 Nov 2026): 8.24% + 0.58 x (4.2% + 6.08%) = 14.2%, bear +1.5, bull -1.5 points.",
+      "reason": "From scripts/reinvestment.py (checked 12 Dec 2026, unchanged): 8.24% + 0.58 x (4.2% + 6.08%) = 14.2%, bear +1.5, bull -1.5 points.",
       "since": "2026-11-21"
     },
     {
       "name": "WACC",
-      "value": "Bear 15.6% / Base 14.1% / Bull 12.7%",
-      "reason": "From scripts/reinvestment.py (21 Nov 2026): net debt Rs 0.325bn (30 Sep 2026) against market value Rs 11.21bn at Rs 15.00, debt weight 2.8%. Cost of debt 9.03% (interest paid Rs 62.0mn over average borrowings and leases, FY2026; the loans are at 10.75-11.00%, note 14). The calculator's tax rate is the FY2026 effective rate, -28.5%, because a one-off Rs 420.7mn deferred tax credit turned the tax line negative; with debt only 2.8% of value this adds about 0.15 point to WACC.",
-      "since": "2026-11-21"
+      "value": "Bear 15.4% / Base 14.0% / Bull 12.5%",
+      "reason": "From scripts/reinvestment.py (12 Dec 2026): net debt Rs 0.325bn (30 Sep 2026) against market value Rs 11.13bn at Rs 14.90 (CSE close, 11 Dec 2026), debt weight 2.8%. Cost of debt 9.03% (interest paid Rs 62.0mn over average borrowings and leases, FY2026; the loans are at 10.75-11.00%, note 14), after tax at the standard 30%, since the FY2026 effective rate (-28.5%, a one-off deferred tax credit) isn't usable.",
+      "since": "2026-12-12"
     },
     {
       "name": "SPPA renewal tariff (Denawaka, Kiriwaneliya)",
@@ -1451,12 +1590,12 @@
   "openQuestions": [
     "Kiriwaneliya SPPA (expires December 2026) and Denawaka (February 2027): renewed? On what tariff and for how long? Any months with no contract? Check the December 2026 interim and any CSE announcement.",
     "CEB receivables Rs 709mn at 30 Sep 2026 (Rs 140mn 60-180 days): paid down, or growing? Any new late-payment interest (as the Rs 479mn in 2024/25)?",
+    "Beneish M-score -1.60 (warning): trade receivables up 147% on 12% revenue growth in 2025/26 and Rs 799mn at 30 Sep 2026. Do they fall once the CEB catches up?",
     "Solar output and curtailment: H1 FY2027 9.1 GWh; is the full year near 20 GWh and Rs 500mn?",
     "Dividend for 2026/27 (none to shareholders by September; the company holds Rs 591mn cash after the subsidiary's Rs 430mn dividend).",
     "Tax: how fast the Rs 171mn deferred tax asset is used; withholding tax on the subsidiary's dividends.",
     "Battery storage tender: any award, investment or new borrowing.",
     "Joint CEO resignation (31 May 2026): replacement.",
-    "Share price: add the CSE close once the site's price file has VPEL.N0000.",
     "Beta: refresh in January 2027 with Damodaran's emerging-markets file and three local 5-year betas."
   ],
   "changeLog": [
@@ -1469,6 +1608,16 @@
       "strongBuyPrice": 4.29,
       "priceAtTime": 15.0,
       "archive": null
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "Annual Report 2025/26; interims to 30 Jun and 30 Sep 2026 (same reports as the first analysis)",
+      "summary": "Requested from Telegram (/redo VPEL.N0000 full). Record rebuilt from the downloaded reports: figures re-checked against the statements (no corrections), and the health-check lines added (FY2026 and FY2025 total and current assets, current and non-current liabilities, long-term borrowings, receivables, retained earnings, PPE, stated capital, administrative costs, from p. 144; FY2024 non-current and current assets from the ten-year summary, p. 187, which derived.py now adds up for total assets). Health checks: Altman Z'' 5.96 safe, Piotroski 5/9, Beneish -1.60 warning (receivables +147% on 12% sales growth; deferred tax credit). Assumptions unchanged; WACC 15.4 / 14.0 / 12.5% (was 15.6 / 14.1 / 12.7%) because the calculator now uses the standard 30% tax for the cost of debt instead of the negative effective rate, and the price is the CSE close of Rs 14.90 (11 Dec 2026). Business tests 4 of 4: good; category unchanged (watch list). Not found: SPPA renewal tariff (no report after September), local 5-year betas, R&D (not disclosed), operating profit for the interims (not printed).",
+      "fairValue": 5.74,
+      "buyPrice": 4.88,
+      "strongBuyPrice": 4.31,
+      "priceAtTime": 14.9,
+      "archive": "research/VPEL.N0000/history/2026-11-21.json"
     }
   ]
 }

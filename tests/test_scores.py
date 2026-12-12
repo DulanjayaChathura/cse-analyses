@@ -278,3 +278,22 @@ class TotalAssetsFromParts(unittest.TestCase):
             out = scores.compute(record(fy24=self.fy24(**parts)), "x")
             self.assertIsNone(out["piotroski"], gone)
             self.assertIn("totalAssets (FY2024)", out["missing"])
+
+
+class TotalAssetsFromNonCurrentAndCurrent(unittest.TestCase):
+    """A ten-year summary that prints non-current assets as one line beside current assets (Vallibel
+    Power Erathna's 2023/24, Annual Report 2025/26, p. 187, Rs '000: 1,908,790 + 1,004,034)."""
+
+    def test_two_parts_give_the_total(self):
+        f = scores.Figures(record(fy24={"totalAssets": None, "nonCurrentAssets": 1908790, "currentAssets": 1004034}))
+        self.assertAlmostEqual(f.v(f.t2, "totalAssets"), 2912824 / 1e3)
+
+    def test_a_missing_part_leaves_it_blank(self):
+        f = scores.Figures(record(fy24={"totalAssets": None, "nonCurrentAssets": 1908790}))
+        with self.assertRaises(scores.Need):
+            f.v(f.t2, "totalAssets")
+
+    def test_three_parts_still_win(self):
+        f = scores.Figures(record(fy24={"totalAssets": None, "ppe": 1, "otherNonCurrentAssets": 2,
+                                        "currentAssets": 3, "nonCurrentAssets": 100}))
+        self.assertAlmostEqual(f.v(f.t2, "totalAssets"), 6 / 1e3)
