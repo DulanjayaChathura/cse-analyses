@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "ticker": "RICH.N0000",
+  "analysisDate": "2026-12-12",
+  "company": {
+    "name": "Richard Pieris and Company PLC",
+    "sector": "Diversified group (plantations, Arpico retail, plastics and furniture, rubber, tyres, lending and life cover)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "RICH.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (CSE copy)",
+      "Interim report to 30 Sep 2026 (CSE copy)"
+    ]
+  },
+  "price": {
+    "value": 25.3,
+    "date": "2026-09-30",
+    "source": "CSE last traded price, 30 September 2026 (interim p. 12)",
+    "note": "The site's price file didn't have the share yet and the CSE couldn't be reached from this run; the next site build replaces it with the latest close. April–September 2026 range Rs 25.00–37.30; 2025/26 range Rs 23.00–50.10."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Arpico's owner: a sprawling group whose returns have slipped below its cost of capital; at Rs 25.30 the share is about 2.7 times a fair value near Rs 9.50",
+    "text": "Richard Pieris and Company PLC (RICH.N0000) runs the Arpico supermarkets, three listed plantation companies (Maskeliya, Namunukula, Kegalle), mattress, PVC-pipe, water-tank and furniture factories, rubber exports, tyre retreading, Richard Pieris Finance and Arpico Insurance. Group revenue was Rs 79.2bn in 2025/26, but profit attributable to shareholders fell 22% to Rs 2.96bn (EPS Rs 1.46), and a further 41% in April–September 2026 to Rs 1.17bn (EPS Rs 0.57) as finance costs rose 50%.\n\nFair value is about **Rs 9.50** (buy below **Rs 8.07**, strong buy below **Rs 7.12**). At Rs 25.30 the share is on 24 times twelve-month earnings (EPS Rs 1.06) and 1.9 times book value, while return on equity is 7.7% against a 17.2% cost of equity. Net debt of Rs 26.4bn is almost equal to shareholders' equity of Rs 26.9bn.\n\nOnly 1 of 4 business tests passes (debt, just). Category 3: avoid for now. Even the share's own price-to-book history, which is generous, gives about Rs 21."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "reason": "Returns have fallen below 15% for three years, profit swings widely, and dividends have outrun free cash; debt passes only just.",
+    "assessed": "2026-12-12",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "9.4% three-year average (7.7% latest)",
+        "note": "Company ROE 34.2% (2021/22), 21.0% (2022/23), 2.3% (2023/24), 15.0% (2024/25), 11.0% (2025/26) (ten-year summary, pp. 218–219); 7.7% over the twelve months to Sep 2026 (worked out by code). The two high years came from record commodity prices after the 2022 devaluation."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.98×",
+        "note": "30 Sep 2026: borrowings Rs 39.86bn plus leases Rs 4.55bn less cash Rs 18.06bn = Rs 26.35bn against owners' equity Rs 26.92bn (interim p. 3). Passes only just; 0.79× at March 2026. Richard Pieris Finance's public deposits (Rs 12.53bn) are not counted, as for a bank; with minorities' equity the ratio is 0.76×."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "No",
+        "note": "No loss, but profit attributable swung Rs 6.89bn, 4.98bn, 0.57bn, 3.79bn, 2.96bn over 2021/22–2025/26 (ten-year summary) and fell 41% in April–September 2026. Plantation profits, which ride tea, rubber and palm-oil prices, were 47% of group operating profit in 2025/26 (p. 39)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "Dividends 3.5× free cash over two years",
+        "note": "Operating cash less capex and lease rentals was Rs 1.30bn in 2024/25 and −Rs 0.05bn in 2025/26 against dividends (with minorities) of Rs 2.81bn and Rs 1.60bn (pp. 145–146). Part of the gap is Richard Pieris Finance's loan growth (Rs 2.55bn in 2025/26), but in April–September 2026 operating cash was −Rs 1.98bn and Rs 1.63bn of dividends were paid while short-term borrowing rose Rs 3.2bn."
+      }
+    ]
+  },
+  "dividend": {
+    "perShare": 0.7,
+    "label": "interim for 2025/26 (no final)",
+    "source": "Annual Report 2025/26, note 11 (p. 173)",
+    "note": "Rs 1.30 for 2024/25. A further Rs 1,628mn of dividends was paid in April–September 2026 (interim p. 10); the interim doesn't print the per-share figure or say which year it is for."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price",
+      "value": 25.3,
+      "unit": "Rs",
+      "note": "Last traded 30 Sep 2026"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 13.23,
+      "unit": "Rs",
+      "note": "30 Sep 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.91,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 23.9,
+      "unit": "x",
+      "note": "Twelve-month EPS Rs 1.06 to Sep 2026"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 7.7,
+      "unit": "%",
+      "note": "Twelve months to Sep 2026; 11.0% in 2025/26"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt",
+      "value": 26.35,
+      "unit": "Rs bn",
+      "note": "Borrowings and leases less cash, 30 Sep 2026; excludes finance-company deposits"
+    },
+    {
+      "id": "yield",
+      "label": "Dividend yield",
+      "value": 2.8,
+      "unit": "%",
+      "note": "Rs 0.70 for 2025/26"
+    },
+    {
+      "id": "mcap",
+      "label": "Market value",
+      "value": 51.49,
+      "unit": "Rs bn",
+      "note": "2,035mn shares × Rs 25.30"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity",
+      "value": 17.2,
+      "unit": "%",
+      "note": "Beta 0.87"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Three months to 30 September 2026 (unaudited)",
+      "text": "Revenue up 10% to Rs 21.33bn, but operating profit fell 12% to Rs 1.77bn and finance costs rose 33% to Rs 0.85bn. Profit attributable to shareholders Rs 0.61bn (Rs 0.98bn), EPS Rs 0.30 (Rs 0.48)."
+    },
+    {
+      "title": "Six months to 30 September 2026 (unaudited)",
+      "text": "Revenue Rs 41.29bn (up 8%); operating profit Rs 3.61bn (down 7%); finance costs Rs 1.54bn (up 50%); profit before tax Rs 3.10bn (down 16%). Profit attributable Rs 1.17bn (down 41%), EPS Rs 0.57 (Rs 0.97); minorities took 32% of profit. By segment: plantations Rs 2.21bn (Rs 2.48bn), plastics and furniture Rs 0.84bn (Rs 0.81bn), retail Rs 0.54bn (Rs 0.70bn), tyres Rs 0.24bn (Rs 0.44bn), rubber Rs 0.40bn (loss Rs 0.09bn)."
+    },
+    {
+      "title": "Year to 31 March 2026 (audited)",
+      "text": "Revenue Rs 79.18bn (up 2.9%); operating profit Rs 7.02bn (down 9%); profit before tax Rs 6.40bn (Rs 7.01bn); tax Rs 2.66bn, an effective rate of 42%. Profit attributable Rs 2.96bn (Rs 3.79bn), EPS Rs 1.46 (Rs 1.86); ROE 11.0%. Dividend Rs 0.70 (Rs 1.30)."
+    },
+    {
+      "title": "Cash and debt",
+      "text": "Operating cash Rs 3.91bn in 2025/26 (Rs 4.81bn), after Rs 2.55bn of growth in the finance company's loans net of deposits and insurance provisions; capex Rs 2.44bn, lease rentals Rs 1.52bn, dividends Rs 1.60bn. In April–September 2026 operating cash was −Rs 1.98bn; short-term borrowings rose to Rs 30.2bn and term loans to Rs 9.66bn. Net debt Rs 26.35bn (Rs 22.16bn at March)."
+    },
+    {
+      "title": "Equity is shrinking",
+      "text": "Owners' equity fell from Rs 27.98bn to Rs 26.92bn in six months: dividends of Rs 1.63bn exceeded profit of Rs 1.17bn, and the group's quoted shareholdings lost Rs 0.63bn of value through other comprehensive income."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "TTM Sep 2026"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          3.38,
+          2.45,
+          0.28,
+          1.86,
+          1.46,
+          1.06
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Latest annual + six months − six months a year earlier"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          34.24,
+          21.02,
+          2.33,
+          14.99,
+          10.99,
+          7.7
+        ],
+        "notes": [
+          "Company ratio (ten-year summary)",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Company ratio",
+          "Twelve months to Sep 2026, on average owners' equity"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          3.93,
+          8.45,
+          73.21,
+          13.59,
+          21.17,
+          23.9
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Rs 25.30 ÷ Rs 1.06"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          0.6,
+          0.7,
+          0.5,
+          1.3,
+          0.7,
+          null
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          "Interim Rs 0.60 + final Rs 0.70",
+          "Interim only",
+          "Rs 1,628mn paid in April–September 2026; per-share figure not printed"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 13.23",
+      "reading": "Price is 1.91× NAV. NAV is after Rs 7.94bn of minorities' equity; it includes plantation bearer assets at cost and the life insurer and finance company at book."
+    },
+    {
+      "method": "Return on equity",
+      "value": "7.7% (11.0% in 2025/26)",
+      "reading": "Well below the 17.2% cost of equity. A long-run ROE of 13% (base) justifies 0.66× book; Rs 25.30 needs about 28% for good, a level reached only in the 2021/22 commodity boom."
+    },
+    {
+      "method": "P/E",
+      "value": "23.9×",
+      "reading": "On twelve-month EPS Rs 1.06 (21× the latest quarter × 4). Justified forward P/E 5.0× in the base case, Rs 5.55 a share."
+    },
+    {
+      "method": "Dividends",
+      "value": "2.8% yield",
+      "reading": "Rs 0.70 for 2025/26 was 48% of EPS, but dividends were more than cash after maintenance capex (0.79×), and the first-half 2026/27 payout came from borrowing."
+    },
+    {
+      "method": "Price to NAV (history)",
+      "value": "1.2× – 2.2×",
+      "reading": "The market has paid 1.19×–2.24× book at year ends since 2021/22, which gives Rs 16–26 a share. It is the only method near the price, and it rests on the market's past generosity, not on returns."
+    }
+  ],
+  "models": [
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 4.5,
+      "base": 8.68,
+      "bull": 13.64,
+      "weighted": 8.42,
+      "comment": "(Long-run ROE − growth) ÷ (cost of equity − growth) × NAV Rs 13.23 (30 Sep 2026): ROE 9% / 13% / 16%, growth 4% / 5% / 6%, cost of equity 18.7% / 17.2% / 15.7% (0.34× / 0.66× / 1.03× book)."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 4.16,
+      "base": 6.77,
+      "bull": 10.31,
+      "weighted": 6.7,
+      "comment": "Book value Rs 13.23 (September); ROE moving in a straight line from the trailing 7.7% (worked out by code) to 9% / 13% / 16% over ten years; 55% paid out; cost of equity 18.7% / 17.2% / 15.7%; after year ten the excess return grows at 4% / 5% / 6%. Returns below the cost of equity pull the value below book."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "bear": 3.59,
+      "base": 5.55,
+      "bull": 8.05,
+      "weighted": 5.46,
+      "comment": "EPS to March 2027 Rs 0.95 / 1.10 / 1.25 (first half Rs 0.57; second half 2025/26 earned Rs 0.49) × the forward P/E justified at the cost of equity (payout 1 − growth ÷ ROE at long-run ROE 9% / 13% / 16%, growth 4% / 5% / 6%): 3.8× / 5.0× / 6.4×. Base 8.3% below the Rs 1.20 run-rate (latest quarter × 4); bear 21% below because finance costs are still rising (up 33% in the September quarter) and the January 2026 plantation wage rise is in the costs."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "bear": 3.62,
+      "base": 5.64,
+      "bull": 8.49,
+      "weighted": 5.6,
+      "comment": "Dividend for 2026/27 Rs 0.60 / 0.75 / 0.90, growing 2% / 4% / 6% for five years (within the 5.7% that profit kept × ROE supports), then the stable payout 1 − g ÷ ROE on EPS growing at 4% / 5% / 6%, at the cost of equity. The dividend is at risk: cash after maintenance capex covered it only 0.79× in 2025/26."
+    },
+    {
+      "id": "pnav",
+      "name": "Price to NAV (own history)",
+      "bear": 15.88,
+      "base": 22.49,
+      "bull": 26.46,
+      "weighted": 21.3,
+      "comment": "NAV Rs 13.23 × 1.2× / 1.7× / 2.0×, from year-end price ÷ NAV of 1.19×, 1.72×, 1.69×, 1.99× and 2.24× for 2021/22–2025/26 (ten-year summary). A market-relative check worked out by hand, not a value from returns; it is the reason the fair value isn't lower."
+    }
+  ],
+  "modelsNote": "Four methods worked out by scripts/valuation.py from modelInputs at a 17.2% cost of equity, plus price to NAV on the share's own history by hand. No whole-company DCF: Richard Pieris Finance's lending (loans up Rs 3.53bn in 2025/26) and Arpico Insurance's provisions run through operating cash flow, and the interim cash flow doesn't split them, so group cash flow doesn't measure the industrial businesses (as for Hayleys and Singer Finance). Growth check: the calculator's supported growth is 0.7% (reinvestment rate 7.5% × return on capital 9.1%) because the finance company's loan growth isn't counted as reinvestment; the equity route (52% of profit kept × 11.0% ROE = 5.7%) is used, and the 2% / 4% / 6% dividend growth is within it. Ratio check (docs/ratio-ranges.md): beta 0.87 and cost of equity 17.2% in range; ROE below 15% (see the business tests); net debt to EBITDA 2.3× at March 2026 (2.8× on September net debt), under 3×; the cost of debt (4.9%) looks low against the 12.24% bond yield because interest on the finance company's deposits sits in cost of sales, so WACC (12.3%) is shown for reference only. Base EPS is 8.3% below the run-rate, within the 10% rule.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.87)",
+        "bear": "18.7%",
+        "base": "17.2%",
+        "bull": "15.7%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "13%",
+        "bull": "16%"
+      },
+      {
+        "label": "Long-term growth",
+        "bear": "4%",
+        "base": "5%",
+        "bull": "6%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 0.95",
+        "base": "Rs 1.10",
+        "bull": "Rs 1.25"
+      },
+      {
+        "label": "Dividend for 2026/27",
+        "bear": "Rs 0.60",
+        "base": "Rs 0.75",
+        "bull": "Rs 0.90"
+      },
+      {
+        "label": "Dividend growth, five years",
+        "bear": "2%",
+        "base": "4%",
+        "bull": "6%"
+      },
+      {
+        "label": "Price to NAV (history)",
+        "bear": "1.2×",
+        "base": "1.7×",
+        "bull": "2.0×"
+      }
+    ],
+    "averages": {
+      "bear": 6.35,
+      "base": 9.83,
+      "bull": 13.39
+    },
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.87. Weights bear 30 / base 50 / bull 20. NAV Rs 13.23, net debt Rs 26.35bn at 30 Sep 2026; 2,035mn shares."
+  },
+  "sensitivity": {
+    "title": "Justified price to book, Rs per share",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "15.7%",
+      "17.2%",
+      "18.7%"
+    ],
+    "columns": [
+      "9%",
+      "13%",
+      "16%"
+    ],
+    "values": [
+      [
+        4.95,
+        9.89,
+        13.6
+      ],
+      [
+        4.34,
+        8.68,
+        11.93
+      ],
+      [
+        3.86,
+        7.73,
+        10.62
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Book Rs 13.23, long-run growth 5%. Rs 25.30 needs a long-run ROE of about 28% at the base cost of equity."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 9.5
+      },
+      {
+        "shares": 150,
+        "maxPrice": 8.07
+      },
+      {
+        "shares": 150,
+        "maxPrice": 7.12
+      }
+    ],
+    "averagePrice": 8.36,
+    "totalCost": 4178.5,
+    "note": "About Rs 4,180 for 500 shares at these prices, against Rs 12,650 at Rs 25.30. Don't buy at today's price.",
+    "realism": "Not realistic. The buy price Rs 8.07 is 68% below Rs 25.30; the share hasn't traded below Rs 13.30 at any year end since 2021/22, and its 2025/26 low was Rs 23.00. The value would rise towards the price only if ROE returned to the high teens for good."
+  },
+  "changeMyView": {
+    "higher": [
+      "ROE back above 15% for two years, with plantation, retail and manufacturing profits all growing.",
+      "Net debt falling: operating cash covering capex, lease rentals and dividends without new short-term borrowing.",
+      "A clear capital plan with returns, or a sum of the parts at the listed plantation subsidiaries' prices showing hidden value.",
+      "Finance costs falling as rates ease (they rose 50% in the first half)."
+    ],
+    "lower": [
+      "Further plantation wage increases or weaker tea and rubber prices (plantations were 47% of operating profit).",
+      "Retail margins squeezed further by electricity costs and competition.",
+      "Dividends kept above earnings, funded by borrowing.",
+      "Bad loans at Richard Pieris Finance as its book grows (loans and leases Rs 18.3bn)."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the annual report to March 2026 and the interim report to September 2026. This is analysis, not personal financial advice."
+  },
+  "requiredReturn": {
+    "beta": 0.87,
+    "betaBasis": "Provisional. Damodaran sector betas (unlevered, cash-corrected stand-ins, January 2026; his emerging-markets file couldn't be opened) weighted by 2025/26 segment results: plantations 49% (Farming/Agriculture 0.49), plastics and furniture 21% and retail 20% (0.90 each), tyres and rubber 10% (Rubber & Tires 0.78) = 0.69; relevered at net debt ÷ market value with minorities 0.44 and 41.6% tax. No local 5-year beta found.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 18.7,
+      "base": 17.2,
+      "bull": 15.7
+    },
+    "costOfDebt": 4.9,
+    "wacc": {
+      "bear": 13.3,
+      "base": 12.3,
+      "bull": 11.4
+    },
+    "debtWeight": 33.9,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: interest paid Rs 1.79bn ÷ average borrowings and leases (Annual Report 2025/26, pp. 142–145, 197)",
+      "Beta: Damodaran global sector betas, January 2026 (stand-ins)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.87 × (4.2% + 6.08%) = 17.2%; bear +1.5, bull −1.5 points. WACC weights equity 66.1% and the after-tax cost of debt (4.9% × (1 − 41.6%)) 33.9%, at Rs 25.30; shown for reference only, as no DCF is used. The cost of debt looks low because the finance company's deposit interest isn't in interest paid."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.7,
+      "base": 17.2,
+      "bull": 15.7
+    },
+    "wacc": {
+      "bear": 13.3,
+      "base": 12.3,
+      "bull": 11.4
+    },
+    "debtWeight": 33.9,
+    "shares": 2035.038,
+    "netDebt": 26.353,
+    "pe": {
+      "bear": {
+        "eps": 0.95,
+        "roe": 9,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 1.1,
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 1.25,
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 0.6,
+        "eps": 0.95,
+        "growth": 2,
+        "roe": 9,
+        "longRun": 4
+      },
+      "base": {
+        "dividend": 0.75,
+        "eps": 1.1,
+        "growth": 4,
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "dividend": 0.9,
+        "eps": 1.25,
+        "growth": 6,
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend for 2026/27",
+        "eps": "valuationInputs: EPS to March 2027",
+        "growth": "valuationInputs: Growth",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 13.23,
+      "payout": 55,
+      "roeStart": 7.742,
+      "bear": {
+        "roe": 9,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth",
+        "roeStart": "valuationInputs: Long-run ROE"
+      }
+    },
+    "pb": {
+      "book": 13.23,
+      "bear": {
+        "roe": 9,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "valuation": {
+    "fairValue": 9.5,
+    "buyPrice": 8.07,
+    "strongBuyPrice": 7.12,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 13.23,
+    "note": "Fair value weights the bear/base/bull averages (Rs 6.35 / 9.83 / 13.39) of five methods: justified P/B, residual income, P/E, dividend model (code) and price to NAV on the share's own history (by hand)."
+  },
+  "management": {
+    "asOf": "2026-12-12",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 12–13), financial review (pp. 38–39), sector reviews (pp. 42–65), notes 3 and 36 (pp. 166, 201); Interim to 30 Sep 2026, segment note (p. 11).",
+    "takeaway": "Management promises efficiency and 'measured' growth but gives no targets or capital plan; in the first half of 2026/27 revenue grew 8% while profit attributable fell 41%, as finance costs rose 50% and retail and tyre profits slipped.",
+    "said": [
+      {
+        "text": "Group revenue Rs 79.1bn and profit before tax Rs 6.4bn in 2025/26, from 51 factories selling in Sri Lanka and more than 30 countries",
+        "ref": "p. 13"
+      },
+      {
+        "text": "Plantations held up despite lower tea prices, bad weather and higher wages, and earned Rs 4.12bn, 47% of group operating profit",
+        "ref": "pp. 13, 39"
+      },
+      {
+        "text": "Arpico Super Centres face rising electricity costs and margin pressure, which efficiency initiatives are meant to address",
+        "ref": "p. 13"
+      },
+      {
+        "text": "Rubber exports fell 17% to Rs 6.1bn on US tariffs and weak demand, but the sector turned an operating profit of Rs 137.5mn after a Rs 162.7mn loss",
+        "ref": "pp. 38, 50"
+      },
+      {
+        "text": "Net debt rose Rs 3.4bn to Rs 17.2bn (before leases) because the group borrowed to expand its core businesses",
+        "ref": "p. 39"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Grow the mattress and hardware businesses in Sri Lanka and develop overseas markets for them",
+        "ref": "p. 13"
+      },
+      {
+        "text": "Plantations: keep extending coffee on land unsuitable for tea, and diversify crops",
+        "ref": "p. 46"
+      },
+      {
+        "text": "Tyres: grow the trading of imported brands (41% of sector revenue) and the dealer network",
+        "ref": "p. 56"
+      },
+      {
+        "text": "Richard Pieris Finance: expand branches and digital lending (loan app, smartphone device finance)",
+        "ref": "pp. 64–65"
+      },
+      {
+        "text": "For 2026/27: efficiency and 'measured and sustainable growth', with no figures given",
+        "ref": "p. 13"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capex in 2025/26, mostly plantations (field development and replanting)",
+        "amount": "Rs 2.44bn in 2025/26, of which plantations Rs 1.6bn",
+        "ref": "pp. 45, 166"
+      },
+      {
+        "text": "Capital commitments approved by the board at March 2026",
+        "amount": "Rs 1.14bn (Rs 84mn contracted)",
+        "ref": "p. 201"
+      },
+      {
+        "text": "Finance company loan book growth: loans Rs 10.84bn and leases Rs 7.41bn at March 2026",
+        "amount": null,
+        "ref": "p. 64"
+      },
+      {
+        "text": "Cold rooms in stores and renewable energy at large-format supermarkets",
+        "amount": null,
+        "ref": "pp. 38, 43"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Address retail margin pressure through efficiency",
+        "result": "Retail segment operating profit Rs 0.54bn in April–September 2026, down 23% from Rs 0.70bn",
+        "status": "missed",
+        "ref": "Interim p. 11"
+      },
+      {
+        "promise": "Measured and sustainable growth in 2026/27",
+        "result": "First-half revenue up 8%, but profit attributable down 41% to Rs 1.17bn and net debt up Rs 4.2bn",
+        "status": "missed",
+        "ref": "Interim pp. 3, 5"
+      },
+      {
+        "promise": "Grow mattresses and hardware",
+        "result": "Plastics, furniture and electronics gross revenue Rs 8.04bn (up 23%), operating profit Rs 0.84bn (up 4%)",
+        "status": "on-track",
+        "ref": "Interim p. 11"
+      },
+      {
+        "promise": "Keep plantations productive despite the January 2026 wage rise",
+        "result": "Plantation operating profit Rs 2.21bn in the first half, down 11%",
+        "status": "too-early",
+        "ref": "Interim p. 11"
+      },
+      {
+        "promise": "Rubber sector recovery through costs and new markets",
+        "result": "Rubber operating profit Rs 0.40bn in the first half, against a loss of Rs 0.09bn",
+        "status": "on-track",
+        "ref": "Interim p. 11"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, pp. 12–13 (top 20, directors, public holding), against the top 20 at 31 March 2026 in the same table and Annual Report 2025/26, p. 217.",
+    "takeaway": "Four offshore companies (Skyworld Overseas 25.37%, Camille Consulting 18.55%, Sezeka 10.97%, Rockport 6.26%) hold 61% between them, with Deutsche Bank Singapore's client account at 11.00%, the EPF at 8.35% and Chairman Dr Sena Yaddehige at 5.24%; only 28.86% is public. The holdings barely moved in six months.",
+    "groups": [
+      {
+        "name": "Skyworld Overseas Holdings",
+        "pct": 25.37
+      },
+      {
+        "name": "Camille Consulting Corp.",
+        "pct": 18.55
+      },
+      {
+        "name": "Deutsche Bank AG Singapore (client account)",
+        "pct": 11.0
+      },
+      {
+        "name": "Sezeka Limited",
+        "pct": 10.97
+      },
+      {
+        "name": "Employees Provident Fund",
+        "pct": 8.35
+      },
+      {
+        "name": "Rockport Limited",
+        "pct": 6.26
+      },
+      {
+        "name": "Dr. Sena Yaddehige",
+        "pct": 5.24
+      },
+      {
+        "name": "Others",
+        "pct": 14.26
+      }
+    ],
+    "publicFloat": 28.86,
+    "publicHolders": 8824,
+    "publicHoldersPrev": 8553,
+    "directors": [
+      {
+        "name": "Dr. Sena Yaddehige (Chairman/Managing Director/CEO)",
+        "shares": 106567150
+      },
+      {
+        "name": "Mr. Joseph Felix Fernandopulle",
+        "shares": 107623
+      },
+      {
+        "name": "Mr. H M L P B Hennayake",
+        "shares": 10
+      }
+    ],
+    "top": [
+      {
+        "name": "Skyworld Overseas Holdings Limited",
+        "shares": 516388590,
+        "pct": 25.37,
+        "change": 0
+      },
+      {
+        "name": "Camille Consulting Corp.",
+        "shares": 377523867,
+        "pct": 18.55,
+        "change": 1012055,
+        "note": "Bought 1,012,055 shares, almost exactly what the Australian Retirement Trust account sold (1,012,098)"
+      },
+      {
+        "name": "Deutsche Bank AG Singapore A/C 2 (DCS CLT ACC)",
+        "shares": 223876145,
+        "pct": 11.0,
+        "change": -123153
+      },
+      {
+        "name": "Sezeka Limited",
+        "shares": 223200174,
+        "pct": 10.97,
+        "change": 105332
+      },
+      {
+        "name": "Employees Provident Fund",
+        "shares": 169899520,
+        "pct": 8.35,
+        "change": 0
+      },
+      {
+        "name": "Rockport Limited",
+        "shares": 127360863,
+        "pct": 6.26,
+        "change": 0
+      },
+      {
+        "name": "Dr. Sena Yaddehige",
+        "shares": 106567150,
+        "pct": 5.24,
+        "change": 0
+      },
+      {
+        "name": "Investment Resources Company (Private) Limited",
+        "shares": 41300155,
+        "pct": 2.03,
+        "change": 0
+      },
+      {
+        "name": "Dhanasiri Recreation (Pvt) Ltd.",
+        "shares": 34009920,
+        "pct": 1.67,
+        "change": 0
+      },
+      {
+        "name": "The Executor of the Estate of Late Mrs L.B. S. Pieris",
+        "shares": 22782045,
+        "pct": 1.12,
+        "change": 0
+      },
+      {
+        "name": "Kalday (Private) Limited.",
+        "shares": 12126030,
+        "pct": 0.6,
+        "change": 0
+      },
+      {
+        "name": "Mr. P.M.Rutnam",
+        "shares": 8268834,
+        "pct": 0.41,
+        "change": 0
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 7823814,
+        "pct": 0.38,
+        "change": 0
+      },
+      {
+        "name": "Mr. D.W.R. Rutnam",
+        "shares": 6993980,
+        "pct": 0.34,
+        "change": 0
+      },
+      {
+        "name": "Ms. J.F. Rutnam",
+        "shares": 6714418,
+        "pct": 0.33,
+        "change": 0
+      },
+      {
+        "name": "Dr C.M. Fernando",
+        "shares": 6660570,
+        "pct": 0.33,
+        "change": 0
+      },
+      {
+        "name": "Citibank Hong Kong S/A Hostplus Pooled",
+        "shares": 4966865,
+        "pct": 0.24,
+        "change": -432307
+      },
+      {
+        "name": "Ms. P. Nadarasa",
+        "shares": 3644160,
+        "pct": 0.18,
+        "change": 0
+      },
+      {
+        "name": "SSBT-Australian Retiremennt Trust PTY LTD AS",
+        "shares": 3340771,
+        "pct": 0.16,
+        "change": -1012098,
+        "note": "Taken as the same holder as 'SSBT- Sunsuper Pty. Ltd. As Trustee For Sunsuper' (4,352,869 at March): Sunsuper's trustee now runs the Australian Retirement Trust. Name as printed"
+      },
+      {
+        "name": "Renuka Hotels PLC",
+        "shares": 3000000,
+        "pct": 0.15,
+        "change": 0
+      }
+    ],
+    "gone": []
+  },
+  "fullText": "**Richard Pieris and Company PLC (RICH.N0000): first analysis, 12 December 2026**\n\n**Summary.** A large, mixed group whose returns have fallen well below what shareholders should demand, priced as if the commodity boom of 2021–23 were coming back. Fair value is about **Rs 9.50**, buy price **Rs 8.07**, strong buy **Rs 7.12**, against Rs 25.30 (last traded price, 30 September 2026). Only 1 of 4 business tests passes, so the category is **3: avoid for now**.\n\n**The business.** Richard Pieris (the Arpico group) has seven segments. In 2025/26 plantations (Maskeliya, Namunukula and Kegalle Plantations: tea, rubber, palm oil, coconut) earned Rs 4.12bn of operating profit, plastics, furniture and electronics (mattresses, PVC pipes, water tanks) Rs 1.78bn, retail (Arpico Super Centres, 44% of revenue) Rs 1.71bn, tyres Rs 0.73bn and rubber exports Rs 0.14bn; financial services (Richard Pieris Finance and Arpico Insurance) lost Rs 0.13bn (note 3, p. 166). Minorities in the listed subsidiaries took 21% of group profit in 2025/26 and 32% in the first half of 2026/27.\n\n**Results.**\n\n| | 2023/24 | 2024/25 | 2025/26 | Apr–Sep 2025 | Apr–Sep 2026 |\n|---|---|---|---|---|---|\n| Revenue, Rs bn | 73.86 | 76.97 | 79.18 | 38.20 | 41.29 |\n| Operating profit, Rs bn | 3.82 | 7.74 | 7.02 | 3.89 | 3.61 |\n| Finance costs, Rs bn | 2.83 | 2.14 | 2.33 | 1.03 | 1.54 |\n| Profit attributable, Rs bn | 0.57 | 3.79 | 2.96 | 1.97 | 1.17 |\n| EPS, Rs | 0.28 | 1.86 | 1.46 | 0.97 | 0.57 |\n| ROE, % | 2.3 | 15.0 | 11.0 | | 7.7 (12 months) |\n| Dividend per share, Rs | 0.50 | 1.30 | 0.70 | | |\n\nThe tax charge is heavy (42% of profit before tax in 2025/26), partly because the holding company's interest on Rs 16bn of short-term borrowing has no taxable profit to offset.\n\n**Debt and cash.** Net debt (borrowings plus leases less cash) was Rs 26.35bn at 30 September 2026, 0.98× owners' equity: the debt test passes, just. Short-term borrowings are Rs 30.2bn, much of them at the holding company (Rs 18.2bn, company balance sheet). Over two years operating cash less capex and lease rentals (Rs 1.25bn) did not cover dividends (Rs 4.41bn with minorities); in the first half of 2026/27 operating cash was −Rs 1.98bn while Rs 1.63bn of dividends were paid. Some of that is the finance company's loan growth, which counts as operating cash; the dividend still looks borrowed.\n\n**Valuation.** Required return: beta 0.87 (sector stand-ins, provisional), cost of equity 17.2% (bear 18.7%, bull 15.7%).\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Justified price to book | 4.5 | 8.68 | 13.64 | 8.42 |\n| Residual income | 4.16 | 6.77 | 10.31 | 6.7 |\n| P/E | 3.59 | 5.55 | 8.05 | 5.46 |\n| Dividend model | 3.62 | 5.64 | 8.49 | 5.6 |\n| Price to NAV (history) | 15.88 | 22.49 | 26.46 | 21.3 |\n| **Average** | 6.35 | 9.83 | 13.39 | **9.50** |\n\nLong-run ROE 9% / 13% / 16% (the five-year median is 15%, boosted by 2021/22–2022/23; the last twelve months 7.7%), long-term growth 4% / 5% / 6%. EPS to March 2027 Rs 0.95 / 1.10 / 1.25 against a run-rate of Rs 1.20 (September quarter × 4). The return-based methods give Rs 5–8; only the share's history of trading at 1.2–2.2× book gives more, and that is a reading of past market mood. No DCF: the finance company's lending runs through operating cash flow.\n\n**Growth check.** Profit kept × ROE supports 5.7% growth; the calculator's capex route gives only 0.7% because the finance company's loan growth isn't counted as reinvestment. The scenarios assume 2% / 4% / 6% dividend growth, within 5.7%.\n\n**Health checks.** Piotroski F-score 6 (amber), Altman Z″ 1.92 (amber, grey zone), Beneish M −2.51 (green).\n\n**Buy plan.** 200 shares up to Rs 9.50, 150 up to Rs 8.07, 150 up to Rs 7.12: about Rs 4,180 in all. Not realistic soon: the buy price is 68% below the price, and the share hasn't ended a year below Rs 13.30 since 2021/22.\n\n**What would change the view.** Higher: ROE back above 15% for two years, net debt falling, a capital plan with returns, falling finance costs. Lower: plantation wage rises or weaker commodity prices, retail margin pressure, dividends funded by borrowing, bad loans at the finance company.\n\n**Uncertain.** The share price is the 30 September last trade (the CSE couldn't be reached); the next site build uses the latest close. The beta uses sector stand-ins and no local 5-year beta. The Rs 1.63bn dividend paid in April–September 2026 has no per-share figure in the interim.\n"
+}
