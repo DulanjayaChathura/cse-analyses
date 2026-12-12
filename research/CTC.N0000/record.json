@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "CTC.N0000",
   "localFolder": null,
-  "updated": "2026-11-13",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "reports/CTC.N0000/2026-04-20_annual_Annual-Report-as-at-31st-December-2025.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-13",
-      "note": "Key highlights (p. 22, five years), Finance Director's review (p. 32–33), statements (p. 140–143), dividends (p. 127, 170, 176, 180). Page numbers are PDF pages. The p. 22 table has errors: net assets 2024/2025 shown as 111,367/110,475 and the 2022 price as 953.75; its 'dividend per share' row repeats EPS."
+      "readOn": "2026-12-12",
+      "note": "Re-read in full for /redo full on 12 Dec 2026. Page numbers are PDF pages (printed page + 2). Key highlights (p. 22, five years), Chairman (pp. 26-27), MD and CEO (pp. 28-31), Finance Director (pp. 32-33), market (p. 36), statements (pp. 140-143), notes (pp. 158-176), value added (p. 178), share information (pp. 179-181). The p. 22 table has errors: net assets 2024/2025 shown as 111,367/110,475, the 2022 price as 953.75, and its dividend per share row repeats EPS."
     },
     {
       "file": "reports/CTC.N0000/2026-05-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-31st-Marc.pdf",
@@ -21,7 +21,7 @@
       "periodEnd": "2026-03-31",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13"
+      "readOn": "2026-12-12"
     },
     {
       "file": "reports/CTC.N0000/2026-08-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -30,7 +30,7 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13"
+      "readOn": "2026-12-12"
     },
     {
       "file": "reports/CTC.N0000/2026-11-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -39,7 +39,7 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13"
+      "readOn": "2026-12-12"
     }
   ],
   "periods": [
@@ -54,23 +54,46 @@
           "value": 134.369,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 22",
-          "note": "Turnover; levies 100.753; revenue after levies 33.615"
+          "note": "Turnover (gross, including government levies), Rs mn as printed"
+        },
+        "governmentLevies": {
+          "value": 100.753,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22"
+        },
+        "netRevenue": {
+          "value": 33.615,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "\"Revenue\" after government levies"
+        },
+        "profitBeforeTax": {
+          "value": 26.646,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22"
         },
         "netProfit": {
           "value": 16.146,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 22"
+          "source": "Annual Report 2025, p. 22",
+          "note": "Profit after tax"
         },
         "eps": {
           "value": 86.2,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22"
         },
+        "dividendPayoutPct": {
+          "value": 61,
+          "unit": "%",
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
         "dividendPerShare": {
           "value": null,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22",
-          "note": "Table shows 86.20 (same as EPS) but payout 61%; per-share figure unclear"
+          "note": "The table's dividend row repeats EPS; with a 61% payout the 2021 per-share dividend is unclear"
         },
         "navPerShare": {
           "value": 47.98,
@@ -80,7 +103,20 @@
         "priceYearEnd": {
           "value": 878.0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 22"
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
+        "marketCap": {
+          "value": 164.47,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "Market capitalisation, as printed"
+        },
+        "totalEquity": {
+          "value": 8.987,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "Net assets, as printed"
         }
       }
     },
@@ -95,40 +131,69 @@
           "value": 167.194,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 22",
-          "note": "Turnover; levies 122.922; revenue 44.272"
+          "note": "Turnover (gross, including government levies), Rs mn as printed"
+        },
+        "governmentLevies": {
+          "value": 122.922,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22"
+        },
+        "netRevenue": {
+          "value": 44.272,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "\"Revenue\" after government levies"
+        },
+        "profitBeforeTax": {
+          "value": 34.393,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22"
         },
         "netProfit": {
           "value": 20.469,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 22"
+          "source": "Annual Report 2025, p. 22",
+          "note": "Profit after tax"
         },
         "eps": {
           "value": 109.27,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22"
         },
+        "dividendPayoutPct": {
+          "value": 100,
+          "unit": "%",
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
         "dividendPerShare": {
           "value": 109.27,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22",
-          "note": "100% payout"
+          "note": "As printed (100% payout)"
         },
         "navPerShare": {
           "value": 93.38,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22"
         },
-        "roe": {
-          "value": 154.6,
-          "unit": "%",
-          "source": "Worked out from Annual Report 2025, p. 22",
-          "note": "Average of 2021 and 2022 equity"
-        },
         "priceYearEnd": {
-          "value": 625.0,
+          "value": 953.75,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22",
-          "note": "Worked out from market cap Rs 117,077mn; the table's price of 953.75 repeats 2023"
+          "note": "As printed; looks wrong (repeats 2023): market capitalisation Rs 117,077mn printed for 2022"
+        },
+        "marketCap": {
+          "value": 117.077,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "Market capitalisation, as printed"
+        },
+        "totalEquity": {
+          "value": 17.493,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "Net assets, as printed"
         }
       }
     },
@@ -143,38 +208,69 @@
           "value": 200.019,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 22",
-          "note": "Turnover; levies 142.299; revenue 57.721"
+          "note": "Turnover (gross, including government levies), Rs mn as printed"
+        },
+        "governmentLevies": {
+          "value": 142.299,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22"
+        },
+        "netRevenue": {
+          "value": 57.721,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "\"Revenue\" after government levies"
+        },
+        "profitBeforeTax": {
+          "value": 46.14,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22"
         },
         "netProfit": {
           "value": 27.656,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 22"
+          "source": "Annual Report 2025, p. 22",
+          "note": "Profit after tax"
         },
         "eps": {
           "value": 147.64,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22"
         },
+        "dividendPayoutPct": {
+          "value": 100,
+          "unit": "%",
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
         "dividendPerShare": {
           "value": 147.64,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22",
-          "note": "100% payout"
+          "note": "As printed (100% payout)"
         },
         "navPerShare": {
           "value": 62.8,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 22"
         },
-        "roe": {
-          "value": 189.0,
-          "unit": "%",
-          "source": "Worked out from Annual Report 2025, p. 22"
-        },
         "priceYearEnd": {
           "value": 953.75,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 22"
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
+        "marketCap": {
+          "value": 178.66,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 22",
+          "note": "Market capitalisation, as printed"
+        },
+        "totalEquity": {
+          "value": 11.764504,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 142",
+          "note": "Balance at 1 January 2024 (statement of changes in equity)"
         }
       }
     },
@@ -186,15 +282,94 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 204.281,
+          "value": 204.281333,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 140",
-          "note": "Turnover; levies 141.752; revenue 62.529"
+          "note": "Turnover (gross, including government levies)"
         },
-        "netProfit": {
-          "value": 29.643,
+        "governmentLevies": {
+          "value": 141.752251,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Excise, VAT, social security levy and tobacco tax (note 4, p. 158)"
+        },
+        "exciseTax": {
+          "value": 106.652732,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 158",
+          "note": "Excise special provision tax"
+        },
+        "netRevenue": {
+          "value": 62.529082,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "\"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 3.623698,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 140"
+        },
+        "employeeCosts": {
+          "value": 2.859362,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "otherOperatingExpenses": {
+          "value": 7.745242,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "technicalAdvisoryFees": {
+          "value": 0.92805,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 159",
+          "note": "Technical and advisory fees (note 7)"
+        },
+        "operatingProfit": {
+          "value": 47.676687,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Operating profit, before finance income and costs"
+        },
+        "financeIncome": {
+          "value": 1.319064,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "financeCosts": {
+          "value": 0.018812,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Lease interest (note 8)"
+        },
+        "netFinanceIncome": {
+          "value": 1.300252,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 178",
+          "note": "Net interest income, statement of value added"
+        },
+        "profitBeforeTax": {
+          "value": 48.976939,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "incomeTax": {
+          "value": 19.334082,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Tax rate 40% (note 9, p. 160)"
+        },
+        "netProfit": {
+          "value": 29.642857,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "netProfitOwners": {
+          "value": 29.642857,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 160",
+          "note": "Net profit attributable to shareholders (note 10)"
         },
         "eps": {
           "value": 158.24,
@@ -204,56 +379,747 @@
         "dividendPerShare": {
           "value": 158.24,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 170, 180",
-          "note": "32.70 + 38.30 + 40.90 + 29.10 + 17.24"
+          "source": "Annual Report 2025, p. 170 and p. 176",
+          "note": "Interims 32.70 + 38.30 + 40.90 + fourth interim 29.10 + final 17.24 (note 20c, p. 170)"
+        },
+        "dividendPayoutPct": {
+          "value": 100,
+          "unit": "%",
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
+        "totalEquity": {
+          "value": 11.136921,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
         },
         "navPerShare": {
-          "value": 59.45,
+          "value": 59.0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 127"
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed (rounded)"
         },
-        "roe": {
-          "value": 258.9,
-          "unit": "%",
-          "source": "Worked out"
-        },
-        "operatingCashFlow": {
-          "value": 31.407,
+        "statedCapital": {
+          "value": 1.873238,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 143"
+          "source": "Annual Report 2025, p. 141"
         },
-        "capexPaid": {
-          "value": 1.238,
+        "retainedEarnings": {
+          "value": 9.263683,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 143"
+          "source": "Annual Report 2025, p. 141"
         },
-        "freeCashFlow": {
-          "value": 30.169,
-          "unit": "Rs bn",
-          "source": "Worked out"
-        },
-        "netDebt": {
-          "value": -27.268,
+        "ppe": {
+          "value": 6.497442,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 141",
-          "note": "Cash 27.561 less BAT loan 0.293"
+          "note": "Including right-of-use assets"
+        },
+        "receivables": {
+          "value": 5.178863,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Trade and other receivables (current)"
+        },
+        "inventories": {
+          "value": 6.282535,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "currentAssets": {
+          "value": 39.022368,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "totalAssets": {
+          "value": 45.819208,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "currentLiabilities": {
+          "value": 33.776623,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "nonCurrentLiabilities": {
+          "value": 0.905664,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "longTermBorrowings": {
+          "value": 0.313039,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Non-current lease liabilities 20,044 + long-term borrowings (BAT loan) 292,995 (Rs '000)"
+        },
+        "tradePayables": {
+          "value": 23.16717,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Trade and other payables; of which government levies payable 13.38bn (2024: 13.58bn), note 19 p. 169"
+        },
+        "incomeTaxPayable": {
+          "value": 10.048579,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "borrowings": {
+          "value": 0.292995,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Long-term loan from BAT (note 22, p. 171)"
+        },
+        "leaseLiabilities": {
+          "value": 0.077475,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 171",
+          "note": "Printed lines: non-current 20,044 + current 57,431 (Rs '000)"
+        },
+        "cash": {
+          "value": 27.56097,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Cash at bank 24.11bn + three-month deposits 3.45bn (note 16)"
+        },
+        "operatingCashFlow": {
+          "value": 31.407261,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "After income tax and WHT paid"
+        },
+        "interestPaid": {
+          "value": 0.018812,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Lease interest, inside operating activities",
+          "section": "operating"
+        },
+        "incomeTaxPaid": {
+          "value": 19.634844,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143"
+        },
+        "purchasePPE": {
+          "value": 1.238096,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "No intangible purchases (no intangible assets, note 12)"
+        },
+        "capexBooked": {
+          "value": 1.238096,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 161",
+          "note": "Additions to capital work in progress (note 11); excludes right-of-use additions of Rs 0.039bn"
+        },
+        "depreciation": {
+          "value": 0.6645,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Printed in note 11: PPE 435,734 + right-of-use 228,766 (Rs '000)"
+        },
+        "impairment": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "None; write-offs nil"
+        },
+        "licenceAmortisation": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "No amortisation"
+        },
+        "workingCapitalChange": {
+          "value": -4.142926,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Printed lines (Rs '000): inventories -195,580, receivables +392,619, payables +3,945,887; positive = cash tied up, so cash was released"
+        },
+        "acquisitions": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "None"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "rdCapitalised": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "leasePrincipal": {
+          "value": 0.237139,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Payment of lease liabilities"
+        },
+        "dividendsPaid": {
+          "value": 26.904824,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143"
         },
         "sharesOutstanding": {
           "value": 187.323751,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 127"
+          "unit": "",
+          "source": "Annual Report 2025, p. 168",
+          "note": "Millions; no change (note 17)"
         },
         "priceYearEnd": {
           "value": 1397.25,
           "unit": "Rs",
           "source": "Annual Report 2025, p. 180"
         },
-        "peYearEnd": {
-          "value": 8.83,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 127"
+        "priceHighYear": {
+          "value": 1415.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 180"
+        },
+        "priceLowYear": {
+          "value": 955.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 180"
+        },
+        "marketCap": {
+          "value": 261.738,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 180"
+        },
+        "distributionCosts": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Not printed: expenses shown by nature"
+        },
+        "administrativeCosts": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Not printed: expenses shown by nature"
+        },
+        "grossProfit": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Not printed: expenses shown by nature"
         }
-      }
+      },
+      "note": "Comparative column of the Annual Report 2025"
+    },
+    {
+      "period": "Q1 2025",
+      "periodEnd": "2025-03-31",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 45.653,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column; Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 31.505,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netRevenue": {
+          "value": 14.148,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column; \"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 0.478,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "employeeCosts": {
+          "value": 0.693,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "depreciation": {
+          "value": 0.143,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "otherOperatingExpenses": {
+          "value": 1.459,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netFinanceIncome": {
+          "value": 0.255,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 11.634,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 4.955,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 6.679,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 35.65,
+          "unit": "Rs",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 6.679,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "operatingCashFlow": {
+          "value": 3.145,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "interestPaid": {
+          "value": 0.002,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column; Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.018,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column; Line printed as nil"
+        },
+        "leasePrincipal": {
+          "value": 0.028,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "dividendsPaid": {
+          "value": 4.862,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "workingCapitalChange": {
+          "value": 2.871,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Comparative column; Printed lines (Rs mn): inventories -63, receivables -751, payables -2,057; positive = cash tied up"
+        },
+        "totalEquity": {
+          "value": 12.435,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 5",
+          "note": "Comparative: balance at 31 March 2025 (statement of changes in equity)"
+        }
+      },
+      "note": "Comparative column in the Interim to 31 Mar 2026"
+    },
+    {
+      "period": "H1 2025",
+      "periodEnd": "2025-06-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 100.788,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column; Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 69.66,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netRevenue": {
+          "value": 31.128,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column; \"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 1.142,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "employeeCosts": {
+          "value": 1.448,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "depreciation": {
+          "value": 0.272,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "otherOperatingExpenses": {
+          "value": 3.294,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netFinanceIncome": {
+          "value": 0.534,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 25.51,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 11.466,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 14.044,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 74.97,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 14.044,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "operatingCashFlow": {
+          "value": 11.658,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "interestPaid": {
+          "value": 0.003,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column; Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.059,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column; Line printed as nil"
+        },
+        "leasePrincipal": {
+          "value": 0.041,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "dividendsPaid": {
+          "value": 13.023,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "workingCapitalChange": {
+          "value": 2.217,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Comparative column; Printed lines (Rs mn): inventories -390, receivables -754, payables -1,073; positive = cash tied up"
+        },
+        "totalEquity": {
+          "value": 10.51,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 5",
+          "note": "Comparative: balance at 30 June 2025 (printed \"31st June 2025\")"
+        }
+      },
+      "note": "Comparative column in the Interim to 30 Jun 2026"
+    },
+    {
+      "period": "Q3 2025 (quarter)",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 52.797,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column; Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 36.458,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netRevenue": {
+          "value": 16.339,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column; \"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 1.282,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "employeeCosts": {
+          "value": 0.779,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "depreciation": {
+          "value": 0.137,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "otherOperatingExpenses": {
+          "value": 0.73,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netFinanceIncome": {
+          "value": 0.248,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 13.736,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 6.849,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 6.887,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 36.77,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 6.887,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        }
+      },
+      "note": "Quarter alone; comparative column in the Interim to 30 Sep 2026"
+    },
+    {
+      "period": "9M 2025",
+      "periodEnd": "2025-09-30",
+      "months": 9,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 153.585,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column; Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 106.118,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netRevenue": {
+          "value": 47.467,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column; \"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 2.424,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "employeeCosts": {
+          "value": 2.227,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "depreciation": {
+          "value": 0.409,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "otherOperatingExpenses": {
+          "value": 4.024,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netFinanceIncome": {
+          "value": 0.782,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 39.246,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 18.315,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 20.931,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 111.74,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 20.931,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "operatingCashFlow": {
+          "value": 20.98,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "interestPaid": {
+          "value": 0.004,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 0.03,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; Line printed as nil"
+        },
+        "leasePrincipal": {
+          "value": 0.051,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "dividendsPaid": {
+          "value": 19.851,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column"
+        },
+        "workingCapitalChange": {
+          "value": 0.646,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative column; Printed lines (Rs mn): inventories +71, receivables -1,002, payables +285; positive = cash tied up"
+        },
+        "totalEquity": {
+          "value": 9.813,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 5",
+          "note": "Comparative: balance at 30 September 2025 (statement of changes in equity)"
+        },
+        "cash": {
+          "value": 28.307,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Comparative: cash at 30 Sep 2025 (cash flow statement)"
+        }
+      },
+      "note": "Comparative column in the Interim to 30 Sep 2026"
     },
     {
       "period": "FY 2025",
@@ -263,16 +1129,94 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 215.67,
+          "value": 215.670091,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 140",
-          "note": "Turnover; levies 149.107; revenue 66.563"
+          "note": "Turnover (gross, including government levies)"
+        },
+        "governmentLevies": {
+          "value": 149.106655,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Excise, VAT, social security levy and tobacco tax (note 4, p. 158)"
+        },
+        "exciseTax": {
+          "value": 111.99821,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 158",
+          "note": "Excise special provision tax"
+        },
+        "netRevenue": {
+          "value": 66.563436,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "\"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 3.255285,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "employeeCosts": {
+          "value": 3.112612,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "otherOperatingExpenses": {
+          "value": 6.80698,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "technicalAdvisoryFees": {
+          "value": 1.01746,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 159",
+          "note": "Technical and advisory fees (note 7); BAT group services and royalties Rs 2.89bn in 2025 (note 25, p. 173)"
+        },
+        "operatingProfit": {
+          "value": 52.840449,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Operating profit, before finance income and costs"
+        },
+        "financeIncome": {
+          "value": 1.038585,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "financeCosts": {
+          "value": 0.017006,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Lease interest 9,678 + exchange loss on the BAT loan 7,328 (Rs '000, note 8)"
+        },
+        "netFinanceIncome": {
+          "value": 1.021579,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 178",
+          "note": "Net interest income, statement of value added"
+        },
+        "profitBeforeTax": {
+          "value": 53.862028,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140"
+        },
+        "incomeTax": {
+          "value": 24.72587,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Tax rate on sales profit 45% in 2025 (40% in 2024); interest taxed at 30%; includes Rs 0.443bn for prior years (note 9, p. 160)"
         },
         "netProfit": {
-          "value": 29.136,
+          "value": 29.136158,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 140",
-          "note": "Tax rate 45% (40% in 2024)"
+          "source": "Annual Report 2025, p. 140"
+        },
+        "netProfitOwners": {
+          "value": 29.136158,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 160",
+          "note": "Net profit attributable to shareholders (note 10)"
         },
         "eps": {
           "value": 155.54,
@@ -282,61 +1226,262 @@
         "dividendPerShare": {
           "value": 155.54,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 176",
-          "note": "32 + 41 + 37 + fourth interim 28.00 + final 17.54"
+          "source": "Annual Report 2025, p. 170 and p. 176",
+          "note": "Interims 32.00 + 41.00 + 37.00 (note 20c) + fourth interim 28.00 and final 17.54 declared after the year (note 26, p. 176)"
+        },
+        "dividendPayoutPct": {
+          "value": 100,
+          "unit": "%",
+          "source": "Annual Report 2025, p. 22",
+          "note": "As printed"
+        },
+        "totalEquity": {
+          "value": 11.047502,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
         },
         "navPerShare": {
           "value": 58.97,
           "unit": "Rs",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Equity Rs 11.048bn"
+          "source": "Interim to 30 Sep 2026, p. 4 (comparative column)",
+          "note": "The annual report's p. 22 prints 60.00"
         },
-        "roe": {
-          "value": 262.7,
-          "unit": "%",
-          "source": "Worked out"
-        },
-        "operatingCashFlow": {
-          "value": 30.996,
+        "statedCapital": {
+          "value": 1.873238,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 143"
+          "source": "Annual Report 2025, p. 141"
         },
-        "capexPaid": {
-          "value": 0.798,
+        "retainedEarnings": {
+          "value": 9.174264,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 143"
+          "source": "Annual Report 2025, p. 141"
         },
-        "freeCashFlow": {
-          "value": 30.198,
-          "unit": "Rs bn",
-          "source": "Worked out"
-        },
-        "netDebt": {
-          "value": -31.368,
+        "ppe": {
+          "value": 6.887531,
           "unit": "Rs bn",
           "source": "Annual Report 2025, p. 141",
-          "note": "No borrowings"
+          "note": "Including right-of-use assets"
+        },
+        "receivables": {
+          "value": 5.526705,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Trade and other receivables (current)"
+        },
+        "inventories": {
+          "value": 6.621942,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "currentAssets": {
+          "value": 43.516297,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "totalAssets": {
+          "value": 50.850221,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "currentLiabilities": {
+          "value": 38.973095,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "nonCurrentLiabilities": {
+          "value": 0.829624,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "longTermBorrowings": {
+          "value": 0.017515,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Non-current lease liabilities 17,515; long-term borrowings nil (Rs '000)"
+        },
+        "tradePayables": {
+          "value": 25.611222,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Trade and other payables; of which government levies payable 13.38bn (2024: 13.58bn), note 19 p. 169"
+        },
+        "incomeTaxPayable": {
+          "value": 12.66256,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141"
+        },
+        "borrowings": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "No borrowings: the BAT loan was repaid in 2025 (note 22)"
+        },
+        "leaseLiabilities": {
+          "value": 0.167795,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 171",
+          "note": "Printed lines: non-current 17,515 + current 150,280 (Rs '000)"
+        },
+        "cash": {
+          "value": 31.36765,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 141",
+          "note": "Cash at bank 27.92bn + three-month deposits 3.45bn (note 16)"
+        },
+        "operatingCashFlow": {
+          "value": 30.996113,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "After income tax and WHT paid"
+        },
+        "interestPaid": {
+          "value": 0.009678,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Lease interest, inside operating activities",
+          "section": "operating"
+        },
+        "incomeTaxPaid": {
+          "value": 21.828887,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143"
+        },
+        "purchasePPE": {
+          "value": 0.798406,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "No intangible purchases (no intangible assets, note 12)"
+        },
+        "capexBooked": {
+          "value": 0.820022,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 161",
+          "note": "Additions to capital work in progress (note 11); excludes right-of-use additions of Rs 0.181bn (new leases). Includes the 67 mm line upgrade and Rs 153.1mn of energy-efficient chillers (pp. 29-30, 118)"
+        },
+        "depreciation": {
+          "value": 0.58916,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Printed in note 11: PPE 500,101 + right-of-use 89,059 (Rs '000)"
+        },
+        "impairment": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "None; write-offs nil"
+        },
+        "licenceAmortisation": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "No amortisation"
+        },
+        "workingCapitalChange": {
+          "value": -2.141808,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Printed lines (Rs '000, as in the cash flow): inventories +223,591, receivables -525,835, payables +2,444,052; positive = cash tied up, so cash was released"
+        },
+        "acquisitions": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "None"
+        },
+        "growthCapexNamed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 29",
+          "note": "The MD names an upgraded production line for more 67 mm capacity but gives no amount"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "rdCapitalised": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
+        },
+        "leasePrincipal": {
+          "value": 0.090523,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143",
+          "note": "Payment of lease liabilities"
+        },
+        "dividendsPaid": {
+          "value": 25.996418,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 143"
         },
         "sharesOutstanding": {
           "value": 187.323751,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 127"
+          "unit": "",
+          "source": "Annual Report 2025, p. 168",
+          "note": "Millions; no change (note 17)"
         },
         "priceYearEnd": {
           "value": 1725.5,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 180",
-          "note": "p. 22 says 1,725.00"
+          "source": "Annual Report 2025, p. 180"
         },
-        "peYearEnd": {
-          "value": 11.09,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 127"
+        "priceHighYear": {
+          "value": 1735.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 180"
         },
-        "taxesPaidToGovernment": {
-          "value": 173.8,
+        "priceLowYear": {
+          "value": 1200.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 180"
+        },
+        "marketCap": {
+          "value": 323.227,
           "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 26"
+          "source": "Annual Report 2025, p. 180"
+        },
+        "distributionCosts": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Not printed: expenses shown by nature"
+        },
+        "administrativeCosts": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Not printed: expenses shown by nature"
+        },
+        "grossProfit": {
+          "value": null,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 140",
+          "note": "Not printed: expenses shown by nature"
+        },
+        "taxesPaidToState": {
+          "value": 173.832525,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 178",
+          "note": "Value distributed to the State (statement of value added); Chairman p. 26: Rs 173.8bn, about 4% of government tax revenue"
+        },
+        "publicFloatPct": {
+          "value": 15.87,
+          "unit": "%",
+          "source": "Annual Report 2025, p. 181"
+        },
+        "propertyFairValue": {
+          "value": 10.2653,
+          "unit": "Rs bn",
+          "source": "Annual Report 2025, p. 162",
+          "note": "Independent valuation of freehold land and buildings at 31 Dec 2025, not booked (book value of land and buildings far lower)"
         }
       }
     },
@@ -350,42 +1495,156 @@
         "revenue": {
           "value": 52.068,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, p. 3",
-          "note": "Quarter turnover; revenue after levies 16.070"
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 35.998,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "netRevenue": {
+          "value": 16.07,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3",
+          "note": "\"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 0.901,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "employeeCosts": {
+          "value": 0.749,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "depreciation": {
+          "value": 0.18,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "otherOperatingExpenses": {
+          "value": 1.522,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "netFinanceIncome": {
+          "value": 0.272,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "profitBeforeTax": {
+          "value": 12.998,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 6.299,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
         },
         "netProfit": {
           "value": 6.699,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, p. 3",
-          "note": "Quarter"
+          "source": "Interim to 31 Mar 2026, p. 3"
         },
         "eps": {
           "value": 35.76,
           "unit": "Rs",
-          "source": "Interim Q1 2026, p. 3",
-          "note": "Quarter"
+          "source": "Interim to 31 Mar 2026, p. 3"
         },
-        "dividendPerShare": {
-          "value": 34.0,
-          "unit": "Rs",
-          "source": "Interim Q1 2026, p. 2",
-          "note": "First interim 2026"
-        },
-        "navPerShare": {
-          "value": 67.51,
-          "unit": "Rs",
-          "source": "Interim Q1 2026, p. 4"
+        "netProfitOwners": {
+          "value": 6.699,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 3"
         },
         "operatingCashFlow": {
           "value": 2.129,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, p. 6",
-          "note": "Quarter"
+          "source": "Interim to 31 Mar 2026, p. 6"
         },
-        "capexPaid": {
+        "interestPaid": {
+          "value": 0.004,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
           "value": 0.038,
           "unit": "Rs bn",
-          "source": "Interim Q1 2026, p. 6"
+          "source": "Interim to 31 Mar 2026, p. 6"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Line printed as nil"
+        },
+        "leasePrincipal": {
+          "value": 0.04,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6"
+        },
+        "dividendsPaid": {
+          "value": 4.646,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6"
+        },
+        "workingCapitalChange": {
+          "value": 3.505,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 6",
+          "note": "Printed lines (Rs mn): inventories +244, receivables -3,756, payables -773; positive = cash tied up"
+        },
+        "totalEquity": {
+          "value": 12.647,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 4"
+        },
+        "navPerShare": {
+          "value": 67.51,
+          "unit": "Rs",
+          "source": "Interim to 31 Mar 2026, p. 4"
+        },
+        "cash": {
+          "value": 28.772,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 4"
+        },
+        "borrowings": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 4",
+          "note": "Long-term borrowings nil"
+        },
+        "leaseLiabilities": {
+          "value": 0.128,
+          "unit": "Rs bn",
+          "source": "Interim to 31 Mar 2026, p. 4",
+          "note": "Printed lines: non-current 5 + current 123 (Rs mn)"
+        },
+        "dividendPerShare": {
+          "value": 34.0,
+          "unit": "Rs",
+          "source": "Interim to 31 Mar 2026, p. 2",
+          "note": "First interim for 2026, paid by 10 June 2026"
+        },
+        "priceHighQuarter": {
+          "value": 1790.0,
+          "unit": "Rs",
+          "source": "Interim to 31 Mar 2026, p. 7"
+        },
+        "priceLowQuarter": {
+          "value": 1654.75,
+          "unit": "Rs",
+          "source": "Interim to 31 Mar 2026, p. 7"
+        },
+        "priceCloseQuarter": {
+          "value": 1715.5,
+          "unit": "Rs",
+          "source": "Interim to 31 Mar 2026, p. 7"
         }
       }
     },
@@ -399,45 +1658,241 @@
         "revenue": {
           "value": 104.503,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 3",
-          "note": "Year-to-date turnover; Q2 alone 52.435; revenue after levies YTD 32.635"
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 71.868,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netRevenue": {
+          "value": 32.635,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3",
+          "note": "\"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 1.814,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "employeeCosts": {
+          "value": 1.884,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "depreciation": {
+          "value": 0.36,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "otherOperatingExpenses": {
+          "value": 2.551,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "netFinanceIncome": {
+          "value": 0.579,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "profitBeforeTax": {
+          "value": 26.622,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 12.229,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
         },
         "netProfit": {
           "value": 14.393,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 3",
-          "note": "Year to date; Q2 alone 7.694"
+          "source": "Interim to 30 Jun 2026, p. 3"
         },
         "eps": {
           "value": 76.83,
           "unit": "Rs",
-          "source": "Interim Q2 2026, p. 3",
-          "note": "Year to date; Q2 alone 41.07"
+          "source": "Interim to 30 Jun 2026, p. 3"
         },
-        "dividendPerShare": {
-          "value": 41.0,
-          "unit": "Rs",
-          "source": "Interim Q2 2026, p. 2",
-          "note": "Second interim 2026"
-        },
-        "navPerShare": {
-          "value": 57.72,
-          "unit": "Rs",
-          "source": "Interim Q2 2026, p. 4"
+        "netProfitOwners": {
+          "value": 14.393,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 3"
         },
         "operatingCashFlow": {
           "value": 7.299,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 6",
-          "note": "Year to date"
+          "source": "Interim to 30 Jun 2026, p. 6"
         },
-        "capexPaid": {
+        "interestPaid": {
+          "value": 0.007,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
           "value": 0.05,
           "unit": "Rs bn",
-          "source": "Interim Q2 2026, p. 6",
-          "note": "Year to date"
+          "source": "Interim to 30 Jun 2026, p. 6"
+        },
+        "purchaseIntangibles": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Line printed as nil"
+        },
+        "leasePrincipal": {
+          "value": 0.077,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6"
+        },
+        "dividendsPaid": {
+          "value": 13.229,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6"
+        },
+        "workingCapitalChange": {
+          "value": 5.364,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 6",
+          "note": "Printed lines (Rs mn): inventories +429, receivables -812, payables -4,981; positive = cash tied up"
+        },
+        "totalEquity": {
+          "value": 10.812,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "navPerShare": {
+          "value": 57.72,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "cash": {
+          "value": 25.31,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 4"
+        },
+        "borrowings": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 4",
+          "note": "Long-term borrowings nil"
+        },
+        "leaseLiabilities": {
+          "value": 0.091,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Jun 2026, p. 4",
+          "note": "Printed lines: non-current 4 + current 87 (Rs mn)"
+        },
+        "dividendPerShare": {
+          "value": 41.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 2",
+          "note": "Second interim for 2026, paid by 14 Sep 2026"
+        },
+        "priceHighQuarter": {
+          "value": 1849.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "priceLowQuarter": {
+          "value": 1710.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 7"
+        },
+        "priceCloseQuarter": {
+          "value": 1803.25,
+          "unit": "Rs",
+          "source": "Interim to 30 Jun 2026, p. 7"
         }
       }
+    },
+    {
+      "period": "Q3 2026 (quarter)",
+      "periodEnd": "2026-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 56.623,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 39.077,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netRevenue": {
+          "value": 17.546,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "\"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 0.887,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "employeeCosts": {
+          "value": 0.929,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "depreciation": {
+          "value": 0.18,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "otherOperatingExpenses": {
+          "value": 2.225,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netFinanceIncome": {
+          "value": 0.344,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "profitBeforeTax": {
+          "value": 13.674,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 6.098,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfit": {
+          "value": 7.576,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "eps": {
+          "value": 40.44,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netProfitOwners": {
+          "value": 7.576,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "dividendPerShare": {
+          "value": 41.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "Third interim for 2026, payable by 11 Dec 2026"
+        }
+      },
+      "note": "Quarter alone"
     },
     {
       "period": "9M 2026",
@@ -449,107 +1904,344 @@
         "revenue": {
           "value": 161.126,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Year-to-date turnover; Q3 alone 56.623; revenue after levies YTD 50.181"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Turnover (gross)"
+        },
+        "governmentLevies": {
+          "value": 110.945,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netRevenue": {
+          "value": 50.181,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "\"Revenue\" after government levies"
+        },
+        "rawMaterials": {
+          "value": 2.701,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "employeeCosts": {
+          "value": 2.813,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "depreciation": {
+          "value": 0.54,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "otherOperatingExpenses": {
+          "value": 4.776,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "netFinanceIncome": {
+          "value": 0.923,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "profitBeforeTax": {
+          "value": 40.296,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
+        },
+        "incomeTax": {
+          "value": 18.327,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
         },
         "netProfit": {
           "value": 21.969,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Year to date (+5%); Q3 alone 7.576 (+10%)"
+          "source": "Interim to 30 Sep 2026, p. 3"
         },
         "eps": {
           "value": 117.28,
           "unit": "Rs",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Year to date; Q3 alone 40.44"
+          "source": "Interim to 30 Sep 2026, p. 3"
         },
-        "dividendPerShare": {
-          "value": 41.0,
-          "unit": "Rs",
-          "source": "Interim Q3 2026, p. 2",
-          "note": "Third interim 2026, payable by 11 Dec 2026"
-        },
-        "navPerShare": {
-          "value": 57.1,
-          "unit": "Rs",
-          "source": "Interim Q3 2026, p. 4"
+        "netProfitOwners": {
+          "value": 21.969,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 3"
         },
         "operatingCashFlow": {
           "value": 17.693,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 6",
-          "note": "Year to date (9M 2025: 20.980)"
+          "source": "Interim to 30 Sep 2026, p. 6"
         },
-        "capexPaid": {
+        "interestPaid": {
+          "value": 0.01,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Inside operating activities",
+          "section": "operating"
+        },
+        "purchasePPE": {
           "value": 0.122,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 6",
-          "note": "Year to date"
+          "source": "Interim to 30 Sep 2026, p. 6"
         },
-        "netDebt": {
-          "value": -28.715,
+        "purchaseIntangibles": {
+          "value": 0.0,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Cash 28.767 less leases 0.052"
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Line printed as nil"
+        },
+        "leasePrincipal": {
+          "value": 0.116,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6"
+        },
+        "dividendsPaid": {
+          "value": 20.08,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6"
+        },
+        "workingCapitalChange": {
+          "value": 1.979,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Printed lines (Rs mn): inventories +706, receivables +583, payables -3,268; positive = cash tied up"
+        },
+        "totalEquity": {
+          "value": 10.696,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "navPerShare": {
+          "value": 57.1,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "cash": {
+          "value": 28.767,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Cash in hand and bank 21.80bn + short-term investments 6.97bn (p. 6)"
+        },
+        "borrowings": {
+          "value": 0.0,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Long-term borrowings nil"
+        },
+        "leaseLiabilities": {
+          "value": 0.052,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4",
+          "note": "Printed lines: non-current 2 + current 50 (Rs mn)"
+        },
+        "incomeTaxPaid": {
+          "value": 18.77,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 6",
+          "note": "Plus WHT paid 2.504"
+        },
+        "statedCapital": {
+          "value": 1.873,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "retainedEarnings": {
+          "value": 8.823,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "ppe": {
+          "value": 6.47,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "receivables": {
+          "value": 4.933,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "inventories": {
+          "value": 5.883,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "currentAssets": {
+          "value": 39.583,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "totalAssets": {
+          "value": 46.692,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "currentLiabilities": {
+          "value": 34.968,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "nonCurrentLiabilities": {
+          "value": 1.028,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "tradePayables": {
+          "value": 22.342,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
+        },
+        "incomeTaxPayable": {
+          "value": 11.94,
+          "unit": "Rs bn",
+          "source": "Interim to 30 Sep 2026, p. 4"
         },
         "sharesOutstanding": {
           "value": 187.323751,
-          "unit": "mn",
-          "source": "Interim Q3 2026, p. 8"
+          "unit": "",
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "Millions"
         },
-        "otherOperatingExpenses": {
-          "value": 2.225,
+        "publicFloatPct": {
+          "value": 15.87,
+          "unit": "%",
+          "source": "Interim to 30 Sep 2026, p. 9"
+        },
+        "governmentRevenuePaid": {
+          "value": 45.2,
           "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 3",
-          "note": "Q3 alone, against 0.730 in Q3 2025; not explained"
+          "source": "Interim to 30 Sep 2026, p. 2",
+          "note": "\"Government revenue paid\" in the quarter, as printed (+4% in nine months)"
+        },
+        "priceHighQuarter": {
+          "value": 1839.75,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "priceLowQuarter": {
+          "value": 1768.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 7"
+        },
+        "priceCloseQuarter": {
+          "value": 1788.0,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 7"
         }
       }
     }
   ],
   "valuationInputs": [
     {
+      "name": "Beta",
+      "value": "0.69 (provisional)",
+      "since": "2026-12-12",
+      "reason": "8 steps, 12 Dec 2026. (1) Business: one business, making and selling cigarettes in Sri Lanka (exports under 1% of turnover, note 4, p. 158). (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: pages.stern.nyu.edu is blocked by this run's network settings. Stand-in: his Tobacco unlevered beta corrected for cash, 0.69 (10 firms, January 2026, web-search extract of his US table; market label not the emerging-markets one). (3) Relevered at net debt to market value: net cash Rs 28.7bn at 30 Sep 2026 (no borrowings, leases Rs 0.05bn), so D/E is 0 and the beta stays 0.69. (4) Local 5-year betas: StockAnalysis -0.01 (5-year); TradingView 0.65 is 1-year and ignored; a third source wasn't found. With BAT holding 84% and the public 15.9%, local betas are unreliable, so not used. (5) 0.69. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with the emerging-markets file."
+    },
+    {
       "name": "Cost of equity",
-      "value": "17% / 16% / 15%",
-      "reason": "Bond about 12.4% plus 3–4 points; BAT parent and full payout offset some tax risk.",
-      "since": "2026-11-13"
+      "value": "Bear 16.8% / Base 15.3% / Bull 13.8%",
+      "since": "2026-12-12",
+      "reason": "From scripts/reinvestment.py on 12 Dec 2026: risk-free 8.24% (12.24% bond − 4.0% default spread) + beta 0.69 × (4.2% + 6.08%) = 15.3%; bear +1.5, bull −1.5 points. Replaces the hand-set 17% / 16% / 15% of the first analysis."
+    },
+    {
+      "name": "WACC",
+      "value": "Bear 16.8% / Base 15.3% / Bull 13.8%",
+      "since": "2026-12-12",
+      "reason": "From scripts/reinvestment.py at Rs 1,841 (CSE close 11 Dec 2026): market cap Rs 344.9bn, net cash Rs 28.7bn at 30 Sep 2026, so the debt weight is 0 and WACC equals the cost of equity. The calculator's cost of debt (3.6%) is only lease interest on Rs 0.17bn of leases; irrelevant at a 0% weight."
+    },
+    {
+      "name": "Maintenance capex basis",
+      "value": "Calculator range Rs 1.029 / 0.589 / 0.589bn",
+      "since": "2026-12-12",
+      "reason": "No company split. Bear = average capex booked in 2024 and 2025 (Rs 1.238bn and Rs 0.820bn, note 11, p. 161); base and bull = 2025 depreciation as reported, Rs 0.589bn (of which right-of-use assets Rs 0.089bn). Capex is small and mostly upkeep and efficiency: machinery upgrades, a production line upgraded for more 67 mm capacity (no amount, p. 29), Rs 153.1mn of energy-efficient chillers (p. 118). 2026 plans: Rs 17.5mn and Rs 154.5mn of energy projects (p. 118); Rs 0.122bn paid in January–September 2026."
+    },
+    {
+      "name": "Start cash",
+      "value": "2025 operating cash plus after-tax interest, less maintenance capex and after-tax interest income: Rs 29.41 / 29.85 / 29.85bn",
+      "since": "2026-12-12",
+      "reason": "The audited 2025 operating cash (Rs 31.00bn, p. 143) rather than the twelve months to Sep 2026 (Rs 27.71bn), which includes a Rs 3.27bn run-down of payables in January–September 2026 (Interim to 30 Sep 2026, p. 6). Interest received on the cash pile (Rs 1.04bn in 2025) sits inside operating cash; it is taken out after tax because the cash itself is counted through net cash."
+    },
+    {
+      "name": "Growth",
+      "value": "Bear 1% then 3% / Base 4% then 4% / Bull 5% then 5%",
+      "since": "2026-12-12",
+      "reason": "Growth in after-tax operating profit for five years, then long run. Turnover grew 6% in 2025 and 5% in January–September 2026 (Rs 161.1bn against Rs 153.6bn); net revenue 6%; pre-tax profit +10% in 2025 and +2.7% in nine months. Legal cigarettes are 22% of an 8.9bn-stick market (p. 36), so growth is price, not volume. Base: price increases about in line with inflation and flat volumes; bear: an excise rise that cuts volumes; bull: illicit trade keeps falling (0.5bn sticks in 2025, p. 36)."
+    },
+    {
+      "name": "Return on new capital",
+      "value": "Bear 100% / Base 150% / Bull 200%",
+      "since": "2026-12-12",
+      "reason": "Return on capital can't be measured: operating capital is negative (net cash Rs 28.7bn exceeds equity Rs 10.7bn because levies, tax and payables owed of Rs 34.3bn fund the business, Interim to 30 Sep 2026, p. 4). ROE was 263% in 2025 and 294% over the twelve months to Sep 2026 (code). The cases assume new capital earns well under that, so the DCF still sets aside some reinvestment."
+    },
+    {
+      "name": "Long-term growth",
+      "value": "3% / 4% / 5%",
+      "since": "2026-12-12",
+      "reason": "Below the 12.24% bond yield, the cost of equity and WACC; a mature, heavily taxed product with a shrinking share of tobacco use (beedi 72% of the market, p. 36)."
+    },
+    {
+      "name": "Growth check",
+      "value": "Assumed 1% / 4% / 5%; supported 0%",
+      "since": "2026-12-12",
+      "reason": "Supported growth = share of profit kept 0% × ROE 262% = 0% (FY 2025, calculator); the capex route can't be worked out because operating capital is negative. Base 4 pts and bull 5 pts above: CTC grows through price, not capital. Profit rose from Rs 16.1bn (2021) to Rs 29.1bn (2025) while paying out 61–100% and equity fell from Rs 17.5bn (2022) to Rs 11.0bn (p. 22, 141); working capital is negative, so price rises need no new money. The DCF still deducts reinvestment at 100–200% return on new capital."
+    },
+    {
+      "name": "EPS for 2027",
+      "value": "Bear Rs 150 / Base Rs 165 / Bull Rs 172",
+      "since": "2026-12-12",
+      "reason": "Run-rate Rs 161.08 (twelve months to Sep 2026) and Rs 161.76 (September quarter × 4). Nine months 2026 EPS Rs 117.28 (+5%); 2025 Rs 155.54; the tax rate is already 45%. Base 2.4% above the run-rate (price rises, flat volumes); bear 7% below (an excise rise in the 2027 budget cutting volumes); bull +7%."
+    },
+    {
+      "name": "Long-run ROE",
+      "value": "Bear 200% / Base 260% / Bull 290%",
+      "since": "2026-12-12",
+      "reason": "ROE on average equity 155% (2022), 189% (2023), 259% (2024), 263% (2025) and 294% over the twelve months to Sep 2026 (code, from pp. 22, 141 and the interim equity). With all profit paid out, equity stays flat and ROE stays this high; the bear case assumes it falls back towards the 2023 level."
+    },
+    {
+      "name": "Payout",
+      "value": "100%",
+      "since": "2026-12-12",
+      "reason": "Dividend payout 100% in 2022–2025 (p. 22); 2026 interims Rs 34 + 41 + 41 = Rs 116 against nine-month EPS Rs 117.28. Used in residual income."
+    },
+    {
+      "name": "Dividend next year",
+      "value": "Bear Rs 150 / Base Rs 165 / Bull Rs 172",
+      "since": "2026-12-12",
+      "reason": "Equal to each case's 2027 EPS: 100% payout (p. 22, 176). Rs 155.54 for 2025, Rs 158.24 for 2024."
+    },
+    {
+      "name": "Dividend growth",
+      "value": "Bear 1% / Base 4% / Bull 5% for five years",
+      "since": "2026-12-12",
+      "reason": "The same as profit growth: with a 100% payout dividends can only grow with profit. Above the 0% supported rate for the reason in the growth check (growth through price, negative working capital)."
+    },
+    {
+      "name": "Methods used",
+      "value": "Whole-company DCF, P/E, residual income, dividend model",
+      "since": "2026-12-12",
+      "reason": "A steady cash generator with no debt, so a whole-company DCF (cash before interest, at WACC, plus net cash). NAV (Rs 57.10) is shown, not averaged: book value is tiny because profit is paid out. The first analysis's dividend-yield method is dropped: it isn't one of the code's published formulas. Land and buildings valued at Rs 10.27bn (not booked, p. 162) are not added: they are used in the business."
     },
     {
       "name": "Scenario weights",
       "value": "Bear 30 / Base 50 / Bull 20",
-      "reason": "Standard.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "FCFE",
-      "value": "Rs 150 / 162 / 172 a share; growth 2% / 4% / 6%, then 3% / 4% / 5%",
-      "reason": "FCF Rs 30.2bn (Rs 161) in 2024 and 2025.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "2026 EPS × P/E",
-      "value": "150 × 9 / 160 × 11 / 168 × 13",
-      "reason": "9M EPS Rs 117.28; Q4 2025 Rs 43.80; year-end P/E 5.7–11.1x.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Dividends",
-      "value": "Rs 148–150 / 160 / 168; yield 10.5% / 9% / 8%",
-      "reason": "100% payout; Rs 155.54 for 2025.",
-      "since": "2026-11-13"
+      "since": "2026-11-13",
+      "reason": "The owner's standard weighting."
     },
     {
       "name": "Margins of safety",
       "value": "Buy 15% / Strong buy 25%",
-      "reason": "Standard.",
-      "since": "2026-11-13"
+      "since": "2026-11-13",
+      "reason": "The owner's standard."
     }
   ],
   "openQuestions": [
-    "Full-year 2026 EPS and the fourth interim and final dividends (Q4 2025 EPS was Rs 43.80).",
-    "Excise changes in the 2027 budget and their effect on volumes.",
-    "Why other operating costs rose to Rs 2.2bn in the September 2026 quarter; one-off or recurring?",
-    "Whether operating cash flow recovers (9M 2026 Rs 17.7bn against Rs 21.0bn)."
+    "The 2027 budget's excise change on cigarettes and its effect on legal volumes (no excise rise in early 2026, Interim Q1 2026, p. 2).",
+    "Full-year 2026 EPS (nine months Rs 117.28; Q4 2025 was Rs 43.80) and the fourth interim and final dividends.",
+    "Why costs rose faster than revenue in 2026 (employee costs +26%, other operating costs +19% in nine months); the September quarter's other costs were Rs 2.23bn against Rs 0.73bn.",
+    "Whether operating cash recovers once payables stop falling (nine months Rs 17.7bn against Rs 21.0bn).",
+    "The new Managing Director (Sarmad Abbasi) and Finance Director (Adrian Lee): any change in strategy or payout in the 2026 annual report.",
+    "Gross profit isn't printed (expenses by nature), and 2023 total assets aren't in the reports read, so the Piotroski and Beneish scores can't be worked out; look for 2023 total assets in the 2026 report's summary."
   ],
   "changeLog": [
     {
@@ -561,6 +2253,16 @@
       "strongBuyPrice": 1148.0,
       "priceAtTime": 1788.0,
       "archive": null
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo CTC.N0000 full). Research record rebuilt from the CSE copies of the 2025 annual report and the three 2026 interims, as printed lines only: FY 2024 and the 2025 interim comparative columns stored as their own periods, 2021–2023 from the five-year highlights; the worked-out roe, freeCashFlow and netDebt entries and the price worked out from market cap were replaced by the printed lines (equity, cash, leases, borrowings, cash flow lines, market cap). Added reinvestment and health-check figures, management and shareholders sections, a required return from a provisional beta of 0.69 (Damodaran tobacco, his emerging-markets file blocked) giving a 15.3% cost of equity against 16% hand-set before, and replaced the FCFE DCF and dividend-yield check with a whole-company DCF, justified P/E, residual income and the two-stage dividend model, all from code. Fair value Rs 1,530.60 → Rs 1,370.35, buy Rs 1,301.00 → Rs 1,164.80, strong buy Rs 1,148.00 → Rs 1,027.76. The lower figure comes from the change of methods (justified P/E about 8.7x instead of a hand-set 11x; residual income replacing the yield check), not from the business. Business tests 4 of 4, category 2 (watch list) unchanged. New: a new MD (Sarmad Abbasi) and Finance Director (Adrian Lee) in 2026; nine-month costs grew faster than revenue (the cost promise is marked missed). Not found: gross profit (not printed) and 2023 total assets, so Piotroski and Beneish can't be scored; a company split of maintenance capex; R&D (not disclosed); more than one local 5-year beta.",
+      "fairValue": 1370.35,
+      "buyPrice": 1164.8,
+      "strongBuyPrice": 1027.76,
+      "priceAtTime": 1841.0,
+      "archive": "research/CTC.N0000/history/2026-11-13.json"
     }
   ]
 }

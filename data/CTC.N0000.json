@@ -12,7 +12,7 @@
       "label": "Voting"
     }
   ],
-  "analysisDate": "2026-11-13",
+  "analysisDate": "2026-12-12",
   "resultsCovered": {
     "label": "Nine months to 30 September 2026",
     "periodEnd": "2026-09-30",
@@ -23,57 +23,57 @@
     ]
   },
   "price": {
-    "value": 1788.0,
-    "date": "2026-09-30",
-    "source": "Last traded price on 30 September 2026, Interim Q3 2026, p. 7",
-    "note": "The CSE close couldn't be fetched for this analysis (the share wasn't yet in the site's daily prices and cse.lk was not reachable); the site's daily CSE close will replace this. 2026 range so far Rs 1,654.75–1,849.00 (quarterly reports); 2025 range Rs 1,200.00–1,735.00, closed 2025 at Rs 1,725.50."
+    "value": 1841.0,
+    "date": "2026-12-11",
+    "source": "CSE close (generated/prices.json)",
+    "note": "2026 to September Rs 1,654.75–1,849.00; closed September at Rs 1,788.00 (quarterly reports, p. 7). 2025 range Rs 1,200.00–1,735.00, closed 2025 at Rs 1,725.50 (Annual Report 2025, p. 180)."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "A tax-collecting cash machine that pays out everything, but the price already assumes a lot",
-    "text": "Ceylon Tobacco Company (CTC.N0000), 84% owned by British American Tobacco, sells almost all the legal cigarettes in Sri Lanka. It is a cash machine: no borrowings, Rs 28.8bn of cash, and every rupee of profit paid out as dividends (Rs 155.54 a share for 2025). But the government takes most of the price: levies were Rs 149.1bn of Rs 215.7bn turnover in 2025, and the income-tax rate rose from 40% to 45%, so profit fell 2% to Rs 29.1bn. January–September 2026 profit rose 5% to Rs 22.0bn (EPS Rs 117.28 against Rs 111.74), and three interim dividends of Rs 34, 41 and 41 have been declared. At Rs 1,788 (last trade on 30 September 2026, from the Q3 report) it trades at 11.1x trailing earnings with a dividend yield of about 9%. Four methods put fair value at about Rs 1,530, so the price is about 17% above it. I'd buy at up to Rs 1,301 and treat under Rs 1,148 as a strong buy."
+    "headline": "A near-monopoly that pays out every rupee, but priced for a lower required return than CAPM gives",
+    "text": "Ceylon Tobacco Company (CTC.N0000), 84% owned by British American Tobacco, is Sri Lanka's only legal cigarette maker. It is an exceptional business: no borrowings, Rs 28.8bn of cash, return on equity above 250%, and all profit paid out (Rs 155.54 a share for 2025). The catch is that the government sets the price: levies took Rs 149.1bn of Rs 215.7bn turnover in 2025, and the income-tax rate rose to 45%, so profit fell 2% to Rs 29.1bn. In January–September 2026 profit rose 5% to Rs 21.97bn (EPS Rs 117.28), with interims of Rs 34, 41 and 41. Costs grew faster than revenue, though, so pre-tax profit rose only 2.7%. At Rs 1,841 (CSE, 11 December 2026) the share trades at 11.4 times trailing earnings with an 8.4% yield. At the 15.3% cost of equity CAPM gives (beta 0.69), four methods put fair value at about Rs 1,370, so the price is 34% above it. The market is pricing a required return of about 14.6%. I'd buy at up to Rs 1,164.80 and treat under Rs 1,027.76 as a strong buy."
   },
   "quality": {
     "rating": "good",
     "passed": 4,
     "outOf": 4,
-    "reason": "Extraordinary returns, no debt, profit every year and all profit paid out in cash.",
-    "assessed": "2026-11-13",
+    "reason": "Extraordinary returns, no debt, profit every year and profit paid out in cash.",
+    "assessed": "2026-12-12",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": true,
         "value": "263% (2025)",
-        "note": "155–263% from 2022 to 2025, because almost all profit is paid out and the business needs little capital."
+        "note": "On average equity: 155% (2022), 189% (2023), 259% (2024), 263% (2025) and 294% over the twelve months to Sep 2026. So high because all profit is paid out and levies and tax owed fund the business."
       },
       {
         "id": "debt",
         "label": "Net debt no more than equity",
         "pass": true,
-        "value": "Net cash Rs 28.8bn",
-        "note": "September 2026; no borrowings (the BAT loan was repaid in 2025). Much of the cash is matched by levies, tax and dividends owed (current liabilities Rs 35.0bn)."
+        "value": "Net cash Rs 28.7bn",
+        "note": "30 Sep 2026: cash Rs 28.77bn, no borrowings (the BAT loan was repaid in 2025), leases Rs 0.05bn. Much of the cash is matched by levies and tax owed (current liabilities Rs 34.97bn)."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year",
-        "note": "Rs 16.1bn (2021) to Rs 29.1bn (2025); 2025 fell 2% only because the tax rate rose to 45%. Nine months 2026 up 5%."
+        "note": "Rs 16.1bn (2021), 20.5bn, 27.7bn, 29.6bn, 29.1bn (2025) (p. 22); 2025 fell 2% only because the tax rate rose from 40% to 45%. Nine months 2026 +5%."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": true,
-        "value": "100% payout",
-        "note": "Operating cash flow Rs 31.0bn against profit Rs 29.1bn in 2025; capex only Rs 0.8bn."
+        "value": "1.06× (2025)",
+        "note": "Operating cash Rs 31.00bn against profit Rs 29.14bn in 2025 and Rs 31.41bn against Rs 29.64bn in 2024; capex under Rs 1.3bn. Cash after maintenance capex covered 2025 dividends 1.17×. Over the twelve months to Sep 2026 operating cash was Rs 27.7bn as payables ran down."
       }
     ]
   },
   "valuation": {
-    "fairValue": 1530.6,
-    "buyPrice": 1301.0,
-    "strongBuyPrice": 1148.0,
+    "fairValue": 1370.35,
+    "buyPrice": 1164.8,
+    "strongBuyPrice": 1027.76,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -84,92 +84,103 @@
       "bull": 20
     },
     "nav": 57.1,
-    "note": "Fair value weights the bear/base/bull averages of four methods 30/50/20 (about 9.5x trailing EPS)."
+    "note": "Fair value weights the bear/base/bull averages of four methods 30/50/20: whole-company DCF, P/E, residual income and the dividend model. NAV Rs 57.10 is shown, not averaged. About 8.5 times trailing EPS."
   },
   "dividend": {
     "perShare": 155.54,
     "label": "for 2025",
-    "source": "Annual Report 2025, p. 22 and p. 176 (interims 32 + 41 + 37 + 28, final 17.54)",
+    "source": "Annual Report 2025, pp. 170 and 176 (interims 32 + 41 + 37 + 28, final 17.54)",
     "latest": {
       "perShare": 41.0,
       "label": "third interim for 2026",
-      "source": "Interim Q3 2026, p. 2 (payable by 11 Dec 2026; earlier 2026 interims Rs 34.00 and Rs 41.00)"
+      "source": "Interim to 30 Sep 2026, p. 2 (payable by 11 Dec 2026; earlier 2026 interims Rs 34.00 and Rs 41.00)"
     }
   },
   "keyMetrics": [
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 11.1,
+      "value": 11.4,
       "unit": "x",
       "note": "EPS Rs 161.08, 12 months to Sep 2026"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 263,
+      "value": 294,
       "unit": "%",
-      "note": "2025"
+      "note": "12 months to Sep 2026, average equity (263% in 2025)"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield",
-      "value": 8.7,
+      "value": 8.4,
       "unit": "%",
       "note": "Rs 155.54 for 2025"
     },
     {
       "id": "fcfYield",
       "label": "Free cash flow yield",
-      "value": 9.0,
+      "value": 7.7,
       "unit": "%",
-      "note": "Rs 30.2bn in 2025"
+      "note": "Rs 26.7bn, 12 months to Sep 2026 (Rs 30.1bn in 2025)"
     },
     {
       "id": "netCash",
       "label": "Net cash",
-      "value": 28.8,
+      "value": 28.7,
       "unit": "Rs bn",
-      "note": "September 2026"
+      "note": "30 Sep 2026; no borrowings"
     },
     {
       "id": "nav",
       "label": "NAV per share",
       "value": 57.1,
       "unit": "Rs",
-      "note": "September 2026"
+      "note": "30 Sep 2026"
     },
     {
       "id": "leviesShare",
       "label": "Government levies share of turnover",
       "value": 69,
       "unit": "%",
-      "note": "2025"
+      "note": "2025 (Rs 149.1bn of Rs 215.7bn)"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Cost of equity",
+      "value": 15.3,
+      "unit": "%",
+      "note": "Beta 0.69; WACC the same (no debt)"
     },
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 334.9,
+      "value": 344.9,
       "unit": "Rs bn",
-      "display": "~Rs 335bn"
+      "display": "~Rs 345bn"
     }
   ],
   "highlights": [
     {
       "title": "July–September 2026 (unaudited)",
-      "text": "Turnover up 7% to Rs 56.6bn and revenue after levies up 7% to Rs 17.5bn. Other operating costs jumped to Rs 2.2bn from Rs 0.7bn, so pre-tax profit was flat at Rs 13.7bn, but a lower tax charge lifted profit 10% to Rs 7.6bn (EPS Rs 40.44 against Rs 36.77). Third interim dividend Rs 41.00."
+      "text": "Turnover up 7% to Rs 56.6bn and revenue after levies up 7% to Rs 17.5bn. Other operating costs jumped to Rs 2.23bn from Rs 0.73bn, so pre-tax profit was flat at Rs 13.7bn, but a lower tax charge lifted profit 10% to Rs 7.58bn (EPS Rs 40.44 against Rs 36.77). Third interim Rs 41.00."
     },
     {
       "title": "January–September 2026 (unaudited)",
-      "text": "Revenue up 6% to Rs 50.2bn; profit up 5% to Rs 22.0bn (EPS Rs 117.28). Operating cash flow fell to Rs 17.7bn from Rs 21.0bn as payables were run down and more tax was paid. Interims Rs 34 + 41 + 41."
+      "text": "Revenue after levies up 5.7% to Rs 50.2bn; employee costs up 26% and other operating costs up 19%, so pre-tax profit rose only 2.7% to Rs 40.3bn. Profit up 5% to Rs 21.97bn (EPS Rs 117.28). Operating cash fell to Rs 17.7bn from Rs 21.0bn as payables were run down and more tax was paid. Interims Rs 34 + 41 + 41."
     },
     {
       "title": "2025 (audited)",
-      "text": "Turnover Rs 215.7bn (up 6%), of which government levies Rs 149.1bn. Pre-tax profit up 10% to Rs 53.9bn, but the tax rate rose from 40% to 45%, so profit fell 2% to Rs 29.1bn. EPS Rs 155.54, all paid out. Total taxes paid Rs 173.8bn."
+      "text": "Turnover Rs 215.7bn (+6%), of which levies Rs 149.1bn. Operating profit up 11% to Rs 52.8bn as costs fell 8%; the tax rate rose from 40% to 45%, so profit fell 2% to Rs 29.1bn. EPS Rs 155.54, all paid out. Rs 173.8bn went to the State, about 4% of government tax revenue."
+    },
+    {
+      "title": "New management",
+      "text": "The 2026 interims are signed by a new Managing Director, Sarmad Abbasi (Fariyha Subhani signed the 2025 report), and from September by a new Finance Director, Adrian Lee (Towhid Akbar before)."
     },
     {
       "title": "Very small free float",
-      "text": "BAT owns 84.13% and Philip Morris 8.32%; the public holds 15.87%, so trading can be thin."
+      "text": "BAT owns 84.13% and Philip Morris 8.32%; the public holds 15.87% (7,212 holders), so trading can be thin."
     }
   ],
   "history": {
@@ -213,15 +224,15 @@
           189.0,
           258.9,
           262.7,
-          null
+          294.3
         ],
         "notes": [
           "Opening equity not in the reports read",
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "Worked out",
-          "See 2025"
+          "Average equity",
+          "Average equity",
+          "Average equity",
+          "Average equity",
+          "To Sep 2026, average equity"
         ]
       },
       {
@@ -234,15 +245,15 @@
           6.5,
           8.8,
           11.1,
-          11.1
+          11.4
         ],
         "notes": [
-          "Worked out from market cap",
-          "Worked out from market cap (the table's Rs 953.75 price looks wrong)",
-          "Worked out",
+          null,
+          "From market cap (the table's Rs 953.75 price looks wrong)",
           null,
           null,
-          "At Rs 1,788"
+          null,
+          "At Rs 1,841"
         ]
       },
       {
@@ -271,128 +282,140 @@
   "methodReadings": [
     {
       "method": "P/E",
-      "value": "11.1x",
-      "reading": "At the top of its five-year range (5.7–11.1x at year-ends) while profit grows only a few per cent."
+      "value": "11.4x",
+      "reading": "Near the top of its five-year range (5.7–11.1x at year-ends). The justified forward P/E at a 15.3% cost of equity is about 8.7x."
     },
     {
       "method": "Return on equity",
-      "value": "263%",
-      "reading": "Exceptional, because all profit is paid out and the business needs very little capital."
+      "value": "294%",
+      "reading": "Exceptional, because all profit is paid out and levies and tax owed fund working capital."
     },
     {
       "method": "Dividends",
-      "value": "8.7% yield",
-      "reading": "Rs 155.54 for 2025, a 100% payout for four years running."
+      "value": "8.4% yield",
+      "reading": "Rs 155.54 for 2025, a 100% payout for four years; covered 1.17× by cash after maintenance capex."
     },
     {
       "method": "Free cash flow",
-      "value": "9.0% yield",
-      "reading": "Rs 30.2bn in 2025 (operating cash flow less capex)."
+      "value": "Rs 26.7bn (12 months)",
+      "reading": "Operating cash Rs 27.7bn less capex and lease payments; Rs 30.1bn in 2025."
     },
     {
       "method": "NAV",
       "value": "Rs 57.10",
-      "reading": "Book value is tiny because profit is paid out; not a useful anchor."
+      "reading": "32x book; book is tiny because profit is paid out, so it's no anchor."
     },
     {
       "method": "Tax exposure",
       "value": "69% of turnover",
-      "reading": "Excise and income tax decide profit; the government can change both at any budget."
+      "reading": "Excise and a 45% income-tax rate decide profit; any budget can change both."
     }
   ],
   "models": [
     {
       "id": "dcf",
-      "name": "FCFE DCF",
-      "bear": 1041.3,
-      "base": 1350.0,
-      "bull": 1773.2,
-      "weighted": 1342.0,
-      "comment": "Free cash flow to shareholders of Rs 150 / 162 / 172 a share next year, growing 2% / 4% / 6% for five years, then 3% / 4% / 5%."
+      "name": "Whole-company DCF",
+      "bear": 1216.34,
+      "base": 1581.83,
+      "bull": 2008.39,
+      "weighted": 1557.49,
+      "comment": "Whole-company DCF at WACC 16.8% / 15.3% / 13.8% (equal to the cost of equity; no debt): after-tax operating profit Rs 29.08bn (twelve months to Sep 2026); start cash Rs 29.41 / 29.85 / 29.85bn (2025 operating cash Rs 31.00bn, less maintenance capex Rs 1.03 / 0.59 / 0.59bn and after-tax interest income on the cash pile); growth 1% / 4% / 5% for five years, then 3% / 4% / 5%; reinvestment at a 100% / 150% / 200% return on new capital; plus net cash Rs 28.7bn. 52–67% of the value comes after year 5."
     },
     {
       "id": "pe",
       "name": "P/E method",
-      "bear": 1350.0,
-      "base": 1760.0,
-      "bull": 2184.0,
-      "weighted": 1721.8,
-      "comment": "2026 EPS of Rs 150 / 160 / 168 at 9 / 11 / 13 times."
+      "bear": 1070.65,
+      "base": 1437.71,
+      "bull": 1920.85,
+      "weighted": 1424.22,
+      "comment": "2027 EPS Rs 150 / 165 / 172 × justified P/E 7.1 / 8.7 / 11.2 (payout 1 − growth ÷ ROE at long-run ROE 200% / 260% / 290%, growth 3% / 4% / 5%, cost of equity 16.8% / 15.3% / 13.8%). Base 2.4% above the Rs 161.08 run-rate; bear 7% below for an excise rise in the 2027 budget."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 853.17,
+      "base": 1102.88,
+      "bull": 1385.25,
+      "weighted": 1084.44,
+      "comment": "Book Rs 57.10; ROE moving from 294% (twelve months to Sep 2026) to 200% / 260% / 290% over ten years; 100% payout, so book stays flat; then excess returns grow at 3% / 4% / 5%. Lowest of the four because book times ROE (about Rs 148) is below the EPS the other methods use."
     },
     {
       "id": "ddm",
       "name": "Dividend model",
-      "bear": 1027.4,
-      "base": 1333.3,
-      "bull": 1731.9,
-      "weighted": 1321.3,
-      "comment": "Rs 148 / 160 / 168 a share, growing 2% / 4% / 6% for five years, then 3% / 4% / 5%."
-    },
-    {
-      "id": "yield",
-      "name": "Dividend yield",
-      "bear": 1428.6,
-      "base": 1777.8,
-      "bull": 2100.0,
-      "weighted": 1737.5,
-      "comment": "Dividend of Rs 150 / 160 / 168 at a yield of 10.5% / 9% / 8%."
+      "bear": 1018.26,
+      "base": 1446.76,
+      "bull": 1932.01,
+      "weighted": 1415.26,
+      "comment": "Next dividend Rs 150 / 165 / 172 (100% payout; Rs 155.54 for 2025), growing 1% / 4% / 5% for five years, then the stable payout 1 − growth ÷ ROE at long-run ROE 200% / 260% / 290% and growth 3% / 4% / 5%, at the cost of equity."
     }
   ],
-  "modelsNote": "A cash generator with no debt that pays out all its profit, so a free-cash-flow DCF, P/E, a dividend model and a dividend-yield check. NAV and residual income aren't meaningful with book value this small.",
+  "modelsNote": "Four methods are averaged in each scenario: whole-company DCF, P/E, residual income and the dividend model. Growth check: 1% / 4% / 5% against 0% supported (all profit paid out, and return on capital can't be measured because operating capital is negative). Base and bull are 4 and 5 points above it because CTC grows through price, not capital: profit rose from Rs 16.1bn to Rs 29.1bn from 2021 to 2025 while equity fell. Maintenance capex: no company split; bear uses the two-year average capex booked (Rs 1.03bn), base and bull depreciation (Rs 0.59bn); capex is small and mostly upkeep and energy efficiency. Ratio notes: ROE of 263–294% and P/B of 32 are far outside normal ranges because all profit is paid out and levies and tax owed fund the business; the residual income ROE is not faded towards the cost of equity because that return has lasted for years on a flat book. The calculator's 3.6% cost of debt is only lease interest, with debt at 0% of value. No warnings: capex wasn't cut while profit jumped, nothing was borrowed, and cash after maintenance covered dividends 1.17× in 2025.",
   "scenarios": {
     "assumptions": [
       {
-        "label": "Cost of equity",
-        "bear": "17%",
-        "base": "16%",
-        "bull": "15%"
+        "label": "Cost of equity (beta 0.69)",
+        "bear": "16.8%",
+        "base": "15.3%",
+        "bull": "13.8%"
       },
       {
-        "label": "Free cash flow per share (next year)",
+        "label": "WACC (no debt)",
+        "bear": "16.8%",
+        "base": "15.3%",
+        "bull": "13.8%"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 1.03bn",
+        "base": "Rs 0.59bn",
+        "bull": "Rs 0.59bn"
+      },
+      {
+        "label": "Growth: five years, then long-term",
+        "bear": "1%, then 3%",
+        "base": "4%, then 4%",
+        "bull": "5%, then 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "100%",
+        "base": "150%",
+        "bull": "200%"
+      },
+      {
+        "label": "EPS for 2027",
         "bear": "Rs 150",
-        "base": "Rs 162",
+        "base": "Rs 165",
         "bull": "Rs 172"
       },
       {
-        "label": "Growth for five years, then long-term",
-        "bear": "2%, 3%",
-        "base": "4%, 4%",
-        "bull": "6%, 5%"
+        "label": "Long-run ROE",
+        "bear": "200%",
+        "base": "260%",
+        "bull": "290%"
       },
       {
-        "label": "2026 EPS × P/E",
-        "bear": "150 × 9",
-        "base": "160 × 11",
-        "bull": "168 × 13"
-      },
-      {
-        "label": "Dividend per share",
-        "bear": "Rs 148–150",
-        "base": "Rs 160",
-        "bull": "Rs 168"
-      },
-      {
-        "label": "Dividend yield the market asks",
-        "bear": "10.5%",
-        "base": "9%",
-        "bull": "8%"
+        "label": "Next dividend, growth",
+        "bear": "Rs 150, 1%",
+        "base": "Rs 165, 4%",
+        "bull": "Rs 172, 5%"
       }
     ],
     "averages": {
-      "bear": 1211.8,
-      "base": 1555.3,
-      "bull": 1947.3
+      "bear": 1039.61,
+      "base": 1392.3,
+      "bull": 1811.62
     },
-    "common": "10-year government bond about 12.4% plus about 3–4 points; the BAT parent and 100% payout offset some of the tax and excise risk. Base 2026 EPS assumes the fourth quarter is close to last year's Rs 43.80."
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.69. Weights bear 30 / base 50 / bull 20. Net cash Rs 28.7bn and NAV Rs 57.10 at 30 Sep 2026; 187.3mn shares."
   },
   "sensitivity": {
-    "title": "FCFE DCF base case, Rs per share",
-    "rowLabel": "Cost of equity",
+    "title": "Whole-company DCF base case, Rs per share",
+    "rowLabel": "WACC",
     "columnLabel": "Long-term growth",
     "rows": [
-      "15%",
-      "16%",
-      "17%"
+      "13.8%",
+      "15.3%",
+      "16.8%"
     ],
     "columns": [
       "3%",
@@ -401,94 +424,95 @@
     ],
     "values": [
       [
-        1390.6,
-        1472.7,
-        1571.2
+        1700.38,
+        1800.48,
+        1923.17
       ],
       [
-        1282.9,
-        1350.0,
-        1429.3
+        1510.12,
+        1581.83,
+        1667.33
       ],
       [
-        1190.6,
-        1246.2,
-        1311.0
+        1361.3,
+        1414.42,
+        1476.45
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Today's Rs 1,788 needs a cost of equity of about 13%."
+    "note": "Today's Rs 1,841 needs a WACC of about 14.6% with 5% growth: a beta near 0.62, or a lower country premium."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 1530.6
+        "maxPrice": 1370.35
       },
       {
         "shares": 150,
-        "maxPrice": 1301.0
+        "maxPrice": 1164.8
       },
       {
         "shares": 150,
-        "maxPrice": 1148.0
+        "maxPrice": 1027.76
       }
     ],
-    "averagePrice": 1346.94,
-    "totalCost": 673470,
-    "note": "About Rs 673,470 in total, against Rs 894,000 at Rs 1,788.",
-    "realism": "The 2026 low so far is Rs 1,654.75 (January–March). Rs 1,301 needs about a 27% fall, last seen in the first half of 2025 (lows Rs 1,200 and Rs 1,237); Rs 1,148 is below every price in 2025 and 2026. Watch the 2027 budget: an excise jump is the most likely trigger for such a fall."
+    "averagePrice": 1205.91,
+    "totalCost": 602954,
+    "note": "About Rs 602,954 in total, against Rs 920,500 for 500 shares at Rs 1,841. Category 2 (watch list): a good business, priced well above the buy price.",
+    "realism": "Not realistic soon. The buy price Rs 1,164.80 is 37% below the price; 2026 has traded at Rs 1,654.75–1,849.00 and the 2025 low was Rs 1,200.00. The share was last below Rs 1,165 in 2024 (range Rs 955–1,415). A large excise rise in a budget is the most likely trigger for such a fall."
   },
   "changeMyView": {
     "higher": [
-      "No excise increase, or a smaller one, in the 2027 budget.",
+      "No excise rise, or a small one, in the 2027 budget.",
       "A cut in the 45% income-tax rate.",
-      "Real progress against illicit cigarettes lifting legal volumes.",
-      "Lower interest rates (a lower cost of equity)."
+      "Illicit cigarettes falling further (0.5bn sticks in 2025) and lifting legal volumes.",
+      "Lower interest rates or a lower country premium (a lower cost of equity)."
     ],
     "lower": [
-      "A large excise increase that cuts volumes.",
-      "Illicit cigarettes gaining share.",
-      "Profit falling as costs rise (other costs tripled in the September quarter).",
-      "BAT taking more cash out through fees or changing the payout policy."
+      "A large excise rise that cuts volumes.",
+      "Illicit cigarettes or beedi gaining share.",
+      "Costs continuing to rise faster than revenue, as in 2026.",
+      "BAT taking more cash out through fees and royalties (Rs 2.89bn in 2025) or changing the payout."
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to September 2026 (unaudited). The price used is the last trade on 30 September 2026 from the Q3 report, because the CSE close couldn't be fetched. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to September 2026 (unaudited), at the CSE close of 11 December 2026. This is analysis, not personal financial advice."
   },
   "Decision box": {
-    "Verdict": "Overpriced: about 17% above fair value of Rs 1,530.60.",
-    "Expected yearly return at Rs 1,788": "About 13% a year (dividend about 9% + growth about 4%) if the market keeps today's valuation; less if it moves to fair value.",
-    "Compared with": "10-year government bond about 12.4%.",
-    "Downside / upside": "Bear case −32% (Rs 1,212); bull case +9% (Rs 1,947).",
-    "Confidence": "Medium-high on the business; medium on the price, because tax policy can change profit quickly.",
-    "Margin of safety": "Buy 15% below fair value (Rs 1,301.00), strong buy 25% below (Rs 1,148.00)."
+    "Verdict": "Overpriced: about 34% above fair value of Rs 1,370.35.",
+    "Expected yearly return at Rs 1,841": "About 12–13% a year (dividend about 8.4% + growth about 4%) if the market keeps today's valuation; less if it moves to fair value.",
+    "Compared with": "Cost of equity 15.3%; 10-year government bond 12.24%.",
+    "Downside / upside": "Bear case −44% (Rs 1,039.61); bull case −2% (Rs 1,811.62): even the bull case is below today's price.",
+    "Confidence": "High on the business; medium on the price, because tax policy can change profit quickly.",
+    "Margin of safety": "Buy 15% below fair value (Rs 1,164.80), strong buy 25% below (Rs 1,027.76)."
   },
   "Business and moat": {
-    "What it does": "Makes, markets and sells cigarettes (John Player Gold Leaf, Dunhill and others); buys local tobacco leaf from farmers.",
-    "Moat": "Very wide: the only large legal cigarette maker, with brands, licences and distribution; the main competitor is illicit cigarettes."
+    "What it does": "Makes, markets and sells cigarettes (Dunhill, John Player Gold Leaf and others); buys local tobacco leaf from contracted farmers.",
+    "Moat": "Very wide: Sri Lanka's sole legal cigarette maker (p. 8). Legal cigarettes are 22% of an estimated 8.9bn-stick market; beedi 72% and smuggled cigarettes 6% (p. 36)."
   },
   "Management and governance": {
-    "Ownership": "British American Tobacco 84.13%, Philip Morris 8.32%; public 15.87% (Interim Q3 2026, p. 8–9).",
-    "Rating": "OK: run as part of BAT, with a long record of paying out all profit."
+    "Ownership": "British American Tobacco 84.13%, Philip Morris 8.32%; public 15.87% (Interim to 30 Sep 2026, pp. 8–9). Directors hold no shares.",
+    "Payments to BAT": "Services, royalties and goods from BAT companies Rs 2.89bn in 2025 (note 25, p. 173), about 10% of profit.",
+    "Rating": "OK: run as part of BAT, with a long record of paying out all profit. New MD and Finance Director in 2026."
   },
   "Sri Lanka checks": {
-    "Taxes": "High risk: excise and a 45% income-tax rate; Rs 173.8bn paid to the government in 2025.",
-    "Illicit cigarettes": "Risk: grows when legal prices rise.",
+    "Taxes": "High risk: excise and a 45% income-tax rate; Rs 173.8bn paid to the State in 2025.",
+    "Illicit cigarettes": "Risk: grows when legal prices rise; 0.5bn sticks in 2025 after better enforcement (p. 36).",
     "Liquidity": "Low: 15.87% free float."
   },
   "Investment case and sell rules": {
-    "Why own it": "A near-monopoly that pays out everything, with a 9% yield, bought at a lower price.",
-    "Sell triggers": "Price more than 30% above fair value (above Rs 1,989.78); a large excise increase that cuts volumes."
+    "Why own it": "A near-monopoly that pays out everything, with an 8–9% yield, if bought at a lower price.",
+    "Sell triggers": "Price more than 30% above fair value (above Rs 1,781.46); a large excise rise that cuts volumes."
   },
   "Suggested Telegram alerts (not set; needs your approval)": {
-    "Buy": "Rs 1,301.00 or lower",
-    "Strong buy": "Rs 1,148.00 or lower",
-    "Sell trigger": "Rs 1,989.78 or higher"
+    "Buy": "Rs 1,164.80 or lower",
+    "Strong buy": "Rs 1,027.76 or lower",
+    "Sell trigger": "Rs 1,781.46 or higher"
   },
   "Key ratios (five-year trend)": {
     "Turnover": "2021 Rs 134.4bn · 2022 Rs 167.2bn · 2023 Rs 200.0bn · 2024 Rs 204.3bn · 2025 Rs 215.7bn",
@@ -499,7 +523,458 @@
   "What this analysis doesn't cover": [
     "Sales volumes (the reports don't give them).",
     "The 2027 budget's excise decisions.",
-    "Why other operating costs rose to Rs 2.2bn in the September 2026 quarter (the report doesn't say)."
+    "Why other operating costs rose to Rs 2.2bn in the September 2026 quarter (the report doesn't say).",
+    "Piotroski and Beneish health checks: gross profit isn't printed and 2023 total assets aren't in the reports read."
   ],
-  "fullText": "Ceylon Tobacco Company (CTC.N0000), 84% owned by British American Tobacco, sells almost all the legal cigarettes in Sri Lanka. It is a cash machine: no borrowings, Rs 28.8bn of cash, and every rupee of profit paid out as dividends (Rs 155.54 a share for 2025). But the government takes most of the price: levies were Rs 149.1bn of Rs 215.7bn turnover in 2025, and the income-tax rate rose from 40% to 45%, so profit fell 2% to Rs 29.1bn. January–September 2026 profit rose 5% to Rs 22.0bn (EPS Rs 117.28 against Rs 111.74), and three interim dividends of Rs 34, 41 and 41 have been declared. At Rs 1,788 (last trade on 30 September 2026, from the Q3 report) it trades at 11.1x trailing earnings with a dividend yield of about 9%. Four methods put fair value at about Rs 1,530, so the price is about 17% above it. I'd buy at up to Rs 1,301 and treat under Rs 1,148 as a strong buy.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nFCFE DCF | 1,041.3 | 1,350.0 | 1,773.2 | 1,342.0\nP/E method | 1,350.0 | 1,760.0 | 2,184.0 | 1,721.8\nDividend model | 1,027.4 | 1,333.3 | 1,731.9 | 1,321.3\nDividend yield | 1,428.6 | 1,777.8 | 2,100.0 | 1,737.5\nAverage | 1,211.8 | 1,555.3 | 1,947.3 | 1,530.6\n\nWhy the price looks high: the market is pricing CTC as if a 13% return is enough. With a 16% cost of equity (10-year bond about 12.4% plus about 4 points for tax and excise risk) the cash-flow methods give about Rs 1,330–1,350; only the P/E and yield methods support today's price.\n\nExpected return at Rs 1,788: dividend about 9% plus growth of about 4% gives about 13% a year, before any change in the share price's rating. That is above the bond yield but below the 16% I ask of a single-product business whose profit the government can change at each budget.\n\nBuy plan: 200 shares up to Rs 1,530.60, 150 up to Rs 1,301.00 and 150 up to Rs 1,148.00, about Rs 673,470 in total (average Rs 1,346.94), against Rs 894,000 at Rs 1,788.\n\nBusiness tests: 4 of 4 passed, so it's a good business at a high price: watch list (category 2)."
+  "fullText": "Summary: Ceylon Tobacco Company (CTC.N0000), 84% owned by British American Tobacco, is Sri Lanka's only legal cigarette maker. It is an exceptional business: no borrowings, Rs 28.8bn of cash, return on equity above 250%, and all profit paid out (Rs 155.54 a share for 2025). The catch is that the government sets the price: levies took Rs 149.1bn of Rs 215.7bn turnover in 2025, and the income-tax rate rose to 45%, so profit fell 2% to Rs 29.1bn. In January–September 2026 profit rose 5% to Rs 21.97bn (EPS Rs 117.28), with interims of Rs 34, 41 and 41. Costs grew faster than revenue, though, so pre-tax profit rose only 2.7%. At Rs 1,841 (CSE, 11 December 2026) the share trades at 11.4 times trailing earnings with an 8.4% yield. At the 15.3% cost of equity CAPM gives (beta 0.69), four methods put fair value at about Rs 1,370, so the price is 34% above it. The market is pricing a required return of about 14.6%. I'd buy at up to Rs 1,164.80 and treat under Rs 1,027.76 as a strong buy.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nWhole-company DCF | 1,216.34 | 1,581.83 | 2,008.39 | 1,557.49\nP/E method | 1,070.65 | 1,437.71 | 1,920.85 | 1,424.22\nResidual income | 853.17 | 1,102.88 | 1,385.25 | 1,084.44\nDividend model | 1,018.26 | 1,446.76 | 1,932.01 | 1,415.26\nAverage | 1,039.61 | 1,392.30 | 1,811.62 | 1,370.35\n\nRequired return: cost of equity 15.3% (beta 0.69, Damodaran's tobacco beta; no debt to relever for), WACC the same. The first analysis used a hand-set 16%. Rs 1,841 needs a required return of about 14.6%.\n\nWhy fair value fell from Rs 1,530.60 to Rs 1,370.35: the cost of equity is now slightly lower, but the methods changed. The hand-set P/E of 11x and the dividend-yield check (which gave Rs 1,722 and Rs 1,738) are replaced by a justified P/E of about 8.7x and residual income. Residual income (Rs 1,084) is the lowest because book value times ROE is below the EPS the other methods use.\n\nGrowth check: the scenarios assume 1% / 4% / 5% growth, and the supported rate is 0% because all profit is paid out. CTC grows through price, not capital. Profit rose from Rs 16.1bn (2021) to Rs 29.1bn (2025) while equity fell, because levies and tax owed fund the working capital. The DCF still sets aside reinvestment at a 100–200% return on new capital.\n\nLatest results: in January–September 2026 turnover rose 4.9% and revenue after levies 5.7%, but employee costs rose 26% and other costs 19%, so pre-tax profit rose only 2.7%. A lower tax charge in the September quarter lifted profit 5% to Rs 21.97bn (EPS Rs 117.28). Operating cash fell to Rs 17.7bn (Rs 21.0bn a year earlier) as payables were run down and more tax was paid. Cash was Rs 28.8bn at September, before the Rs 7.7bn third interim paid in December.\n\nManagement: a new Managing Director (Sarmad Abbasi) and Finance Director (Adrian Lee) signed the 2026 interims. The 2025 report promised continued cost optimisation; nine-month costs grew faster than revenue, so that promise is marked missed so far.\n\nShareholders: BAT 84.13% and Philip Morris 8.32%, unchanged. In the first half of 2026 the Allan Gray Frontier fund cut its holding from 2.87mn to 0.99mn shares and the Employees' Provident Fund raised its holding from 0.54mn to 2.68mn.\n\nBuy plan: 200 shares up to Rs 1,370.35, 150 up to Rs 1,164.80 and 150 up to Rs 1,027.76, about Rs 602,954 in total (average Rs 1,205.91), against Rs 920,500 at Rs 1,841. Not realistic soon. The buy price Rs 1,164.80 is 37% below the price; 2026 has traded at Rs 1,654.75–1,849.00 and the 2025 low was Rs 1,200.00. The share was last below Rs 1,165 in 2024 (range Rs 955–1,415). A large excise rise in a budget is the most likely trigger for such a fall.\n\nHealth checks: Altman Z″ 8.45 (safe). Piotroski and Beneish can't be worked out: CTC shows expenses by nature, so no gross profit line, and 2023 total assets aren't in the reports read.\n\nBusiness tests: 4 of 4 passed (returns, debt, steady profit, cash), so it's a good business at a high price: category 2, watch list (unchanged).",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.8,
+      "base": 15.3,
+      "bull": 13.8
+    },
+    "wacc": {
+      "bear": 16.8,
+      "base": 15.3,
+      "bull": 13.8
+    },
+    "debtWeight": 0.0,
+    "shares": 187.324,
+    "netDebt": -28.715,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 29.41,
+        "nopat": 29.075,
+        "growth": 1,
+        "longRun": 3,
+        "roc": 100,
+        "maintenance": 1.029
+      },
+      "base": {
+        "start": 29.851,
+        "nopat": 29.075,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 150,
+        "maintenance": 0.589
+      },
+      "bull": {
+        "start": 29.851,
+        "nopat": 29.075,
+        "growth": 5,
+        "longRun": 5,
+        "roc": 200,
+        "maintenance": 0.589
+      },
+      "basis": {
+        "growth": "valuationInputs: Growth",
+        "roc": "valuationInputs: Return on new capital",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "longRun": "valuationInputs: Long-term growth",
+        "start": "valuationInputs: Start cash"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 150,
+        "roe": 200,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 165,
+        "roe": 260,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 172,
+        "roe": 290,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS for 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 57.1,
+      "payout": 100,
+      "roeStart": 294.253,
+      "bear": {
+        "roe": 200,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 260,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 290,
+        "longRun": 5
+      },
+      "basis": {
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 150,
+        "eps": 150,
+        "growth": 1,
+        "roe": 200,
+        "longRun": 3
+      },
+      "base": {
+        "dividend": 165,
+        "eps": 165,
+        "growth": 4,
+        "roe": 260,
+        "longRun": 4
+      },
+      "bull": {
+        "dividend": 172,
+        "eps": 172,
+        "growth": 5,
+        "roe": 290,
+        "longRun": 5
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "growth": "valuationInputs: Dividend growth",
+        "eps": "valuationInputs: EPS for 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": "(ttm.profitBeforeTax - ttm.netFinanceIncome) * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": "(ttm.profitBeforeTax - ttm.netFinanceIncome) * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": "(ttm.profitBeforeTax - ttm.netFinanceIncome) * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": "annual.cashBeforeInterest - maintenance.bear - annual.financeIncome * (1 - annual.taxRate / 100)",
+      "dcf.base.start": "annual.cashBeforeInterest - maintenance.base - annual.financeIncome * (1 - annual.taxRate / 100)",
+      "dcf.bull.start": "annual.cashBeforeInterest - maintenance.bull - annual.financeIncome * (1 - annual.taxRate / 100)"
+    }
+  },
+  "requiredReturn": {
+    "beta": 0.69,
+    "betaBasis": "Provisional. Damodaran's Tobacco unlevered, cash-corrected beta 0.69 (January 2026, web-search extract of his US table; his emerging-markets file couldn't be opened), not relevered because CTC has net cash. Local 5-year beta (StockAnalysis −0.01) not used: thin float.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.8,
+      "base": 15.3,
+      "bull": 13.8
+    },
+    "costOfDebt": 3.6,
+    "wacc": {
+      "bear": 16.8,
+      "base": 15.3,
+      "bull": 13.8
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-12",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Cost of debt: lease interest Rs 0.010bn ÷ average leases and borrowings (Annual Report 2025, pp. 143, 171)",
+      "Beta: Damodaran Tobacco unlevered beta 0.69 (web-search extract, January 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.69 × (4.2% + 6.08%) = 15.3%; bear +1.5, bull −1.5 points. No borrowings and net cash, so WACC equals the cost of equity."
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025 (Chairman pp. 26–27, MD and CEO pp. 28–31, Finance Director pp. 32–33, market p. 36, capex p. 118; PDF pages); Interims to Sep 2026 for the track record",
+    "takeaway": "Management is defending volumes with pricing tiers and cost cuts while excise and a 45% tax rate squeeze profit; capex stays tiny and all profit is paid out, so returns depend on tax policy, not investment.",
+    "said": [
+      {
+        "text": "Turnover rose 6% and pre-tax profit 10%, but profit after tax fell 2% to Rs 29.1bn as the tax rate went from 40% to 45%.",
+        "ref": "pp. 26–29"
+      },
+      {
+        "text": "Volumes held despite a 6% excise rise in January 2025 and weak consumer spending.",
+        "ref": "pp. 26, 28"
+      },
+      {
+        "text": "Zero-based budgeting and logistics savings cut overall costs 6%; machinery fixes saved almost Rs 300mn.",
+        "ref": "pp. 28–29"
+      },
+      {
+        "text": "Illicit cigarettes fell to about 0.5bn sticks after better enforcement, but the price gap with legal cigarettes remains the main threat.",
+        "ref": "pp. 31, 36"
+      },
+      {
+        "text": "The 2025 dividend was a 100% payout; CTC paid Rs 173.8bn in taxes, about 4% of government tax revenue.",
+        "ref": "pp. 26, 28"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Strengthen brands, make manufacturing more flexible and distribution more efficient in 2026.",
+        "ref": "p. 31"
+      },
+      {
+        "text": "Keep cutting costs through manufacturing productivity, energy efficiency and digital plant projects.",
+        "ref": "p. 31"
+      },
+      {
+        "text": "Scale manufacturing in phases to demand under a roadmap to 2027 (SDDS).",
+        "ref": "p. 29"
+      },
+      {
+        "text": "Stay agile in pricing and portfolio as excise policy and enforcement change.",
+        "ref": "p. 31"
+      },
+      {
+        "text": "Keep lobbying for balanced regulation and stronger action against illicit trade.",
+        "ref": "p. 31"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Purchases of property, plant and equipment in 2025.",
+        "amount": "Rs 798mn in 2025",
+        "ref": "p. 143"
+      },
+      {
+        "text": "Energy-efficient chillers at the Colombo plant.",
+        "amount": "Rs 153.1mn in 2025",
+        "ref": "pp. 30, 118"
+      },
+      {
+        "text": "Upgraded a production line for more 67 mm cigarette capacity.",
+        "amount": null,
+        "ref": "p. 29"
+      },
+      {
+        "text": "Planned energy projects: SMD layout change and CDEU plant upgrade.",
+        "amount": "Rs 17.5mn and Rs 154.5mn in 2026",
+        "ref": "p. 118"
+      },
+      {
+        "text": "Colombo office refurbishment.",
+        "amount": null,
+        "ref": "p. 30"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Cost optimisation to remain a priority in 2026 (p. 31).",
+        "result": "Costs grew faster than revenue: in January–September 2026 employee costs +26% (Rs 2.81bn), raw materials +11%, other operating costs +19%, against revenue after levies +5.7%; pre-tax profit +2.7%.",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Protect volumes and the portfolio through pricing tiers and trade marketing (p. 31).",
+        "result": "Turnover up 4.9% to Rs 161.1bn in nine months; no excise rise in the first quarter. Volumes aren't reported.",
+        "status": "on-track",
+        "ref": "Interims to 31 Mar and 30 Sep 2026, pp. 2–3"
+      },
+      {
+        "promise": "Energy capex of Rs 17.5mn and Rs 154.5mn in 2026 (p. 118).",
+        "result": "Rs 122mn of property, plant and equipment bought in nine months.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 6"
+      },
+      {
+        "promise": "Keep returning profit to shareholders (100% payout in 2025, p. 28).",
+        "result": "Interims Rs 34 + 41 + 41 = Rs 116 for 2026 against nine-month EPS Rs 117.28.",
+        "status": "on-track",
+        "ref": "Interims 2026, p. 2"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 8–9 (top 20, directors, public holding); Interim to 30 Jun 2026, p. 8 for June; Annual Report 2025, p. 181 for December 2025",
+    "takeaway": "BAT controls 84.13% and Philip Morris holds 8.32%, both unchanged; the public holds 15.87%. The quarter's moves were tiny; the bigger shift was in the first half, when the Allan Gray Frontier fund sold about 1.9mn shares and the Employees' Provident Fund bought about 2.1mn.",
+    "groups": [
+      {
+        "name": "British American Tobacco",
+        "pct": 84.13
+      },
+      {
+        "name": "Philip Morris",
+        "pct": 8.32
+      },
+      {
+        "name": "Public (other)",
+        "pct": 7.55
+      }
+    ],
+    "publicFloat": 15.87,
+    "publicHolders": 7212,
+    "publicHoldersPrev": 6889,
+    "directors": [
+      {
+        "name": "Mr. S.K. Shah",
+        "shares": 0
+      },
+      {
+        "name": "Mr. S. Abbasi",
+        "shares": 0
+      },
+      {
+        "name": "Ms. S. Chandrasiri",
+        "shares": 0
+      },
+      {
+        "name": "Mr. K. De Alwis",
+        "shares": 0
+      },
+      {
+        "name": "Mr. H. De Silva Wijeyeratne",
+        "shares": 0
+      },
+      {
+        "name": "Mr. A. Lee",
+        "shares": 0
+      },
+      {
+        "name": "Mr. G. Tarrant",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "British American Tobacco International Holdings B.V.",
+        "shares": 157590931,
+        "pct": 84.13,
+        "change": 0
+      },
+      {
+        "name": "Philip Morris Brand SARL",
+        "shares": 15585910,
+        "pct": 8.32,
+        "change": 0
+      },
+      {
+        "name": "EMPLOYEE'S PROVIDENT FUND",
+        "shares": 2676214,
+        "pct": 1.43,
+        "change": 0,
+        "note": "Held 538,401 at 31 Dec 2025: bought about 2.1mn shares in the first half of 2026"
+      },
+      {
+        "name": "CB NY S/A Allan Gray Frontier Markets Equity Fund Limited",
+        "shares": 988705,
+        "pct": 0.53,
+        "change": 0,
+        "note": "Held 2,872,237 (1.53%) at 31 Dec 2025: sold about 1.9mn shares in the first half of 2026"
+      },
+      {
+        "name": "J.B.Cocoshell (Pvt) Ltd",
+        "shares": 857542,
+        "pct": 0.46,
+        "change": 0
+      },
+      {
+        "name": "MR. S.P. JAYAWARDENA",
+        "shares": 252749,
+        "pct": 0.13,
+        "change": 7768
+      },
+      {
+        "name": "PERERA AND SONS BAKERS PVT LIMITED",
+        "shares": 252500,
+        "pct": 0.13,
+        "change": 0
+      },
+      {
+        "name": "Mrs. J.K.P. Singh",
+        "shares": 247620,
+        "pct": 0.13,
+        "change": -570
+      },
+      {
+        "name": "Deutsche Bank AG AS Trustee For JB vantage Value Equity Fund",
+        "shares": 211950,
+        "pct": 0.11,
+        "change": 2690
+      },
+      {
+        "name": "MISS N. HARNAM",
+        "shares": 188466,
+        "pct": 0.1,
+        "change": 0
+      },
+      {
+        "name": "DEUTSCHE BANK AG SINGAPORE A/C 2",
+        "shares": 175600,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "ODYSSEY CAPITAL PARTNERS (PRIVATE) LIMITED",
+        "shares": 173831,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "RANAVAV HOLDINGS (PVT) LTD",
+        "shares": 162448,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "MR. A.M. WEERASINGHE",
+        "shares": 150000,
+        "pct": 0.08,
+        "change": 0
+      },
+      {
+        "name": "MR.H. YUSOOF",
+        "shares": 145216,
+        "pct": 0.08,
+        "change": 0
+      },
+      {
+        "name": "Harnam Holdings SDN BHD",
+        "shares": 144595,
+        "pct": 0.08,
+        "change": 0
+      },
+      {
+        "name": "JAFFERJEE BROTHERS EXPORTS (PRIVATE)LIMITED",
+        "shares": 131300,
+        "pct": 0.07,
+        "change": 0
+      },
+      {
+        "name": "MR. J.D. BANDARANAYAKE",
+        "shares": 128412,
+        "pct": 0.07,
+        "change": 0,
+        "note": "Two accounts under the same name, listed separately"
+      },
+      {
+        "name": "GALLE FACE CAPITAL PARTNERS PLC",
+        "shares": 124949,
+        "pct": 0.07,
+        "change": 0
+      },
+      {
+        "name": "MR. J.D. BANDARANAYAKE",
+        "shares": 122450,
+        "pct": 0.07,
+        "change": 0,
+        "note": "Two accounts under the same name, listed separately"
+      }
+    ],
+    "gone": []
+  }
 }
