@@ -1,0 +1,980 @@
+{
+ "schemaVersion": 1,
+ "ticker": "RWSL.N0000",
+ "company": {
+  "name": "Raigam Wayamba Salterns PLC",
+  "sector": "Salt (food and industrial)",
+  "fiscalYearEnd": "03-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "RWSL.N0000",
+   "label": "Voting"
+  }
+ ],
+ "analysisDate": "2026-12-12",
+ "resultsCovered": {
+  "label": "Six months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025/26",
+   "Interim report to 30 Sep 2026"
+  ]
+ },
+ "price": {
+  "value": 17.9,
+  "date": "2026-09-30",
+  "source": "CSE closing price, 30 September 2026 (Interim to 30 Sep 2026, note 3.8, p. 8)",
+  "note": "The site's price file didn't have the share yet and the CSE couldn't be reached from this run; a web quote (TradingView, Rs 22.80) was undated, so it isn't used. The next site build replaces this with the latest CSE close. July–September 2026 range Rs 17.50–21.00; 2025/26 range Rs 8.30–33.00 (annual report, p. 148)."
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "A debt-free salt maker with Rs 6 a share in deposits, but the price still reflects last year's shortage profits",
+  "text": "Raigam Wayamba Salterns (RWSL.N0000) makes salt at Palavi near Puttalam and at Hambantota and sells it under the Raigam brand. Its parent companies own 71.7%. It has almost no debt and Rs 1.75bn of fixed deposits, about Rs 6.18 a share.\n\nThe last two years were unusual. A salt shortage let it import and sell at high prices, and 2025/26 revenue rose 17% to Rs 2.98bn. Cyclone Ditwah then destroyed stored salt, a Rs 258mn write-off, but profit still rose to Rs 433mn (EPS Rs 1.53). Once imports refilled the market, the six months to September 2026 brought revenue down 25% and profit down 49% (EPS Rs 0.61).\n\nAt Rs 17.90 (CSE close on 30 September 2026), the share is 1.5x NAV and about 18.6x trailing earnings (11x before the cyclone loss). Six methods put fair value at about **Rs 10.70**. The buy price is up to **Rs 9.10** and the strong-buy price **Rs 8.03** or less. It passes 2 of the 4 business tests: return on equity is only 11–13% and profit hasn't turned into cash. **Category 3: avoid for now.**"
+ },
+ "quality": {
+  "rating": "weak",
+  "passed": 2,
+  "outOf": 4,
+  "reason": "Very little debt and profit every year, but the return on equity is below 15% and stockpiling salt has soaked up the cash from profit.",
+  "assessed": "2026-12-12",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "13.4% (2025/26)",
+    "note": "The company's figures are 11.0%, 12.4% and 13.4% for 2023/24–2025/26. The twelve months to September 2026 earned 8.4%. Only the 2022/23 shortage year passed (about 24%). Rs 1.75bn of deposits earning bank interest hold the ratio down."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity",
+    "pass": true,
+    "value": "0.03x equity",
+    "note": "At September 2026: an overdraft and leases of Rs 0.22bn, cash of Rs 0.11bn, and equity of Rs 3.34bn. With the Rs 1.75bn of fixed deposits counted, the company has net cash."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit: no loss in five years, no one-offs",
+    "pass": true,
+    "value": "Profit in each of the last ten years",
+    "note": "Passes with a caution. Profit swings with the weather and salt supply: EPS was Rs 0.76, 1.63, 0.93, 1.27 and 1.53 over 2021/22–2025/26. The 2025/26 one-off was a loss (the cyclone), not a gain."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash",
+    "pass": false,
+    "value": "Rs 0.37bn operating cash vs Rs 0.96bn profit",
+    "note": "Covers 2024/25, 2025/26 and the half to September 2026. Operating cash was Rs 7mn in 2024/25 (receivables up Rs 387mn) and Rs 213mn in 2025/26 (salt stocks up Rs 249mn). The half to September 2026 brought in Rs 150mn. The Rs 70mn dividends were covered."
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 0.57,
+  "betaBasis": "Provisional. Damodaran's global Food Processing unlevered beta 0.56 (cash-corrected, January 2026; web-search stand-in used across this site, as his emerging-markets file couldn't be opened), relevered at net debt 0.02x market value with 23.1% tax: 0.57. No local 5-year beta found, and the share traded thinly before 2025. Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 15.6,
+   "base": 14.1,
+   "bull": 12.6
+  },
+  "costOfDebt": 12.03,
+  "wacc": {
+   "bear": 15.5,
+   "base": 14.0,
+   "bull": 12.5
+  },
+  "debtWeight": 2.1,
+  "asOf": "2026-12-12",
+  "sources": [
+   "10-year rupee bond 12.24%: Cbonds (13 Oct 2026)",
+   "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Beta: Damodaran global Food Processing unlevered 0.56 (January 2026, web-search extract)",
+   "Cost of debt: interest paid Rs 25.2mn ÷ average overdraft and leases (Annual Report 2025/26, pp. 108, 137)",
+   "Weights: market cap Rs 5.05bn at Rs 17.90 (CSE close 30 Sep 2026), net debt Rs 0.109bn (30 Sep 2026)"
+  ],
+  "note": "Cost of equity = 8.24% + 0.57 × (4.2% + 6.08%) = 14.1%; bear +1.5, bull −1.5 points. That's near the bottom of the 12–22% range for CSE shares: salt is a staple, and the company has almost no debt. WACC is almost the same, because debt is only 2% of value."
+ },
+ "valuation": {
+  "fairValue": 10.7,
+  "buyPrice": 9.1,
+  "strongBuyPrice": 8.03,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
+  },
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": 11.85,
+  "note": "Fair value weights the bear/base/bull averages of six methods 30/50/20, giving Rs 10.70 (0.90x NAV). Five come from scripts/valuation.py: a whole-company DCF plus the fixed deposits, P/E, justified P/B, residual income and the dividend model. Price to NAV on the share's own history is done by hand. Every input taken from the reports is filled by code from the research record. Discount rates come from the beta: cost of equity 14.1%, WACC 14.0%."
+ },
+ "dividend": {
+  "perShare": 0.25,
+  "label": "for 2025/26",
+  "source": "Annual Report 2025/26, note 22 (p. 140)",
+  "note": "Rs 0.25 for 2024/25 too, and Rs 0.15 for 2023/24. The 2025/26 dividend (Rs 70.6mn) was paid in the half to September 2026 (interim, p. 5)."
+ },
+ "keyMetrics": [
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": 11.85,
+   "unit": "Rs",
+   "note": "30 Sep 2026"
+  },
+  {
+   "id": "pnav",
+   "label": "Price to NAV",
+   "value": 1.51,
+   "unit": "x",
+   "note": "At Rs 17.90; 0.8x was usual before 2025/26"
+  },
+  {
+   "id": "pe",
+   "label": "P/E (trailing)",
+   "value": 18.6,
+   "unit": "x",
+   "note": "Trailing EPS Rs 0.96, after the cyclone write-off (about Rs 0.70 a share after tax); about 10.8x without it"
+  },
+  {
+   "id": "roe",
+   "label": "Return on equity",
+   "value": 13.4,
+   "unit": "%",
+   "note": "2025/26 (company figure); 8.4% for the twelve months to Sep 2026"
+  },
+  {
+   "id": "dividendYield",
+   "label": "Dividend yield",
+   "value": 1.4,
+   "unit": "%",
+   "note": "Rs 0.25 at Rs 17.90"
+  },
+  {
+   "id": "deposits",
+   "label": "Fixed deposits",
+   "value": 1.75,
+   "unit": "Rs bn",
+   "note": "Sep 2026: about Rs 6.18 a share"
+  },
+  {
+   "id": "netDebt",
+   "label": "Net debt (before deposits)",
+   "value": 0.11,
+   "unit": "Rs bn",
+   "note": "Overdraft and leases less cash, Sep 2026"
+  },
+  {
+   "id": "fair",
+   "label": "Fair value",
+   "value": 10.7,
+   "unit": "Rs",
+   "note": "Buy Rs 9.10, strong buy Rs 8.03"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Six months to 30 September 2026 (unaudited)",
+   "text": "Revenue Rs 1.05bn (−25%), gross margin 29.7% (39.6% a year earlier), profit Rs 172mn (−49%), EPS Rs 0.61 (Rs 1.18). The September quarter was steadier: revenue +11%, profit Rs 110mn (−8%), EPS Rs 0.39. Finance income rose 44% to Rs 71mn as deposits grew to Rs 1.75bn."
+  },
+  {
+   "title": "2025/26: shortage profits, then a cyclone",
+   "text": "Revenue Rs 2.98bn (+17%), helped by salt imports during the shortage. Gross margin rose to 35.1% (28.9%). Cyclone Ditwah destroyed 4,237 tonnes of salt stored in the open, an uninsured write-off of Rs 258mn (note 18), yet profit still rose 21% to Rs 433mn (EPS Rs 1.53)."
+  },
+  {
+   "title": "Cash tied up in stock",
+   "text": "Salt and finished-goods stocks doubled to Rs 481mn in 2025/26, so operating cash was only Rs 213mn. Operating cash was just Rs 7mn in 2024/25, when receivables rose. The half to September 2026 released cash (Rs 150mn), and deposits rose by Rs 296mn."
+  },
+  {
+   "title": "The share re-rated",
+   "text": "The price went from Rs 8.50 to Rs 19.50 over 2025/26 (high Rs 33.00) and traded at Rs 17.50–21.00 in the September quarter. It was at 0.8x NAV for years and is now 1.5x."
+  }
+ ],
+ "history": {
+  "periods": [
+   "FY2022",
+   "FY2023",
+   "FY2024",
+   "FY2025",
+   "FY2026",
+   "Latest"
+  ],
+  "series": [
+   {
+    "id": "eps",
+    "label": "EPS",
+    "unit": "Rs",
+    "values": [
+     0.76,
+     1.63,
+     0.93,
+     1.27,
+     1.53,
+     0.96
+    ],
+    "notes": [
+     null,
+     "Salt shortage year",
+     null,
+     null,
+     "After Rs 0.70 cyclone loss (after tax)",
+     "Trailing 12 months"
+    ]
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
+    "values": [
+     14.1,
+     24.2,
+     10.97,
+     12.42,
+     13.35,
+     8.4
+    ],
+    "notes": [
+     "Profit ÷ average equity (ten year summary)",
+     "Profit ÷ average equity (ten year summary)",
+     "Company figure",
+     "Company figure",
+     "Company figure",
+     "Trailing 12 months (derived.py)"
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E at year end",
+    "unit": "x",
+    "values": [
+     6.02,
+     4.22,
+     7.29,
+     6.7,
+     12.7,
+     18.6
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     "At Rs 17.90 on trailing EPS"
+    ]
+   },
+   {
+    "id": "dps",
+    "label": "Dividend per share",
+    "unit": "Rs",
+    "values": [
+     0.1,
+     0.2,
+     0.15,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     "2025/26 dividend paid in H1"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV",
+   "value": "Rs 11.85",
+   "reading": "The price is 1.51x NAV. About half of NAV is deposits and cash, and the salterns and land were revalued in March 2025."
+  },
+  {
+   "method": "Return on equity",
+   "value": "11–13%",
+   "reading": "Below the 14.1% cost of equity, so the business is worth a little under book on the justified P/B."
+  },
+  {
+   "method": "P/E",
+   "value": "18.6x trailing",
+   "reading": "About 10.8x without the cyclone loss. The justified P/E is 5.5–9.1x at the cost of equity."
+  },
+  {
+   "method": "Dividends",
+   "value": "1.4% yield",
+   "reading": "Rs 0.25 a share, only about 16% of earnings. It's well covered, but the deposits are piling up rather than being paid out."
+  },
+  {
+   "method": "Cash flow",
+   "value": "About Rs 0.35bn a year",
+   "reading": "After-tax operating profit in a normal year, before interest and stock swings. The operating business is worth about Rs 9.70 a share, and the deposits add Rs 6.18."
+  }
+ ],
+ "models": [
+  {
+   "id": "sotp",
+   "name": "Whole-company DCF (WACC, less net debt) + fixed deposits",
+   "bear": 11.66,
+   "base": 15.92,
+   "bull": 24.22,
+   "weighted": 16.3,
+   "comment": "The salt business is valued as a whole company. Its normal-year operating profit is taken as Rs 0.35 / 0.45 / 0.55bn: about the 2024/25 level (Rs 0.36bn), the twelve months to September 2026 before the cyclone write-off (Rs 0.50bn) less some shortage-year import margin, and halfway back to 2025/26's Rs 0.73bn before the write-off. After tax at 23.1%, that's Rs 0.27 / 0.35 / 0.42bn. Add 2025/26 depreciation of Rs 0.071bn and take off maintenance of Rs 0.071 / 0.064 / 0.056bn: start cash of Rs 0.27 / 0.35 / 0.44bn. It grows 2% / 5% / 7% for five years, then 4% / 5% / 6%, less the reinvestment that growth needs at a 12% / 16% / 20% return on capital. Discounted at WACC of 15.5% / 14.0% / 12.5%, less net debt of Rs 0.109bn, that's Rs 5.48 / 9.74 / 18.04 a share. Value after year 5 is 53% / 66% / 76%: the bull case is over the 75% flag, so it rests mostly on the long run. The fixed deposits of Rs 1.75bn (Rs 6.18 a share, at book) are added on. The calculator's start cash from reported 2025/26 operating cash is only Rs 0.16–0.18bn, because Rs 249mn went into salt stocks. The twelve months to September got Rs 0.76bn back as those stocks ran down, so a normal-year profit is used instead."
+  },
+  {
+   "id": "pe",
+   "name": "P/E method",
+   "bear": 5.76,
+   "base": 8.79,
+   "bull": 14.09,
+   "weighted": 8.94,
+   "comment": "Next year's EPS (year to March 2027) of Rs 1.05 / 1.30 / 1.55 times 5.5 / 6.8 / 9.1. That is the forward P/E justified at the cost of equity when growth is paid for: payout = 1 − growth ÷ ROE, with ROE 11 / 13 / 15% and long-run growth 4 / 5 / 6%. Base EPS is 16.7% below the Q2 × 4 run-rate of Rs 1.56. Q2 is the harvest-and-selling peak (Q1 earned only Rs 0.22), and selling prices are falling: H1 gross margin was 29.7%, against 39.6% a year earlier. Even so, the base case needs Rs 0.69 in the second half, double the Rs 0.35 reported a year earlier."
+  },
+  {
+   "id": "pb",
+   "name": "Justified price to book",
+   "bear": 7.15,
+   "base": 10.42,
+   "bull": 16.16,
+   "weighted": 10.59,
+   "comment": "(ROE − growth) ÷ (cost of equity − growth) × NAV of Rs 11.85, with ROE 11 / 13 / 15%, growth 4 / 5 / 6% and cost of equity 15.6 / 14.1 / 12.6%: 0.60 / 0.88 / 1.36x book. Rs 17.90 is 1.51x book."
+  },
+  {
+   "id": "ri",
+   "name": "Residual income",
+   "bear": 5.64,
+   "base": 9.1,
+   "bull": 15.94,
+   "weighted": 9.43,
+   "comment": "Book value of Rs 11.85, plus the excess return over the cost of equity. ROE moves from 11% to 11 / 13 / 15% over ten years, with 20% of profit paid out. After that the excess return grows at 4 / 5 / 6%."
+  },
+  {
+   "id": "ddm",
+   "name": "Dividend model (two-stage)",
+   "bear": 4.0,
+   "base": 6.92,
+   "bull": 12.22,
+   "weighted": 7.1,
+   "comment": "Dividends of Rs 0.25 / 0.30 / 0.35 for 2026/27, growing 2% / 5% / 7% for five years. After that the payout rises to 1 − growth ÷ ROE (64% / 62% / 60%), and growth is 4 / 5 / 6%. It's the lowest method because today's payout is only about 16%. The model assumes the payout rises later, not now."
+  },
+  {
+   "id": "nav",
+   "name": "Price to NAV (history)",
+   "bear": 9.48,
+   "base": 11.85,
+   "bull": 15.41,
+   "weighted": 11.81,
+   "comment": "NAV of Rs 11.85 (30 September 2026) times 0.8 / 1.0 / 1.3. The share sat at 0.80–0.89x NAV at the end of every year from 2021/22 to 2024/25, then re-rated to 1.70x in March 2026. Hand method."
+  }
+ ],
+ "modelsNote": "Fair value Rs 10.70. The whole-company DCF plus deposits is the highest method (Rs 16.30), because it counts the deposits at full book value. P/E, P/B, residual income and the dividend model value the deposits only through the low ROE they produce, so they sit at Rs 7–11. Growth check: assumed 2% / 5% / 7%; supported 5.1% (reinvestment rate 40.9% × return on capital 12.4%). The bull case is 1.9 points above, within the tolerance and backed by the new Eastern Province saltern.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Operating profit before tax (normal year)",
+    "bear": "Rs 0.35bn",
+    "base": "Rs 0.45bn",
+    "bull": "Rs 0.55bn"
+   },
+   {
+    "label": "Maintenance capex",
+    "bear": "Rs 0.071bn",
+    "base": "Rs 0.064bn",
+    "bull": "Rs 0.056bn"
+   },
+   {
+    "label": "Growth, years 1–5 / long run",
+    "bear": "2% / 4%",
+    "base": "5% / 5%",
+    "bull": "7% / 6%"
+   },
+   {
+    "label": "Return on new capital",
+    "bear": "12%",
+    "base": "16%",
+    "bull": "20%"
+   },
+   {
+    "label": "WACC / cost of equity",
+    "bear": "15.5% / 15.6%",
+    "base": "14.0% / 14.1%",
+    "bull": "12.5% / 12.6%"
+   },
+   {
+    "label": "EPS to March 2027",
+    "bear": "Rs 1.05",
+    "base": "Rs 1.30",
+    "bull": "Rs 1.55"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "11%",
+    "base": "13%",
+    "bull": "15%"
+   },
+   {
+    "label": "Dividend 2026/27",
+    "bear": "Rs 0.25",
+    "base": "Rs 0.30",
+    "bull": "Rs 0.35"
+   },
+   {
+    "label": "Fixed deposits (per share)",
+    "bear": "Rs 6.18",
+    "base": "Rs 6.18",
+    "bull": "Rs 6.18"
+   },
+   {
+    "label": "Price to NAV",
+    "bear": "0.8x",
+    "base": "1.0x",
+    "bull": "1.3x"
+   }
+  ],
+  "averages": {
+   "bear": 7.28,
+   "base": 10.5,
+   "bull": 16.34
+  },
+  "common": "Bear: imports keep salt prices low and another wet season cuts the harvest. Base: a normal harvest at about the profit of the twelve months before the cyclone loss. Bull: the Eastern Province saltern adds volume and the informal producers who left the market stay out."
+ },
+ "sensitivity": {
+  "title": "Justified price to book, Rs per share",
+  "rowLabel": "Cost of equity",
+  "columnLabel": "Long-run ROE",
+  "rows": [
+   "12.6%",
+   "14.1%",
+   "15.6%"
+  ],
+  "columns": [
+   "11%",
+   "13%",
+   "15%"
+  ],
+  "values": [
+   [
+    9.36,
+    12.47,
+    15.59
+   ],
+   [
+    7.81,
+    10.42,
+    13.02
+   ],
+   [
+    6.71,
+    8.94,
+    11.18
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 1
+  },
+  "note": "Growth 5%, NAV Rs 11.85. Rs 17.90 needs a lasting ROE of about 18% at a 14.1% cost of equity. The company has reached that only in the 2022/23 shortage year."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 200,
+    "maxPrice": 9.1
+   },
+   {
+    "shares": 150,
+    "maxPrice": 8.57
+   },
+   {
+    "shares": 150,
+    "maxPrice": 8.03
+   }
+  ],
+  "averagePrice": 8.62,
+  "totalCost": 4310,
+  "note": "About Rs 4,310 in total, against Rs 8,950 at Rs 17.90.",
+  "realism": "Rs 9.10 needs a fall of about 49%. The share traded at Rs 17.50–21.00 in the September quarter. It was at Rs 8.30–33.00 in 2025/26 and Rs 6.00–8.90 in 2024/25 (annual report, p. 148). So it was below the buy price as recently as early 2025, before the shortage re-rating. It could get back there if profits settle at the H1 2026/27 pace, but not soon unless they do."
+ },
+ "changeMyView": {
+  "higher": [
+   "Profit holds at the September-quarter pace (about Rs 0.40 a quarter) through a normal harvest.",
+   "The Eastern Province saltern starts producing, with its cost and capacity disclosed.",
+   "More of the Rs 1.75bn of deposits is paid out as dividends, or ROE moves above 15% for several years.",
+   "Stocks and receivables fall back, so profit turns into cash."
+  ],
+  "lower": [
+   "Another wet season or cyclone, or more salt stored in the open, uninsured.",
+   "Import windows that push salt prices down further (H1 gross margin already fell to 29.7%).",
+   "More losses or write-downs at Raigam Wayamba Cereals (Rs 110mn written off at company level in 2025/26).",
+   "Rising related-party balances with the Raigam group (receivables of Rs 113mn and trade payables of Rs 200mn at March 2026)."
+  ]
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the Annual Report 2025/26 and the interim report to 30 September 2026, at the CSE close of 30 September 2026. Beta inputs are provisional web-search figures. This is analysis, not personal financial advice."
+ },
+ "management": {
+  "asOf": "2026-12-12",
+  "source": "Annual Report 2025/26: Chairman's message (pp. 22–23), CEO's review (pp. 24–25), financial review (p. 51); progress from the interim to 30 Sep 2026",
+  "takeaway": "Management sees the business as built to absorb climate shocks and plans to grow with a new Eastern Province saltern, but it gives no cost or timing for it, and cash keeps building up in deposits.",
+  "said": [
+   {
+    "text": "The government let salt imports in during May–June 2025. The company imported good-quality salt cheaply, both to supply the market and to build a buffer stock",
+    "ref": "p. 22"
+   },
+   {
+    "text": "Cyclone Ditwah destroyed 4,237 tonnes of salt stored in the open: an uninsured loss of Rs 243mn, plus Rs 57mn of other damage claimed on insurance",
+    "ref": "pp. 22, 140"
+   },
+   {
+    "text": "Group profit after tax still rose from Rs 357mn to Rs 433mn",
+    "ref": "p. 23"
+   },
+   {
+    "text": "Many small and medium salt makers couldn't survive the crisis, which shrank the informal market",
+    "ref": "p. 25"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Keep paying a Rs 0.25 dividend a share",
+    "ref": "p. 25"
+   },
+   {
+    "text": "Add a new saltern in the Eastern Province to widen production",
+    "ref": "p. 25"
+   },
+   {
+    "text": "Move Raigam Wayamba Cereals to Dambulla, next to the distribution hub, to cut costs",
+    "ref": "p. 23"
+   },
+   {
+    "text": "Prepare better for climate shocks so they cost less next time",
+    "ref": "pp. 23–24"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Capital expenditure expected in the next financial year",
+    "amount": "Rs 50mn (group, 2026/27)",
+    "ref": "p. 141"
+   },
+   {
+    "text": "New Eastern Province saltern",
+    "amount": null,
+    "ref": "p. 25"
+   },
+   {
+    "text": "Surplus cash placed in fixed deposits",
+    "amount": "Rs 152mn added in 2025/26 (Rs 1.45bn at March 2026)",
+    "ref": "pp. 51, 135"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Rs 0.25 dividend for 2025/26",
+    "result": "Rs 70.6mn (Rs 0.25 a share) paid in the half to September 2026",
+    "status": "done",
+    "ref": "Interim to 30 Sep 2026, p. 5"
+   },
+   {
+    "promise": "New Eastern Province saltern",
+    "result": "Capex was only Rs 2.5mn in the half to September 2026, so no visible spending yet",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, p. 6"
+   },
+   {
+    "promise": "Capex of Rs 50mn in 2026/27",
+    "result": "Rs 2.5mn spent in the first half",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, p. 6"
+   },
+   {
+    "promise": "Cereals unit moved to Dambulla",
+    "result": "Not reported in the interim",
+    "status": "too-early",
+    "ref": "Annual Report 2025/26, p. 23"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-06-30",
+  "source": "Interim to 30 Sep 2026, notes 3.2–3.4 (pp. 7–8), which print both 30 September and 30 June 2026. Holders who left the top 20 after June can't be named, because the interim shows June figures only for the current top 20.",
+  "takeaway": "The Raigam group controls the company through two companies with 35.83% each (71.66% together), and the Employees' Provident Fund holds 10%. Nothing big moved in the quarter: the only changes were small private holders (one new entrant at no. 20).",
+  "groups": [
+   {
+    "name": "Raigam Distributors (Pvt) Ltd",
+    "pct": 35.83
+   },
+   {
+    "name": "Raigam Marketing Services (Pvt) Ltd",
+    "pct": 35.83
+   },
+   {
+    "name": "Employees' Provident Fund",
+    "pct": 10.0
+   },
+   {
+    "name": "Director (Dr. R. Liyanage)",
+    "pct": 0.33
+   },
+   {
+    "name": "Other public",
+    "pct": 18.02
+   }
+  ],
+  "publicFloat": 28.02,
+  "publicHolders": 5359,
+  "publicHoldersPrev": 5338,
+  "directors": [
+   {
+    "name": "Dr. Ravindranath Liyanage",
+    "shares": 933221
+   },
+   {
+    "name": "Mr. Kishan Rohana Theodore",
+    "shares": 0
+   },
+   {
+    "name": "Mr. G.V.P. Ganaka Amarasinghe",
+    "shares": 0
+   },
+   {
+    "name": "Snr. Prof. S.P.P. Amaratunge",
+    "shares": 0
+   },
+   {
+    "name": "Mr. H. A. S. Samaraweera",
+    "shares": 0
+   },
+   {
+    "name": "Mr. T. Dharmarajah",
+    "shares": 0
+   },
+   {
+    "name": "Mr. W.P. Somarathne",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "RAIGAM DISTRIBUTORS (PVT) LTD",
+    "shares": 101103660,
+    "pct": 35.83,
+    "change": 0
+   },
+   {
+    "name": "RAIGAM MARKETING SERVICES (PVT) LTD",
+    "shares": 101103660,
+    "pct": 35.83,
+    "change": 0
+   },
+   {
+    "name": "EMPLOYEE'S PROVIDENT FUND",
+    "shares": 28220732,
+    "pct": 10.0,
+    "change": 0,
+    "note": "Was 37,396,665 (13.25%) at March 2025: sold 9.2m shares in 2025/26"
+   },
+   {
+    "name": "TRANZ DOMINION,L.L.C.",
+    "shares": 3725000,
+    "pct": 1.32,
+    "change": 0
+   },
+   {
+    "name": "MRS. HEWA FONSEKAGE DINESHA CHATHURANGI FONSEKA",
+    "shares": 1619850,
+    "pct": 0.57,
+    "change": 0
+   },
+   {
+    "name": "MR. WICKRAMA ARACHCHI APPUHAMILAGE THAMASH MADUSHAN JAYAWICKRAMA",
+    "shares": 1115442,
+    "pct": 0.4,
+    "change": 0
+   },
+   {
+    "name": "MR. MAHAMARAKKALAGE SHEHAN INDIKA STEMBO",
+    "shares": 1041453,
+    "pct": 0.37,
+    "change": -42720
+   },
+   {
+    "name": "MERCHANT BANK OF SRI LANKA & FINANCE PLC/NUTRI PLUS (PVT) LTD",
+    "shares": 933413,
+    "pct": 0.33,
+    "change": 0
+   },
+   {
+    "name": "DR. RAVINDRANATH LIYANAGE",
+    "shares": 933221,
+    "pct": 0.33,
+    "change": 0,
+    "note": "Director"
+   },
+   {
+    "name": "MR. RAVINDRA RAJ WEERAWARDENA",
+    "shares": 747100,
+    "pct": 0.26,
+    "change": 0
+   },
+   {
+    "name": "MR. HIRAN ARJUNA SUREN MADANAYAKE",
+    "shares": 520000,
+    "pct": 0.18,
+    "change": 0
+   },
+   {
+    "name": "MR. SURESH HASHANTHA GREGORY PERERA",
+    "shares": 477679,
+    "pct": 0.17,
+    "change": 0
+   },
+   {
+    "name": "MRS. KEKANADURE VIDANA ARACHCHIGE JANANI CHAMODYA WIJENAYAKE",
+    "shares": 409056,
+    "pct": 0.14,
+    "change": 0
+   },
+   {
+    "name": "DR. ATHUGODAGE ARUNA MAHESH DHARMADASA",
+    "shares": 401448,
+    "pct": 0.14,
+    "change": 0
+   },
+   {
+    "name": "SEYLAN BANK PLC/PADMESH SAJJEEWA WEERASEKERA",
+    "shares": 397500,
+    "pct": 0.14,
+    "change": 0
+   },
+   {
+    "name": "MR. GIHAN WICKREMASINGHE",
+    "shares": 388266,
+    "pct": 0.14,
+    "change": 0
+   },
+   {
+    "name": "SENKADAGALA FINANCE PLC/L.A.J.F.MORAIS",
+    "shares": 386000,
+    "pct": 0.14,
+    "change": 49947
+   },
+   {
+    "name": "COMMERCIAL BANK OF CEYLON PLC/R.H.P. JANADHEERA",
+    "shares": 371313,
+    "pct": 0.13,
+    "change": 0
+   },
+   {
+    "name": "MR. WEDIKKARA GEDARA CHTHURANGA THUSHARA JAYASENA",
+    "shares": 370733,
+    "pct": 0.13,
+    "change": 0
+   },
+   {
+    "name": "MR. RANGALLA GEDARA DAMITHA SACHITH RANGALLA",
+    "shares": 347230,
+    "pct": 0.12,
+    "change": null,
+    "new": true
+   }
+  ],
+  "gone": []
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 15.6,
+   "base": 14.1,
+   "bull": 12.6
+  },
+  "wacc": {
+   "bear": 15.5,
+   "base": 14.0,
+   "bull": 12.5
+  },
+  "debtWeight": 2.1,
+  "shares": 282.207,
+  "netDebt": 0.109,
+  "dcf": {
+   "years": 5,
+   "bear": {
+    "start": 0.269,
+    "nopat": 0.269,
+    "growth": 2,
+    "longRun": 4,
+    "roc": 12,
+    "maintenance": 0.071
+   },
+   "base": {
+    "start": 0.353,
+    "nopat": 0.346,
+    "growth": 5,
+    "longRun": 5,
+    "roc": 16,
+    "maintenance": 0.064
+   },
+   "bull": {
+    "start": 0.438,
+    "nopat": 0.423,
+    "growth": 7,
+    "longRun": 6,
+    "roc": 20,
+    "maintenance": 0.056
+   },
+   "addOn": {
+    "bear": 6.184,
+    "base": 6.184,
+    "bull": 6.184
+   },
+   "addOnNote": "Fixed deposits (held-to-maturity financial assets) of Rs 1.75bn at 30 September 2026, at book in all three cases: about Rs 6.18 a share. They are kept out of net debt and out of the operating business, and their interest is not in the DCF's operating profit.",
+   "basis": {
+    "start": "valuationInputs: Maintenance capex basis",
+    "nopat": "valuationInputs: Normalised operating profit",
+    "growth": "valuationInputs: Growth",
+    "roc": "valuationInputs: Return on new capital",
+    "maintenance": "valuationInputs: Maintenance capex basis",
+    "addOn": "valuationInputs: Fixed deposits per share"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": 1.05,
+    "roe": 11,
+    "longRun": 4
+   },
+   "base": {
+    "eps": 1.3,
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "eps": 1.55,
+    "roe": 15,
+    "longRun": 6
+   },
+   "basis": {
+    "eps": "valuationInputs: EPS to March 2027",
+    "roe": "valuationInputs: Long-run ROE"
+   }
+  },
+  "pb": {
+   "book": 11.85,
+   "bear": {
+    "roe": 11,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 15,
+    "longRun": 6
+   },
+   "basis": {
+    "roe": "valuationInputs: Long-run ROE"
+   }
+  },
+  "ri": {
+   "years": 10,
+   "book": 11.85,
+   "payout": 20,
+   "roeStart": 11,
+   "bear": {
+    "roe": 11,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 15,
+    "longRun": 6
+   },
+   "basis": {
+    "payout": "valuationInputs: Payout (residual income)",
+    "roeStart": "valuationInputs: Long-run ROE",
+    "roe": "valuationInputs: Long-run ROE"
+   }
+  },
+  "ddm": {
+   "years": 5,
+   "bear": {
+    "dividend": 0.25,
+    "growth": 2,
+    "longRun": 4,
+    "eps": 1.05,
+    "roe": 11
+   },
+   "base": {
+    "dividend": 0.3,
+    "growth": 5,
+    "longRun": 5,
+    "eps": 1.3,
+    "roe": 13
+   },
+   "bull": {
+    "dividend": 0.35,
+    "growth": 7,
+    "longRun": 6,
+    "eps": 1.55,
+    "roe": 15
+   },
+   "basis": {
+    "dividend": "valuationInputs: Dividend for 2026/27",
+    "eps": "valuationInputs: EPS to March 2027",
+    "roe": "valuationInputs: Long-run ROE"
+   }
+  },
+  "derive": {
+   "shares": "latest.sharesOutstanding",
+   "netDebt": "latest.netDebt",
+   "pb.book": "latest.navPerShare",
+   "ri.book": "latest.navPerShare",
+   "dcf.bear.nopat": {
+    "calc": "0.35 * (1 - annual.taxRate / 100)",
+    "basis": "valuationInputs: Normalised operating profit"
+   },
+   "dcf.base.nopat": {
+    "calc": "0.45 * (1 - annual.taxRate / 100)",
+    "basis": "valuationInputs: Normalised operating profit"
+   },
+   "dcf.bull.nopat": {
+    "calc": "0.55 * (1 - annual.taxRate / 100)",
+    "basis": "valuationInputs: Normalised operating profit"
+   },
+   "dcf.bear.maintenance": "maintenance.bear",
+   "dcf.base.maintenance": "maintenance.base",
+   "dcf.bull.maintenance": "maintenance.bull",
+   "dcf.bear.start": "nopat + annual.depreciation - maintenance",
+   "dcf.base.start": "nopat + annual.depreciation - maintenance",
+   "dcf.bull.start": "nopat + annual.depreciation - maintenance",
+   "dcf.addOn.bear": {
+    "calc": "latest.fixedDeposits * 1000 / latest.sharesOutstanding",
+    "basis": "valuationInputs: Fixed deposits per share"
+   },
+   "dcf.addOn.base": {
+    "calc": "latest.fixedDeposits * 1000 / latest.sharesOutstanding",
+    "basis": "valuationInputs: Fixed deposits per share"
+   },
+   "dcf.addOn.bull": {
+    "calc": "latest.fixedDeposits * 1000 / latest.sharesOutstanding",
+    "basis": "valuationInputs: Fixed deposits per share"
+   }
+  }
+ },
+ "fullText": "RAIGAM WAYAMBA SALTERNS PLC (RWSL.N0000): long-term valuation, 2026-12-12 (first analysis)\n\nSUMMARY\nRaigam Wayamba Salterns makes salt at Palavi near Puttalam and at Hambantota and sells it under the Raigam brand. Two Raigam group companies own 71.66% of it, and the Employees' Provident Fund owns 10%. It has almost no debt and Rs 1.75bn of fixed deposits, about Rs 6.18 a share. The last two years were unusual. In a national salt shortage it imported salt and sold it at high prices. Then Cyclone Ditwah destroyed Rs 258mn of stored salt. Once imports refilled the market, profit for the half to September 2026 fell by half. At Rs 17.90 (CSE close on 30 September 2026), the share is 1.51x NAV and 18.6x trailing earnings (about 10.8x before the cyclone loss). Six methods put fair value at about Rs 10.70. I'd buy at up to Rs 9.10 and treat Rs 8.03 or less as a strong buy. It passes 2 of the 4 business tests: debt and steady profit pass; return on equity and cash conversion fail. Category 3: avoid for now.\n\nTHE FIGURES\n- 2025/26 (audited): revenue Rs 2.98bn (+17%), gross profit Rs 1.05bn (35.1% margin), operating profit Rs 469mn after a Rs 258mn cyclone write-off, finance income Rs 120mn, profit Rs 433mn (+21%), EPS Rs 1.53, dividend Rs 0.25.\n- Half to September 2026 (unaudited): revenue Rs 1.05bn (−25%), gross margin 29.7% (39.6%), operating profit Rs 163mn (−58%), profit Rs 172mn (−49%), EPS Rs 0.61 (Rs 1.18). The September quarter alone earned EPS Rs 0.39, against Rs 0.42 a year earlier.\n- Balance sheet at September 2026: equity Rs 3.34bn (NAV Rs 11.85), fixed deposits Rs 1.75bn, cash Rs 0.11bn, overdraft and leases Rs 0.22bn. Salt and other stocks Rs 489mn; receivables Rs 908mn.\n- Cash: operating cash Rs 7mn in 2024/25, Rs 213mn in 2025/26 and Rs 150mn in the half to September 2026. Capex is small: Rs 27mn of PPE in 2025/26 and Rs 2.5mn in the half.\n- Ten years: revenue grew from Rs 0.78bn (2016/17) to Rs 2.98bn, and EPS from Rs 0.39 to Rs 1.53. The jumps came in shortage years (2022/23 EPS Rs 1.63, then Rs 0.93).\n\nBUSINESS TESTS (2 of 4: weak)\n- Return on equity: fails. 11.0%, 12.4% and 13.4% for 2023/24–2025/26 (company figures); 8.4% for the twelve months to September 2026. The deposits hold it down.\n- Debt: passes. Net debt is Rs 0.11bn against equity of Rs 3.34bn (0.03x), and with the deposits counted the company has net cash.\n- Steady profit: passes, with a caution. There was a profit every year for ten years, but it swings with the weather and salt supply.\n- Profit into cash: fails. Over 2024/25, 2025/26 and the half to September 2026, operating cash was Rs 0.37bn against Rs 0.96bn of profit. First receivables, then salt stocks, soaked it up.\nHealth checks: Piotroski 5/9 (amber: cash, debt, liquidity and asset turnover weakened in 2025/26), Altman Z″ 9.8 (safe), Beneish −2.13 (amber: asset quality and accruals, which reflect the stock build-up rather than any sign of manipulation).\n\nREQUIRED RETURN\nBeta 0.57: Damodaran's Food Processing unlevered beta of 0.56, relevered for almost no debt. This is a provisional web-search stand-in, as his emerging-markets file couldn't be opened, and no reliable local beta was found. Cost of equity = 8.24% + 0.57 × (4.2% + 6.08%) = 14.1% (bear 15.6%, bull 12.6%). WACC 14.0%, because debt is only 2% of value.\n\nVALUATION (Rs a share: bear / base / bull → weighted)\n- Whole-company DCF + fixed deposits: 11.66 / 15.92 / 24.22 → 16.30. The salt business is worth 5.48 / 9.74 / 18.04 on normal-year operating profit of Rs 0.35 / 0.45 / 0.55bn, and the deposits add Rs 6.18. 76% of the bull value comes after year 5.\n- P/E: 5.76 / 8.79 / 14.09 → 8.94. EPS Rs 1.05 / 1.30 / 1.55 at justified P/Es of 5.5 / 6.8 / 9.1x.\n- Justified price to book: 7.15 / 10.42 / 16.16 → 10.59.\n- Residual income: 5.64 / 9.10 / 15.94 → 9.43.\n- Dividend model: 4.00 / 6.92 / 12.22 → 7.10. This is low because only about 16% of profit is paid out.\n- Price to NAV (history, by hand): 9.48 / 11.85 / 15.41 → 11.85.\nFair value Rs 10.70 (0.90x NAV); buy Rs 9.10 (−15%); strong buy Rs 8.03 (−25%).\nGrowth check: assumed 2% / 5% / 7%; supported 5.1% (reinvestment rate 40.9% × return on capital 12.4%). The bull case is 1.9 points above, within the 2-point tolerance, and backed by the new saltern.\nEarnings run-rate: trailing twelve-month EPS is Rs 0.96 and the latest quarter × 4 is Rs 1.56. Base EPS of Rs 1.30 is 16.7% below that, because the September quarter is the harvest-and-selling peak (the June quarter earned Rs 0.22) and prices are falling after the imports.\n\nWHY THE PRICE IS ABOVE FAIR VALUE\nThe share was at 0.8x NAV from 2021/22 to 2024/25. It re-rated to 1.7x during the 2025 salt shortage, when the company could import and sell at high margins. Those margins are now going: H1 gross margin is 29.7%, against 39.6% a year earlier. At Rs 17.90 the market is pricing either a lasting ROE of about 18% or the deposits being paid out. The company has reached that ROE only in shortage years, and it pays out only Rs 0.25 a share.\n\nMANAGEMENT AND PLANS\nThe Chairman and CEO present 2025/26 as proof that the business can absorb climate shocks. They plan to keep the Rs 0.25 dividend, add a saltern in the Eastern Province, and move the loss-making cereals unit (Rs 110mn written off at company level) to Dambulla. They give no cost or timing for the saltern. Expected group capex for 2026/27 is only Rs 50mn, and Rs 2.5mn was spent in the first half.\n\nSHAREHOLDERS\nRaigam Distributors and Raigam Marketing Services hold 35.83% each, and the EPF holds 10.00% (down from 13.25% in March 2025). The public float is 28.02% across 5,359 holders. There were no material moves in the September quarter.\n\nBUY PLAN (500 shares)\n200 at up to Rs 9.10, 150 at up to Rs 8.57 and 150 at up to Rs 8.03: on average about Rs 8.62, or Rs 4,310 in total. That needs a fall of about 49% from Rs 17.90. The share traded at Rs 17.50–21.00 in the September quarter, and at Rs 6.00–8.90 in 2024/25. It's possible if profits settle at the current pace and the market goes back to valuing the share near book, but it's not likely soon.\n\nWHAT WOULD CHANGE THE VIEW\nHigher: profit holding at about Rs 0.40 a quarter through a normal season; the Eastern saltern running, with its cost disclosed; more of the deposits paid out; stocks and receivables coming down.\nLower: another wet season or cyclone; further import windows; more losses at the cereals unit; rising related-party balances with the Raigam group.\n\nWHAT'S UNCERTAIN\nThe price is the 30 September 2026 close, because the CSE couldn't be reached from this run; the site's next build uses the latest close. The beta is a provisional stand-in. Normal-year profit is a judgement, because the last three years were shaped by shortages and a cyclone. The interim doesn't split the overdraft from the current part of the lease liability. Holders who dropped out of the top 20 since June can't be named."
+}
