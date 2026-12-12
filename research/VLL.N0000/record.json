@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "VLL.N0000",
   "localFolder": null,
-  "updated": "2026-12-04",
+  "updated": "2026-12-12",
   "reportsRead": [
     {
       "file": "reports/VLL.N0000/2026-08-28_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-12-04",
-      "note": "Page numbers are the printed ones (PDF page minus 2). FY2022-FY2024 figures from its ten-year summary. Re-read in full on 2026-11-18 and again on 2026-12-04 (/redo VLL.N0000 full: record rebuilt to report figures only)."
+      "readOn": "2026-12-12",
+      "note": "Page numbers are the printed ones (PDF page minus 2). FY2022-FY2024 figures from its ten-year summary. Re-read in full on 2026-11-18 and again on 2026-12-04 (/redo VLL.N0000 full: record rebuilt to report figures only). Re-read again on 2026-12-12 (/redo VLL.N0000 full): statements checked against the record, no corrections."
     },
     {
       "file": "reports/VLL.N0000/2026-11-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-12-04",
-      "note": "Re-read in full on 2026-11-18 for /redo VLL.N0000 full (management, shareholders, figure check). Re-read in full on 2026-11-18 and again on 2026-12-04 (/redo VLL.N0000 full: record rebuilt to report figures only)."
+      "readOn": "2026-12-12",
+      "note": "Re-read in full on 2026-11-18 for /redo VLL.N0000 full (management, shareholders, figure check). Re-read in full on 2026-11-18 and again on 2026-12-04 (/redo VLL.N0000 full: record rebuilt to report figures only). Re-read again on 2026-12-12 (/redo VLL.N0000 full): statements checked against the record, no corrections."
     }
   ],
   "periods": [
@@ -1605,7 +1605,7 @@
       "name": "Beta",
       "value": "0.70 (provisional)",
       "since": "2026-11-17",
-      "reason": "8 steps, 17 Nov 2026. (1) Business: one business in effect, renewable power generation (Uganda hydro, Sri Lankan mini-hydro, solar, dendro) sold under long-term contracts to the national grid operators; engineering and plantation are small. So one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) couldn't be opened from this run. Stand-in from a web-search extract of his global table (January 2026): Green & Renewable Energy unlevered, cash-corrected 0.57 (258 firms); Power is 0.46. The renewable figure is used. (3) Relevered with net debt Rs 6.85bn (30 Sep 2026) / market value Rs 22.79bn (955.8mn voting at Rs 22.10 + 82.1mn non-voting at Rs 20.30, 30 Sep 2026) = 0.30 and 25% tax: 0.57 x (1 + 0.75 x 0.30) = 0.70. (4) Local 5-year betas: only one found, StockAnalysis 0.28 (5Y, web-search extract); Simply Wall St shows 0.27 for the non-voting share (period not shown); TradingView 0.30 is a 1-year beta and is ignored. Fewer than 3 sources, so step 4 can't be completed; the share also trades thinly. (5) Higher of 0.70 and 0.28 = 0.70. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's emerging-markets file and three verified local 5-year betas. Uganda's own country risk isn't added, although about two-thirds of profit comes from there. 18 Nov 2026 (/redo full): Damodaran's site was blocked from this run as well; inputs unchanged. Relevered at Rs 22.00 (CSE close 18 Nov 2026): net debt 6.85 / market value about 22.6bn = 0.30, still 0.70. 4 Dec 2026 (/redo full): Damodaran's site still blocked from this run (HTTP 403); inputs unchanged. Relevered at Rs 21.60 voting / Rs 18.90 non-voting (CSE close 4 Dec 2026): net debt 6.85 / market value about Rs 22.2bn = 0.31, still 0.70."
+      "reason": "8 steps, 17 Nov 2026. (1) Business: one business in effect, renewable power generation (Uganda hydro, Sri Lankan mini-hydro, solar, dendro) sold under long-term contracts to the national grid operators; engineering and plantation are small. So one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) couldn't be opened from this run. Stand-in from a web-search extract of his global table (January 2026): Green & Renewable Energy unlevered, cash-corrected 0.57 (258 firms); Power is 0.46. The renewable figure is used. (3) Relevered with net debt Rs 6.85bn (30 Sep 2026) / market value Rs 22.79bn (955.8mn voting at Rs 22.10 + 82.1mn non-voting at Rs 20.30, 30 Sep 2026) = 0.30 and 25% tax: 0.57 x (1 + 0.75 x 0.30) = 0.70. (4) Local 5-year betas: only one found, StockAnalysis 0.28 (5Y, web-search extract); Simply Wall St shows 0.27 for the non-voting share (period not shown); TradingView 0.30 is a 1-year beta and is ignored. Fewer than 3 sources, so step 4 can't be completed; the share also trades thinly. (5) Higher of 0.70 and 0.28 = 0.70. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's emerging-markets file and three verified local 5-year betas. Uganda's own country risk isn't added, although about two-thirds of profit comes from there. 18 Nov 2026 (/redo full): Damodaran's site was blocked from this run as well; inputs unchanged. Relevered at Rs 22.00 (CSE close 18 Nov 2026): net debt 6.85 / market value about 22.6bn = 0.30, still 0.70. 4 Dec 2026 (/redo full): Damodaran's site still blocked from this run (HTTP 403); inputs unchanged. Relevered at Rs 21.60 voting / Rs 18.90 non-voting (CSE close 4 Dec 2026): net debt 6.85 / market value about Rs 22.2bn = 0.31, still 0.70. 12 Dec 2026: Damodaran's site still blocked from this run (HTTP 403), so the beta stays provisional."
     },
     {
       "name": "Cost of equity",
@@ -1768,6 +1768,16 @@
       "strongBuyPrice": 6.97,
       "priceAtTime": 21.6,
       "archive": "research/VLL.N0000/history/2026-11-18.json"
+    },
+    {
+      "date": "2026-12-12",
+      "basedOn": "Annual Report 2025/26 and interim to 30 Sep 2026 (CSE downloads, re-read)",
+      "summary": "Requested from Telegram (/redo VLL.N0000 full). Rebuilt from the same two reports already read on 4 December. The balance sheet, income statement, cash flow, changes in equity, JV note and shareholder notes were checked line by line against the record: no corrections and no restatements, and derived.py and scores.py find nothing new missing beyond the two known gaps (owners' equity at 30 Sep 2025 isn't printed as one line; interims print no operating profit line, only 'Operating Profit Before Working Capital Changes' in the cash flow, which is a different measure). Price Rs 21.60 CSE close 11 Dec 2026 (unchanged; non-voting Rs 19.40, was 18.90). Market inputs unchanged (bond 12.24%), so cost of equity 15.4% and WACC 13.5% are unchanged; all valuationInputs kept and scripts/valuation.py reproduces every method exactly. Beta still provisional 0.70 (Damodaran's site blocked, HTTP 403). Business tests 4 of 4: category 2, watch list (unchanged). Fair value Rs 9.29 → 9.29, buy Rs 7.89 → 7.89, strong buy Rs 6.97 → 6.97. Still not found in the reports: the source of Rs 245mn of H1 non-cash other income (goodwill also fell Rs 30mn on a Rs 30mn impairment), Muvumbe's contract term, whether Ranna is connected (listed 'under construction' in the annual report).",
+      "fairValue": 9.29,
+      "buyPrice": 7.89,
+      "strongBuyPrice": 6.97,
+      "priceAtTime": 21.6,
+      "archive": "research/VLL.N0000/history/2026-12-04.json"
     }
   ]
 }
