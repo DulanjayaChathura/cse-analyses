@@ -79,5 +79,54 @@ class OperatingProfitFromProfitBeforeDepreciation(unittest.TestCase):
         self.assertEqual(fy["operatingProfit"]["source"], "test")
 
 
+def usd(v, fx):
+    return {"value": v, "unit": "USD mn", "fx": fx, "source": "test"}
+
+
+def dollar_record():
+    fy = period("FY 2026", "2026-03-31", 12, "annual", fxRateAverage=309.05, fxRateClosing=318.6, profitBeforeTax=1.0)
+    fy["figures"]["fxRateAverage"]["unit"] = fy["figures"]["fxRateClosing"]["unit"] = "Rs"
+    fy["figures"]["operatingCashFlow"] = usd(4.211462, "average")
+    fy["figures"]["cash"] = usd(6.382702, "closing")
+    fy["figures"]["interestPaid"] = dict(usd(2.794388, "average"), section="operating")
+    return {"schemaVersion": 1, "ticker": "TEST.N0000", "periods": [fy]}
+
+
+class DollarFigures(unittest.TestCase):
+    """Companies reporting in US dollars: dollar-only lines are converted at the period's printed rates."""
+
+    def test_flow_at_the_average_rate(self):
+        rec = derived.Record(dollar_record())
+        self.assertAlmostEqual(rec.get(rec.annual(), "operatingCashFlow"), 4.211462 * 309.05 / 1000)
+
+    def test_balance_at_the_closing_rate(self):
+        rec = derived.Record(dollar_record())
+        self.assertAlmostEqual(rec.get(rec.annual(), "cash"), 6.382702 * 318.6 / 1000)
+
+    def test_no_printed_rate_counts_as_missing(self):
+        r = dollar_record()
+        del r["periods"][0]["figures"]["fxRateClosing"]
+        rec = derived.Record(r)
+        self.assertIsNone(rec.get(rec.annual(), "cash"))
+
+    def test_unknown_fx_kind_counts_as_missing(self):
+        r = dollar_record()
+        r["periods"][0]["figures"]["cash"]["fx"] = "spot"
+        rec = derived.Record(r)
+        self.assertIsNone(rec.get(rec.annual(), "cash"))
+
+    def test_augment_gives_rupees_and_keeps_the_section(self):
+        out = derived.augment(dollar_record())
+        f = out["periods"][0]["figures"]["interestPaid"]
+        self.assertEqual(f["unit"], "Rs bn")
+        self.assertEqual(f["section"], "operating")
+        self.assertAlmostEqual(f["value"], 2.794388 * 309.05 / 1000, places=5)
+        self.assertIn("derived.py", f["source"])
+
+    def test_rupee_figures_unchanged(self):
+        rec = derived.Record(dollar_record())
+        self.assertAlmostEqual(rec.get(rec.annual(), "profitBeforeTax"), 1.0)
+
+
 if __name__ == "__main__":
     unittest.main()

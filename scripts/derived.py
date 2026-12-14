@@ -6,6 +6,8 @@ cash before interest, the maintenance capex range) is calculated here, from one 
 so a worked-out number is never typed, copied or left stale.
 
 Definitions (amounts in Rs bn unless the figure is per share or %):
+  USD mn figures     = value × the period's printed fxRateAverage ("fx": "average") or
+                       fxRateClosing ("fx": "closing") ÷ 1000, for companies reporting in dollars
   capexPaid          = purchasePPE + purchaseIntangibles (when the record has the two lines)
                        + purchaseBiological (plantations' field development, when printed)
   netDebt            = borrowings + leaseLiabilities − cash                         (CLAUDE.md)
@@ -57,12 +59,24 @@ class Missing(Exception):
     pass
 
 
-def _num(f, per_share=False):
-    """A figure's value in Rs bn (or as reported for per-share and % figures); None if not reported."""
+FX_RATES = {"average": "fxRateAverage", "closing": "fxRateClosing"}
+
+
+def _num(f, per_share=False, figs=None):
+    """A figure's value in Rs bn (or as reported for per-share and % figures); None if not reported.
+
+    Companies whose financial statements are in US dollars (e.g. Hayleys Fabric) print some lines
+    only in dollars (the cash flow statement). Such a figure is stored as printed, in "USD mn", with
+    "fx": "average" (flows) or "closing" (balances), and converted here at the rate the same period
+    prints for its own rupee translation (fxRateAverage / fxRateClosing, Rs per USD; LKAS 21).
+    Without that printed rate it counts as not reported."""
     if not isinstance(f, dict) or not isinstance(f.get("value"), (int, float)):
         return None
     unit = (f.get("unit") or "").strip().lower()
     v = float(f["value"])
+    if unit == "usd mn":
+        rate = _num((figs or {}).get(FX_RATES.get(f.get("fx"), ""))) if f.get("fx") in FX_RATES else None
+        return v * rate / 1000 if rate else None
     if unit in ("rs mn", "mn"):
         return v / 1000
     if unit in ("rs '000", "rs 000", "rs thousand"):
@@ -82,7 +96,8 @@ class Record:
 
     # ---- reported figures and the per-period definitions ----
     def raw(self, p, key):
-        return _num((p.get("figures") or {}).get(key))
+        figs = p.get("figures") or {}
+        return _num(figs.get(key), figs=figs)
 
     def section(self, p, key):
         return ((p.get("figures") or {}).get(key) or {}).get("section")
@@ -278,6 +293,11 @@ def augment(record):
     rec = Record(out)
     for p in rec.periods:
         figs = p.setdefault("figures", {})
+        for key, f in list(figs.items()):     # dollar lines, in rupees for code that reads Rs bn
+            if isinstance(f, dict) and (f.get("unit") or "").strip().lower() == "usd mn":
+                v = rec.raw(p, key)
+                figs[key] = dict(f, value=None if v is None else round(v, 6), unit="Rs bn",
+                                 source=f"{f.get('source')}; derived.py (USD {f.get('value')}mn at the {f.get('fx')} rate)")
         if "operatingProfit" not in figs:
             v = rec.get(p, "operatingProfit")
             if v is not None:

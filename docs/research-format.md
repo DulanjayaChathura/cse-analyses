@@ -22,6 +22,7 @@ The research record keeps everything worth carrying forward between analyses, so
 - **Lines, not totals or ratios:** `purchasePPE` and `purchaseIntangibles` (not `capexPaid`; a plantation's field development on bearer plants goes in `purchaseBiological`), `incomeTax` and `profitBeforeTax` (not `taxRate`), `borrowings`, `leaseLiabilities` and `cash` (not `netDebt`), `leasePrincipal`, `netProfitOwners` (profit attributable to owners), `totalEquity` (owners') at every period end the report prints, including the comparative column's (the statement of changes in equity gives it).
 - Ratios the company itself prints (its `roe`, `grossMarginPct`, `ebitda`) may be kept for reference, but the code uses its own definitions.
 - `python scripts/derived.py <CODE>` lists every derived figure and what's missing.
+- **Companies that report in US dollars** (e.g. Hayleys Fabric): store the rupee translation the report prints (income statement and balance sheet) in rupees. A line printed only in dollars (usually the cash flow statement) is stored as printed with `"unit": "USD mn"` and `"fx": "average"` (flows) or `"closing"` (balances), and the period stores the rates the report uses for its translation as `fxRateAverage` and `fxRateClosing` (Rs per USD). `scripts/derived.py` converts them; without the printed rate the figure counts as missing.
 
 ## Standard figure names
 
