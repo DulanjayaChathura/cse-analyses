@@ -1433,20 +1433,20 @@
  "valuationInputs": [
   {
    "name": "Beta",
-   "value": "1.06 (provisional)",
+   "value": "0.98 (provisional)",
    "since": "2026-12-14",
-   "reason": "8 steps, 14 Dec 2026. (1) Business: one business, weft-knitted fabric made in Sri Lanka for export apparel makers (Hayleys Fabric PLC and its subsidiary South Asia Textiles; Annual Report 2025/26, pp. 11, 315), so one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) can't be opened from this run; stand-in: his global Apparel (which includes textiles) unlevered, cash-corrected beta 0.71 (January 2026, web-search extract), as used for SPEN and HAYL on this site. (3) Relevered with net debt Rs 8.686bn at 30 Sep 2026 (borrowings Rs 11.688bn + leases Rs 0.068bn − cash Rs 3.070bn; Interim to 30 Sep 2026, p. 10) ÷ market value Rs 10.761bn (415.48mn shares × Rs 25.90, close 30 Sep 2026, Interim p. 3) = 0.807, at the 2025/26 effective tax rate of 38.6% (Rs 0.403bn on Rs 1.045bn, p. 341): 0.71 × (1 + 0.614 × 0.807) = 1.06. (4) No local 5-year beta found by web search; quoted betas found are undated or 1-year, so ignored. (5) 1.06 used. (6) Within 0.3–2. (7)–(8) scripts/reinvestment.py and the Required return tile."
+   "reason": "8 steps, 14 Dec 2026. (1) Business: one business, weft-knitted fabric made in Sri Lanka for export apparel makers (Hayleys Fabric PLC and its subsidiary South Asia Textiles; Annual Report 2025/26, pp. 11, 315), so one sector beta. (2) Damodaran's emerging-markets dataset (betaEmerg) can't be opened from this run; stand-in: his global Apparel (which includes textiles) unlevered, cash-corrected beta 0.71 (January 2026, web-search extract), as used for SPEN and HAYL on this site. (3) Relevered with net debt Rs 8.686bn at 30 Sep 2026 (borrowings Rs 11.688bn + leases Rs 0.068bn − cash Rs 3.070bn; Interim to 30 Sep 2026, p. 10) ÷ market value Rs 13.960bn (415.48mn shares × Rs 33.60, CSE close 14 Dec 2026) = 0.622, at the 2025/26 effective tax rate of 38.6% (Rs 0.403bn on Rs 1.045bn, p. 341): 0.71 × (1 + 0.614 × 0.622) = 0.98. (4) No local 5-year beta found by web search; quoted betas found are undated or 1-year, so ignored. (5) 0.98 used. (6) Within 0.3–2. (7)–(8) scripts/reinvestment.py and the Required return tile."
   },
   {
    "name": "Cost of equity",
-   "value": "Bear 20.6% / Base 19.1% / Bull 17.6%",
-   "reason": "From scripts/reinvestment.py on 14 Dec 2026: 8.24% + 1.06 × (4.2% + 6.08%) = 19.1%; ±1.5 points.",
+   "value": "Bear 19.8% / Base 18.3% / Bull 16.8%",
+   "reason": "From scripts/reinvestment.py on 14 Dec 2026: 8.24% + 0.98 × (4.2% + 6.08%) = 18.3%; ±1.5 points.",
    "since": "2026-12-14"
   },
   {
    "name": "WACC",
-   "value": "Bear 13.5% / Base 12.6% / Bull 11.8%",
-   "reason": "From scripts/reinvestment.py at Rs 25.90 (market value Rs 10.76bn; close 30 Sep 2026, Interim p. 3): debt weight 44.7% (net debt Rs 8.686bn at 30 Sep 2026), cost of debt 7.52% (interest paid USD 2.794mn ÷ average borrowings and leases, FY 2026; low because about two-thirds of borrowings are in dollars at SOFR-linked rates, note 14), tax 38.6%. Used only for the DCF, which isn't averaged.",
+   "value": "Bear 14.0% / Base 13.1% / Bull 12.1%",
+   "reason": "From scripts/reinvestment.py at Rs 33.60 (market value Rs 13.96bn; CSE close 14 Dec 2026): debt weight 38.4% (net debt Rs 8.686bn at 30 Sep 2026), cost of debt 7.52% (interest paid USD 2.794mn ÷ average borrowings and leases, FY 2026; low because about two-thirds of borrowings are in dollars at SOFR-linked rates, note 14), tax 38.6%. Used only for the DCF, which isn't averaged.",
    "since": "2026-12-14"
   },
   {
@@ -1458,7 +1458,7 @@
   {
    "name": "Methods used",
    "value": "P/E, justified P/B, residual income, dividend model; NAV for reference; DCF shown but not averaged",
-   "reason": "Cyclical textile business at a trough with net debt 0.65× equity: the whole-company DCF on twelve-month cash (start Rs 0.886bn = cash before interest Rs 2.211bn − depreciation Rs 1.325bn; growth 1/4/7%, ROC 8/11/14%) gives Rs −9.70 / −7.91 / 2.81, firm value below net debt; not a steady cash generator (CLAUDE.md: DCF for steady cash generators).",
+   "reason": "Cyclical textile business at a trough with net debt 0.65× equity: the whole-company DCF on twelve-month cash (start Rs 0.886bn = cash before interest Rs 2.211bn − depreciation Rs 1.325bn; growth 1/4/7%, ROC 8/11/14%) gives Rs −10.11 / −8.66 / 1.60 (WACC 14.0 / 13.1 / 12.1%), firm value below net debt; not a steady cash generator (CLAUDE.md: DCF for steady cash generators).",
    "since": "2026-12-14"
   },
   {
@@ -1528,11 +1528,11 @@
   {
    "date": "2026-12-14",
    "basedOn": "H1 FY2027 (to Sep 2026)",
-   "summary": "Requested from Telegram (/add MGT.N0000). First analysis from the CSE copies of the 2025/26 annual report and the June and September 2026 interims. The company reports in US dollars: income statement and balance sheet lines stored from its own rupee translation; cash-flow lines (printed only in dollars) stored in USD with the printed average and closing rates, converted by scripts/derived.py (new USD support). Methods: P/E, justified P/B, residual income, dividend model (DCF shown, not averaged: firm value below net debt at the trough). Business tests 3 of 4 (returns fail): category 2, watch list. Not found: Rs EPS and balance sheet for FY2022–FY2024 (dollar ten-year summary only, no rupee rate), so Piotroski can't be scored; R&D not disclosed; growth capex not costed. Price is the 30 Sep 2026 close (CSE site not reachable from this run).",
-   "fairValue": 13.06,
-   "buyPrice": 11.1,
-   "strongBuyPrice": 9.8,
-   "priceAtTime": 25.9,
+   "summary": "Requested from Telegram (/add MGT.N0000). First analysis from the CSE copies of the 2025/26 annual report and the June and September 2026 interims. The company reports in US dollars: income statement and balance sheet lines stored from its own rupee translation; cash-flow lines (printed only in dollars) stored in USD with the printed average and closing rates, converted by scripts/derived.py (new USD support). Methods: P/E, justified P/B, residual income, dividend model (DCF shown, not averaged: firm value below net debt at the trough). Business tests 3 of 4 (returns fail): category 2, watch list. Not found: Rs EPS and balance sheet for FY2022–FY2024 (dollar ten-year summary only, no rupee rate), so Piotroski can't be scored; R&D not disclosed; growth capex not costed. First draft used the 30 Sep 2026 close (Rs 25.90; fair value Rs 13.06 at beta 1.06); redone at the CSE close of Rs 33.60 fetched by the first build (beta 0.98, cost of equity 18.3%).",
+   "fairValue": 14.0,
+   "buyPrice": 11.9,
+   "strongBuyPrice": 10.5,
+   "priceAtTime": 33.6,
    "archive": null
   }
  ]
