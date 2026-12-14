@@ -1,0 +1,843 @@
+{
+ "schemaVersion": 1,
+ "ticker": "CPRT.N0000",
+ "company": {
+  "name": "Kerner Haus Global Solutions PLC",
+  "sector": "Serviced office management (property services)",
+  "fiscalYearEnd": "03-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "CPRT.N0000",
+   "label": "Voting"
+  }
+ ],
+ "analysisDate": "2026-12-14",
+ "resultsCovered": {
+  "label": "Six months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025/26",
+   "Interim report to 30 Sep 2026"
+  ]
+ },
+ "price": {
+  "value": 33.0,
+  "date": "2026-09-30",
+  "source": "Closing price 30 Sep 2026 (Interim to 30 Sep 2026, note 10, p. 7)",
+  "note": "The CSE's own site can't be reached from this run and the share wasn't yet in generated/prices.json; web quotes found were from before the 1:70 sub-division. September quarter range Rs 29.00–39.00. The site shows the daily CSE close once the build fetches it. In 2025/26 the price ranged from about Rs 3.16 to Rs 67.14 on a post-sub-division basis (Rs 221–4,700 before it, p. 216)."
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "A former printer reborn as a serviced-office manager: a promising start, but the price is about five times what the business and the new cash are worth",
+  "text": "Kerner Haus Global Solutions (CPRT.N0000), formerly Ceylon Printers, stopped printing and since October 2025 manages serviced office buildings for outsourcing firms, for a share of the rent. Singapore-based Ekta Global owns 63.62%. It manages four buildings with 1,876 seats, all owned by related companies, and the company puts the fee income at Rs 60.1mn a year once they're full.\n\nThe business is still tiny and loss-making. Revenue was Rs 6.2mn in 2025/26 and Rs 10.9mn in the half to September 2026. The September quarter made the first small operating profit (Rs 0.46mn). Owners' equity is negative (Rs −37.8mn, NAV Rs −0.90 a share). The 2025/26 'profit' came only from a Rs 10.8mn deferred tax credit. A 1-for-4 rights issue at Rs 40 (up to Rs 420.1mn, allotted 9 November 2026) will make equity positive and pay for buying property.\n\nAt Rs 33.00 (30 September 2026 close) the company is worth about Rs 1.4bn, or Rs 1.73bn on the shares after the issue: about 100 times trailing revenue. Even after counting the rights cash in full (Rs 8.00 a share), three methods put fair value at about **Rs 6.73**. The buy price is up to **Rs 5.72** and the strong-buy price **Rs 5.04** or less. It passes none of the 4 business tests. **Category 3: avoid for now.**"
+ },
+ "quality": {
+  "rating": "weak",
+  "passed": 0,
+  "outOf": 4,
+  "reason": "A new business with negative equity, losses before a one-off tax credit and cash going out. The rights issue fixes the balance sheet but not the track record.",
+  "assessed": "2026-12-14",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "Not meaningful (equity negative)",
+    "note": "Owners' equity was Rs −35.4mn in March 2026 and Rs −37.8mn in September 2026. Profit for 2025/26 (Rs 3.85mn to owners) came only from a Rs 10.8mn deferred tax credit; the loss before tax was Rs 7.07mn. The half to September 2026 lost Rs 2.39mn."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity",
+    "pass": false,
+    "value": "Net debt Rs 43.2mn vs equity Rs −37.8mn",
+    "note": "September 2026: the parent's loan Rs 10.79mn and legacy loans Rs 33.31mn, less cash Rs 0.91mn. Equity is negative, so the test fails. If the rights issue raised Rs 267–420mn, the company now has net cash and positive equity; the test should pass at the next report."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit: no loss in five years, no one-offs",
+    "pass": false,
+    "value": "Losses before tax in 2024/25, 2025/26 and H1 2026/27",
+    "note": "Loss before tax Rs 11.17mn (2024/25, the printing wind-down), Rs 7.07mn (2025/26) and Rs 2.49mn (H1 2026/27). The September quarter made Rs 0.13mn before tax, the first profit."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash",
+    "pass": false,
+    "value": "Operating cash Rs −7.40mn (2025/26), Rs −1.61mn (H1)",
+    "note": "Covers 2025/26 and the half to September 2026. Receivables rose from Rs 1.41mn to Rs 5.64mn in the half, while revenue was Rs 10.9mn; all revenue comes from related companies. The parent's Rs 10mn loan paid for the 2025/26 outflow."
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 0.75,
+  "betaBasis": "Provisional. Half real estate, half business services: Damodaran's global unlevered betas (cash-corrected, January 2026, web-search extracts used across this site) Real Estate (Development) 0.56 and Business & Consumer Services 0.91, averaged 0.735, relevered at net debt 0.03x market value with 30% tax: 0.75. No local 5-year beta: the share traded thinly on the Second Board until April 2026 and the business changed in 2025. Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 17.5,
+   "base": 16.0,
+   "bull": 14.5
+  },
+  "costOfDebt": 0.83,
+  "wacc": {
+   "bear": 17.0,
+   "base": 15.6,
+   "bull": 14.1
+  },
+  "debtWeight": 2.9,
+  "asOf": "2026-12-14",
+  "sources": [
+   "10-year rupee bond 12.24%: Cbonds (13 Oct 2026)",
+   "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Beta: Damodaran global Real Estate (Development) 0.56 and Business & Consumer Services 0.91 (January 2026, web-search extracts)",
+   "Cost of debt: interest paid Rs 0.32mn ÷ average borrowings Rs 38.5mn (Annual Report 2025/26, pp. 77, 178)",
+   "Weights: market cap Rs 1.39bn at Rs 33.00 (30 Sep 2026), net debt Rs 41mn (March 2026)"
+  ],
+  "note": "Cost of equity = 8.24% + 0.75 × (4.2% + 6.08%) = 16.0%; bear +1.5, bull −1.5 points. The cost of debt looks far too low (0.83%) because most of the Rs 33.3mn of legacy loans seem to carry no interest; debt is only 3% of value, so WACC is almost the cost of equity. The beta doesn't capture the risk of a start-up with negative equity; that is in the cash-flow cases instead."
+ },
+ "valuation": {
+  "fairValue": 6.73,
+  "buyPrice": 5.72,
+  "strongBuyPrice": 5.04,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
+  },
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": -0.9,
+  "note": "Fair value weights the bear/base/bull values of three methods 30/50/20 and averages them: Rs 6.73. Two come from scripts/valuation.py: a whole-company DCF of the management-fee business plus the rights cash, and the justified price to book on the book value after the rights issue. The third, NAV after the rights issue, is done by hand. All three value the shares after the 1-for-4 issue (52.51mn shares). Discount rates come from the beta: cost of equity 16.0%, WACC 15.6%."
+ },
+ "dividend": {
+  "perShare": 0,
+  "label": "none for 2025/26",
+  "source": "Annual Report 2025/26, Chairman's message (p. 23) and SWOT (p. 70)",
+  "note": "Earnings are retained during the build-out; no dividend is planned in the growth phase."
+ },
+ "keyMetrics": [
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": -0.9,
+   "unit": "Rs",
+   "note": "30 Sep 2026, before the rights issue"
+  },
+  {
+   "id": "navPro",
+   "label": "NAV after rights issue",
+   "value": 7.28,
+   "unit": "Rs",
+   "note": "If fully taken up (Rs 4.71 if only Ekta subscribes)"
+  },
+  {
+   "id": "pnav",
+   "label": "Price to NAV after the issue",
+   "value": 4.53,
+   "unit": "x",
+   "note": "At Rs 33.00"
+  },
+  {
+   "id": "revenue",
+   "label": "Revenue (trailing 12 months)",
+   "value": 17.1,
+   "unit": "Rs mn",
+   "note": "Rs 27.4mn a year at the September-quarter pace; company estimate Rs 60.1mn once full"
+  },
+  {
+   "id": "ps",
+   "label": "Price to sales",
+   "value": 101,
+   "unit": "x",
+   "note": "Rs 1.73bn on the shares after the issue ÷ Rs 17.1mn trailing revenue"
+  },
+  {
+   "id": "pe",
+   "label": "P/E (trailing)",
+   "value": null,
+   "unit": "x",
+   "display": "n/m",
+   "note": "Loss before tax; the reported profit is a deferred tax credit"
+  },
+  {
+   "id": "netDebt",
+   "label": "Net debt",
+   "value": 43.2,
+   "unit": "Rs mn",
+   "note": "Sep 2026, before the rights cash"
+  },
+  {
+   "id": "fair",
+   "label": "Fair value",
+   "value": 6.73,
+   "unit": "Rs",
+   "note": "Buy Rs 5.72, strong buy Rs 5.04"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Six months to 30 September 2026 (unaudited)",
+   "text": "Revenue Rs 10.88mn (nil a year earlier, when the business hadn't started), gross profit Rs 10.34mn, administrative costs Rs 12.18mn, operating loss Rs 1.84mn, loss Rs 2.49mn (EPS Rs −0.06). The September quarter alone: revenue Rs 6.84mn, first operating profit Rs 0.46mn, profit Rs 0.13mn. A first services fee appeared (Rs 0.10mn of accounting management)."
+  },
+  {
+   "title": "2025/26: the first year as Kerner Haus",
+   "text": "Printing stopped and property management started in October 2025. Revenue Rs 6.19mn (Rs 2.11mn from printing in 2024/25), loss before tax Rs 7.07mn (Rs 11.17mn). Recognising a Rs 10.81mn deferred tax asset turned this into a Rs 3.74mn profit. Four management agreements for 1,876 seats were signed; about 580 seats were occupied in March 2026."
+  },
+  {
+   "title": "Rights issue: Rs 420mn to buy property",
+   "text": "One new share for every four at Rs 40, up to Rs 420.1mn, approved on 2 October 2026 with a 'major transaction' resolution to buy property on lease, and allotted on 9 November 2026. Ekta said it would take up its share. How many shares were taken up hasn't been reported yet. The plan is to move from fees on other owners' buildings to full rents on its own."
+  },
+  {
+   "title": "Related parties everywhere",
+   "text": "All four managed buildings belong to related companies, all revenue comes from them, the parent lent Rs 10mn at 11%, and services are bought from related firms (Rs 2.16mn of outsourcing, Rs 0.63mn of design). A review committee checks each deal, but the property purchases ahead will need close watching."
+  }
+ ],
+ "history": {
+  "periods": [
+   "FY2025",
+   "FY2026",
+   "Latest"
+  ],
+  "series": [
+   {
+    "id": "revenue",
+    "label": "Revenue",
+    "unit": "Rs mn",
+    "values": [
+     2.11,
+     6.19,
+     17.08
+    ],
+    "notes": [
+     "Printing (discontinued)",
+     "Property management fees from October 2025",
+     "Trailing 12 months to Sep 2026"
+    ]
+   },
+   {
+    "id": "operatingProfit",
+    "label": "Operating profit",
+    "unit": "Rs mn",
+    "values": [
+     -10.83,
+     -6.48,
+     -4.12
+    ],
+    "notes": [
+     null,
+     null,
+     "Trailing 12 months"
+    ]
+   },
+   {
+    "id": "eps",
+    "label": "EPS",
+    "unit": "Rs",
+    "values": [
+     -0.26,
+     0.09,
+     0.13
+    ],
+    "notes": [
+     "After the 1:70 sub-division",
+     "Only because of a Rs 10.8mn deferred tax credit",
+     "Trailing 12 months, still including that credit"
+    ]
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
+    "values": [
+     null,
+     null,
+     null
+    ],
+    "notes": [
+     "Equity negative",
+     "Equity negative",
+     "Equity negative"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV",
+   "value": "Rs −0.90 now; Rs 7.28 after the issue",
+   "reading": "Liabilities exceed assets today. The rights cash lifts NAV to about Rs 7.28 if fully taken up; the price is 4.5 times that."
+  },
+  {
+   "method": "Return on equity",
+   "value": "Not meaningful",
+   "reading": "Equity is negative. A property-owning Kerner Haus would need a lasting ROE of about 55% for Rs 33 to make sense on the justified price to book."
+  },
+  {
+   "method": "P/E",
+   "value": "n/m",
+   "reading": "Losses before tax. The reported 2025/26 profit is a deferred tax credit, and the September quarter earned Rs 0.004 a share."
+  },
+  {
+   "method": "Dividends",
+   "value": "None",
+   "reading": "No dividend is planned while the company builds up."
+  },
+  {
+   "method": "Cash flow",
+   "value": "Rs 6–25mn a year after tax, once full",
+   "reading": "The fee business, once the four signed buildings are let, is worth about Rs 1.33 a share in the base case. Most of the value is the rights cash (Rs 8.00 a share)."
+  }
+ ],
+ "models": [
+  {
+   "id": "sotp",
+   "name": "Whole-company DCF of the fee business (WACC, less net debt) + rights cash",
+   "bear": 5.88,
+   "base": 9.33,
+   "bull": 12.82,
+   "weighted": 8.99,
+   "comment": "The management-fee business is valued as a whole company, once the four signed buildings are let. Operating profit before tax Rs 8 / 20 / 35mn a year (fees of about Rs 35 / 48 / 60mn+ against costs of about Rs 27–30mn; the company's own estimate is Rs 60.1mn of fees), taxed at 30%: Rs 5.6 / 14.0 / 24.5mn. It grows 0% / 4% / 8% for five years, then 4% / 5% / 6%, less the reinvestment that needs at a 20% / 30% / 40% return on capital (asset-light: owners pay for the buildings). Discounted at WACC of 17.0% / 15.6% / 14.1%, less net debt of Rs 43mn, on 52.51mn shares: Rs −0.12 / 1.33 / 4.82 a share. Value after year 5 is 48% / 60% / 71% of the DCF. The rights cash is added: Rs 8.00 a share at cost (Rs 420.1mn ÷ 52.51mn), Rs 6.00 in the bear case."
+  },
+  {
+   "id": "pb",
+   "name": "Justified price to book (pro-forma book)",
+   "bear": 2.16,
+   "base": 4.63,
+   "bull": 8.57,
+   "weighted": 4.68,
+   "comment": "Book value after the rights issue Rs 7.28 a share × (long-run ROE − growth) ÷ (cost of equity − growth). ROE 8% / 12% / 16% (a plain rent yield; a serviced-office rent with fees on top; the company's claim of high yields), growth 4 / 5 / 6%, cost of equity 17.5% / 16.0% / 14.5%. All three ROEs are below or near the cost of equity, so the business is worth less than or about its book. The company has never earned a return on its equity, so these are assumptions."
+  },
+  {
+   "id": "nav",
+   "name": "Pro-forma NAV after the rights issue",
+   "bear": 4.71,
+   "base": 7.28,
+   "bull": 7.28,
+   "weighted": 6.51,
+   "comment": "Owners' equity at 30 September 2026 (Rs −37.77mn) plus the rights cash, per share after the issue. Base and bull: fully taken up, (−37.77 + 420.12) ÷ 52.51mn = Rs 7.28. Bear: only Ekta subscribes, (−37.77 + 267.28) ÷ 48.69mn = Rs 4.71. Includes a Rs 10.8mn deferred tax asset (about Rs 0.21 a share) that depends on future profits. Hand method."
+  }
+ ],
+ "modelsNote": "Fair value Rs 6.73. The DCF plus rights cash is highest (Rs 8.99) because it counts the new cash at cost; the justified P/B (Rs 4.68) says property bought with it will earn no more than the 16% shareholders should expect. P/E, the dividend model and residual income aren't used: there are no real earnings or dividends yet, and book value is negative. Growth check: assumed 0% / 4% / 8%; the supported rate (−9.8%) is meaningless for a loss-making company with negative equity. The cases rest on contracts already signed (four agreements, 1,876 seats), with the owners paying for the buildings.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Fee business operating profit (before tax, once let)",
+    "bear": "Rs 8mn",
+    "base": "Rs 20mn",
+    "bull": "Rs 35mn"
+   },
+   {
+    "label": "Growth, years 1–5 / long run",
+    "bear": "0% / 4%",
+    "base": "4% / 5%",
+    "bull": "8% / 6%"
+   },
+   {
+    "label": "Return on new capital",
+    "bear": "20%",
+    "base": "30%",
+    "bull": "40%"
+   },
+   {
+    "label": "WACC / cost of equity",
+    "bear": "17.0% / 17.5%",
+    "base": "15.6% / 16.0%",
+    "bull": "14.1% / 14.5%"
+   },
+   {
+    "label": "Rights cash per share",
+    "bear": "Rs 6.00 (0.75×)",
+    "base": "Rs 8.00",
+    "bull": "Rs 8.00"
+   },
+   {
+    "label": "Rights issue take-up (NAV)",
+    "bear": "Ekta only",
+    "base": "Full",
+    "bull": "Full"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "8%",
+    "base": "12%",
+    "bull": "16%"
+   }
+  ],
+  "averages": {
+   "bear": 4.25,
+   "base": 7.08,
+   "bull": 9.56
+  },
+  "common": "Bear: only the parent takes up the rights, Kew Road and Katukale fill slowly, and property is bought from related parties at full prices. Base: the four buildings are let at about 80% of the company's fee estimate and the new cash buys property at a fair price. Bull: full fees plus a services business, and owned property earns the high yields management expects."
+ },
+ "sensitivity": {
+  "title": "Justified price to book, Rs per share",
+  "rowLabel": "Cost of equity",
+  "columnLabel": "Long-run ROE",
+  "rows": [
+   "14.5%",
+   "16.0%",
+   "17.5%"
+  ],
+  "columns": [
+   "8%",
+   "12%",
+   "16%"
+  ],
+  "values": [
+   [
+    2.3,
+    5.36,
+    8.43
+   ],
+   [
+    1.99,
+    4.63,
+    7.28
+   ],
+   [
+    1.75,
+    4.08,
+    6.41
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 1
+  },
+  "note": "Growth 5%, book after the rights issue Rs 7.28. Rs 33.00 needs a lasting ROE of about 55% at a 16% cost of equity: far beyond what property earns."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 200,
+    "maxPrice": 5.72
+   },
+   {
+    "shares": 150,
+    "maxPrice": 5.38
+   },
+   {
+    "shares": 150,
+    "maxPrice": 5.04
+   }
+  ],
+  "averagePrice": 5.41,
+  "totalCost": 2707,
+  "note": "About Rs 2,707 in total, against Rs 16,500 at Rs 33.00.",
+  "realism": "Rs 5.72 needs a fall of about 83% from Rs 33.00. The share traded at Rs 29.00–39.00 in the September quarter. It was below the buy price as recently as March 2025 (Rs 275 before the 1:70 sub-division, about Rs 3.93) before Ekta's plan was announced, and peaked near Rs 67 (Rs 4,700) in 2025/26. A return there is unlikely unless the property plan disappoints badly. Wait for the take-up of the rights issue and the first property purchases."
+ },
+ "changeMyView": {
+  "higher": [
+   "The rights issue is fully taken up and the cash buys property that is let quickly at serviced-office rents well above a plain lease.",
+   "Kew Road and Katukale open and the four buildings fill, so fees reach the Rs 60mn a year the company expects.",
+   "New management agreements with owners outside the Ekta group.",
+   "The services layer (accounting, IT, HR for tenants) earns real revenue.",
+   "Operating cash turns positive and receivables stop outrunning revenue."
+  ],
+  "lower": [
+   "Low take-up of the rights issue at Rs 40, leaving less cash.",
+   "Property bought from related parties at high prices, or on long leases that tie up cash.",
+   "Construction delays or empty seats at Mount Lavinia, Kew Road or Katukale.",
+   "More losses, or the deferred tax asset written back.",
+   "Legacy lenders (Rs 33.3mn, current) asking to be repaid."
+  ]
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the Annual Report 2025/26 and the interim report to 30 September 2026, at the 30 September 2026 closing price. The rights issue take-up was not known. Beta inputs are provisional web-search figures. This is analysis, not personal financial advice."
+ },
+ "management": {
+  "asOf": "2026-12-14",
+  "source": "Annual Report 2025/26: Chairman's message (pp. 22–23), CEO's review (pp. 24–25), financial capital outlook (p. 78); progress from the Interim to 30 Sep 2026",
+  "takeaway": "Management wants to turn a fee-earning manager of other owners' buildings into an owner of serviced offices, using the Rs 420mn rights issue, and expects the high, fixed overhead to be spread over many more seats.",
+  "said": [
+   {
+    "text": "Ceylon Printers has been rebuilt as a serviced-office business for outsourcing firms after Ekta Global took 63.62% in November 2024",
+    "ref": "p. 22"
+   },
+   {
+    "text": "Four management agreements brought 1,876 seats under the Kerner Haus brand within the year; Nawam Mawatha filled in about two months",
+    "ref": "p. 24"
+   },
+   {
+    "text": "Revenue rose 194% to Rs 6.2mn and the loss before tax narrowed 37% to Rs 7.1mn: early figures, the start of a business",
+    "ref": "pp. 22, 24"
+   },
+   {
+    "text": "Administrative costs of Rs 12.2mn mostly built the listed platform and are largely fixed",
+    "ref": "pp. 24, 72"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Complete the rights issue and make equity positive again",
+    "ref": "pp. 23, 78"
+   },
+   {
+    "text": "Buy properties from the second half of 2026/27, moving from a fee to the full rent",
+    "ref": "p. 25"
+   },
+   {
+    "text": "Reach an operating profit at company level once all properties are full",
+    "ref": "p. 78"
+   },
+   {
+    "text": "Start a services revenue line and report occupancy, seat prices and tenant retention",
+    "ref": "pp. 25, 78"
+   },
+   {
+    "text": "Settle the legacy loans from operating cash over time, not from the rights money",
+    "ref": "p. 74"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Rights issue proceeds for strategic real estate and leasehold properties",
+    "amount": "Up to Rs 420.1mn (2026/27)",
+    "ref": "pp. 66, 77"
+   },
+   {
+    "text": "Office and IT equipment for the new platform",
+    "amount": "Rs 0.25mn (2025/26)",
+    "ref": "p. 74"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Complete the rights issue and restore positive equity",
+    "result": "Approved at the EGM of 2 October 2026 and allotted on 9 November 2026; take-up not yet reported. Equity was still Rs −37.8mn at 30 September",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, notes 8–9 (p. 7)"
+   },
+   {
+    "promise": "Operating profit at company level",
+    "result": "Company operating profit Rs 0.68mn in the September quarter, but a Rs 1.41mn loss for the half",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, pp. 3–4"
+   },
+   {
+    "promise": "Turn the operating cash outflow positive",
+    "result": "Operating cash Rs −1.61mn in the half as receivables rose Rs 4.23mn: so far the wrong way",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, p. 6"
+   },
+   {
+    "promise": "Buy the first owned property in the second half of 2026/27",
+    "result": "Shareholders approved buying property on a leasehold basis (2 October 2026); nothing bought by 30 September",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, note 9 (p. 7)"
+   },
+   {
+    "promise": "Start a services revenue line",
+    "result": "Accounting management fee of Rs 96,750 in the September quarter",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, note 5 (p. 7)"
+   },
+   {
+    "promise": "Report occupancy, seat pricing and tenant retention",
+    "result": "The September interim gives none of these figures",
+    "status": "missed",
+    "ref": "Interim to 30 Sep 2026"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-03-31",
+  "source": "Interim to 30 Sep 2026, notes 12–14 (p. 8); March 2026 list from the Annual Report 2025/26 (p. 214), multiplied by 70 for the sub-division of April 2026.",
+  "takeaway": "Ekta Global controls the company with 63.62%, and two Gardiner group holders (the Chairman's family companies) hold another 8.98%; none of the directors holds shares. The public holding stayed at 27.39% but the number of public holders rose from 802 to 1,314 after the move to the Main Board; Mr D.P. Navaratnam halved his holding.",
+  "groups": [
+   {
+    "name": "Ekta Global Pte Ltd",
+    "pct": 63.62
+   },
+   {
+    "name": "Sir Chittampalam A Gardiner Trust",
+    "pct": 4.64
+   },
+   {
+    "name": "Cyril Gardiner (Private) Limited",
+    "pct": 4.34
+   },
+   {
+    "name": "Public",
+    "pct": 27.39
+   }
+  ],
+  "publicFloat": 27.39,
+  "publicHolders": 1314,
+  "publicHoldersPrev": 802,
+  "directors": [
+   {
+    "name": "Sanjeev Edward Chittampalam Gardiner",
+    "shares": 0
+   },
+   {
+    "name": "Nirmal de Soysa Cooke",
+    "shares": 0
+   },
+   {
+    "name": "Wannakuwatte Mitiwaduge Asela Indrajith Fernando",
+    "shares": 0
+   },
+   {
+    "name": "Dinesh Stephen Weerakkody",
+    "shares": 0
+   },
+   {
+    "name": "Dinusha Kumari Herath",
+    "shares": 0
+   },
+   {
+    "name": "Sarrani Dominique Arseculeratne",
+    "shares": 0
+   },
+   {
+    "name": "Jason Thilaka Yatawara",
+    "shares": 0
+   },
+   {
+    "name": "Devundara Liyanage Manohari Sandamali Chandrasekera",
+    "shares": 0
+   },
+   {
+    "name": "L.P.Damitha Lakmal Jayawardana (CEO)",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "Ekta Global Pte Ltd",
+    "shares": 26728800,
+    "pct": 63.62,
+    "change": 0
+   },
+   {
+    "name": "Sir Chittampalam A Gardiner Trust",
+    "shares": 1948800,
+    "pct": 4.64,
+    "change": 0
+   },
+   {
+    "name": "Cyril Gardiner (Private) Limited",
+    "shares": 1822800,
+    "pct": 4.34,
+    "change": 0
+   },
+   {
+    "name": "Renaissance Capital Investments Limited",
+    "shares": 796250,
+    "pct": 1.9,
+    "change": 140
+   },
+   {
+    "name": "Mr. D.P. Navaratnam",
+    "shares": 571500,
+    "pct": 1.36,
+    "change": -561660
+   },
+   {
+    "name": "Ms. P.R. Canagaratna",
+    "shares": 474586,
+    "pct": 1.13,
+    "change": -11214
+   },
+   {
+    "name": "Mrs. A.M. De Alwis",
+    "shares": 474000,
+    "pct": 1.13,
+    "change": -11800
+   },
+   {
+    "name": "Mr. G.T. Fazleabas",
+    "shares": 385700,
+    "pct": 0.92,
+    "change": 0
+   },
+   {
+    "name": "Mrs. C.A.D.S. Woodward",
+    "shares": 350000,
+    "pct": 0.83,
+    "change": 0
+   },
+   {
+    "name": "Dr. M.T.Z. Ahamed",
+    "shares": 321763,
+    "pct": 0.77,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "Bansei Securities Capital (Pvt) Ltd/M.A.U. Gnanatilake",
+    "shares": 259000,
+    "pct": 0.62,
+    "change": 0
+   },
+   {
+    "name": "Mr. P. Varatharaja",
+    "shares": 210819,
+    "pct": 0.5,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "The Public As Executor Of The Estate Of Late Mr D S Kahawita",
+    "shares": 200900,
+    "pct": 0.48,
+    "change": 0
+   },
+   {
+    "name": "Mr L.L.R. Marrow",
+    "shares": 182700,
+    "pct": 0.43,
+    "change": 0
+   },
+   {
+    "name": "Nikan (Pvt) Ltd",
+    "shares": 154700,
+    "pct": 0.37,
+    "change": 0
+   },
+   {
+    "name": "T R L Holdings (Pvt) Limited",
+    "shares": 143500,
+    "pct": 0.34,
+    "change": -45080
+   },
+   {
+    "name": "Mr. A.A.J. Fernando",
+    "shares": 140000,
+    "pct": 0.33,
+    "change": 0
+   },
+   {
+    "name": "Mr. T. Amirthalingam",
+    "shares": 132879,
+    "pct": 0.32,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "Miss. M.Z.F. Shafrina",
+    "shares": 128484,
+    "pct": 0.31,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "Mrs. M.I. Emmanuel",
+    "shares": 126000,
+    "pct": 0.3,
+    "change": null,
+    "new": true
+   }
+  ],
+  "gone": [
+   {
+    "name": "Mr. M.A.K.E. Fernando",
+    "prevShares": 286720
+   },
+   {
+    "name": "Mrs. G.H.M. Indrani",
+    "prevShares": 161350
+   },
+   {
+    "name": "Mr. L.W.P. Gunawardhana",
+    "prevShares": 148190
+   },
+   {
+    "name": "Mr. E.C. Bastiampillai",
+    "prevShares": 140000
+   },
+   {
+    "name": "Mrs R.C.M.C. Sethukavalr",
+    "prevShares": 126000
+   }
+  ]
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 17.5,
+   "base": 16.0,
+   "bull": 14.5
+  },
+  "wacc": {
+   "bear": 17.0,
+   "base": 15.6,
+   "bull": 14.1
+  },
+  "debtWeight": 2.9,
+  "shares": 52.515,
+  "netDebt": 0.043,
+  "dcf": {
+   "years": 5,
+   "bear": {
+    "start": 0.006,
+    "nopat": 0.006,
+    "growth": 0,
+    "longRun": 4,
+    "roc": 20,
+    "maintenance": 0.0
+   },
+   "base": {
+    "start": 0.014,
+    "nopat": 0.014,
+    "growth": 4,
+    "longRun": 5,
+    "roc": 30,
+    "maintenance": 0.0
+   },
+   "bull": {
+    "start": 0.025,
+    "nopat": 0.025,
+    "growth": 8,
+    "longRun": 6,
+    "roc": 40,
+    "maintenance": 0.0
+   },
+   "addOn": {
+    "bear": 6.0,
+    "base": 8.0,
+    "bull": 8.0
+   },
+   "addOnNote": "Cash from the rights issue (10.50mn shares at Rs 40 = Rs 420.1mn, allotted 9 Nov 2026) per share after the issue: Rs 8.00, counted at cost in the base and bull cases (property bought at a fair price) and at 0.75× in the bear case (only Ekta subscribes, or related-party property bought at full prices). Kept out of net debt, which is at 30 September 2026, before the issue.",
+   "basis": {
+    "start": "valuationInputs: Normalised operating profit",
+    "nopat": "valuationInputs: Normalised operating profit",
+    "growth": "valuationInputs: Growth",
+    "roc": "valuationInputs: Return on new capital",
+    "maintenance": "valuationInputs: Maintenance capex basis",
+    "addOn": "valuationInputs: Rights cash per share",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "pb": {
+   "book": 7.281,
+   "bear": {
+    "roe": 8,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 12,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 16,
+    "longRun": 6
+   },
+   "basis": {
+    "book": "valuationInputs: Pro-forma book value",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  }
+ },
+ "fullText": "KERNER HAUS GLOBAL SOLUTIONS PLC (CPRT.N0000): long-term valuation, 2026-12-14 (first analysis)\n\nSUMMARY\nKerner Haus Global Solutions was Ceylon Printers until August 2025. Singapore-based Ekta Global bought 63.62% in November 2024, the printing business was wound down, and since October 2025 the company has managed serviced office buildings for outsourcing (BPO, KPO) and foreign SME tenants, earning a share of the rent. It manages four buildings with 1,876 seats in Colombo, Mount Lavinia and Kandy, all owned by related companies. The business is very small: revenue of Rs 17.1mn over the last twelve months, equity of Rs −37.8mn (NAV Rs −0.90 a share). A 1-for-4 rights issue at Rs 40 (up to Rs 420.1mn) was allotted on 9 November 2026 to repair the balance sheet and buy property. At Rs 33.00 (30 September 2026 close) the company is worth about Rs 1.73bn on the shares after the issue. Three methods put fair value at about Rs 6.73, most of it the rights cash. I'd buy only at Rs 5.72 or less and treat Rs 5.04 or less as a strong buy. It passes none of the 4 business tests. Category 3: avoid for now.\n\nTHE FIGURES\n- 2025/26 (audited): revenue Rs 6.19mn (property management fees; Rs 2.11mn of printing in 2024/25), gross profit Rs 5.69mn, administrative costs Rs 12.18mn, operating loss Rs 6.48mn, loss before tax Rs 7.07mn (Rs 11.17mn). A Rs 10.81mn deferred tax credit turned it into a Rs 3.74mn profit (EPS Rs 0.09). Operating cash Rs −7.40mn, paid for by a Rs 10mn loan from Ekta at 11%.\n- Half to September 2026 (unaudited): revenue Rs 10.88mn, operating loss Rs 1.84mn, loss Rs 2.49mn (EPS Rs −0.06). September quarter: revenue Rs 6.84mn, first operating profit Rs 0.46mn, profit Rs 0.13mn.\n- Balance sheet, 30 September 2026: total assets Rs 17.8mn (of which a Rs 10.8mn deferred tax asset); Ekta loan Rs 10.79mn; legacy loans from the printing years Rs 33.31mn (current, mostly interest-free it seems); cash Rs 0.91mn; owners' equity Rs −37.77mn.\n- Seats: 1,876 contracted, 1,000 operational and about 580 occupied in March 2026. The company estimates fees of Rs 60.1mn a year from the four agreements.\n\nTHE RIGHTS ISSUE\n10,502,975 new shares at Rs 40 (one for every four), up to Rs 420.1mn, approved on 2 October 2026 and allotted on 9 November 2026. Ekta said it would take up its share; how many others subscribed isn't known yet. The Rs 40 price was above the Rs 33 market price at 30 September, so minority take-up may be low. If fully taken up: 52.51mn shares, NAV about Rs 7.28. If only Ekta subscribes: 48.69mn shares, NAV about Rs 4.71. All methods value the shares after the issue.\n\nREQUIRED RETURN\nBeta 0.75 (half real estate, half business services, Damodaran's global unlevered betas, relevered; provisional). Cost of equity 8.24% + 0.75 × 10.28% = 16.0% (bear 17.5%, bull 14.5%). WACC 15.6% (17.0% / 14.1%): debt is only 3% of value.\n\nVALUATION (Rs a share, bear / base / bull → weighted 30/50/20)\n- DCF of the fee business + rights cash: 5.88 / 9.33 / 12.82 → 8.99. Once the four buildings are let, operating profit of Rs 8 / 20 / 35mn before tax (30% tax), growth 0 / 4 / 8% then 4 / 5 / 6%, at WACC: the business is worth Rs −0.12 / 1.33 / 4.82 a share after net debt. The rights cash adds Rs 6.00 / 8.00 / 8.00.\n- Justified price to book on the book after the issue (Rs 7.28): ROE 8 / 12 / 16% → 2.16 / 4.63 / 8.57 → 4.68.\n- NAV after the issue (hand): 4.71 / 7.28 / 7.28 → 6.51.\n- Fair value Rs 6.73; buy Rs 5.72 (−15%); strong buy Rs 5.04 (−25%).\nP/E, the dividend model and residual income are not used: there are no real earnings or dividends yet and book value is negative.\n\nGROWTH CHECK\nThe supported growth rate from the reinvestment calculator is −9.8% (a loss-making company with negative equity), which says nothing useful. The cases rest instead on contracts already signed: four agreements for 1,876 seats, with the building owners paying for the fit-out and running costs. Growth of 0 / 4 / 8% applies only after those seats are let.\n\nBUSINESS TESTS (0 of 4)\nReturn on equity: fails (equity negative). Debt: fails (net debt Rs 43mn against negative equity), though it should pass once the rights cash is in. Steady profit: fails (losses before tax every period except the latest quarter). Cash: fails (operating cash out in 2025/26 and the half, receivables climbing).\n\nHEALTH CHECKS\nAltman Z″-score −32.5 (red, distress zone) on March 2026: working capital of Rs −34.3mn and accumulated losses of Rs −65.7mn against assets of only Rs 15.2mn. That reflects the old balance sheet the rights issue is meant to repair, and should improve sharply once the cash is in. Piotroski and Beneish can't be worked out: the annual report prints only two years, so total assets for March 2024 aren't available. Warnings only; the category comes from the business tests.\n\nBUY PLAN (500 shares)\n200 at up to Rs 5.72, 150 at up to Rs 5.38, 150 at up to Rs 5.04: average Rs 5.41, about Rs 2,707. Rs 5.72 is 83% below Rs 33.00. The share was below that until early 2025 (about Rs 3.93 after the sub-division in March 2025), before Ekta's plan, so the price now rests on the plan being delivered.\n\nRISKS AND WHAT TO WATCH\nEvery building, all revenue and the parent loan are related-party deals; property bought with the rights cash may also come from related parties. Receivables rose from Rs 1.4mn to Rs 5.6mn in six months. Rs 33.3mn of legacy loans are current. The auditors' key matters were the impairment test on subsidiaries and the fully provided old trade debts. Watch: the rights take-up, the first property purchase and its price, occupancy at Mount Lavinia, Kew Road and Katukale, and whether operating cash turns positive.\n"
+}
