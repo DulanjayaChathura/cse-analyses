@@ -1,0 +1,928 @@
+{
+ "schemaVersion": 2,
+ "date": "2026-12-15",
+ "source": "HNB Stockbrokers",
+ "posts": 6,
+ "messageIds": [
+  805,
+  806,
+  807,
+  808,
+  809,
+  810
+ ],
+ "commands": [
+  811
+ ],
+ "callsPriceDate": null,
+ "note": "Summary of the six posts sent before /summary on 15 Dec: local and global news, Bloomberg world indices at 08:26 Sri Lanka time, HSB's Dialog Axiata research teaser, the Daily Market Snapshot and the sector heat map (both market close 15 Dec). No recommendation table was posted today, so there are no broker calls. Contributors to the ASPI are read off a bar chart without figures (≈ index points). Five linked articles couldn't be downloaded (budget vote, tourism revenue, Hambantota cranes, Wall Street fall, dollar at one-year high: HTTP 520/403/401), so those items use the post's own text. The Dialog report itself is only on HSB's WhatsApp channel and Instagram, which can't be read here, so the research card has only what the post says. The contributors chart labels the share 'SEMB.N' while the momentum chart shows SEMB.X0000; the code is kept as each chart prints it. 'ASHOR' in the foreign-flow chart is taken as ASHO.N0000 (Lanka Ashok Leyland, as on the heat map). Small heat-map tiles without a readable percentage (e.g. HARI, TPL, ABL, UBC, SDB, SCAP, LGL, ATL, SEMB) are left out. Site fair values and the DIAL close (Rs 46.40, 15 Dec) are from data/*.json and generated/prices.json.",
+ "highlights": [
+  {
+   "icon": "📞",
+   "tone": "warn",
+   "title": "HSB: Dialog a Buy at Rs 59.40",
+   "figure": "Rs 59.40 vs Rs 29.14",
+   "text": "HSB rates Dialog Axiata (DIAL.N0000) a Buy with an intrinsic value of Rs 59.40, about 28% above the Rs 46.40 close. This site's fair value is Rs 29.14 (buy below Rs 24.76), so the broker is roughly twice as optimistic."
+  },
+  {
+   "icon": "🌍",
+   "tone": "down",
+   "title": "Foreigners sell COMB heavily",
+   "figure": "Net −Rs 402.51mn",
+   "text": "Foreigners bought Rs 78.41mn and sold Rs 480.91mn; Commercial Bank (COMB.N0000) alone saw Rs 452mn of foreign selling, while JAT drew Rs 52mn of buying."
+  },
+  {
+   "icon": "➖",
+   "tone": "info",
+   "title": "Market flat on thin turnover",
+   "figure": "ASPI +0.05%",
+   "text": "The ASPI rose 10.98 points to 20,991.77 and the S&P SL20 slipped 0.70 points to 6,066.81 on turnover of Rs 1.61bn. DIAL (−0.85%) was the biggest drag; Ceylon Theatres (CTHR +3.68%) and LOFC (+2.27%) among the gainers."
+  },
+  {
+   "icon": "🏛️",
+   "tone": "info",
+   "title": "2027 budget passed",
+   "figure": "160 – 61",
+   "text": "Parliament passed the second reading of the 2027 budget by 160 votes to 61. The IMF expects remittances to fall in 2027 after a record 2026, and Sri Lanka missed its June reserves target by about $54mn."
+  },
+  {
+   "icon": "📉",
+   "tone": "down",
+   "title": "Wall Street and Asia fall on AI worries",
+   "figure": "S&P 500 −1.15%",
+   "text": "US indices fell over 1% led by chipmakers (−3.1%); KOSPI dropped 3.48% and Taiex 1.93% on Tuesday morning. The dollar index held at 105.93, a one-year high."
+  }
+ ],
+ "research": [
+  {
+   "code": "DIAL.N0000",
+   "company": "Dialog Axiata",
+   "report": "Dialog Axiata: Up four times since 2024, but is there more to come? (HNB Stockbrokers, teaser post)",
+   "date": "2026-12-15",
+   "rating": "Buy",
+   "prevRating": null,
+   "target": 59.4,
+   "price": null,
+   "priceDate": null,
+   "post": 808,
+   "keyPoints": [
+    "Airtel Lanka's amalgamation leaves three mobile operators in a highly concentrated market, giving Dialog stronger pricing power.",
+    "Largely fixed network costs mean operating leverage has lifted margins to among the highest in the region.",
+    "Recurring, defensive cash flow and among the lowest debt in its peer group support a rising payout; HSB expects the dividend to keep growing.",
+    "The share is up about four times since 2024 (as the title says)."
+   ],
+   "forecasts": [],
+   "risks": [],
+   "catalysts": [
+    "Rising dividend payout expected"
+   ]
+  }
+ ],
+ "market": {
+  "aspi": 20991.77,
+  "aspiChangePct": 0.05,
+  "aspiPoints": 10.98,
+  "sp20": 6066.81,
+  "sp20ChangePct": -0.01,
+  "turnoverBn": 1.61,
+  "marketPE": 10.96,
+  "marketPBV": 1.25,
+  "marketCapTn": 7.6,
+  "foreignBuyMn": 78.41,
+  "foreignSellMn": 480.91,
+  "foreignNetMn": -402.51,
+  "gainers": [
+   "SCAP.N0000",
+   "SEMB.N0000",
+   "CTHR.N0000",
+   "CIC.N0000",
+   "LOFC.N0000"
+  ],
+  "losers": [
+   "DIAL.N0000",
+   "COMB.N0000",
+   "LOLC.N0000",
+   "VONE.N0000",
+   "LGL.N0000"
+  ],
+  "foreignFlows": [
+   {
+    "code": "JAT.N0000",
+    "mn": 52
+   },
+   {
+    "code": "BIL.N0000",
+    "mn": 4
+   },
+   {
+    "code": "MULL.N0000",
+    "mn": 1
+   },
+   {
+    "code": "LLUB.N0000",
+    "mn": 0
+   },
+   {
+    "code": "COMD.N0000",
+    "mn": 0
+   },
+   {
+    "code": "ASHO.N0000",
+    "mn": -1
+   },
+   {
+    "code": "WIND.N0000",
+    "mn": -1
+   },
+   {
+    "code": "ABL.N0000",
+    "mn": -2
+   },
+   {
+    "code": "DIAL.N0000",
+    "mn": -3
+   },
+   {
+    "code": "COMB.N0000",
+    "mn": -452
+   }
+  ],
+  "momentum": [
+   {
+    "code": "SEMB.X0000",
+    "pct": 50
+   },
+   {
+    "code": "MULL.N0000",
+    "pct": 35
+   },
+   {
+    "code": "MDL.N0000",
+    "pct": 23
+   },
+   {
+    "code": "CRL.N0000",
+    "pct": 21
+   },
+   {
+    "code": "SCAP.N0000",
+    "pct": 12
+   }
+  ],
+  "other": [
+   {
+    "label": "S&P SL20 change",
+    "value": "−0.70",
+    "unit": "points"
+   },
+   {
+    "label": "Foreign flow 'Other' shares",
+    "value": "−0",
+    "unit": "Rs mn"
+   },
+   {
+    "label": "ASPI contribution SCAP.N (≈, chart)",
+    "value": "≈+5",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution SEMB.N (≈, chart)",
+    "value": "≈+5",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution CTHR.N (≈, chart)",
+    "value": "≈+4.5",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution CIC.N (≈, chart)",
+    "value": "≈+4.5",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution LOFC.N (≈, chart)",
+    "value": "≈+3.5",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution LGL.N (≈, chart)",
+    "value": "≈−2",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution VONE.N (≈, chart)",
+    "value": "≈−3",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution LOLC.N (≈, chart)",
+    "value": "≈−4",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution COMB.N (≈, chart)",
+    "value": "≈−6",
+    "unit": "index points"
+   },
+   {
+    "label": "ASPI contribution DIAL.N (≈, chart)",
+    "value": "≈−13",
+    "unit": "index points"
+   }
+  ],
+  "heatmap": [
+   {
+    "code": "CTC.N0000",
+    "pct": 0.11
+   },
+   {
+    "code": "LION.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CARS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CCS.N0000",
+    "pct": 0.61
+   },
+   {
+    "code": "DIST.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "BUKI.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "BREW.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "WATA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LAMB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "MELS.N0000",
+    "pct": -0.13
+   },
+   {
+    "code": "BIL.N0000",
+    "pct": -2.04
+   },
+   {
+    "code": "LMF.N0000",
+    "pct": 0.71
+   },
+   {
+    "code": "NAMU.N0000",
+    "pct": -1.81
+   },
+   {
+    "code": "TAFL.N0000",
+    "pct": -0.6
+   },
+   {
+    "code": "CTEA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "MAL.N0000",
+    "pct": 0.75
+   },
+   {
+    "code": "SUN.N0000",
+    "pct": 1.37
+   },
+   {
+    "code": "GRAN.N0000",
+    "pct": -0.28
+   },
+   {
+    "code": "COMB.N0000",
+    "pct": -0.24
+   },
+   {
+    "code": "HNB.N0000",
+    "pct": -0.06
+   },
+   {
+    "code": "SAMP.N0000",
+    "pct": 0.17
+   },
+   {
+    "code": "NTB.N0000",
+    "pct": -1.3
+   },
+   {
+    "code": "NDB.N0000",
+    "pct": 0.23
+   },
+   {
+    "code": "SEYB.N0000",
+    "pct": -0.11
+   },
+   {
+    "code": "DFCC.N0000",
+    "pct": 0.79
+   },
+   {
+    "code": "HNB.X0000",
+    "pct": 0.0
+   },
+   {
+    "code": "PABC.N0000",
+    "pct": -0.19
+   },
+   {
+    "code": "SEYB.X0000",
+    "pct": -1.47
+   },
+   {
+    "code": "CBNK.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "DIAL.N0000",
+    "pct": -0.85
+   },
+   {
+    "code": "SLTL.N0000",
+    "pct": -0.23
+   },
+   {
+    "code": "HAYC.N0000",
+    "pct": -0.46
+   },
+   {
+    "code": "GLAS.N0000",
+    "pct": 0.17
+   },
+   {
+    "code": "LLUB.N0000",
+    "pct": -0.12
+   },
+   {
+    "code": "DIPD.N0000",
+    "pct": 0.29
+   },
+   {
+    "code": "TKYO.N0000",
+    "pct": 0.61
+   },
+   {
+    "code": "JAT.N0000",
+    "pct": 1.98
+   },
+   {
+    "code": "CIC.N0000",
+    "pct": 1.45
+   },
+   {
+    "code": "CARG.N0000",
+    "pct": 0.23
+   },
+   {
+    "code": "CTHR.N0000",
+    "pct": 3.68
+   },
+   {
+    "code": "SINS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "OSEA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "PLR.N0000",
+    "pct": -0.53
+   },
+   {
+    "code": "JKH.N0000",
+    "pct": 0.52
+   },
+   {
+    "code": "HAYL.N0000",
+    "pct": 0.33
+   },
+   {
+    "code": "VONE.N0000",
+    "pct": -1.04
+   },
+   {
+    "code": "HHL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "ACL.N0000",
+    "pct": -0.21
+   },
+   {
+    "code": "SPEN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "RICH.N0000",
+    "pct": 0.78
+   },
+   {
+    "code": "AEL.N0000",
+    "pct": 0.49
+   },
+   {
+    "code": "RCL.N0000",
+    "pct": 0.7
+   },
+   {
+    "code": "DOCK.N0000",
+    "pct": 1.42
+   },
+   {
+    "code": "BRWN.N0000",
+    "pct": 1.35
+   },
+   {
+    "code": "KCAB.N0000",
+    "pct": -0.96
+   },
+   {
+    "code": "EBCR.N0000",
+    "pct": 2.18
+   },
+   {
+    "code": "LOLC.N0000",
+    "pct": -1.1
+   },
+   {
+    "code": "LOFC.N0000",
+    "pct": 2.27
+   },
+   {
+    "code": "LFIN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CFIN.N0000",
+    "pct": 0.24
+   },
+   {
+    "code": "PLC.N0000",
+    "pct": -0.56
+   },
+   {
+    "code": "COCR.N0000",
+    "pct": 0.32
+   },
+   {
+    "code": "CALH.N0000",
+    "pct": 0.81
+   },
+   {
+    "code": "SFCL.N0000",
+    "pct": -0.91
+   },
+   {
+    "code": "JXG.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "VFIN.N0000",
+    "pct": -0.48
+   },
+   {
+    "code": "CDB.N0000",
+    "pct": -1.54
+   },
+   {
+    "code": "GUAR.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "FCT.N0000",
+    "pct": 0.72
+   },
+   {
+    "code": "CFVF.N0000",
+    "pct": -0.94
+   },
+   {
+    "code": "MERC.N0000",
+    "pct": 0.49
+   },
+   {
+    "code": "WLTH.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CINS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JINS.N0000",
+    "pct": -0.26
+   },
+   {
+    "code": "AAIC.N0000",
+    "pct": 1.37
+   },
+   {
+    "code": "UAL.N0000",
+    "pct": 0.15
+   },
+   {
+    "code": "AHUN.N0000",
+    "pct": 0.97
+   },
+   {
+    "code": "PALM.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "KHL.N0000",
+    "pct": 1.27
+   },
+   {
+    "code": "AHPL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "EDEN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "HUNA.N0000",
+    "pct": -1.44
+   },
+   {
+    "code": "GREG.N0000",
+    "pct": 0.91
+   },
+   {
+    "code": "TJL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "ASIR.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "NHL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "WIND.N0000",
+    "pct": 1.39
+   },
+   {
+    "code": "VLL.N0000",
+    "pct": -0.93
+   },
+   {
+    "code": "LIOC.N0000",
+    "pct": -0.2
+   },
+   {
+    "code": "PKME.N0000",
+    "pct": 0.0
+   }
+  ],
+  "world": [
+   {
+    "name": "Dow Jones",
+    "pct": -1.01,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "S&P 500",
+    "pct": -1.15,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "S&P/TSX Comp",
+    "pct": -0.92,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Ibovespa",
+    "pct": -0.98,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "pct": 0.0,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "FTSE 100",
+    "pct": -0.31,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "CAC 40",
+    "pct": -0.17,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "DAX",
+    "pct": 0.17,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Nikkei",
+    "pct": -0.65,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Hang Seng",
+    "pct": -1.25,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "CSI 300",
+    "pct": -0.4,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "S&P/ASX 200",
+    "pct": -0.27,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "KOSPI",
+    "pct": -3.48,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Nifty",
+    "pct": 0.04,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Taiex",
+    "pct": -1.93,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "Jakarta Comp",
+    "pct": -1.87,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "FTSE/BM KLCI",
+    "pct": 0.2,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "FTSE/ST",
+    "pct": -0.81,
+    "asOf": "15 Dec 08:26 SL"
+   },
+   {
+    "name": "BBG World L/M",
+    "pct": -0.23,
+    "asOf": "15 Dec 08:26 SL"
+   }
+  ]
+ },
+ "calls": [],
+ "dividends": [],
+ "news": [
+  {
+   "title": "2027 budget passes second reading",
+   "text": "Parliament passed the 2027 budget's second reading by 160 votes to 61 after nearly a month of debate since it was presented on 12 November; it is the NPP government's third budget, and the President promised spending discipline.",
+   "topic": "Policy",
+   "figure": "160"
+  },
+  {
+   "title": "November tourism revenue $271.6mn",
+   "text": "Tourism earnings rose to $271.6mn in November from $251.6mn a year earlier; 2,082,843 tourists arrived from January to November.",
+   "topic": "Tourism",
+   "figure": "$271.6mn"
+  },
+  {
+   "title": "New cranes arrive at Hambantota port",
+   "text": "Three ship-to-shore and six rubber-tyred gantry cranes arrived at Hambantota on 12 December, part of HIPG's $108mn equipment plan (six quay cranes, 16 RTGs, 40 trailers); the container yard is to be expanded in 2027.",
+   "topic": "Ports",
+   "figure": "$108mn"
+  },
+  {
+   "title": "Remittances beat 2025 record, IMF sees 2027 dip",
+   "text": "January–November remittances reached $8,283.6mn (+15.1%), above 2025's full-year $8,076.2mn, but November's $682.6mn was only 1.4% higher, the year's weakest month. The IMF projects net remittances of a record $8,663mn in 2026, falling to $8,172mn in 2027; departures for jobs abroad fell in the first half, 71.6% to the Middle East.",
+   "topic": "Economy",
+   "figure": "$8,283.6mn"
+  },
+  {
+   "title": "Reserves target missed by about $54mn",
+   "text": "Sri Lanka missed its end-June 2026 net international reserves floor under the IMF programme by around $54mn. An opposition MP said usable reserves are about $5.4bn (of $6.9bn) against the IMF's $11.47bn end-2027 projection, with $3.5bn of foreign debt service due in 2026, $2.9bn in 2027 and $3.6bn in 2028.",
+   "topic": "Economy",
+   "figure": "$54mn"
+  },
+  {
+   "title": "SEC to bring virtual assets under regulation by mid-2027",
+   "text": "The SEC plans to amend its act by mid-2027 so virtual assets, commodities and derivatives can be regulated, starting with tokenised listed shares; it has sounded out 50 large companies. Budget 2027 proposes bringing crypto gains into capital gains tax from 1 April 2027 (15% individuals, 30% companies), which the SEC chairman called too high.",
+   "topic": "Capital markets",
+   "figure": "mid-2027"
+  },
+  {
+   "title": "Wall Street falls over 1% on AI worries",
+   "text": "All three major US indices fell more than 1% on Monday, led by chipmakers (index −3.1%) and technology (−2%).",
+   "topic": "Global markets",
+   "figure": "−3.1%"
+  },
+  {
+   "title": "Dollar at one-year high",
+   "text": "The dollar index held at 105.93, its highest since March last year after rising 0.4% on Monday, ahead of central bank decisions where rate hikes are expected for its peers.",
+   "topic": "Global markets",
+   "figure": "105.93"
+  }
+ ],
+ "coverage": [
+  {
+   "post": 805,
+   "kind": "text",
+   "title": "News highlights 15 Dec 2026: local news",
+   "items": [
+    {
+     "item": "2027 budget passed 160–61 (post text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article on tinyurl.com/2v6wktus (budget vote)",
+     "status": "left-out",
+     "reason": "link couldn't be downloaded after 3 tries: HTTP Error 520; the post's own text is used",
+     "source": "https://tinyurl.com/2v6wktus"
+    },
+    {
+     "item": "Tourism revenue $271.6mn in November (post text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article on tinyurl.com/3w3acu3s (tourism revenue)",
+     "status": "left-out",
+     "reason": "link couldn't be downloaded after 3 tries: HTTP Error 403: Forbidden; the post's own text is used",
+     "source": "https://tinyurl.com/3w3acu3s"
+    },
+    {
+     "item": "Hambantota cranes (post text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article on tinyurl.com/sxeey35y (Hambantota cranes)",
+     "status": "left-out",
+     "reason": "link couldn't be downloaded after 3 tries: HTTP Error 403: Forbidden; the post's own text is used",
+     "source": "https://tinyurl.com/sxeey35y"
+    },
+    {
+     "item": "Remittances top 2025 record; IMF sees 2027 decline",
+     "status": "included",
+     "source": "https://tinyurl.com/yy5kx7ej"
+    },
+    {
+     "item": "Missed NIR target under the EFF",
+     "status": "included",
+     "source": "https://tinyurl.com/sn6sf77k"
+    },
+    {
+     "item": "SEC virtual assets plan and crypto CGT",
+     "status": "included",
+     "source": "https://tinyurl.com/y8xvbfb5"
+    },
+    {
+     "item": "Headline 'Wall Street indexes fall 1%' (its text is in post 806)",
+     "status": "included"
+    }
+   ]
+  },
+  {
+   "post": 806,
+   "kind": "text",
+   "title": "Global news",
+   "items": [
+    {
+     "item": "Wall Street falls over 1% on AI worries (post text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article on tinyurl.com/bdfy7uet (Wall Street story)",
+     "status": "left-out",
+     "reason": "link couldn't be downloaded after 3 tries: HTTP Error 401: HTTP Forbidden; the post's own text is used",
+     "source": "https://tinyurl.com/bdfy7uet"
+    },
+    {
+     "item": "Dollar at one-year high (post text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article on tinyurl.com/4shaja8y (dollar story)",
+     "status": "left-out",
+     "reason": "link couldn't be downloaded after 3 tries: HTTP Error 401: HTTP Forbidden; the post's own text is used",
+     "source": "https://tinyurl.com/4shaja8y"
+    }
+   ]
+  },
+  {
+   "post": 807,
+   "kind": "image",
+   "title": "Bloomberg WEI world equity indices, 15 Dec 08:26 SL",
+   "items": [
+    {
+     "item": "% change for 18 indices and Bloomberg World",
+     "status": "included"
+    },
+    {
+     "item": "Futures, value, net change, P/E, EPS estimates, dividend yield, YTD change and sparkline columns",
+     "status": "left-out",
+     "reason": "the summary keeps each index's daily % change"
+    }
+   ]
+  },
+  {
+   "post": 808,
+   "kind": "text",
+   "title": "HSB research teaser: Dialog Axiata Buy, Rs 59.40",
+   "items": [
+    {
+     "item": "Rating, intrinsic value and investment reasons (post text)",
+     "status": "included"
+    },
+    {
+     "item": "Instagram reel (instagram.com)",
+     "status": "left-out",
+     "reason": "social media link, can't be read here",
+     "source": "https://www.instagram.com/reel/Dg9gZP3Td8c/?jplx=ZHl0aTVxYW56aTVu"
+    },
+    {
+     "item": "WhatsApp channel with the full report (whatsapp.com)",
+     "status": "left-out",
+     "reason": "social media link, can't be read here; the full report wasn't posted to the channel",
+     "source": "https://whatsapp.com/channel/0029VayOarhBlHpX5BZzKX12"
+    },
+    {
+     "item": "HSB X account (x.com)",
+     "status": "left-out",
+     "reason": "social media link, can't be read here",
+     "source": "https://x.com/HNBStockbrokers"
+    }
+   ]
+  },
+  {
+   "post": 809,
+   "kind": "image",
+   "title": "Daily Market Snapshot, 15 Dec 2026",
+   "items": [
+    {
+     "item": "ASPI and S&P SL20 levels, % and points",
+     "status": "included"
+    },
+    {
+     "item": "Turnover, market cap, PER, PBV",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying, selling and net",
+     "status": "included"
+    },
+    {
+     "item": "Contributors to ASPI chart (no figures)",
+     "status": "approx"
+    },
+    {
+     "item": "Foreign buying/selling by stock",
+     "status": "included"
+    },
+    {
+     "item": "Top 5 momentum stocks (10 days)",
+     "status": "included"
+    }
+   ]
+  },
+  {
+   "post": 810,
+   "kind": "image",
+   "title": "Sector heat map, market close 15 Dec 2026",
+   "items": [
+    {
+     "item": "Tiles with a readable 1-day % change",
+     "status": "included"
+    },
+    {
+     "item": "Small tiles without a readable % (e.g. HARI, TPL, ABL, UBC, SDB, SCAP, LGL, ATL, SEMB)",
+     "status": "left-out",
+     "reason": "tile too small to read a figure"
+    },
+    {
+     "item": "QR code and footer",
+     "status": "left-out",
+     "reason": "not market content"
+    }
+   ]
+  }
+ ]
+}
