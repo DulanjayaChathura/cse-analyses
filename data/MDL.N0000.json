@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "ticker": "MDL.N0000",
+  "company": {
+    "name": "Myland Developments PLC",
+    "sector": "Real estate (land plots: buying, developing and selling)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "MDL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "analysisDate": "2026-12-15",
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim report to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 18.7,
+    "date": "2026-11-19",
+    "source": "Web quote (Halo Technologies market data), close of 19 November 2026",
+    "note": "The CSE site can't be reached from this run and the share isn't yet in generated/prices.json; the site shows the daily CSE close once the build fetches it. Close on 30 September 2026 was Rs 18.80 (interim p. 8); September quarter range Rs 17.20–24.20; 52-week range about Rs 14.80–31.20."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A small land-plot seller with a thin record: the price is about 4.5 times book and nearly 8 times what the land and earnings are worth",
+    "text": "Myland Developments (MDL.N0000) buys land around Kadawatha and the Western Province expressways, divides it into plots with roads and utilities, and sells them, often on interest-free instalments. Ambeon Capital took control in 2025 and owns 51.03%; two investment companies hold another 27.7%, leaving 18.27% with the public.\n\nThe business is very small and has rarely made money. Land sales were Rs 45.7mn in 2025/26 (Rs 249.6mn in the IPO year 2021/22) and Rs 44.1mn over the last twelve months. The 2025/26 profit of Rs 8.83mn came from other income: a Rs 8.59mn gain on selling a motor vehicle and Rs 4.03mn of unexplained non-operating income; without those it would have lost about Rs 4mn before tax, as in the three years before. The half to September 2026 made Rs 0.21mn, with a Rs 2.19mn loss in the September quarter. The balance sheet is sound: land stock of Rs 234.5mn at cost, net debt only Rs 18.7mn, and NAV Rs 4.19 a share.\n\nAt Rs 18.70 (19 November 2026) the company is worth about Rs 678mn, 4.5 times its book. Three methods put fair value at about **Rs 2.40**: even counting the profit still to come on all the land at a 30% margin, the shares are worth about Rs 4.75, and the company's return on equity (6–8% in good years) is well below the 14.1% shareholders should demand. The buy price is up to **Rs 2.04** and the strong-buy price **Rs 1.80** or less. It passes 2 of the 4 business tests. **Category 3: avoid for now.**"
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "Low debt and land sales that bring in cash, but returns well below the cost of equity and losses in three of the last five years; the 2025/26 profit came from one-offs.",
+    "assessed": "2026-12-15",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "6.0% (2025/26), 7.8% (12 months to Sep 2026)",
+        "note": "On average equity: −6.2% (2022/23), −12.9% (2023/24), −11.5% (2024/25), 6.0% (2025/26; the company prints 5.82%). The last two figures include the Rs 8.59mn vehicle gain and Rs 4.03mn non-operating income; without them the return is about zero or negative. Only the IPO year 2021/22 earned well (profit Rs 44.7mn)."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net debt Rs 18.7mn vs equity Rs 151.9mn (0.12×)",
+        "note": "30 September 2026: the NTB loan Rs 42.5mn (interest only, AWPLR + 3%, secured on the Balummahara land) less cash Rs 23.8mn. Borrowings fell from Rs 94.2mn (March 2025) to Rs 46.8mn (March 2026) and Rs 42.5mn. Customer advances of Rs 68.4mn are a bigger liability, but they are settled with land, not cash."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses 2022/23–2024/25; 2025/26 profit from one-offs",
+        "note": "Profit after tax: Rs 44.7mn (2021/22), −11.2mn, −20.6mn, −16.8mn, then Rs 8.8mn in 2025/26, of which the vehicle gain and non-operating income were Rs 12.6mn before tax. September 2026 quarter: loss Rs 2.19mn."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": true,
+        "value": "Operating cash Rs 36.6mn (2025/26), Rs 20.5mn (H1) vs profit Rs 8.8mn and Rs 0.2mn",
+        "note": "Passes on the figures, with a caveat: the cash came from customer advances (up Rs 27.7mn in 2025/26 and Rs 10.9mn in the half) and from selling land stock without buying more, not from profit. In 2024/25, when land was bought, operating cash was −Rs 22.0mn. No dividends: retained earnings are negative (−Rs 16.1mn)."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.57,
+    "betaBasis": "Provisional. Damodaran's global Real Estate (Development) unlevered beta 0.56 (January 2026, web-search extract; his emerging-markets file couldn't be opened), relevered at net debt ÷ market value 0.028 with 30% tax: 0.57. No local beta used: the share trades thinly (18.27% public float). Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 15.6,
+      "base": 14.1,
+      "bull": 12.6
+    },
+    "costOfDebt": 6.66,
+    "wacc": {
+      "bear": 15.3,
+      "base": 13.8,
+      "bull": 12.4
+    },
+    "debtWeight": 2.7,
+    "asOf": "2026-12-15",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran global Real Estate (Development) 0.56 (January 2026, web-search extract)",
+      "Cost of debt: interest paid Rs 4.70mn ÷ average borrowings (Annual Report 2025/26, pp. 49, 68)",
+      "Weights: market cap Rs 678mn at Rs 18.70 (19 Nov 2026), net debt Rs 18.7mn (30 Sep 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.57 × (4.2% + 6.08%) = 14.1%; bear +1.5, bull −1.5 points. The low beta reflects a sector beta for a business with little debt; it doesn't capture the risk of a very small company with a short, mostly loss-making record, which is in the ROE and overhead cases instead. WACC is close to the cost of equity because debt is under 3% of value. The cost of debt (6.66%) is below the house range (bond yield − 4 points) because the average includes loans and a lease repaid early in 2025/26 and some interest is capitalised into land (interim note 2.3); the NTB loan itself costs AWPLR + 3%. Debt is under 3% of value, so this barely moves WACC, and no method uses WACC."
+  },
+  "valuation": {
+    "fairValue": 2.4,
+    "buyPrice": 2.04,
+    "strongBuyPrice": 1.8,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 4.19,
+    "note": "Fair value weights the bear/base/bull values of three methods 30/50/20 and averages them: Rs 2.40. Two come from scripts/valuation.py: the justified price to book and residual income, both on the 30 September 2026 book of Rs 4.19 a share at a 14.1% cost of equity. The third, an adjusted NAV (book plus the after-tax profit still to come on the land stock, less the overheads of selling it), is done by hand. A DCF, P/E and dividend model aren't used (see the methods note)."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "none for 2025/26",
+    "source": "Annual Report 2025/26, note 26 (p. 70)",
+    "note": "No dividend in 2024/25 or 2025/26; retained earnings are negative (−Rs 16.1mn at Sep 2026), so none is likely soon."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 4.19,
+      "unit": "Rs",
+      "note": "30 Sep 2026"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 4.46,
+      "unit": "x",
+      "note": "At Rs 18.70"
+    },
+    {
+      "id": "revenue",
+      "label": "Land sales (trailing 12 months)",
+      "value": 44.1,
+      "unit": "Rs mn",
+      "note": "Rs 45.7mn in 2025/26; Rs 249.6mn in 2021/22"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 58.4,
+      "unit": "x",
+      "note": "On EPS Rs 0.32, which includes the Rs 8.59mn vehicle gain and Rs 4.03mn non-operating income (about Rs 0.35 a share); n/m without them"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity (12 months)",
+      "value": 7.8,
+      "unit": "%",
+      "note": "Including the one-offs; 14.1% cost of equity"
+    },
+    {
+      "id": "landStock",
+      "label": "Land stock at cost",
+      "value": 234.5,
+      "unit": "Rs mn",
+      "note": "87% of total assets; about 7 years of sales at cost at the current pace"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt",
+      "value": 18.7,
+      "unit": "Rs mn",
+      "note": "30 Sep 2026; customer advances Rs 68.4mn on top"
+    },
+    {
+      "id": "fair",
+      "label": "Fair value",
+      "value": 2.4,
+      "unit": "Rs",
+      "note": "Buy Rs 2.04, strong buy Rs 1.80"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Six months to 30 September 2026 (unaudited)",
+      "text": "Land sales Rs 26.98mn (−6%), gross profit Rs 9.02mn (−23%), other income Rs 7.89mn (+34%), administrative costs Rs 15.37mn (flat), operating profit Rs 1.31mn, finance costs down to Rs 1.09mn (Rs 3.32mn), profit Rs 0.21mn (a Rs 2.48mn loss a year earlier). The September quarter alone lost Rs 2.19mn on sales down 18%. Operating cash Rs 20.5mn, mostly customer advances and land sold; cash rose to Rs 23.8mn and the Pan Asia loan (Rs 4.32mn) was repaid."
+    },
+    {
+      "title": "2025/26: back to profit, but not from land",
+      "text": "Land sales Rs 45.7mn (+6%), gross margin 26.0%. Profit after tax Rs 8.83mn after three years of losses, but other income was Rs 34.3mn: deferred payment charges on instalment sales Rs 18.9mn, a Rs 8.59mn gain on selling a motor vehicle and Rs 4.03mn of non-operating income the report doesn't explain. Administrative costs (Rs 31.4mn) still exceed gross profit (Rs 11.9mn)."
+    },
+    {
+      "title": "New owner, new board",
+      "text": "Ambeon Capital (Ambeon group) took 51.03%; the chairman, an executive director and two other directors sit on Ambeon or Colombo City Holdings boards. Ernst & Young replaced the previous auditor. The 2024/25 balance sheet was restated for missing deferred tax on the land revaluation (equity Rs 3.2mn lower)."
+    },
+    {
+      "title": "Plans without numbers",
+      "text": "Management plans to buy and develop more land in 2026/27, but names no project, location or amount. In the half to September, land stock fell from Rs 247.0mn to Rs 234.5mn and cash was built up instead."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "revenue",
+        "label": "Land sales",
+        "unit": "Rs mn",
+        "values": [
+          249.59,
+          66.43,
+          70.42,
+          43.05,
+          45.69,
+          44.12
+        ],
+        "notes": [
+          "IPO year (listed Dec 2021)",
+          null,
+          "May include deferred payment charges (not restated)",
+          "Reclassified: deferred payment charges moved to other income",
+          "",
+          "Trailing 12 months to Sep 2026"
+        ]
+      },
+      {
+        "id": "netProfit",
+        "label": "Profit after tax",
+        "unit": "Rs mn",
+        "values": [
+          44.74,
+          -11.21,
+          -20.55,
+          -16.76,
+          8.83,
+          11.52
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          "Includes Rs 8.59mn vehicle gain and Rs 4.03mn non-operating income",
+          "Trailing 12 months"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          null,
+          -6.2,
+          -12.9,
+          -11.5,
+          6.0,
+          7.8
+        ],
+        "notes": [
+          "Opening equity not recorded",
+          "On average equity",
+          "On average equity",
+          "On average equity (restated)",
+          "With one-offs; company prints 5.82%",
+          "Trailing 12 months, with one-offs"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          93.8,
+          58.4
+        ],
+        "notes": [
+          null,
+          "Loss",
+          "Loss",
+          "Loss",
+          "At Rs 22.50 (March 2026) on EPS Rs 0.24",
+          "At Rs 18.70 on trailing EPS Rs 0.32"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 4.19 (book); Rs 3.74–5.50 adjusted",
+      "reading": "Land is held at cost. Adding the after-tax profit still to come on the land stock, less the overheads of selling it, gives about Rs 4.75 a share in the base case. The price is about 4 times that."
+    },
+    {
+      "method": "Return on equity",
+      "value": "6–8% with one-offs",
+      "reading": "Below the 14.1% cost of equity in every year since the IPO year; three years of losses. At that ROE the business is worth less than its book."
+    },
+    {
+      "method": "P/E",
+      "value": "58× trailing (n/m underlying)",
+      "reading": "Trailing EPS Rs 0.32 is mostly one-off income; the underlying business lost money. Not used."
+    },
+    {
+      "method": "Dividends",
+      "value": "None",
+      "reading": "Retained earnings are negative; no dividend for two years."
+    },
+    {
+      "method": "Cash flow",
+      "value": "Swings with land buying",
+      "reading": "Operating cash was −Rs 22.0mn in 2024/25 and +Rs 36.6mn in 2025/26, driven by land purchases and customer advances. A whole-company DCF isn't meaningful without a steady operating profit (none is printed for 2025/26)."
+    }
+  ],
+  "models": [
+    {
+      "id": "adjnav",
+      "name": "Adjusted NAV (book plus profit still to come on the land stock)",
+      "bear": 3.74,
+      "base": 4.75,
+      "bull": 5.5,
+      "weighted": 4.6,
+      "comment": "Book value at 30 September 2026 (Rs 151.9mn, Rs 4.19 a share) plus the profit still to come on Rs 234.5mn of land stock at cost: gross margin on sales 25% / 30% / 35% (26.0% in 2025/26, 33.5% in the half), less net overheads (administrative and selling costs after recurring other income such as instalment charges) of Rs 15mn / 12mn / 10mn a year over a sell-down of 7 / 5 / 4 years, taxed at 30% when positive, discounted to the middle of the sell-down at the cost of equity. Adds Rs −0.45 / +0.56 / +1.31 a share. In the bear case the overheads at today's sales pace eat all the margin. Worked by hand (not a code method)."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 0.36,
+      "base": 1.38,
+      "bull": 3.81,
+      "weighted": 1.56,
+      "comment": "Book Rs 4.19 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 5% / 8% / 12%, growth 4% / 5% / 6%, cost of equity 15.6% / 14.1% / 12.6%. 0.09× / 0.33× / 0.91× book. The ROE cases come from the record: about 6–8% in 2025/26 and the last twelve months with one-offs, negative in the three years before; 12% would need land sales well above today's pace."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 0.16,
+      "base": 0.79,
+      "bull": 3.05,
+      "weighted": 1.05,
+      "comment": "Book Rs 4.19 plus returns above the cost of equity: ROE moves from 7.8% (twelve months to Sep 2026, including one-offs) to 5% / 8% / 12% over ten years, no dividends (all profit kept), cost of equity 15.6% / 14.1% / 12.6%; after year ten the (negative) excess return grows at 4% / 5% / 6%. Lower than the P/B because every rupee kept earns less than shareholders require."
+    }
+  ],
+  "modelsNote": "Fair value Rs 2.40. The adjusted NAV (Rs 4.60) is what the land stock is worth if it is sold off at a normal margin with today's overheads; the P/B (Rs 1.56) and residual income (Rs 1.05) value the company as a going concern that keeps reinvesting at its 5–12% ROE, below the 14.1% cost of equity. A DCF isn't used: no operating profit is printed for 2025/26 and operating cash swings with land buying and customer advances. P/E and the dividend model aren't used: underlying earnings are about nil and no dividend is paid. Growth check: assumed 0% / 4% / 7% a year over the next five years against 5.8% supported (all profit kept × 5.8% ROE); bull 1.2 points above, within the 2-point tolerance. Long-run growth (4–6%) stays below the 12.24% bond yield and the cost of equity. EPS check: next year's EPS Rs −0.05 / 0.05 / 0.15 is far below the Rs 0.32 run-rate because about Rs 0.35 a share of it is the vehicle gain and unexplained non-operating income, which won't recur; the latest quarter × 4 is Rs −0.24.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Gross margin on remaining land",
+        "bear": "25%",
+        "base": "30%",
+        "bull": "35%"
+      },
+      {
+        "label": "Net overheads a year / sell-down",
+        "bear": "Rs 15mn / 7 years",
+        "base": "Rs 12mn / 5 years",
+        "bull": "Rs 10mn / 4 years"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "5%",
+        "base": "8%",
+        "bull": "12%"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "0% / 4%",
+        "base": "4% / 5%",
+        "bull": "7% / 6%"
+      },
+      {
+        "label": "Cost of equity",
+        "bear": "15.6%",
+        "base": "14.1%",
+        "bull": "12.6%"
+      },
+      {
+        "label": "Dividend payout",
+        "bear": "0%",
+        "base": "0%",
+        "bull": "0%"
+      }
+    ],
+    "averages": {
+      "bear": 1.42,
+      "base": 2.31,
+      "bull": 4.12
+    },
+    "common": "Bear: land sells at today's slow pace (about Rs 45mn a year) and overheads keep eating the margin. Base: sales pick up with the new owner's marketing, the stock sells over five years at a 30% margin, and ROE settles around 8%. Bull: land prices keep rising (the CBSL land index rose about 28%), new land is bought and sold quickly, and ROE reaches 12%."
+  },
+  "sensitivity": {
+    "title": "Justified price to book, Rs per share",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "12.6%",
+      "14.1%",
+      "15.6%"
+    ],
+    "columns": [
+      "5%",
+      "8%",
+      "12%"
+    ],
+    "values": [
+      [
+        0.0,
+        1.65,
+        3.86
+      ],
+      [
+        0.0,
+        1.38,
+        3.22
+      ],
+      [
+        0.0,
+        1.19,
+        2.77
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Growth 5%, book Rs 4.19. Rs 18.70 needs a lasting ROE of about 46% at a 14.1% cost of equity; the company's best year since listing earned about a quarter of that."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 2.04
+      },
+      {
+        "shares": 150,
+        "maxPrice": 1.92
+      },
+      {
+        "shares": 150,
+        "maxPrice": 1.8
+      }
+    ],
+    "averagePrice": 1.93,
+    "totalCost": 966,
+    "note": "About Rs 966 in total, against Rs 9,350 at Rs 18.70.",
+    "realism": "Rs 2.04 needs a fall of about 89% from Rs 18.70. The share traded at Rs 17.20–24.20 in the September quarter and Rs 19.30–31.20 in 2025/26; its lowest in 2024/25 was Rs 7.50, still more than three times the buy price. With 81.7% held by three holders and few shares trading, a fall to the buy price is very unlikely. Not a share to buy at these levels; watch whether the new owner turns the land into steady profit."
+  },
+  "changeMyView": {
+    "higher": [
+      "Land sales rise well above Rs 45mn a year with gross margins of 30% or more, so gross profit covers overheads without one-offs.",
+      "New land is bought and resold quickly at a good margin, showing the Ambeon plan works.",
+      "An independent valuation shows the land stock worth far more than its Rs 234.5mn cost.",
+      "A steady ROE above 12% for two or three years.",
+      "Overheads (Rs 31mn a year) cut sharply."
+    ],
+    "lower": [
+      "More quarterly losses like September 2026, or further profits relying on asset sales.",
+      "Land bought from related parties at high prices, or funded with new borrowing.",
+      "Customer refunds rise (Rs 9.05mn in 2025/26) or instalment buyers default.",
+      "Write-downs of land stock to net realisable value.",
+      "The NTB loan (Rs 42.5mn, 18 months) is not rolled over."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the Annual Report 2025/26 and the interim report to 30 September 2026, at a web quote of Rs 18.70 (19 November 2026); the CSE close replaces it on the site. The beta is a provisional web-search figure. This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-15",
+    "source": "Annual Report 2025/26: Chairman's review (pp. 4–6), Executive Director's review (pp. 7–9), MD&A and strategic priorities (pp. 14–16), financial and manufactured capital (pp. 24–25); progress from the Interim to 30 Sep 2026",
+    "takeaway": "After Ambeon Capital took control, management spent 2025/26 rebuilding the company and now plans to buy and develop more land, but it names no project, location or amount, so the plan can't yet be checked.",
+    "said": [
+      {
+        "text": "2025/26 was a year of transition after the change in controlling shareholder; the effort went into people, processes and governance",
+        "ref": "pp. 4, 7"
+      },
+      {
+        "text": "The return to profit (Rs 8.83mn after a Rs 16.76mn loss) is credited to cost control, better project selection and sales execution; the figures show most of it came from other income",
+        "ref": "p. 24"
+      },
+      {
+        "text": "Land demand is helped by the recovery, lower rates and expatriate buyers; CBSL data show land prices up about 28%",
+        "ref": "p. 15"
+      },
+      {
+        "text": "Buyers now judge developers on clear titles, approvals and flexible payment, such as interest-free instalments",
+        "ref": "pp. 1, 8"
+      },
+      {
+        "text": "Closer collaboration with the wider Ambeon group is expected to help",
+        "ref": "p. 6"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Acquire and develop strategically located land during 2026/27",
+        "ref": "pp. 9, 16, 24"
+      },
+      {
+        "text": "Strengthen project planning, monitoring and execution",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Targeted marketing to first-time buyers, mid-income investors, professionals and expatriates",
+        "ref": "pp. 8, 16"
+      },
+      {
+        "text": "Improve ERP, customer relationship and digital marketing systems",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Keep a disciplined approach to capital allocation and liquidity",
+        "ref": "p. 16"
+      }
+    ],
+    "investing": [
+      {
+        "text": "New land acquisition and development",
+        "amount": null,
+        "ref": "pp. 24–25"
+      },
+      {
+        "text": "Infrastructure on existing projects: roads, drainage, utilities and site demarcation",
+        "amount": null,
+        "ref": "p. 25"
+      },
+      {
+        "text": "Systems and tools for planning, inventory, sales and finance",
+        "amount": null,
+        "ref": "p. 25"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Buy and develop new land in 2026/27",
+        "result": "Land stock fell from Rs 247.0mn to Rs 234.5mn in the half to September 2026 and only Rs 8,000 went on equipment; cash was built up to Rs 23.8mn instead",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, pp. 4, 6"
+      },
+      {
+        "promise": "Keep the company profitable",
+        "result": "Half-year profit Rs 0.21mn, but the September quarter lost Rs 2.19mn, and the half relied on Rs 7.89mn of other income",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Grow revenue from the land portfolio",
+        "result": "Land sales Rs 26.98mn in the half, down 6%; September quarter down 18%",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Prudent borrowing and liquidity",
+        "result": "Pan Asia loan of Rs 4.32mn repaid; borrowings Rs 42.5mn against cash Rs 23.8mn",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, pp. 4, 6"
+      },
+      {
+        "promise": "Tighter cost control",
+        "result": "Administrative costs Rs 15.37mn in the half (Rs 15.47mn a year earlier); selling costs down 83% to Rs 0.24mn",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-06-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, notes 3.1–3.5 (pp. 7–8): top 20 at 30 June 2026, directors and public holding at 30 September 2026; March 2026 list from the Annual Report 2025/26 (p. 75).",
+    "takeaway": "Ambeon Capital controls the company with 51.03%, and Arcasia Investments and ATX Partners hold 13.95% and 13.75%; with Mr D.T.S.H. Mudalige (3.00%) the non-public holding is 81.73%. None of the directors holds shares. The top holders didn't move between March and June 2026; small holders changed places.",
+    "groups": [
+      {
+        "name": "Ambeon Capital PLC",
+        "pct": 51.03
+      },
+      {
+        "name": "Arcasia Investments & Trading (via Seylan Bank)",
+        "pct": 13.95
+      },
+      {
+        "name": "ATX Partners (via DFCC Bank)",
+        "pct": 13.75
+      },
+      {
+        "name": "Mr D.T.S.H. Mudalige",
+        "pct": 3.0
+      },
+      {
+        "name": "Public",
+        "pct": 18.27
+      }
+    ],
+    "publicFloat": 18.27,
+    "publicHolders": 1165,
+    "publicHoldersPrev": 1165,
+    "directors": [
+      {
+        "name": "Mr. S. L. Sebastian (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "Dr. K. S. Narangoda",
+        "shares": 0
+      },
+      {
+        "name": "Mr. M. D. J. R. Goonetilleke",
+        "shares": 0
+      },
+      {
+        "name": "Dr. D. R. Dissabandara (Executive Director)",
+        "shares": 0
+      },
+      {
+        "name": "Ms. R. D. Fernando",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "AMBEON CAPITAL PLC",
+        "shares": 18500000,
+        "pct": 51.03,
+        "change": 0
+      },
+      {
+        "name": "SEYLAN BANK PLC/ARCASIA INVESTMENTS & TRADING (PVT) LTD",
+        "shares": 5058000,
+        "pct": 13.95,
+        "change": 0
+      },
+      {
+        "name": "DFCC BANK PLC/ATX PARTNERS PVT LTD",
+        "shares": 4983123,
+        "pct": 13.75,
+        "change": 0
+      },
+      {
+        "name": "Mr.D.T.S.H.MUDALIGE",
+        "shares": 1087500,
+        "pct": 3.0,
+        "change": 0
+      },
+      {
+        "name": "MR.D.P.NAVARATNAM",
+        "shares": 764500,
+        "pct": 2.11,
+        "change": -27850
+      },
+      {
+        "name": "MR.U.D.M.FERNANDO",
+        "shares": 521339,
+        "pct": 1.44,
+        "change": 0
+      },
+      {
+        "name": "MR.A MALLIKAARACHCHI",
+        "shares": 310000,
+        "pct": 0.86,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR.R.T.S.FERNANDO",
+        "shares": 160000,
+        "pct": 0.44,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR.K.P.HERATH",
+        "shares": 134695,
+        "pct": 0.37,
+        "change": 54931
+      },
+      {
+        "name": "MR.S.GURUSINGHE",
+        "shares": 133712,
+        "pct": 0.37,
+        "change": 0
+      },
+      {
+        "name": "ASSET LINE FINANCE PLC/M.S.HAMZADEEN",
+        "shares": 131747,
+        "pct": 0.36,
+        "change": 0,
+        "note": "Spelt ASSETLINE in the March list"
+      },
+      {
+        "name": "MR.J.B.C.DE SILVA",
+        "shares": 116670,
+        "pct": 0.32,
+        "change": -63369
+      },
+      {
+        "name": "MR.G.C.S.RAMANAYAKE",
+        "shares": 103135,
+        "pct": 0.28,
+        "change": 0
+      },
+      {
+        "name": "MR.K.G.T.D.GUNATHILAKE",
+        "shares": 101201,
+        "pct": 0.28,
+        "change": 0
+      },
+      {
+        "name": "MR.K.MITHULAN",
+        "shares": 90298,
+        "pct": 0.25,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR.M.R.M.SIMSAN",
+        "shares": 66296,
+        "pct": 0.18,
+        "change": -28607
+      },
+      {
+        "name": "MR.M.M.ASLAM JIFFRY",
+        "shares": 65026,
+        "pct": 0.18,
+        "change": 704
+      },
+      {
+        "name": "PEOPLE'S LEASING & FINANCE PLC/MR.M.A.U.GNANATHILAKE",
+        "shares": 64864,
+        "pct": 0.18,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR.M.A.T.G.MANCHANAYAKA",
+        "shares": 62548,
+        "pct": 0.17,
+        "change": 0
+      },
+      {
+        "name": "MR.K.A.A.I.KODITHUWAKKU",
+        "shares": 60000,
+        "pct": 0.17,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "SEYLAN BANK PLC/GLADSTONE CAPITAL(PRIVATE) LIMITED",
+        "prevShares": 126781
+      },
+      {
+        "name": "MR.E.A.WEERASINGHE",
+        "prevShares": 90000
+      },
+      {
+        "name": "MR.R.V.C.LANKA",
+        "prevShares": 80000
+      },
+      {
+        "name": "MRS.M.ARUDPRAGASM",
+        "prevShares": 66698
+      },
+      {
+        "name": "SENKADAGALA FINANCE PLC/M.S.K.GALAGEDARA",
+        "prevShares": 65000
+      }
+    ]
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 15.6,
+      "base": 14.1,
+      "bull": 12.6
+    },
+    "wacc": {
+      "bear": 15.3,
+      "base": 13.8,
+      "bull": 12.4
+    },
+    "debtWeight": 2.7,
+    "shares": 36.25,
+    "netDebt": 0.019,
+    "pb": {
+      "book": 4.19,
+      "bear": {
+        "roe": 5,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 8,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 4.19,
+      "payout": 0,
+      "roeStart": 7.808,
+      "bear": {
+        "roe": 5,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 8,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 FY2027.navPerShare",
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "fullText": "MYLAND DEVELOPMENTS PLC (MDL.N0000): long-term valuation, 2026-12-15 (first analysis)\n\nSUMMARY\nMyland Developments buys land in the Western Province (around Kadawatha and the expressway corridors), turns it into plots with roads, drainage and utilities, and sells them to first-time buyers, investors and expatriates, often on interest-free instalments. It listed in December 2021. Ambeon Capital took control in 2025 (51.03%); Arcasia Investments (13.95%) and ATX Partners (13.75%) are the next holders, and the public holds 18.27%. The business is very small: land sales of Rs 44.1mn over the last twelve months, equity of Rs 151.9mn (NAV Rs 4.19 a share). At Rs 18.70 (19 November 2026) the company is worth about Rs 678mn, 4.5 times book. Three methods put fair value at about Rs 2.40. I'd buy only at Rs 2.04 or less and treat Rs 1.80 or less as a strong buy. It passes 2 of the 4 business tests. Category 3: avoid for now.\n\nTHE FIGURES\n- 2025/26 (audited, Ernst & Young, unmodified): land sales Rs 45.69mn (Rs 43.05mn), gross profit Rs 11.88mn (26.0% margin), other income Rs 34.33mn (deferred payment charges 18.86, vehicle sale gain 8.59, non-operating income 4.03, other 2.85), administrative costs Rs 31.38mn, selling Rs 1.88mn, finance costs Rs 4.70mn, profit before tax Rs 8.35mn (−Rs 23.77mn), a Rs 0.47mn deferred tax credit, profit Rs 8.83mn (EPS Rs 0.24). Without the vehicle gain and the non-operating income the loss before tax would have been about Rs 4.3mn.\n- Half to September 2026 (unaudited): land sales Rs 26.98mn (−6%), gross profit Rs 9.02mn, other income Rs 7.89mn, operating profit Rs 1.31mn, profit Rs 0.21mn (EPS Rs 0.01). September quarter: sales Rs 11.51mn (−18%), loss Rs 2.19mn.\n- Balance sheet, 30 September 2026: land stock Rs 234.5mn at cost (87% of assets), cash Rs 23.8mn, NTB loan Rs 42.5mn (interest only, AWPLR + 3%, due within 18 months of drawdown, secured on the Balummahara land), customer advances Rs 68.4mn, equity Rs 151.9mn. Net debt Rs 18.7mn.\n- Cash: operating cash Rs 36.6mn in 2025/26 and Rs 20.5mn in the half, from customer advances and from selling land without buying more; −Rs 22.0mn in 2024/25, when land was bought.\n- Five years: profit after tax Rs 44.7mn (2021/22), −11.2mn, −20.6mn, −16.8mn, +8.8mn. Tax losses of Rs 48.5mn are carried forward.\n- Restatement: the 2024/25 and opening 2023/24 balance sheets were restated for deferred tax on the land revaluation (equity Rs 3.2mn lower). Deferred payment charges were moved from revenue to other income for 2024/25; 2023/24 and earlier revenue isn't restated.\n\nREQUIRED RETURN\nBeta 0.57 (Damodaran's Real Estate (Development) unlevered 0.56, relevered at 3% net debt to market value; provisional). Cost of equity 8.24% + 0.57 × (4.2% + 6.08%) = 14.1% (bear 15.6%, bull 12.6%). Cost of debt 6.7% (low: loans repaid during the year and capitalised interest), WACC 13.8%. The beta is low because the sector beta is low and debt is small; the risk of a tiny company with a weak record is in the ROE and overhead cases.\n\nVALUATION\n| Method | Bear | Base | Bull | Weighted |\n| Adjusted NAV (by hand) | 3.74 | 4.75 | 5.50 | 4.60 |\n| Justified P/B | 0.36 | 1.38 | 3.81 | 1.56 |\n| Residual income | 0.16 | 0.79 | 3.05 | 1.05 |\n| Average | 1.42 | 2.31 | 4.12 | 2.40 |\nFair value Rs 2.40; buy Rs 2.04 (15% below); strong buy Rs 1.80 (25% below).\n- Adjusted NAV: book plus the after-tax profit on the land stock at a 25% / 30% / 35% margin, less net overheads of Rs 15mn / 12mn / 10mn a year over a 7 / 5 / 4-year sell-down, discounted at the cost of equity. At today's sales pace the overheads use up the margin.\n- Justified P/B and residual income: long-run ROE 5% / 8% / 12% against a 14.1% cost of equity, growth 4–6%. A business that keeps earning less than its shareholders require is worth less than its book.\n- Not used: a DCF (no operating profit printed for 2025/26; cash swings with land buying and customer advances), P/E (underlying earnings about nil; trailing EPS Rs 0.32 is mostly one-offs) and the dividend model (no dividend; retained earnings negative).\n- Growth check: 0% / 4% / 7% assumed against 5.8% supported (all profit kept × 5.8% ROE). Long-run growth stays below the 12.24% bond yield.\n- Rs 18.70 would need a lasting ROE of about 46%.\n\nBUSINESS TESTS (2 of 4)\n- Return on equity of 15%+: fail (6.0% in 2025/26 with one-offs; losses in the three years before).\n- Net debt no more than equity: pass (0.12×).\n- Steady profit: fail (losses 2022/23–2024/25; 2025/26 profit from one-offs; loss in the September 2026 quarter).\n- Profit into cash: pass, with a caveat (cash came from customer advances and selling land stock).\n\nMANAGEMENT AND PLANS\nAfter the change of control, 2025/26 went into rebuilding the team, systems and governance. The plan for 2026/27 is to buy and develop more land, market to first-time buyers and expatriates, and improve systems, but no project, location or amount is named. By September 2026 no new land had been bought (stock fell to Rs 234.5mn), sales fell 6% and the September quarter made a loss.\n\nSHAREHOLDERS\nAmbeon Capital 51.03%, Arcasia Investments 13.95%, ATX Partners 13.75%, Mr D.T.S.H. Mudalige 3.00%; public 18.27% (1,165 holders). Directors hold no shares. No change among the large holders between March and June 2026.\n\nBUY PLAN (500 shares)\n200 at up to Rs 2.04, 150 at up to Rs 1.92, 150 at up to Rs 1.80: about Rs 966 in all, against Rs 9,350 at Rs 18.70. The buy price is about 89% below the price and well below even the 2024/25 low of Rs 7.50, so it is very unlikely to be reached.\n\nWHAT WOULD CHANGE THE VIEW\nHigher: land sales well above Rs 45mn a year at 30%+ margins without one-offs; new land bought and resold quickly; a valuation showing the land worth far more than cost; ROE above 12% for several years.\nLower: more quarterly losses; land bought from related parties or with new debt; rising refunds or defaults on instalment sales; write-downs of land stock; the NTB loan not rolled over.\n\nWHAT'S UNCERTAIN\nThe price is a web quote (19 November 2026); the site will show the CSE close. The beta is a provisional web-search figure. The income statement prints no operating profit for 2025/26, and the Rs 4.03mn 'non-operating income' isn't explained. The market value of the land stock isn't disclosed (it's held at cost).\n"
+}
