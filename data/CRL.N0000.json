@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "ticker": "CRL.N0000",
+  "analysisDate": "2026-12-17",
+  "company": {
+    "name": "Softlogic Finance PLC",
+    "sector": "Finance (gold loans and leasing)",
+    "fiscalYearEnd": "03-31"
+  },
+  "models": [
+    {
+      "id": "adjnav",
+      "name": "Adjusted NAV (deferred tax asset haircut)",
+      "bear": 2.33,
+      "base": 2.67,
+      "bull": 3.01,
+      "weighted": 2.64,
+      "comment": "Book Rs 3.01 at 30 Sep 2026 less the Rs 654mn (Rs 0.68 a share) deferred tax asset in full / half / not at all, since it is only worth something if the company earns taxable profit. Worked by hand (not a code method)."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 0.18,
+      "base": 0.91,
+      "bull": 2.25,
+      "weighted": 0.96,
+      "comment": "Book Rs 3.01 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 4% / 9% / 14%, growth 3% / 5% / 6%, cost of equity 19.7% / 18.2% / 16.7% (0.06x / 0.30x / 0.75x book). Below book because ROE stays below the required return in every case."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 0.08,
+      "base": 0.5,
+      "bull": 1.51,
+      "weighted": 0.58,
+      "comment": "Used instead of a cash-flow DCF: book Rs 3.01 plus profit above the 18.2% required return; ROE moves from −1.3% (twelve months to Sep 2026) to 4% / 9% / 14% over five years, no dividends; then the (negative) excess return grows at 3% / 5% / 6%."
+    }
+  ],
+  "valuation": {
+    "fairValue": 1.39,
+    "buyPrice": 1.18,
+    "strongBuyPrice": 1.04,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 3.01,
+    "note": "Fair value weights the bear/base/bull values of three methods 30/50/20 and averages them: Rs 1.39 (0.46x book). The justified price to book and residual income come from scripts/valuation.py; the adjusted NAV (book less part of the deferred tax asset) is by hand. No cash-flow DCF for a finance company; no P/E or dividend model, as the last twelve months are a loss and no dividend is paid. Per existing share: the proposed rights issue at Rs 2.50 isn't included."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 19.7,
+      "base": 18.2,
+      "bull": 16.7
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 962.573,
+    "netDebt": null,
+    "pb": {
+      "book": 3.01,
+      "bear": {
+        "roe": 4,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 14,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 2026/27.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 5,
+      "book": 3.01,
+      "payout": 0,
+      "roeStart": -1.312,
+      "bear": {
+        "roe": 4,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 14,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "periods: H1 2026/27.navPerShare",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "shareClasses": [
+    {
+      "symbol": "CRL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (year to 31 March 2026)",
+      "Interim financial statements to 30 September 2026"
+    ]
+  },
+  "price": {
+    "value": 3.6,
+    "date": "2026-09-30",
+    "source": "Closing price at 30 September 2026, Interim to 30 Sep 2026 (p. 7)",
+    "note": "The CSE site couldn't be reached from this run and the share wasn't yet in generated/prices.json; the site build replaces this with the latest CSE close. July–September 2026 range Rs 3.40–6.50; closed March 2026 at Rs 6.20."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A finance company just out of a long crisis, still losing money: fair value Rs 1.39 against Rs 3.60, buy only at Rs 1.18 or lower",
+    "text": "Softlogic Finance (CRL.N0000) is a small Colombo finance company, 78.6% owned by Softlogic Capital, that has just come through a long crisis: losses every year from 2019/20 to 2023/24 (Rs 3.0bn in 2022/23 alone), Central Bank restrictions on deposits and lending until September 2025, a sale of bad loans to a special-purpose vehicle, and a write-off of Rs 7.6bn of stated capital against accumulated losses. The 2025/26 profit of Rs 150mn (EPS Rs 0.16, ROE 5%) came from releasing old loan-loss provisions (Rs 361mn), a Rs 140mn gain on the bad-loan transfer and a Rs 110mn tax credit; without them the business lost money. The first half of 2026/27, the first with no restrictions, shows that: a loss of Rs 181mn as staff and other costs ran ahead of a 49% rise in net interest income. Book value is Rs 3.01 a share, of which Rs 0.68 is a deferred tax asset that needs future taxable profit. Gold loans (Rs 3.2bn) are the healthy core and new lending has had no bad loans so far, but gross bad loans were still 37.6% in March. At Rs 3.60 (30 September 2026 close, the latest price in the reports; the site will show the CSE close) the share trades at 1.2x book for a company earning nothing. Using the site's 18.2% required return, three methods put fair value at Rs 1.39; I'd buy only at Rs 1.18 or lower (strong buy Rs 1.04). It passes one of four business tests (capital), so it's avoid for now (category 3). The board has proposed a 5-for-12 rights issue at Rs 2.50 to raise Rs 1.0bn; its outcome isn't in the reports read."
+  },
+  "dividend": {
+    "perShare": null,
+    "label": "none since at least 2019/20",
+    "source": "Annual Report 2025/26, income statement (p. 259) and investor information (p. 351): dividend per share '-'",
+    "note": "Accumulated losses were cleared only by the 2025/26 capital reduction."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 3.01,
+      "unit": "Rs",
+      "note": "30 September 2026; Rs 3.20 in March. Includes Rs 0.68 of deferred tax asset"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.2,
+      "unit": "x",
+      "note": "At Rs 3.60"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": null,
+      "unit": "x",
+      "display": "Loss",
+      "note": "Twelve months to Sep 2026: loss of Rs 38mn (calculated); 39.7x at March 2026 on EPS Rs 0.16"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity (12 months)",
+      "value": -1.3,
+      "unit": "%",
+      "note": "To Sep 2026, calculated; 5.0% in 2025/26 (one-offs)"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 0,
+      "unit": "%",
+      "note": "No dividend"
+    },
+    {
+      "id": "tier1",
+      "label": "Core capital ratio",
+      "value": 46.2,
+      "unit": "%",
+      "note": "30 September 2026; minimum 8.5%"
+    },
+    {
+      "id": "npa",
+      "label": "Gross non-performing loans",
+      "value": 37.6,
+      "unit": "%",
+      "note": "31 March 2026 (61.6% a year earlier); not given for September"
+    },
+    {
+      "id": "requiredReturn",
+      "label": "Required return",
+      "value": 18.2,
+      "unit": "%",
+      "note": "Beta 0.97 (finance sector)"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 3.47,
+      "unit": "Rs bn",
+      "note": "962.6m shares at Rs 3.60 (calculated)"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Six months to September 2026 (unaudited)",
+      "text": "Loss of Rs 181.4mn against a Rs 7.4mn profit a year earlier; second quarter loss Rs 100.6mn. No tax charge."
+    },
+    {
+      "title": "What drove it",
+      "text": "Net interest income rose 49% to Rs 248mn as lending restarted, but staff costs rose 25% to Rs 260mn and other costs 7% to Rs 230mn. Last year's half had a Rs 140mn gain on transferring bad loans and a Rs 116mn provision release; this year's had neither (a Rs 5.6mn net release)."
+    },
+    {
+      "title": "2025/26 (audited)",
+      "text": "Profit Rs 150.5mn (EPS Rs 0.16, ROE 5.0%), built on a Rs 360.6mn provision release, a Rs 140.1mn gain on the bad-loan transfer and a Rs 109.9mn deferred tax credit. Central Bank restrictions lifted on 19 September 2025. Gold loans up 75.5% to Rs 3.21bn; gross NPL down from 61.6% to 37.6%."
+    },
+    {
+      "title": "Balance sheet",
+      "text": "Total assets Rs 7.84bn at September; deposits up 21% in six months to Rs 4.52bn; lending Rs 4.88bn (down 2%); equity Rs 2.90bn (37% of assets), of which Rs 654mn is a deferred tax asset. Capital ratio 46.2% against a 12.5% minimum."
+    },
+    {
+      "title": "Capital and shareholders",
+      "text": "Stated capital cut from Rs 9.93bn to Rs 2.33bn against accumulated losses (no shares cancelled). A 5-for-12 rights issue at Rs 2.50 (Rs 1.0bn) was proposed for an EGM on 13 November 2026. Softlogic Capital sold 30mn shares in April–September; its stake is 78.59%, and the public holding rose from 15.90% to 19.02%."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25",
+      "2025/26",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity (company)",
+        "unit": "%",
+        "values": [
+          -25.3,
+          -90.8,
+          -70.7,
+          5.1,
+          5.0,
+          -1.3
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          "Provision release and SPV gain",
+          "Provision release, SPV gain, tax credit",
+          "12 months to Sep 2026 (calculated)"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          -2.33,
+          -5.66,
+          -2.83,
+          0.15,
+          0.16,
+          null
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Interim prints only an annualised EPS (Rs −0.38 for H1)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year-end)",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          35.8,
+          39.7,
+          null
+        ],
+        "notes": [
+          "Loss",
+          "Loss",
+          "Loss",
+          null,
+          null,
+          "Loss over 12 months"
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          8.86,
+          3.67,
+          2.9,
+          3.05,
+          3.2,
+          3.01
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "30 Sep 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 3.01",
+      "reading": "Book at 30 September 2026; the price is 1.2x. Rs 0.68 of it is a deferred tax asset on Rs 2.1bn of unused tax losses, worth something only if profits come."
+    },
+    {
+      "method": "Return on equity",
+      "value": "About −1%",
+      "reading": "Twelve months to September 2026. 5.0–5.1% in 2024/25 and 2025/26 came from provision releases and bad-loan transfer gains; losses of 25–91% of equity in the three years before."
+    },
+    {
+      "method": "P/E",
+      "value": "Not meaningful",
+      "reading": "The last twelve months are a loss; 39.7x at March 2026 on one-off-driven EPS of Rs 0.16."
+    },
+    {
+      "method": "Dividends",
+      "value": "None",
+      "reading": "No dividend since at least 2019/20."
+    },
+    {
+      "method": "Capital",
+      "value": "Core capital 46%",
+      "reading": "Far above the 8.5% minimum, so the rights issue is about funding growth, not survival; but the same surplus keeps ROE low until lending grows several-fold."
+    },
+    {
+      "method": "Asset quality",
+      "value": "Gross NPL 37.6%",
+      "reading": "March 2026, down from 61.6%; new lending since September 2025 had no bad loans at March. September figure not given."
+    }
+  ],
+  "modelsNote": "Three methods: justified P/B and residual income from scripts/valuation.py, and an adjusted NAV by hand. A finance company, so no cash-flow DCF; no P/E or dividend model (twelve-month loss, no dividend). Growth check: the calculator gives 5.1% supported growth (all profit kept × 5.1% ROE in 2025/26); long-run growth of 3% / 5% / 6% is within 2 points in every case, and below the 12.24% bond yield and the cost of equity. Ratio check (docs/ratio-ranges.md): beta 0.97 and cost of equity 18.2% are in range. ROE is far below the 15% test, which is why both earnings methods value the company below its book: every rupee it keeps earns less than the 18.2% shareholders require. The EPS run-rate check doesn't apply: no next-year EPS is forecast. Values are per existing share; if the Rs 2.50 rights issue went ahead in full, book would be about Rs 2.86 a share (calculated).",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "19.7%",
+        "base": "18.2%",
+        "bull": "16.7%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "4%",
+        "base": "9%",
+        "bull": "14%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "3%",
+        "base": "5%",
+        "bull": "6%"
+      },
+      {
+        "label": "ROE path (residual income)",
+        "bear": "−1.3% to 4% in 5 years",
+        "base": "−1.3% to 9% in 5 years",
+        "bull": "−1.3% to 14% in 5 years"
+      },
+      {
+        "label": "Deferred tax asset counted in NAV",
+        "bear": "None",
+        "base": "Half",
+        "bull": "All"
+      }
+    ],
+    "averages": {
+      "bear": 0.86,
+      "base": 1.36,
+      "bull": 2.26
+    },
+    "common": "Cost of equity from the house formula: risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 0.97 × (4.2% + 6.08% country premium). Starting book Rs 3.01 (30 Sep 2026); 962.57m shares; no dividends (all profit kept). Base ROE of 9% needs the loan book roughly doubled on the rights money and deposits at a 2.5–3% return on assets."
+  },
+  "sensitivity": {
+    "title": "Justified price to book, Rs per share (growth 5%)",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "16.7%",
+      "18.2%",
+      "19.7%"
+    ],
+    "columns": [
+      "6%",
+      "9%",
+      "12%"
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Rs 3.60 needs a long-run ROE of about 21% at an 18.2% cost of equity (calculated), more than the company earned even in 2016/17–2017/18.",
+    "values": [
+      [
+        0.26,
+        1.03,
+        1.8
+      ],
+      [
+        0.23,
+        0.91,
+        1.6
+      ],
+      [
+        0.2,
+        0.82,
+        1.43
+      ]
+    ]
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 250,
+        "maxPrice": 1.18
+      },
+      {
+        "shares": 250,
+        "maxPrice": 1.04
+      }
+    ],
+    "averagePrice": 1.11,
+    "totalCost": 555,
+    "note": "About Rs 555 in total for 500 shares, against Rs 1,800 at Rs 3.60. No tier at today's price: the business still loses money.",
+    "realism": "Not realistic in the near term: the lowest price in 2025/26 was Rs 4.80 and in July–September 2026 Rs 3.40, and the rights issue was priced at Rs 2.50. The buy price would need a 67% fall. Revisit if the company shows a few quarters of profit without one-offs, which would lift the fair value."
+  },
+  "changeMyView": {
+    "higher": [
+      "Two or three quarters of profit without provision releases or transfer gains.",
+      "Loan book growing quickly on the rights money and deposits with new loans staying clean.",
+      "Recovery of legacy bad loans (gross NPL 37.6%) adding back to profit.",
+      "Taxable profit making the Rs 654mn deferred tax asset look safe.",
+      "A takeover or merger within the Softlogic group at a premium."
+    ],
+    "lower": [
+      "Further losses (H1 2026/27: Rs 181mn) eating into book value.",
+      "The rights issue failing or being priced far below book again.",
+      "Bad loans appearing in the new gold and vehicle loan book.",
+      "A write-down of the deferred tax asset (Rs 0.68 a share).",
+      "Strain at the parent Softlogic group limiting support."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the unaudited interim report to 30 September 2026, at the 30 September 2026 closing price (the site shows the latest CSE close). This is analysis, not personal financial advice."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "reason": "Plenty of capital, but no real profit, five loss years out of the last seven and no dividend.",
+    "assessed": "2026-12-17",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "About −1% (12 months)",
+        "note": "Company ROE −25.3% (2021/22), −90.8%, −70.7%, 5.1%, 5.0% (2025/26, one-offs); −1.3% over the twelve months to Sep 2026 (calculated)."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Core capital 46%",
+        "note": "A finance company, so judged on capital: Tier 1 and total capital 46.20% against minimums of 8.5% and 12.5% (Sep 2026); equity 37% of assets."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses",
+        "note": "Losses in 2021/22–2023/24 and H1 2026/27; the 2024/25 and 2025/26 profits came from provision releases, bad-loan transfer gains and a tax credit."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "No dividend",
+        "note": "No dividend since at least 2019/20; operating cash flow −Rs 728mn in 2025/26 (as gold loans grew) and +Rs 80mn in H1 2026/27."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.97,
+    "betaBasis": "Provisional. A finance company, so the sector's levered beta is used without relevering: Damodaran's Financial Svcs. (Non-bank & Insurance) 0.97 (January 2026, as for COCR). Local betas ignored: the share traded thinly until 2025/26 (public holding 3% in March 2025). Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 19.7,
+      "base": 18.2,
+      "bull": 16.7
+    },
+    "costOfDebt": null,
+    "wacc": null,
+    "debtWeight": null,
+    "asOf": "2026-12-17",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (Cbonds, 13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran's sector betas (January 2026), as recorded for COCR"
+    ],
+    "note": "Cost of equity = 8.24% + 0.97 × (4.2% + 6.08%) = 18.2%; bear +1.5, bull −1.5 points. No WACC: a finance company is valued on its equity."
+  },
+  "management": {
+    "asOf": "2026-12-17",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 20–22) and CEO's review (pp. 24–26); progress from the interim to 30 September 2026",
+    "takeaway": "Management says the clean-up is finished and the job now is growth in gold loans and vehicle leasing, but gives no targets, and the first half of 2026/27 brought a loss and a slightly smaller loan book.",
+    "said": [
+      {
+        "text": "Central Bank restrictions on deposits and lending lifted on 19 September 2025 after core capital was restored with Softlogic Capital's help",
+        "ref": "pp. 20, 24"
+      },
+      {
+        "text": "Bad loans sold to a special-purpose vehicle for Rs 700mn (Rs 1.1bn the year before); gross NPL down from 61.6% to 37.6%",
+        "ref": "pp. 21, 24"
+      },
+      {
+        "text": "Stated capital cut from Rs 9.9bn to Rs 2.3bn against accumulated losses, opening the way to future dividends",
+        "ref": "p. 24"
+      },
+      {
+        "text": "Gold loans up 76% to Rs 3.2bn; new lending since September 2025 had no bad loans at March 2026",
+        "ref": "pp. 21, 25"
+      },
+      {
+        "text": "Core and total capital ratios 61.0% (25.5% a year earlier)",
+        "ref": "pp. 21, 25"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Grow secured, small-ticket, high-yield lending: gold loans and vehicle leasing",
+        "ref": "pp. 21, 26"
+      },
+      {
+        "text": "Broaden the deposit base, retail and institutional",
+        "ref": "pp. 21, 26"
+      },
+      {
+        "text": "Keep strict underwriting on new loans and keep recovering legacy loans",
+        "ref": "p. 26"
+      },
+      {
+        "text": "Digital onboarding, workflow automation and a central data analytics unit",
+        "ref": "pp. 25–26"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Proposed rights issue: 401.1mn shares at Rs 2.50, for Tier 1 capital and vehicle lending",
+        "amount": "Rs 1,002.7mn (EGM 13 Nov 2026)",
+        "ref": "Interim, p. 7"
+      },
+      {
+        "text": "Property, equipment and software bought",
+        "amount": "Rs 5.5mn (2025/26); Rs 13.5mn (six months to Sep 2026)",
+        "ref": "p. 264; Interim, p. 5"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Deliver consistent financial performance now the restrictions are gone",
+        "result": "Loss of Rs 181.4mn in H1 2026/27 against a Rs 7.4mn profit a year earlier",
+        "status": "missed",
+        "ref": "Interim, p. 2"
+      },
+      {
+        "promise": "Accelerate gold-loan and leasing growth",
+        "result": "Lending Rs 4.88bn at September against Rs 4.97bn in March (−2%); leases up 4% to Rs 771mn",
+        "status": "missed",
+        "ref": "Interim, p. 3; p. 261"
+      },
+      {
+        "promise": "Strengthen the deposit base",
+        "result": "Deposits up 21% in six months to Rs 4.52bn",
+        "status": "on-track",
+        "ref": "Interim, p. 3"
+      },
+      {
+        "promise": "Keep new lending clean",
+        "result": "Net provision release of Rs 5.6mn in H1 but a Rs 8.9mn charge in Q2; September NPL ratio not given",
+        "status": "too-early",
+        "ref": "Interim, p. 2"
+      },
+      {
+        "promise": "Keep a strong capital base for growth",
+        "result": "Capital ratio 46.2% at September; Rs 1.0bn rights issue proposed",
+        "status": "on-track",
+        "ref": "Interim, p. 7"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026: twenty major shareholders, directors' holdings and public holding (p. 8), against the annual report's list at 31 March 2026 (pp. 348–349).",
+    "takeaway": "Softlogic Capital controls the company with 78.59% (80.81% with Softlogic Life and Softlogic Holdings). It sold 30mn shares (3.1%) between April and September 2026, after selling 124mn in 2025/26, to meet the public-holding rule; the public holding rose from 15.90% to 19.02%. M.H. Jamaldeen (5.33%) trimmed slightly.",
+    "groups": [
+      {
+        "name": "Softlogic group",
+        "pct": 80.81
+      },
+      {
+        "name": "Other non-public holders",
+        "pct": 0.17
+      },
+      {
+        "name": "Public",
+        "pct": 19.02
+      }
+    ],
+    "publicFloat": 19.02,
+    "publicHolders": 4831,
+    "publicHoldersPrev": 3907,
+    "directors": [
+      {
+        "name": "Mr. A.K. Pathirage (Chairman)",
+        "shares": 1653822
+      },
+      {
+        "name": "Mr. H.S.S. Dabare (Deputy Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "Mr. C. Kalupahana",
+        "shares": 0
+      },
+      {
+        "name": "Mr. V.B. Nanayakkara",
+        "shares": 0
+      },
+      {
+        "name": "Mr. R.J. Perera",
+        "shares": 9600
+      },
+      {
+        "name": "Mr. N.C.A. Abeyesekera",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "SOFTLOGIC CAPITAL PLC & PAN ASIA BANKING CORPORATION PLC/SOFTLOGIC CAPITAL PLC",
+        "shares": 756501043,
+        "pct": 78.59,
+        "change": -30000000,
+        "new": false
+      },
+      {
+        "name": "LOLC FINANCE PLC/M.H.JAMALDEEN, & MR. MOHAMED HISHAM JAMALDEEN",
+        "shares": 51318731,
+        "pct": 5.33,
+        "change": -2181269,
+        "new": false,
+        "note": "Listed in March as Mr. Mohamed Hisham Jamaldeen & LOLC Finance PLC / M.H. Jamaldeen; same holder"
+      },
+      {
+        "name": "SOFTLOGIC LIFE INSURANCE PLC-A/C NO. 04 (PARTICIPATING FUND)",
+        "shares": 15688030,
+        "pct": 1.63,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "SOFTLOGIC HOLDINGS PLC",
+        "shares": 5657598,
+        "pct": 0.59,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "PEOPLE S LEASING AND FINANCE PLC/NAGOYA CEYLON TRADING (PVT) LTD",
+        "shares": 5527952,
+        "pct": 0.57,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "VANIK INCORPORATION LTD",
+        "shares": 5376068,
+        "pct": 0.56,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. MANAMPERIGE CHAMINDA PUSHPAKUMARA",
+        "shares": 4686148,
+        "pct": 0.49,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR. MOHAMED ALI MOHAMED AZLAM",
+        "shares": 2817657,
+        "pct": 0.29,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "SEYLAN BANK PLC/ NISHANTHA PRADEEP WIJETHUNGA DELGODA",
+        "shares": 2401000,
+        "pct": 0.25,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "L B FINANCE PLC",
+        "shares": 2090000,
+        "pct": 0.22,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. FAZLUR RAHMAN MUZAMMIL",
+        "shares": 1979744,
+        "pct": 0.21,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR. SRIYAN GURUSINGHE",
+        "shares": 1854362,
+        "pct": 0.19,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "PEOPLES BANK/ASOKA KARIYAWASAM PATHIRAGE",
+        "shares": 1653822,
+        "pct": 0.17,
+        "change": 0,
+        "new": false,
+        "note": "The chairman's holding"
+      },
+      {
+        "name": "MERCHANT BANK OF SRI LANKA & FINANCE PLC/R.A. NIRANJANA",
+        "shares": 1643399,
+        "pct": 0.17,
+        "change": 400000,
+        "new": false
+      },
+      {
+        "name": "MRS. THUMBOVILAGE UPEKSHA MADHUSHANI THUMBOVILA",
+        "shares": 1488050,
+        "pct": 0.15,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "POBRAN INVESTMENTS (PVT) LTD.",
+        "shares": 1396435,
+        "pct": 0.15,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR. GABADAGE DON THISURA BHANUJA SENARATHNE",
+        "shares": 1300002,
+        "pct": 0.14,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR. GUNASEKARA LIYANAGE ROHAN CHINTHAKA",
+        "shares": 1175856,
+        "pct": 0.12,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "ASSETLINE FINANCE PLC/N.P.W.DELGODA",
+        "shares": 1145000,
+        "pct": 0.12,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "PMF FINANCE PLC/M.A.I.D.A.MORAGODAARACHCHI",
+        "shares": 1068195,
+        "pct": 0.11,
+        "change": -622707,
+        "new": false
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr. Subramaniam Vasudevan",
+        "prevShares": 5000000
+      },
+      {
+        "name": "Mr. Jeevith Chathuranga Senaratne",
+        "prevShares": 3966580
+      },
+      {
+        "name": "DFCC Bank PLC / Kanagasabapathy Mithulan",
+        "prevShares": 2388466
+      },
+      {
+        "name": "Assetline Finance PLC / S.A. Simmons",
+        "prevShares": 2000066
+      },
+      {
+        "name": "Mr. Tharaka Ravindrajith Galahitiyawa",
+        "prevShares": 1447223
+      },
+      {
+        "name": "Mrs. Laddusinha Badu Harsha Chandima Silva",
+        "prevShares": 1300000
+      },
+      {
+        "name": "Seylan Bank PLC / Anuja Chamila Jayasinghe",
+        "prevShares": 1075658
+      },
+      {
+        "name": "Mr Saidulla Musthaiab Marrikkar",
+        "prevShares": 1000000
+      },
+      {
+        "name": "Mr. Sambasivam Sothilingham",
+        "prevShares": 991573
+      },
+      {
+        "name": "Mr. Udaya Siriwardena & Mrs. W.M.N. Chathurani",
+        "prevShares": 884481
+      },
+      {
+        "name": "Assetline Finance PLC / M.I.U. De Silva",
+        "prevShares": 800000
+      }
+    ]
+  },
+  "fullText": "Summary: Softlogic Finance (CRL.N0000) is a small Colombo finance company, 78.6% owned by Softlogic Capital, that has just come through a long crisis: losses every year from 2019/20 to 2023/24 (Rs 3.0bn in 2022/23 alone), Central Bank restrictions on deposits and lending until September 2025, a sale of bad loans to a special-purpose vehicle, and a write-off of Rs 7.6bn of stated capital against accumulated losses. The 2025/26 profit of Rs 150mn (EPS Rs 0.16, ROE 5%) came from releasing old loan-loss provisions (Rs 361mn), a Rs 140mn gain on the bad-loan transfer and a Rs 110mn tax credit; without them the business lost money. The first half of 2026/27, the first with no restrictions, shows that: a loss of Rs 181mn as staff and other costs ran ahead of a 49% rise in net interest income. Book value is Rs 3.01 a share, of which Rs 0.68 is a deferred tax asset that needs future taxable profit. Gold loans (Rs 3.2bn) are the healthy core and new lending has had no bad loans so far, but gross bad loans were still 37.6% in March. At Rs 3.60 (30 September 2026 close, the latest price in the reports; the site will show the CSE close) the share trades at 1.2x book for a company earning nothing. Using the site's 18.2% required return, three methods put fair value at Rs 1.39; I'd buy only at Rs 1.18 or lower (strong buy Rs 1.04). It passes one of four business tests (capital), so it's avoid for now (category 3). The board has proposed a 5-for-12 rights issue at Rs 2.50 to raise Rs 1.0bn; its outcome isn't in the reports read.\n\nPrice and key figures\nPrice: Rs 3.60, closing price at 30 September 2026 (interim, p. 7); July–September 2026 range Rs 3.40–6.50; March 2026 close Rs 6.20.\nSix months to September 2026 (unaudited): loss Rs 181.4mn (profit Rs 7.4mn a year earlier). Net interest income Rs 248.3mn (+49%), staff costs Rs 259.6mn (+25%), other costs Rs 229.8mn (+7%), net provision release Rs 5.6mn (Rs 116.0mn a year earlier), no transfer gain (Rs 140.1mn). Second quarter loss Rs 100.6mn.\n2025/26 (audited): profit Rs 150.5mn, EPS Rs 0.16, ROE 5.0%, NAV Rs 3.20. Provision release Rs 360.6mn, SPV transfer gain Rs 140.1mn, deferred tax credit Rs 109.9mn; profit before income tax Rs 40.5mn. Gross NPL 37.6% (61.6%), net 13.2%. Capital ratio 61.0%.\nBalance sheet at September 2026: total assets Rs 7.84bn, lending Rs 4.88bn, deposits Rs 4.52bn, equity Rs 2.90bn (NAV Rs 3.01, of which deferred tax Rs 0.68), capital ratio 46.2%.\n\nRequired return: 8.24% risk-free + beta 0.97 × (4.2% + 6.08%) = 18.2% (bear 19.7%, bull 16.7%).\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nAdjusted NAV | 2.33 | 2.67 | 3.01 | 2.64\nJustified price to book | 0.18 | 0.91 | 2.25 | 0.96\nResidual income | 0.08 | 0.5 | 1.51 | 0.58\nAverage | 0.86 | 1.36 | 2.26 | 1.39\n\nAssumptions (bear / base / bull)\nCost of equity 19.7% / 18.2% / 16.7%; long-run ROE 4% / 9% / 14%; growth 3% / 5% / 6%; ROE moves from −1.3% to the long-run level in five years; no dividends; deferred tax asset counted none / half / all.\nGrowth check: supported growth 5.1% (all profit kept × 5.1% ROE); every scenario is within 2 points.\n\nBusiness tests: 1 of 4 passed (capital only): a weak business, avoid for now (category 3).\n\nManagement: the clean-up is described as complete; plans are gold-loan and vehicle-lease growth funded by deposits and the rights issue, with no targets. Deposits are growing (on track), but H1 2026/27 brought a loss and a slightly smaller loan book (missed).\n\nShareholders: Softlogic Capital 78.59% (Softlogic group 80.81%), down from 81.71% in March after selling 30mn shares; public holding 19.02% (15.90%).\n\n500-share plan\n250 shares up to Rs 1.18, 250 up to Rs 1.04: about Rs 555 in total. Not reachable soon: the price would need to fall about two-thirds.\n\nUncertain: the price is the 30 September 2026 close from the interim (the CSE site couldn't be reached and no recent web quote was found); the site shows the latest CSE close. The outcome of the 13 November 2026 EGM on the Rs 2.50 rights issue isn't in the reports read; if it went ahead, book per share would be about Rs 2.86 and the per-share values a little lower. The interim prints only annualised EPS. The September 2026 NPL ratio isn't given. No local 5-year beta (thin trading), so the sector beta is used."
+}
