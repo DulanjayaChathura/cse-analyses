@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "CTC.N0000",
   "localFolder": null,
-  "updated": "2026-12-12",
+  "updated": "2026-12-17",
   "reportsRead": [
     {
       "file": "reports/CTC.N0000/2026-04-20_annual_Annual-Report-as-at-31st-December-2025.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-12-12",
-      "note": "Re-read in full for /redo full on 12 Dec 2026. Page numbers are PDF pages (printed page + 2). Key highlights (p. 22, five years), Chairman (pp. 26-27), MD and CEO (pp. 28-31), Finance Director (pp. 32-33), market (p. 36), statements (pp. 140-143), notes (pp. 158-176), value added (p. 178), share information (pp. 179-181). The p. 22 table has errors: net assets 2024/2025 shown as 111,367/110,475, the 2022 price as 953.75, and its dividend per share row repeats EPS."
+      "readOn": "2026-12-17",
+      "note": "Re-read in full for /redo full on 12 Dec 2026. Page numbers are PDF pages (printed page + 2). Key highlights (p. 22, five years), Chairman (pp. 26-27), MD and CEO (pp. 28-31), Finance Director (pp. 32-33), market (p. 36), statements (pp. 140-143), notes (pp. 158-176), value added (p. 178), share information (pp. 179-181). The p. 22 table has errors: net assets 2024/2025 shown as 111,367/110,475, the 2022 price as 953.75, and its dividend per share row repeats EPS. Figures re-checked against the CSE copy on 17 Dec 2026 (/redo full): no corrections."
     },
     {
       "file": "reports/CTC.N0000/2026-05-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-31st-Marc.pdf",
@@ -21,7 +21,8 @@
       "periodEnd": "2026-03-31",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-12-12"
+      "readOn": "2026-12-17",
+      "note": "Figures re-checked against the CSE copy on 17 Dec 2026 (/redo full): no corrections."
     },
     {
       "file": "reports/CTC.N0000/2026-08-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -30,7 +31,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-12-12"
+      "readOn": "2026-12-17",
+      "note": "Figures re-checked against the CSE copy on 17 Dec 2026 (/redo full): no corrections."
     },
     {
       "file": "reports/CTC.N0000/2026-11-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -39,7 +41,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-12-12"
+      "readOn": "2026-12-17",
+      "note": "Figures re-checked against the CSE copy on 17 Dec 2026 (/redo full): no corrections."
     }
   ],
   "periods": [
@@ -2136,7 +2139,7 @@
       "name": "Beta",
       "value": "0.69 (provisional)",
       "since": "2026-12-12",
-      "reason": "8 steps, 12 Dec 2026. (1) Business: one business, making and selling cigarettes in Sri Lanka (exports under 1% of turnover, note 4, p. 158). (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: pages.stern.nyu.edu is blocked by this run's network settings. Stand-in: his Tobacco unlevered beta corrected for cash, 0.69 (10 firms, January 2026, web-search extract of his US table; market label not the emerging-markets one). (3) Relevered at net debt to market value: net cash Rs 28.7bn at 30 Sep 2026 (no borrowings, leases Rs 0.05bn), so D/E is 0 and the beta stays 0.69. (4) Local 5-year betas: StockAnalysis -0.01 (5-year); TradingView 0.65 is 1-year and ignored; a third source wasn't found. With BAT holding 84% and the public 15.9%, local betas are unreliable, so not used. (5) 0.69. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with the emerging-markets file."
+      "reason": "8 steps, 12 Dec 2026. (1) Business: one business, making and selling cigarettes in Sri Lanka (exports under 1% of turnover, note 4, p. 158). (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened: pages.stern.nyu.edu is blocked by this run's network settings. Stand-in: his Tobacco unlevered beta corrected for cash, 0.69 (10 firms, January 2026, web-search extract of his US table; market label not the emerging-markets one). (3) Relevered at net debt to market value: net cash Rs 28.7bn at 30 Sep 2026 (no borrowings, leases Rs 0.05bn), so D/E is 0 and the beta stays 0.69. (4) Local 5-year betas: StockAnalysis -0.01 (5-year); TradingView 0.65 is 1-year and ignored; a third source wasn't found. With BAT holding 84% and the public 15.9%, local betas are unreliable, so not used. (5) 0.69. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. (8) Shown in the Required return tile. Refresh in January 2027 with the emerging-markets file. Rechecked 17 Dec 2026 (/redo full): pages.stern.nyu.edu still blocked and a web search found no emerging-markets tobacco figure, so 0.69 stays provisional."
     },
     {
       "name": "Cost of equity",
@@ -2147,8 +2150,8 @@
     {
       "name": "WACC",
       "value": "Bear 16.8% / Base 15.3% / Bull 13.8%",
-      "since": "2026-12-12",
-      "reason": "From scripts/reinvestment.py at Rs 1,841 (CSE close 11 Dec 2026): market cap Rs 344.9bn, net cash Rs 28.7bn at 30 Sep 2026, so the debt weight is 0 and WACC equals the cost of equity. The calculator's cost of debt (3.6%) is only lease interest on Rs 0.17bn of leases; irrelevant at a 0% weight."
+      "since": "2026-12-17",
+      "reason": "From scripts/reinvestment.py at Rs 1,838.75 (CSE close 17 Dec 2026): market cap Rs 344.4bn, net cash Rs 28.7bn at 30 Sep 2026, so the debt weight is 0 and WACC equals the cost of equity. The calculator's cost of debt (3.6%) is only lease interest on Rs 0.17bn of leases; irrelevant at a 0% weight."
     },
     {
       "name": "Maintenance capex basis",
@@ -2263,6 +2266,16 @@
       "strongBuyPrice": 1027.76,
       "priceAtTime": 1841.0,
       "archive": "research/CTC.N0000/history/2026-11-13.json"
+    },
+    {
+      "date": "2026-12-17",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo CTC.N0000 full). Same four reports as the 12 Dec rebuild (2025 annual report and the March, June and September 2026 interims). Re-checked the stored lines against them (income statements, balance sheets, cash flows, equity statements, dividends): no corrections; the interims still print no operating-profit or gross-profit line, and no report gives 2023 total assets, so Piotroski and Beneish still can't be scored. Damodaran's emerging-markets beta file is still blocked, so the beta stays a provisional 0.69 (cost of equity 15.3%, unchanged market inputs: bond 12.24%). All assumptions kept; methods reproduce exactly from code. Price moved to the CSE close of 17 Dec 2026 (Rs 1,838.75 from Rs 1,841.00); text figures updated (yield 8.5%, market cap Rs 344.4bn). Fair value Rs 1,370.35, buy Rs 1,164.80, strong buy Rs 1,027.76, all unchanged. Business tests 4 of 4, category 2 (watch list) unchanged.",
+      "fairValue": 1370.35,
+      "buyPrice": 1164.8,
+      "strongBuyPrice": 1027.76,
+      "priceAtTime": 1838.75,
+      "archive": "research/CTC.N0000/history/2026-12-12.json"
     }
   ]
 }
