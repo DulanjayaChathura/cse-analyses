@@ -1,0 +1,1121 @@
+{
+ "schemaVersion": 1,
+ "ticker": "CWM.N0000",
+ "analysisDate": "2026-12-17",
+ "company": {
+  "name": "C. W. Mackie PLC",
+  "sector": "Diversified trading and manufacturing (FMCG brands, industrial products, commodity exports, rubber products)",
+  "fiscalYearEnd": "03-31"
+ },
+ "price": {
+  "value": 35.9,
+  "date": "2026-09-30",
+  "source": "Last traded price at 30 September 2026, Interim to 30 Sep 2026 (p. 9)",
+  "note": "The CSE site couldn't be reached from this run and the share wasn't yet in generated/prices.json; the site build replaces this with the latest CSE close. July–September 2026 range Rs 35.00–42.00; April–June Rs 34.10–46.00; closed March 2026 at Rs 33.90 (after the 1-for-5 split of January 2026)."
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 20.5,
+   "base": 19.0,
+   "bull": 17.5
+  },
+  "wacc": {
+   "bear": 14.4,
+   "base": 13.6,
+   "bull": 12.8
+  },
+  "debtWeight": 44.3,
+  "shares": 179.943,
+  "netDebt": 5.14,
+  "dcf": {
+   "years": 5,
+   "bear": {
+    "start": 0.656,
+    "nopat": 0.745,
+    "growth": 2,
+    "longRun": 4,
+    "roc": 8,
+    "maintenance": 0.327,
+    "stableRoc": 14.4
+   },
+   "base": {
+    "start": 0.86,
+    "nopat": 0.828,
+    "growth": 4,
+    "longRun": 5,
+    "roc": 10,
+    "maintenance": 0.206,
+    "stableRoc": 13.6
+   },
+   "bull": {
+    "start": 0.86,
+    "nopat": 0.828,
+    "growth": 5,
+    "longRun": 6,
+    "roc": 12,
+    "maintenance": 0.206,
+    "stableRoc": 12.8
+   },
+   "addOn": {
+    "bear": 2.944,
+    "base": 2.944,
+    "bull": 2.944
+   },
+   "addOnNote": "49% of Sunquick Lanka (Private) Limited at equity-method book value, Rs 0.530bn at 30 September 2026 (about Rs 2.94 a share), in all three cases. Its profit sits below operating profit, so it isn't in the DCF's cash.",
+   "basis": {
+    "growth": "valuationInputs: Growth",
+    "roc": "valuationInputs: Return on new capital",
+    "maintenance": "valuationInputs: Maintenance capex basis",
+    "nopat": "valuationInputs: After-tax operating profit (start)",
+    "longRun": "valuationInputs: Long-term growth",
+    "stableRoc": "valuationInputs: Return on capital after year 5",
+    "addOn": "valuationInputs: Joint venture (Sunquick Lanka)"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": 2.8,
+    "roe": 10,
+    "longRun": 4
+   },
+   "base": {
+    "eps": 3.26,
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "eps": 3.6,
+    "roe": 16,
+    "longRun": 6
+   },
+   "basis": {
+    "eps": "valuationInputs: EPS to March 2027",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "pb": {
+   "book": 23.73,
+   "bear": {
+    "roe": 10,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 16,
+    "longRun": 6
+   },
+   "basis": {
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "ri": {
+   "years": 10,
+   "book": 23.73,
+   "payout": 55,
+   "roeStart": 13.118,
+   "bear": {
+    "roe": 10,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 16,
+    "longRun": 6
+   },
+   "basis": {
+    "payout": "valuationInputs: Payout",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "ddm": {
+   "years": 5,
+   "bear": {
+    "dividend": 1.5,
+    "eps": 2.8,
+    "growth": 2,
+    "roe": 10,
+    "longRun": 4
+   },
+   "base": {
+    "dividend": 1.8,
+    "eps": 3.26,
+    "growth": 3,
+    "roe": 13,
+    "longRun": 5
+   },
+   "bull": {
+    "dividend": 2.0,
+    "eps": 3.6,
+    "growth": 3.2,
+    "roe": 16,
+    "longRun": 6
+   },
+   "basis": {
+    "dividend": "valuationInputs: Dividend next year",
+    "growth": "valuationInputs: Dividend growth",
+    "eps": "valuationInputs: EPS to March 2027",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "derive": {
+   "shares": "latest.sharesOutstanding",
+   "netDebt": "latest.netDebt",
+   "pb.book": "latest.navPerShare",
+   "ri.book": "latest.navPerShare",
+   "ri.roeStart": "ttm.roe",
+   "dcf.bear.maintenance": "maintenance.bear",
+   "dcf.base.maintenance": "maintenance.base",
+   "dcf.bull.maintenance": "maintenance.bull",
+   "dcf.bear.nopat": {
+    "calc": "ttm.operatingProfit * (1 - annual.taxRate / 100) * 0.9",
+    "basis": "valuationInputs: After-tax operating profit (start)"
+   },
+   "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+   "dcf.bull.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+   "dcf.bear.start": {
+    "calc": "ttm.operatingProfit * (1 - annual.taxRate / 100) * 0.9 + ttm.depreciationAmortisation - maintenance.bear",
+    "basis": "valuationInputs: After-tax operating profit (start)"
+   },
+   "dcf.base.start": "ttm.operatingProfit * (1 - annual.taxRate / 100) + ttm.depreciationAmortisation - maintenance.base",
+   "dcf.bull.start": "ttm.operatingProfit * (1 - annual.taxRate / 100) + ttm.depreciationAmortisation - maintenance.bull",
+   "dcf.addOn.bear": {
+    "calc": "latest.investmentInJointVenture / latest.sharesOutstanding * 1000",
+    "basis": "valuationInputs: Joint venture (Sunquick Lanka)"
+   },
+   "dcf.addOn.base": {
+    "calc": "latest.investmentInJointVenture / latest.sharesOutstanding * 1000",
+    "basis": "valuationInputs: Joint venture (Sunquick Lanka)"
+   },
+   "dcf.addOn.bull": {
+    "calc": "latest.investmentInJointVenture / latest.sharesOutstanding * 1000",
+    "basis": "valuationInputs: Joint venture (Sunquick Lanka)"
+   }
+  }
+ },
+ "models": [
+  {
+   "id": "sotp",
+   "name": "Whole-company DCF (WACC, less net debt) + Sunquick joint venture",
+   "bear": -2.18,
+   "base": 9.98,
+   "bull": 14.55,
+   "weighted": 7.25,
+   "comment": "The whole business is valued from twelve-month results from operating activities to Sep 2026 (Rs 1.152bn), taxed at 28.1%: Rs 0.828bn (bear 10% less). Add twelve-month depreciation (Rs 0.238bn) and take off maintenance capex of Rs 0.327 / 0.206 / 0.206bn: start cash Rs 0.66 / 0.86 / 0.86bn. It grows 2% / 4% / 5% for five years, then 4% / 5% / 6%, less the reinvestment that growth needs at an 8% / 10% / 12% return on capital, moving to WACC after year 5. Discounted at WACC 14.4% / 13.6% / 12.8%, less net debt of Rs 5.14bn, plus the 49% Sunquick stake at book (Rs 2.94 a share). The business is worth Rs 4.2 / 6.4 / 7.2bn; 60% / 68% / 71% of that comes after the growth years, under the 75% flag. The bear case is negative: the business is worth less than its debt if returns stay at 8%."
+  },
+  {
+   "id": "pe",
+   "name": "P/E (justified)",
+   "bear": 10.18,
+   "base": 14.33,
+   "bull": 19.57,
+   "weighted": 14.13,
+   "comment": "Next year's EPS (Rs 2.80 / 3.26 / 3.60) times a justified P/E from the cost of equity, long-run ROE (10% / 13% / 16%) and long-run growth (4% / 5% / 6%): 3.6× / 4.4× / 5.4×. Base EPS is 2% above the Rs 3.20 run-rate (latest quarter × 4)."
+  },
+  {
+   "id": "pb",
+   "name": "Justified price to book",
+   "bear": 8.63,
+   "base": 13.56,
+   "bull": 20.63,
+   "weighted": 13.5,
+   "comment": "NAV Rs 23.73 × (ROE − growth) ÷ (cost of equity − growth): 0.36× / 0.57× / 0.87× book."
+  },
+  {
+   "id": "ri",
+   "name": "Residual income",
+   "bear": 9.7,
+   "base": 13.17,
+   "bull": 18.49,
+   "weighted": 13.19,
+   "comment": "Book Rs 23.73 plus excess returns: ROE moves from 13.1% to 10% / 13% / 16% over ten years, 55% payout, then grows at 4% / 5% / 6%. Every case earns less than the cost of equity, so value is below book."
+  },
+  {
+   "id": "ddm",
+   "name": "Dividend model",
+   "bear": 9.1,
+   "base": 12.88,
+   "bull": 17.18,
+   "weighted": 12.61,
+   "comment": "Next dividend Rs 1.50 / 1.80 / 2.00 (Rs 1.00 interim already declared), growing 2% / 3% / 3.2% (capped at supported growth) for five years, then a stable payout of 1 − growth ÷ ROE."
+  }
+ ],
+ "shareClasses": [
+  {
+   "symbol": "CWM.N0000",
+   "label": "Voting"
+  }
+ ],
+ "resultsCovered": {
+  "label": "Six months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025/26 (CSE copy, 5 June 2026)",
+   "Interim report to 30 Jun 2026 (CSE copy)",
+   "Interim report to 30 Sep 2026 (CSE copy)"
+  ]
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "A 125-year-old Colombo trader and brand distributor that is moving towards higher-margin lines, but it earns about 13% on equity with Rs 5bn of debt, and at Rs 35.90 the share is about three times fair value",
+  "text": "C. W. Mackie distributes and makes consumer brands (Delish, Kotagala tea, Himalaya, KIWI, Baygon and others), sells industrial products (Hempel marine paints, SKF bearings, refrigeration, welding), exports rubber, spices and desiccated coconut, makes rubber products, and owns 49% of Sunquick Lanka. The Lankem / Senthilverl group controls about 77%; only 15.3% is in public hands. Profit was Rs 426mn in 2025/26 (EPS Rs 2.37) and Rs 307mn in April–September 2026 (EPS Rs 1.70, up 79%) as bulk sugar trading was cut and margins rose. Twelve-month EPS is Rs 3.12, a 13.1% return on equity.\n\nFair value is about **Rs 12.15** (buy below **Rs 10.30**, strong buy below **Rs 9.10**). The group carries Rs 5.14bn of net debt against Rs 4.27bn of equity, so its beta relevers to 1.05 and the cost of equity is 19.0%; a business earning 10–13% on its book value is worth less than book (Rs 23.73). At Rs 35.90 the price needs returns the company has reached only in the 2022/23 currency boom. Only 1 of 4 business tests passes (steady profit): category 3, avoid for now."
+ },
+ "valuation": {
+  "fairValue": 12.14,
+  "buyPrice": 10.32,
+  "strongBuyPrice": 9.1,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
+  },
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": 23.73,
+  "note": "Fair value weights the bear/base/bull averages of five methods 30/50/20, giving Rs 12.14 (0.51× NAV). All five come from scripts/valuation.py: a whole-company DCF plus the Sunquick joint venture at book, P/E, justified P/B, residual income and the dividend model. Every input taken from the reports is filled by code from the research record. Discount rates come from the beta: cost of equity 19.0%, WACC 13.6%."
+ },
+ "dividend": {
+  "perShare": 1.6,
+  "label": "first and final for 2025/26 (paid July 2026)",
+  "source": "Annual Report 2025/26, pp. 6, 231; Interim to 30 Sep 2026, p. 7",
+  "latest": {
+   "perShare": 1.0,
+   "label": "interim for 2026/27, payable by 30 Nov 2026",
+   "source": "Interim to 30 Sep 2026, p. 7"
+  }
+ },
+ "keyMetrics": [
+  {
+   "id": "price",
+   "label": "Price",
+   "value": 35.9,
+   "unit": "Rs",
+   "note": "Last traded 30 Sep 2026"
+  },
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": 23.73,
+   "unit": "Rs",
+   "note": "30 Sep 2026"
+  },
+  {
+   "id": "pnav",
+   "label": "Price to NAV",
+   "value": 1.51,
+   "unit": "x"
+  },
+  {
+   "id": "eps",
+   "label": "EPS, twelve months",
+   "value": 3.12,
+   "unit": "Rs",
+   "note": "To Sep 2026; 2025/26 Rs 2.37"
+  },
+  {
+   "id": "pe",
+   "label": "P/E, twelve months",
+   "value": 11.5,
+   "unit": "x"
+  },
+  {
+   "id": "roe",
+   "label": "Return on equity",
+   "value": 13.1,
+   "unit": "%",
+   "note": "Twelve months to Sep 2026, on average equity"
+  },
+  {
+   "id": "dy",
+   "label": "Dividend yield",
+   "value": 4.5,
+   "unit": "%",
+   "note": "Rs 1.60 for 2025/26"
+  },
+  {
+   "id": "netdebt",
+   "label": "Net debt",
+   "value": 5.14,
+   "unit": "Rs bn",
+   "note": "30 Sep 2026, incl. overdrafts and leases; 1.20× equity, 3.7× twelve-month EBITDA"
+  },
+  {
+   "id": "coe",
+   "label": "Cost of equity",
+   "value": 19.0,
+   "unit": "%",
+   "note": "Beta 1.05"
+  },
+  {
+   "id": "fair",
+   "label": "Fair value",
+   "value": 12.14,
+   "unit": "Rs"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Three months to 30 September 2026 (unaudited)",
+   "text": "Revenue up 14% to Rs 6.68bn; gross profit up 26% to Rs 1.07bn (margin 16.0% vs 14.6%). Results from operations Rs 311mn (Rs 199mn), but distribution costs up 33% and finance costs up 31% to Rs 136mn, with a Rs 8mn exchange loss. Profit to owners Rs 144mn (Rs 82mn); EPS Rs 0.80 (Rs 0.45)."
+  },
+  {
+   "title": "Six months to 30 September 2026 (unaudited)",
+   "text": "Revenue Rs 12.20bn (up 4%), gross profit Rs 2.06bn (up 22%, margin 16.9% vs 14.5%), results from operations Rs 635mn (up 44%), profit to owners Rs 307mn (up 79%), EPS Rs 1.70 (Rs 0.95). Commodity trading revenue fell 22% as bulk sugar was cut; industrial products rose 20%, rubber products 58%, consumer goods 12% (p. 7)."
+  },
+  {
+   "title": "Debt and cash",
+   "text": "Net debt rose from Rs 4.80bn (March) to Rs 5.14bn (September): operating cash was only Rs 144mn in the half because Rs 404mn of related-party payables were paid down, and Rs 288mn of dividends and Rs 179mn of capex were paid. Long-term loans now Rs 2.14bn (Rs 1.12bn in March) as short-term debt is refinanced."
+  },
+  {
+   "title": "Year to 31 March 2026 (audited)",
+   "text": "Revenue Rs 24.10bn (−1%), gross profit Rs 3.62bn (+11%), results from operations Rs 956mn (+4%), profit to owners Rs 426mn (−14%) because the Sunquick joint venture's share fell to Rs 44mn from Rs 169mn (a Rs 125mn one-off tax credit the year before). Operating cash Rs 549mn after a negative Rs 398mn in 2024/25."
+  },
+  {
+   "title": "Dividend",
+   "text": "Rs 1.60 for 2025/26 (Rs 8.00 before the 1-for-5 split), the same as the two years before; an interim of Rs 1.00 for 2026/27 was declared in November 2026."
+  }
+ ],
+ "history": {
+  "periods": [
+   "FY2017",
+   "FY2018",
+   "FY2019",
+   "FY2020",
+   "FY2021",
+   "FY2022",
+   "FY2023",
+   "FY2024",
+   "FY2025",
+   "FY2026",
+   "TTM Sep 2026"
+  ],
+  "series": [
+   {
+    "id": "eps",
+    "label": "EPS",
+    "unit": "Rs",
+    "values": [
+     1.31,
+     0.94,
+     1.13,
+     -0.42,
+     1.47,
+     2.73,
+     5.39,
+     2.31,
+     2.77,
+     2.37,
+     3.12
+    ],
+    "notes": [
+     "After the 1-for-5 split (ten-year summary)",
+     null,
+     null,
+     "Loss year",
+     null,
+     null,
+     "Currency boom year (2023 restated)",
+     null,
+     "Includes a Rs 125mn one-off at the joint venture",
+     null,
+     "Latest annual + six months − six months a year earlier"
+    ]
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
+    "values": [
+     11.7,
+     7.9,
+     9.5,
+     -2.9,
+     11.2,
+     18.9,
+     24.7,
+     10.9,
+     12.1,
+     10.0,
+     13.1
+    ],
+    "notes": [
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "EPS ÷ year-end NAV",
+     "Twelve months on average equity (derived.py)"
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E at year end",
+    "unit": "x",
+    "values": [
+     8.4,
+     10.3,
+     7.2,
+     null,
+     6.0,
+     4.1,
+     3.0,
+     8.2,
+     7.9,
+     14.3,
+     11.5
+    ],
+    "notes": [
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Loss year",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Year-end price ÷ 5 (split) ÷ EPS",
+     "Price after the split",
+     "Rs 35.90 at 30 Sep 2026 ÷ twelve-month EPS"
+    ]
+   },
+   {
+    "id": "dps",
+    "label": "Dividend per share",
+    "unit": "Rs",
+    "values": [
+     0.7,
+     0.7,
+     0.7,
+     0,
+     1.4,
+     2.0,
+     2.4,
+     1.6,
+     1.6,
+     1.6,
+     null
+    ],
+    "notes": [
+     "Printed before the split (Rs 3.50); ÷ 5",
+     null,
+     null,
+     "No dividend",
+     null,
+     null,
+     null,
+     null,
+     null,
+     "Printed after the split",
+     null
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV",
+   "value": "Rs 23.73",
+   "reading": "Price is 1.51× NAV. Freehold land is carried at a revalued Rs 1.42bn; most other assets are stock (Rs 3.68bn) and receivables (Rs 4.82bn) at book. The Sunquick stake is at Rs 0.53bn book."
+  },
+  {
+   "method": "Return on equity",
+   "value": "13.1% (twelve months)",
+   "reading": "Below the 19.0% cost of equity. Justified P/B at a 13% long-run ROE is 0.57×; today's 1.51× needs a long-run ROE of about 26%."
+  },
+  {
+   "method": "P/E",
+   "value": "11.5× twelve-month EPS",
+   "reading": "A justified P/E at 13% ROE and 5% growth is 4.4×. The market is paying for a higher return, or a lower required return than this site uses."
+  },
+  {
+   "method": "Dividend",
+   "value": "4.5% yield",
+   "reading": "Rs 1.60 a year for three years; covered 1.5× by earnings, but only about 0.5× by operating cash after maintenance capex over the last twelve months."
+  },
+  {
+   "method": "DCF (whole company)",
+   "value": "Rs 9.98 base",
+   "reading": "After-tax operating profit of Rs 0.83bn a year, at a 13.6% WACC, makes the business worth about Rs 6.4bn; Rs 5.14bn of net debt takes most of it. The 8–12% return on capital is below WACC."
+  }
+ ],
+ "modelsNote": "All five methods are code-computed. The DCF values the whole company at WACC and takes off Rs 5.14bn of net debt (borrowings incl. overdrafts and leases, less cash, 30 Sep 2026); the joint venture is added at book. Growth check: the scenarios assume 2% / 4% / 5% against 3.2% supported growth (reinvestment rate 40.2% × return on capital 8.0%), all within 2 points.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Cost of equity (beta 1.05)",
+    "bear": "20.5%",
+    "base": "19.0%",
+    "bull": "17.5%"
+   },
+   {
+    "label": "WACC (debt weight 44%)",
+    "bear": "14.4%",
+    "base": "13.6%",
+    "bull": "12.8%"
+   },
+   {
+    "label": "After-tax operating profit, start",
+    "bear": "Rs 0.745bn",
+    "base": "Rs 0.828bn",
+    "bull": "Rs 0.828bn"
+   },
+   {
+    "label": "Maintenance capex",
+    "bear": "Rs 0.327bn",
+    "base": "Rs 0.206bn",
+    "bull": "Rs 0.206bn"
+   },
+   {
+    "label": "Growth: five years, then long-term",
+    "bear": "2%, then 4%",
+    "base": "4%, then 5%",
+    "bull": "5%, then 6%"
+   },
+   {
+    "label": "Return on new capital (then = WACC)",
+    "bear": "8%",
+    "base": "10%",
+    "bull": "12%"
+   },
+   {
+    "label": "EPS to March 2027",
+    "bear": "Rs 2.80",
+    "base": "Rs 3.26",
+    "bull": "Rs 3.60"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "10%",
+    "base": "13%",
+    "bull": "16%"
+   },
+   {
+    "label": "Next dividend, growth",
+    "bear": "Rs 1.50, 2%",
+    "base": "Rs 1.80, 3%",
+    "bull": "Rs 2.00, 3.2%"
+   },
+   {
+    "label": "Sunquick joint venture",
+    "bear": "Rs 2.94",
+    "base": "Rs 2.94",
+    "bull": "Rs 2.94"
+   }
+  ],
+  "averages": {
+   "bear": 7.09,
+   "base": 12.78,
+   "bull": 18.08
+  },
+  "common": "Weights 30 / 50 / 20. Net debt Rs 5.14bn and NAV Rs 23.73 at 30 Sep 2026; 179.94mn shares. Long-run growth stays below the 12.24% bond yield."
+ },
+ "sensitivity": {
+  "title": "Residual income, Rs per share",
+  "rowLabel": "Cost of equity",
+  "columnLabel": "Long-run ROE",
+  "rows": [
+   "16.0%",
+   "17.5%",
+   "19.0%",
+   "20.5%",
+   "22.0%"
+  ],
+  "columns": [
+   "10%",
+   "13%",
+   "16%",
+   "19%"
+  ],
+  "values": [
+   [
+    12.88,
+    17.01,
+    21.59,
+    26.67
+   ],
+   [
+    11.48,
+    14.85,
+    18.59,
+    22.72
+   ],
+   [
+    10.36,
+    13.17,
+    16.27,
+    19.68
+   ],
+   [
+    9.45,
+    11.82,
+    14.43,
+    17.3
+   ],
+   [
+    8.7,
+    10.72,
+    12.94,
+    15.38
+   ]
+  ],
+  "base": {
+   "row": 2,
+   "column": 1
+  },
+  "note": "Starting ROE 13.1%, long-run growth 5% and payout 55% in every cell. Even at a 16% cost of equity and a 19% long-run ROE (a level reached only in 2021/22 and 2022/23) the value stays below Rs 35.90."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 200,
+    "maxPrice": 10.3
+   },
+   {
+    "shares": 150,
+    "maxPrice": 9.7
+   },
+   {
+    "shares": 150,
+    "maxPrice": 9.1
+   }
+  ],
+  "averagePrice": 9.76,
+  "totalCost": 4880,
+  "note": "About Rs 4,880 in total, against Rs 17,950 for 500 shares at Rs 35.90. Category 3: the tiers show where value is, not a plan to buy now. Only 15% of the shares are in public hands, so use limit orders.",
+  "realism": "Not realistic. The buy price Rs 10.32 is 71% below the price. The lowest price this year was Rs 34.10 (April–June 2026), and the lowest since the January 2026 split Rs 32.00. Adjusted for the split, the share was last near the buy price at the March 2019–2021 year-ends (Rs 7.76–8.80)."
+ },
+ "changeMyView": {
+  "higher": [
+   "Return on equity above 15% for several years without a currency boom, as industrial products and SKF grow.",
+   "Net debt falling well below equity (it is 1.20×), with operating cash covering capex and the dividend.",
+   "Caster sugar and Ceytra exports turning into steady profit, and the Sunquick joint venture back to its 2024/25 earnings.",
+   "A lower required return: a falling bond yield, or a lower beta as debt comes down."
+  ],
+  "lower": [
+   "Working capital or related-party balances pushing net debt above Rs 5.5bn, or finance costs rising with interest rates.",
+   "Import cost pressure (30–50% on some lines in early 2026) squeezing FMCG margins.",
+   "Losses in rubber products or the sugar plant; the Crown lease on the Colombo head office (expired June 2024) still unsettled.",
+   "The dividend being cut because cash after maintenance doesn't cover it."
+  ]
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the annual report to March 2026 and the interim reports to June and September 2026. This is analysis, not personal financial advice."
+ },
+ "quality": {
+  "rating": "weak",
+  "passed": 1,
+  "outOf": 4,
+  "reason": "Profit has been steady for five years, but returns are below 15%, net debt is above equity and profit has not turned into cash.",
+  "assessed": "2026-12-17",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "10–13%",
+    "note": "EPS ÷ NAV from the ten-year summary (pp. 230–231): 10.9% (2023/24), 12.1% (2024/25), 10.0% (2025/26); 13.1% over the twelve months to Sep 2026. It passed only in 2021/22 (18.9%) and 2022/23 (24.7%), years of rupee depreciation and import price gains."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity",
+    "pass": false,
+    "value": "1.20×",
+    "note": "30 Sep 2026: borrowings Rs 5.06bn (short-term Rs 2.61bn, long-term Rs 2.14bn, overdrafts Rs 0.32bn) plus leases Rs 0.38bn less cash Rs 0.31bn = Rs 5.14bn, against owners' equity Rs 4.27bn (Interim, p. 3); 3.7× twelve-month EBITDA (Rs 1.39bn). Interest cover 2.13× in 2025/26 (p. 18). The debt funds stock and receivables of Rs 8.5bn."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit",
+    "pass": true,
+    "value": "Profit every year since 2020/21",
+    "note": "Profit after tax Rs 256mn, 479mn, 994mn, 419mn, 490mn and 433mn over 2020/21–2025/26 (pp. 230–231); the last loss was 2019/20. 2024/25 included a Rs 125mn one-off tax credit at the joint venture (p. 65), which doesn't change the pass."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash",
+    "pass": false,
+    "value": "16% over two years",
+    "note": "Operating cash (after interest and tax) was −Rs 398mn in 2024/25 and Rs 549mn in 2025/26 (p. 158) against profit of Rs 490mn and Rs 433mn: Rs 151mn of cash for Rs 923mn of profit. The Rs 585mn of dividends in those two years were paid with borrowing. April–September 2026: Rs 144mn of operating cash on Rs 309mn of profit."
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 1.05,
+  "betaBasis": "Provisional. Segments weighted by 2025/26 gross profit (FMCG 52%, industrial products 34%, commodity trading 12%, rubber products 2%) with the stand-ins this site uses for Damodaran's global unlevered, cash-corrected betas (Food Processing 0.56, Building Materials 0.90, Farming/Agriculture 0.49, Rubber & Tires 0.78): 0.67; relevered at net debt 0.80× market value with 28.1% tax: 1.05. No local 5-year beta could be collected, and the share trades thinly (15% float). Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 20.5,
+   "base": 19.0,
+   "bull": 17.5
+  },
+  "costOfDebt": 9.46,
+  "wacc": {
+   "bear": 14.4,
+   "base": 13.6,
+   "bull": 12.8
+  },
+  "debtWeight": 44.3,
+  "asOf": "2026-12-17",
+  "sources": [
+   "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+   "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Beta: Damodaran global unlevered sector betas, January 2026 (web-search stand-ins used across this site)",
+   "Cost of debt: interest paid Rs 0.448bn ÷ average borrowings and leases (Annual Report 2025/26, pp. 154–155, 158, 199)",
+   "Weights: market value Rs 6.46bn at Rs 35.90 (30 Sep 2026), net debt Rs 5.14bn (30 Sep 2026)"
+  ],
+  "note": "Cost of equity = 8.24% + 1.05 × (4.2% + 6.08%) = 19.0%; bear +1.5, bull −1.5 points. That's high in the 12–22% range for CSE shares because the beta is relevered for heavy borrowing. WACC is lower (13.6%) because 44% of the company's value is debt costing 9.5% before tax."
+ },
+ "management": {
+  "asOf": "2026-09-30",
+  "source": "Annual Report 2025/26: Chairman's review (pp. 4–7), financial capital (pp. 62–67), manufactured capital (pp. 76–77); Interim to 30 Sep 2026",
+  "takeaway": "The new chairman wants profit over volume: bulk sugar trading is being cut and capital is going to higher-margin lines (SKF bearings, caster sugar, Ceytra rubber exports), but the group still runs on about Rs 5bn of borrowing.",
+  "said": [
+   {
+    "text": "2025/26 held up despite the November 2025 cyclone (two to three months of FMCG disruption) and Middle East cost rises of 30–50% on some imports.",
+    "ref": "pp. 4, 62"
+   },
+   {
+    "text": "Industrial products: revenue Rs 3,847mn (+20%), 34% of group gross profit from 16% of revenue; Hempel had its best year.",
+    "ref": "p. 5"
+   },
+   {
+    "text": "Export trading beat its profit budget by more than 100%, turning last year's loss into a profit.",
+    "ref": "p. 5"
+   },
+   {
+    "text": "Without the Rs 125mn one-off joint-venture tax credit and Rs 25mn of rent in 2024/25, profit before tax from operations rose 16%.",
+    "ref": "p. 65"
+   },
+   {
+    "text": "Short-term borrowing was partly moved into long-term loans (Rs 1.5bn from Seylan Bank at 10%).",
+    "ref": "pp. 62, 198"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Scale down bulk sugar trading and replace it with caster sugar for industrial buyers, then liquid and icing sugar.",
+    "ref": "p. 5"
+   },
+   {
+    "text": "Grow the SKF bearings agency (a Rs 12bn market at 35–40% gross margins) into a material earner within a short period.",
+    "ref": "pp. 5, 67"
+   },
+   {
+    "text": "Bid for international new-build ship-coating contracts after the ten-ship Colombo Dockyard programme.",
+    "ref": "p. 5"
+   },
+   {
+    "text": "Bring Ceytra to break-even or profit in 2026/27 on North American moulded-rubber orders.",
+    "ref": "pp. 67, 76"
+   },
+   {
+    "text": "Allocate capital to higher-margin categories and away from low-return commodity flows; keep a prudent approach to leverage.",
+    "ref": "pp. 6, 67"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Group capex in 2025/26, mainly Ceytra machinery, the caster sugar plant and IT.",
+    "amount": "Rs 362mn in 2025/26 (Rs 292mn in 2024/25)",
+    "ref": "pp. 18, 66"
+   },
+   {
+    "text": "Caster sugar plant (pin mill, conveyors, bagging) built and commissioned; awaiting certification for B2B supply.",
+    "amount": null,
+    "ref": "pp. 6, 76"
+   },
+   {
+    "text": "Kelani Valley Canneries: automated spout-pouch filling line, cooking equipment and a QC laboratory.",
+    "amount": null,
+    "ref": "p. 76"
+   },
+   {
+    "text": "SAP-integrated warehouse system and the in-house Promise ERP.",
+    "amount": null,
+    "ref": "pp. 5, 76"
+   },
+   {
+    "text": "Ceymac and Ceytra boilers converted from furnace oil to firewood.",
+    "amount": null,
+    "ref": "pp. 6, 77"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Gross margin to improve as bulk sugar is scaled down (p. 63)",
+    "result": "Gross margin 16.9% in April–September 2026 vs 14.5% a year earlier; commodity trading revenue down 22% to Rs 3.43bn (Interim to 30 Sep 2026, pp. 1, 7)",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, pp. 1, 7"
+   },
+   {
+    "promise": "SKF and industrial products to grow their contribution (pp. 5, 67)",
+    "result": "Industrial products revenue up 20% to Rs 2.22bn and segment gross profit up 18% to Rs 669mn in the half",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, p. 7"
+   },
+   {
+    "promise": "Ceytra to break even or make a profit in 2026/27 (p. 76)",
+    "result": "Rubber products revenue up 58% to Rs 1.45bn and segment gross profit Rs 92mn (Rs 50mn) in the half; profit after overheads isn't reported in the interim",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, p. 7"
+   },
+   {
+    "promise": "A prudent approach to leverage and a healthy balance sheet (pp. 62, 67)",
+    "result": "Net debt rose from Rs 4.80bn at March to Rs 5.14bn at September 2026 and finance costs rose 19% in the half, while equity was flat at Rs 4.27bn",
+    "status": "missed",
+    "ref": "Interim to 30 Sep 2026, pp. 1, 3"
+   },
+   {
+    "promise": "Predictable and growing returns to shareholders (p. 6)",
+    "result": "An interim dividend of Rs 1.00 for 2026/27 was declared in November 2026; 2025/26 had only a final of Rs 1.60",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, p. 7"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-06-30",
+  "source": "Interim to 30 Sep 2026, pp. 8–9 (compared with the Interim to 30 Jun 2026, pp. 7–8). Asoka I. Piyadigama (Executive Director – Group Finance from 1 Aug 2026) is shown as N/A and left out of the directors list.",
+  "takeaway": "The Lankem / Senthilverl group controls the company: Lankem Ceylon holds 52.6% (46.66% directly and 5.94% through Union Bank) and Senthilverl Holdings 24.49% through Sampath Bank. Little moved in the September quarter: HNB Investment Bank / Union Investment added 300,000 shares (to 3.36%).",
+  "groups": [
+   {
+    "name": "Lankem Ceylon PLC (incl. via Union Bank)",
+    "pct": 52.6
+   },
+   {
+    "name": "Senthilverl Holdings (via Sampath Bank)",
+    "pct": 24.49
+   },
+   {
+    "name": "Other non-public holders",
+    "pct": 7.59
+   },
+   {
+    "name": "Public",
+    "pct": 15.32
+   }
+  ],
+  "publicFloat": 15.32,
+  "publicHolders": 4061,
+  "publicHoldersPrev": 3972,
+  "directors": [
+   {
+    "name": "S. D. R. Arudpragasam (Chairman)",
+    "shares": 0
+   },
+   {
+    "name": "Ms. C. R. Ranasinghe",
+    "shares": 500
+   },
+   {
+    "name": "Anushman Rajaratnam",
+    "shares": 0
+   },
+   {
+    "name": "Dr. T. Senthilverl",
+    "shares": 0
+   },
+   {
+    "name": "K. T. A. Mangala Perera (Executive Director/Group CEO)",
+    "shares": 0
+   },
+   {
+    "name": "H. Manil A. Jayesinghe",
+    "shares": 0
+   },
+   {
+    "name": "Indrajit A. Wickramasinghe",
+    "shares": 0
+   },
+   {
+    "name": "Shrihan B. Perera",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "Lankem Ceylon PLC",
+    "shares": 83963630,
+    "pct": 46.66,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Sampath Bank PLC/Senthilverl Holdings (Private) Limited",
+    "shares": 44060845,
+    "pct": 24.49,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Union Bank of Colombo PLC/Lankem Ceylon PLC",
+    "shares": 10687630,
+    "pct": 5.94,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "HNB Investment Bank (Private) Limited/Union Investment (Private) Limited",
+    "shares": 6050000,
+    "pct": 3.36,
+    "change": 300000,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Corporate Holdings (Private) Limited Account No. 1",
+    "shares": 2061060,
+    "pct": 1.15,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Renuka Hotels PLC",
+    "shares": 2000000,
+    "pct": 1.11,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. D. N. P. Rathnayake",
+    "shares": 1665748,
+    "pct": 0.93,
+    "change": 82843,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. J.D. Bandaranayake & Ms. N. Bandaranayake",
+    "shares": 1500000,
+    "pct": 0.83,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. J.D. Bandaranayake & Dr. (Mrs) V. Banadaranayake",
+    "shares": 1465955,
+    "pct": 0.81,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Colombo Fort Investments PLC",
+    "shares": 1275000,
+    "pct": 0.71,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Oakley Investments (Private) Limited",
+    "shares": 1266195,
+    "pct": 0.7,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Colombo Investment Trust PLC",
+    "shares": 1200000,
+    "pct": 0.67,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Cargo Boat Development Company PLC",
+    "shares": 998461,
+    "pct": 0.55,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "York Arcade Holdings PLC",
+    "shares": 965000,
+    "pct": 0.54,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. M. A. Lukmanjee",
+    "shares": 775500,
+    "pct": 0.43,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. P. P. Andararaja",
+    "shares": 774500,
+    "pct": 0.43,
+    "change": -1000,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. H. N. R. Pieris",
+    "shares": 600000,
+    "pct": 0.33,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Mr. R. B. Thambiayah & Mrs. N.A.C. Thambiayah",
+    "shares": 500000,
+    "pct": 0.28,
+    "change": 0,
+    "new": false,
+    "note": "Listed as 'Mr. R. B. Thambiayah' at 30 June 2026; same 500,000 shares, now a joint holding"
+   },
+   {
+    "name": "Renuka Consultants & Services Limited",
+    "shares": 495000,
+    "pct": 0.28,
+    "change": 0,
+    "new": false,
+    "note": null
+   },
+   {
+    "name": "Renuka Properties Limited",
+    "shares": 495000,
+    "pct": 0.28,
+    "change": 0,
+    "new": false,
+    "note": null
+   }
+  ],
+  "gone": []
+ },
+ "fullText": "Summary: C. W. Mackie (CWM.N0000) is a 125-year-old Colombo trading and manufacturing group: consumer brands it makes or distributes (Delish, Kotagala tea, N-Joy, Himalaya, KIWI, Baygon and others), industrial products (Hempel marine paints, SKF bearings, refrigeration, welding), commodity exports (rubber, spices, desiccated coconut, sugar), rubber products (Ceymac, Ceytra), and 49% of Sunquick Lanka. The Lankem / Senthilverl group controls about 77%; only 15.3% is in public hands. This first analysis (requested from Telegram as /add CWM) uses the 2025/26 annual report and the June and September 2026 interims. Profit to owners was Rs 426mn in 2025/26 (EPS Rs 2.37) and Rs 307mn in April–September 2026 (EPS Rs 1.70, up 79%); twelve-month EPS is Rs 3.12, a 13.1% return on equity. But the group carries Rs 5.14bn of net debt against Rs 4.27bn of equity, so its beta relevers to 1.05 and the cost of equity is 19.0%. Fair value is about Rs 12.15; I'd buy at up to Rs 10.30 and treat under Rs 9.10 as a strong buy. At Rs 35.90 (last traded price at 30 September 2026; the CSE couldn't be reached from this run, and the site will show the latest close) the share is about three times that. Only 1 of 4 business tests passes, so it is category 3, avoid for now.\n\nPrice and key figures\nPrice: Rs 35.90 (last traded, 30 September 2026). July–September 2026 range Rs 35.00–42.00; April–June Rs 34.10–46.00; March 2026 close Rs 33.90. The 35.99mn shares were split 1-for-5 into 179.94mn in January 2026; all per-share figures here are after the split.\nSeptember 2026 quarter: revenue Rs 6.68bn (up 14%), gross margin 16.0% (14.6%), results from operations Rs 311mn (Rs 199mn), finance costs Rs 136mn (up 31%), profit to owners Rs 144mn (Rs 82mn), EPS Rs 0.80 (Rs 0.45).\nSix months to September 2026: revenue Rs 12.20bn (up 4%), gross profit Rs 2.06bn (up 22%), profit to owners Rs 307mn (up 79%), EPS Rs 1.70 (Rs 0.95).\n2025/26: revenue Rs 24.10bn, gross profit Rs 3.62bn, results from operations Rs 956mn, profit to owners Rs 426mn, EPS Rs 2.37; dividend Rs 1.60.\nNAV Rs 23.73 (price 1.51× NAV). Twelve-month P/E 11.5×. Dividend yield 4.5%. Net debt Rs 5.14bn (1.20× equity, 3.7× EBITDA).\n\nWhat the business is\nFour clusters. FMCG (40% of 2025/26 revenue, 52% of gross profit) makes and distributes food, beverage and personal-care brands, including Kelani Valley Canneries. Industrial products (16% of revenue, 34% of gross profit) sells Hempel marine and protective coatings, SKF bearings (an agency won in 2024/25), refrigeration and welding equipment. Commodity trading (36% of revenue, 12% of gross profit) exports natural rubber, spices and desiccated coconut and trades sugar; bulk sugar is being cut back in favour of a new caster sugar plant. Rubber products (8% of revenue, 2% of gross profit) makes crepe rubber and moulded products at Ceymac and Ceytra. The 49% Sunquick Lanka joint venture (about 80% of the Sri Lankan concentrate market) is equity-accounted below operating profit. About 70% of revenue depends on imported inputs or foreign currency (p. 65).\n\nValuation (Rs per share: bear / base / bull → weighted)\n- Whole-company DCF + Sunquick at book: -2.18 / 9.98 / 14.55 → 7.25\n- P/E (justified): 10.18 / 14.33 / 19.57 → 14.13\n- Justified P/B: 8.63 / 13.56 / 20.63 → 13.5\n- Residual income: 9.7 / 13.17 / 18.49 → 13.19\n- Dividend model: 9.1 / 12.88 / 17.18 → 12.61\nFair value Rs 12.14 (weights 30/50/20); buy Rs 10.32 (−15%); strong buy Rs 9.10 (−25%). NAV Rs 23.73 is shown, not averaged.\n\nWhy the value is so far below the price\nThe required return is high: cost of equity 19.0% (risk-free 8.24% + beta 1.05 × 10.28%). The beta is high because net debt is 0.80× the market value. Against that, the group earns 10–13% on equity and about 8–10% on all its capital (equity plus net debt). A business earning less than its cost of capital is worth less than its book value, and every method says the same: the justified P/B is 0.57× at a 13% long-run ROE, and the whole business, at a 13.6% WACC, is worth about Rs 6.4bn, of which Rs 5.14bn is owed to lenders. To justify Rs 35.90 the company would need a long-run return on equity of about 26%, a level it reached only in 2022/23, when the rupee's fall lifted import and export margins.\n\nAssumptions and what would change them\n- Cost of equity 20.5% / 19.0% / 17.5%; WACC 14.4% / 13.6% / 12.8% (debt weight 44%, cost of debt 9.5% before tax).\n- After-tax operating profit Rs 0.745 / 0.828 / 0.828bn (twelve months to September 2026, taxed at 28.1%; bear 10% less for import cost pressure). Maintenance capex Rs 0.327 / 0.206 / 0.206bn (average capex booked over two years; depreciation).\n- Growth 2% / 4% / 5% for five years, then 4% / 5% / 6%, at a return on new capital of 8% / 10% / 12% that moves to WACC after year 5. Growth check: supported growth is 3.2% (reinvestment rate 40.2% × return on capital 8.0%); all scenarios are within 2 points.\n- EPS to March 2027 Rs 2.80 / 3.26 / 3.60 (base 2% above the Rs 3.20 run-rate); long-run ROE 10% / 13% / 16%.\n- Dividend Rs 1.50 / 1.80 / 2.00 next year (Rs 1.00 interim already declared), growing 2% / 3% / 3.2% (capped at supported growth). Over the last twelve months operating cash less maintenance capex covered the dividend only about 0.5×, so the dividend is at some risk if working capital grows again.\nA higher fair value would need returns above 15% that last, or net debt falling well below equity (which would also lower the beta).\n\nCapex and reinvestment\nCapex was Rs 362mn in 2025/26 (Rs 292mn in 2024/25), against depreciation of Rs 206mn. About 43% of it was growth spending tied to named projects (Ceytra moulded-rubber machinery for North America, the caster sugar plant, KVC's pouch line), so it should be judged on its return. Net debt rose by more than this year's capex: the spending was largely borrowed. R&D is not disclosed.\n\nHealth checks\nPiotroski 6 of 9 (amber: return on assets and asset turnover fell, long-term debt rose); Altman Z″ 2.78 (safe zone); Beneish −2.48 (no sign of earnings manipulation; overheads grew faster than sales). All from scripts/scores.py on the 2025/26 annual figures.\n\nBusiness tests (1 of 4: weak, category 3)\n- Return on equity of 15% or more: fail (10.0% in 2025/26, 13.1% over twelve months).\n- Net debt no more than equity: fail (1.20×).\n- Steady profit: pass (profit every year since 2020/21).\n- Profit turns into cash: fail (Rs 151mn of operating cash for Rs 923mn of profit over two years).\n\nManagement and plans\nThe new non-executive chairman (from April 2026) wants a stronger bottom line from the broader portfolio: bulk sugar out, caster sugar, SKF bearings, Hempel ship coatings and Ceytra exports in, with capital moved away from low-return commodity flows. So far margins are rising as promised (gross margin 16.9% in the half vs 14.5%), but net debt has risen, not fallen. A new CEO (K. T. A. Mangala Perera) took over on 1 June 2026 and a new finance director on 1 August 2026.\n\nShareholders\nLankem Ceylon 52.6% (incl. 5.94% through Union Bank), Senthilverl Holdings 24.49% (through Sampath Bank); public 15.32% (4,061 holders). Directors hold almost no shares. HNB Investment Bank / Union Investment added 300,000 shares in the September quarter.\n\n500-share plan\n200 at up to Rs 10.30, 150 at up to Rs 9.70, 150 at up to Rs 9.10: about Rs 4,880. Not realistic at today's prices (this year's low was Rs 34.10); the tiers show where value is.\n\nThings to watch\n- The December 2026 quarter: does the margin gain hold with the sugar wind-down, and do finance costs (up 31% in the September quarter) level off?\n- Net debt and working capital: stock Rs 3.68bn and receivables Rs 4.82bn at September; related-party payables fell from Rs 671mn to Rs 266mn.\n- Caster sugar certification and Ceytra's North American orders; SKF's contribution.\n- The Crown lease on the Colombo head office (expired June 2024, under negotiation).\n\nSources: Annual Report 2025/26 (printed pages; PDF page − 2), Interim Financial Statements to 30 June and 30 September 2026, all downloaded from the CSE."
+}
