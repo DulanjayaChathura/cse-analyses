@@ -16,34 +16,34 @@
       "label": "Non-voting"
     }
   ],
-  "analysisDate": "2026-11-19",
+  "analysisDate": "2026-12-17",
   "resultsCovered": {
     "label": "Six months to 30 September 2026",
     "periodEnd": "2026-09-30",
     "audited": false,
     "sources": [
-      "Annual report 2025/26 (CSE download, read in full)",
-      "Interim report to 30 Sep 2026 (CSE download, scanned)",
+      "Annual report 2025/26 (CSE download, statements and notes re-read 17 Dec 2026)",
+      "Interim report to 30 Sep 2026 (CSE download, scanned; read from page images, including the comparative columns)",
       "Earlier: annual report 2024/25 and interims to Mar and Jun 2026 (first analysis)"
     ]
   },
   "price": {
-    "value": 10.2,
-    "date": "2026-11-19",
+    "value": 10.6,
+    "date": "2026-12-17",
     "source": "CSE close (generated/prices.json), voting share",
-    "note": "Non-voting LPL.X0000 Rs 8.30 on the same day. July–September 2026 range Rs 10.00–11.60 (voting); Rs 10.00–24.70 in the year to March 2026."
+    "note": "Non-voting LPL.X0000 Rs 8.60 on the same day. July–September 2026 range Rs 10.00–11.60 (voting); Rs 10.00–24.70 in the year to March 2026."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "Small, low-return power producer with ten years left on its solar contracts; worth about Rs 2.80, not Rs 10",
-    "text": "LAUGFS Power PLC (LPL.N0000 voting, LPL.X0000 non-voting) sells all its power to the CEB from about 26 MW of solar plants (Hambantota and Embilipitiya) and mini hydro plants. Last year's Rs 461mn profit (EPS Rs 1.19) came from a Rs 544mn write-back of earlier impairments; without it the group made almost nothing. The six months to September 2026 were better (profit Rs 87mn, EPS Rs 0.23) thanks to the new 2 MW Pams hydro plant, but returns are still only about 4% of equity, the solar tax holiday has ended, the solar contracts run out in about ten years, and the parent, LAUGFS Holdings, owes the company Rs 521mn. No dividend is paid. At Rs 10.20 the share is 1.4x NAV of Rs 7.17. A whole-company DCF, P/E, price to book and a NAV check put fair value at about **Rs 2.83** (down from Rs 5.00, mainly because the brief's P/E and book-value methods are now applied to the low underlying returns). Buy at up to Rs 2.41; strong buy under Rs 2.13. The business fails three of four tests, so it stays in category 3 (avoid for now)."
+    "headline": "Small, low-return power producer with ten years left on its solar contracts; worth about Rs 2.85, not Rs 10.60",
+    "text": "LAUGFS Power PLC (LPL.N0000 voting, LPL.X0000 non-voting) sells all its power to the CEB from about 26 MW of solar plants (Hambantota and Embilipitiya) and mini hydro plants. Last year's Rs 461mn profit (EPS Rs 1.19) came from a Rs 544mn write-back of earlier impairments; without it operating profit was only Rs 31mn. The six months to September 2026 were better (profit Rs 87mn, EPS Rs 0.23) thanks to the new 2 MW Pams hydro plant, but returns are still only about 4% of equity, the solar tax holiday has ended, the solar contracts run out in about ten years, and the parent, LAUGFS Holdings, owes the company Rs 521mn. No dividend is paid. At Rs 10.60 the share is 1.48x NAV of Rs 7.17. This full redo rebuilt the research record from the printed report lines (no new results since 19 November); a whole-company DCF, P/E, price to book and a NAV check put fair value at about **Rs 2.84** (Rs 2.83 before; beta 0.72 at today's price). Buy at up to Rs 2.42; strong buy under Rs 2.13. The business fails three of four tests, so it stays in category 3 (avoid for now)."
   },
   "quality": {
     "rating": "weak",
     "passed": 1,
     "outOf": 4,
     "reason": "Low underlying returns, losses or near-losses in most of the last five years, and cash going to the parent rather than shareholders.",
-    "assessed": "2026-11-19",
+    "assessed": "2026-12-17",
     "tests": [
       {
         "id": "returns",
@@ -76,8 +76,8 @@
     ]
   },
   "valuation": {
-    "fairValue": 2.83,
-    "buyPrice": 2.41,
+    "fairValue": 2.84,
+    "buyPrice": 2.42,
     "strongBuyPrice": 2.13,
     "marginOfSafety": {
       "buy": 15,
@@ -89,7 +89,7 @@
       "bull": 20
     },
     "nav": 7.17,
-    "note": "Fair value weights the bear/base/bull averages of four methods (whole-company DCF plus the money owed by the parent, P/E, justified price to book, NAV multiple) 30/50/20: Rs 1.48 / 2.96 / 4.57, giving Rs 2.83 (0.39x NAV). DCF, P/E and price to book come from scripts/valuation.py; discount rates from the beta (cost of equity 15.7%, WACC 13.5%). Down from Rs 5.00 on 11 November because P/E and price to book are now included, the DCF discounts at WACC with the end of the tax holiday, and lower maintenance-adjusted cash is assumed."
+    "note": "Fair value weights the bear/base/bull averages of four methods (whole-company DCF plus the money owed by the parent, P/E, justified price to book, NAV multiple) 30/50/20: Rs 1.48 / 2.96 / 4.59, giving Rs 2.84 (0.40x NAV). DCF, P/E and price to book come from scripts/valuation.py; shares, net debt and book value are filled by code from the research record (scripts/derived.py). Discount rates from the beta 0.72 (cost of equity 15.6%, WACC 13.5%). Almost unchanged from Rs 2.83 on 19 November: same reports and assumptions, slightly lower beta at the higher share price."
   },
   "dividend": {
     "perShare": 0,
@@ -108,9 +108,9 @@
     {
       "id": "pnav",
       "label": "Price to NAV",
-      "value": 1.42,
+      "value": 1.48,
       "unit": "x",
-      "note": "At Rs 10.20"
+      "note": "At Rs 10.60"
     },
     {
       "id": "pe",
@@ -118,14 +118,14 @@
       "value": null,
       "unit": "x",
       "display": "n/m",
-      "note": "Trailing EPS Rs 1.36 is almost all the Rs 1.40 reversal; on the base case's Rs 0.28 for 2026/27 the P/E is 36x"
+      "note": "Trailing EPS Rs 1.36 is almost all the Rs 1.40 reversal; on the base case's Rs 0.28 for 2026/27 the P/E is 38x"
     },
     {
       "id": "evEbitda",
       "label": "EV / EBITDA",
-      "value": 13.8,
+      "value": 14.2,
       "unit": "x",
-      "note": "EV Rs 5.40bn over last-12-months underlying EBITDA of Rs 0.39bn"
+      "note": "EV Rs 5.55bn over last-12-months EBITDA before the reversal of about Rs 0.39bn"
     },
     {
       "id": "roe",
@@ -133,7 +133,7 @@
       "value": null,
       "unit": "%",
       "display": "~4% underlying",
-      "note": "18.7% reported for 2025/26, from the reversal"
+      "note": "Last 12 months 20.9% reported, from the reversal; about −1% without it; first half 2026/27 about 6% a year"
     },
     {
       "id": "dividendYield",
@@ -159,16 +159,16 @@
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 3.85,
+      "value": 4.0,
       "unit": "Rs bn",
-      "note": "335.0mn voting at Rs 10.20 plus 52.0mn non-voting at Rs 8.30"
+      "note": "335.0mn voting at Rs 10.60 plus 52.0mn non-voting at Rs 8.60"
     },
     {
       "id": "costOfEquity",
       "label": "Cost of equity",
-      "value": 15.7,
+      "value": 15.6,
       "unit": "%",
-      "note": "Beta 0.73; WACC 13.5%"
+      "note": "Beta 0.72; WACC 13.5%"
     }
   ],
   "highlights": [
@@ -242,7 +242,7 @@
           null,
           "One-off billing",
           "Reversal; underlying about −3%",
-          "About 4% underlying"
+          "Last 12 months 20.9% reported (reversal); about 4% underlying"
         ]
       },
       {
@@ -272,16 +272,16 @@
     {
       "method": "NAV",
       "value": "Rs 7.17",
-      "reading": "The price is 1.42x NAV. Book value rests on plants with about ten years of solar contracts left; the company's own valuation (15.3–16.3% discount rates) supports roughly book."
+      "reading": "The price is 1.48x NAV. Book value rests on plants with about ten years of solar contracts left; the company's own valuation (15.3–16.3% discount rates) supports roughly book."
     },
     {
       "method": "Return on equity",
       "value": "About 4%",
-      "reading": "Far below the 15.7% cost of equity, so each rupee of book earns too little to be worth a rupee."
+      "reading": "Far below the 15.6% cost of equity, so each rupee of book earns too little to be worth a rupee."
     },
     {
       "method": "P/E",
-      "value": "Rs 1.05–2.40",
+      "value": "Rs 1.05–2.42",
       "reading": "Next year's EPS Rs 0.18 / 0.28 / 0.38 at a justified P/E of about 6."
     },
     {
@@ -291,7 +291,7 @@
     },
     {
       "method": "Cash flow",
-      "value": "Rs 0.01–6.69",
+      "value": "Rs 0.01–6.77",
       "reading": "Cash before interest of Rs 0.20–0.43bn a year to about 2036, then shrinking, at WACC, less Rs 1.55bn net debt, plus the money owed by the parent."
     }
   ],
@@ -301,27 +301,27 @@
       "name": "Whole-company DCF (WACC, less net debt) + money owed by the parent",
       "bear": 0.01,
       "base": 3.2,
-      "bull": 6.69,
-      "weighted": 2.94,
-      "comment": "Cash before interest after tax and maintenance capex of Rs 0.20 / 0.33 / 0.43bn (EBITDA about Rs 450 / 520 / 600mn, less tax at 30% on operating profit, less maintenance Rs 200 / 120 / 80mn), after-tax operating profit Rs 0.11 / 0.16 / 0.22bn, changing −1% / 0% / 1% a year for ten years while the solar contracts run, then −5% / −3% / +1% a year (lower tariffs after the contracts, ageing plants; the bull assumes contracts renewed or the plants repowered), at a 12% return on new capital, discounted at WACC 14.6% / 13.5% / 12.5% (scripts/reinvestment.py). Firm value Rs 1.30 / 2.37 / 3.62bn; 21–34% of it comes after year 10. Less net debt Rs 1.55bn (30 September 2026): Rs −0.66 / 2.12 / 5.34 a share. Plus Rs 0.521bn owed by LAUGFS Holdings at 50% / 80% / 100% (Rs 0.67 / 1.08 / 1.35). The shrinking long run in the bear and base frees a little capital in the formula (growth ÷ return on capital), which slightly flatters them."
+      "bull": 6.77,
+      "weighted": 2.96,
+      "comment": "Cash before interest after tax and maintenance capex of Rs 0.20 / 0.33 / 0.43bn (EBITDA about Rs 450 / 520 / 600mn, less tax at 30% on operating profit, less maintenance Rs 200 / 120 / 80mn), after-tax operating profit Rs 0.11 / 0.16 / 0.22bn, changing −1% / 0% / 1% a year for ten years while the solar contracts run, then −5% / −3% / +1% a year (lower tariffs after the contracts, ageing plants; the bull assumes contracts renewed or the plants repowered), at a 12% return on new capital, discounted at WACC 14.6% / 13.5% / 12.4% (scripts/reinvestment.py). Firm value Rs 1.30 / 2.37 / 3.65bn; about 21–35% of it comes after year 10. Less net debt Rs 1.55bn (30 September 2026): Rs −0.66 / 2.12 / 5.42 a share. Plus Rs 0.521bn owed by LAUGFS Holdings at 50% / 80% / 100% (Rs 0.67 / 1.08 / 1.35). Cross-check: the code's last-12-months cash before interest is Rs 0.42bn, of which about Rs 0.07bn was working capital released; less maintenance that is Rs 0.14 / 0.22 / 0.26bn, below the bear/base/bull starts because 2025/26's second half carried Rs 240mn of administrative costs (Rs 99mn in the first half of 2026/27). The shrinking long run in the bear and base frees a little capital in the formula (growth ÷ return on capital), which slightly flatters them."
     },
     {
       "id": "pe",
       "name": "P/E method",
       "bear": 1.05,
-      "base": 1.78,
-      "bull": 2.4,
+      "base": 1.79,
+      "bull": 2.42,
       "weighted": 1.69,
-      "comment": "EPS for the year to March 2027 of Rs 0.18 / 0.28 / 0.38 times a justified forward P/E of 5.8 / 6.4 / 6.3 at the cost of equity (17.2 / 15.7 / 14.2%), with ROE 3 / 4 / 6% and long-run growth 0 / 0 / 1%. First-half EPS was Rs 0.23; the second half is the weak season (2025/26's second half lost money before the reversal) and now carries 30% tax. The base is 76% below the Rs 1.19 'run-rate', which is the reversal year; the Rs 0.68 'latest quarter × 4' is the monsoon peak quarter."
+      "comment": "EPS for the year to March 2027 of Rs 0.18 / 0.28 / 0.38 times a justified forward P/E of 5.8 / 6.4 / 6.4 at the cost of equity (17.1 / 15.6 / 14.1%), with ROE 3 / 4 / 6% and long-run growth 0 / 0 / 1%. First-half EPS was Rs 0.23; the second half is the weak season (2025/26's second half lost money before the reversal) and now carries 30% tax. Run-rate check: the base is 79% below the Rs 1.36 last-12-months EPS, which is almost all the Rs 1.40 reversal; the Rs 0.68 'latest quarter × 4' is the monsoon-peak quarter."
     },
     {
       "id": "pb",
       "name": "Justified price to book",
-      "bear": 1.25,
-      "base": 1.83,
-      "bull": 2.72,
-      "weighted": 1.83,
-      "comment": "Book value Rs 7.17 (30 September 2026) × (ROE − growth) ÷ (cost of equity − growth): ROE 3 / 4 / 6%, growth 0 / 0 / 1%, cost of equity 17.2 / 15.7 / 14.2%. An ROE far below the 15.7% cost of equity is outside the normal range, and right here: the plants earn fixed tariffs with high depreciation and finance costs."
+      "bear": 1.26,
+      "base": 1.84,
+      "bull": 2.74,
+      "weighted": 1.85,
+      "comment": "Book value Rs 7.17 (30 September 2026) × (ROE − growth) ÷ (cost of equity − growth): ROE 3 / 4 / 6%, growth 0 / 0 / 1%, cost of equity 17.1 / 15.6 / 14.1%. An ROE far below the cost of equity is outside the normal range, and right here: the plants earn fixed tariffs with high depreciation and finance costs."
     },
     {
       "id": "nav",
@@ -333,7 +333,7 @@
       "comment": "0.5 / 0.7 / 0.9 times NAV of Rs 7.17. Book value is close to the company's own DCF of its plants (Rs 6.51 a share at parent level, using 15.3–16.3% discount rates), but the plants are wasting assets earning about 4% on equity."
     }
   ],
-  "modelsNote": "A small contracted power producer suits a whole-company DCF over the remaining contract life (ten growth years instead of five, because the solar contracts run about ten more years), plus the Rs 0.52bn owed by the parent. P/E and justified price to book use the cost of equity and show how little the low underlying ROE is worth; NAV is a cross-check. No dividend is paid, so there is no dividend model. Growth check: assumed −1% / 0% / 1% against −5.2% supported (reinvestment rate −757% × return on capital 0.7%, FY2026); the supported figure comes from a year with only Rs 31mn underlying operating profit and Rs 187mn of receivables collected, so it isn't a fair guide; fixed tariffs, a full year of the new Pams hydro plant and Phase 2 at Hambantota justify flat output, with the bull's 1% needing Phase 2 to be built.",
+  "modelsNote": "A small contracted power producer suits a whole-company DCF over the remaining contract life (ten growth years instead of five, because the solar contracts run about ten more years), plus the Rs 0.52bn owed by the parent. P/E and justified price to book use the cost of equity and show how little the low underlying ROE is worth; NAV is a cross-check. No dividend is paid, so there is no dividend model. Growth check: assumed −1% / 0% / 1% against −5.5% supported (reinvestment rate −39% × return on capital 14.1%, FY2026). Both halves of that are distorted: the return on capital uses the reported Rs 575mn operating profit, which is almost all the Rs 544mn reversal, and the negative reinvestment comes from Rs 187mn of receivables collected and depreciation above capex. Fixed tariffs and a full year of the Pams hydro plant justify flat output; the bull's 1% needs Hambantota Phase 2.",
   "scenarios": {
     "assumptions": [
       {
@@ -362,9 +362,9 @@
       },
       {
         "label": "WACC / cost of equity",
-        "bear": "14.6% / 17.2%",
-        "base": "13.5% / 15.7%",
-        "bull": "12.5% / 14.2%"
+        "bear": "14.6% / 17.1%",
+        "base": "13.5% / 15.6%",
+        "bull": "12.4% / 14.1%"
       },
       {
         "label": "Money owed by parent counted",
@@ -376,7 +376,7 @@
         "label": "EPS to March 2027 × P/E",
         "bear": "Rs 0.18 × 5.8",
         "base": "Rs 0.28 × 6.4",
-        "bull": "Rs 0.38 × 6.3"
+        "bull": "Rs 0.38 × 6.4"
       },
       {
         "label": "Long-run ROE",
@@ -394,16 +394,16 @@
     "averages": {
       "bear": 1.48,
       "base": 2.96,
-      "bull": 4.57
+      "bull": 4.59
     },
-    "common": "Net debt Rs 1.55bn and NAV Rs 7.17 at 30 September 2026. 387.0 million shares (335.0mn voting, 52.0mn non-voting), valued the same. Price Rs 10.20 (CSE close 19 Nov 2026). Solar contracts have about ten years left (note 7.1.6); the Pams hydro contract runs 20 years. Solar profit is taxed at 30% from 2026/27."
+    "common": "Net debt Rs 1.55bn and NAV Rs 7.17 at 30 September 2026. 387.0 million shares (335.0mn voting, 52.0mn non-voting), valued the same. Price Rs 10.60 (CSE close 17 Dec 2026). Solar contracts have about ten years left (note 7.1.6); the Pams hydro contract runs 20 years. Solar profit is taxed at 30% from 2026/27."
   },
   "sensitivity": {
     "title": "Whole-company DCF + parent receivable, Rs per share",
     "rowLabel": "WACC",
     "columnLabel": "Cash before interest after maintenance (start)",
     "rows": [
-      "12.5%",
+      "12.4%",
       "13.5%",
       "14.6%"
     ],
@@ -414,47 +414,47 @@
     ],
     "values": [
       [
-        2.05,
-        3.64,
-        5.23
+        2.13,
+        3.69,
+        5.24
       ],
       [
-        1.71,
+        1.75,
         3.2,
-        4.68
+        4.64
       ],
       [
-        1.39,
+        1.42,
         2.77,
-        4.15
+        4.11
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Base-case growth (0% then −3%), parent receivable at 80%. Rs 10.20 would need cash of about Rs 0.8bn a year, roughly double the best year, or contracts extended well beyond their terms."
+    "note": "Base-case growth (0% then −3%), parent receivable at 80%. Rs 10.60 would need cash of about Rs 0.8bn a year, roughly double the best year, or contracts extended well beyond their terms."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 2.83
+        "maxPrice": 2.84
       },
       {
         "shares": 150,
-        "maxPrice": 2.41
+        "maxPrice": 2.42
       },
       {
         "shares": 150,
         "maxPrice": 2.13
       }
     ],
-    "averagePrice": 2.49,
-    "totalCost": 1247,
-    "note": "About Rs 1,250 in total, against Rs 5,100 at Rs 10.20.",
-    "realism": "Rs 2.41 needs a fall of about 76%. The voting share hasn't traded below Rs 10.00 since 2024/25 (its low in that year was Rs 8.40, in April 2024), so the buy price isn't realistic soon. The non-voting share (Rs 8.30) has the same claim on profits and is 19% cheaper, but still far above the buy price."
+    "averagePrice": 2.5,
+    "totalCost": 1251,
+    "note": "About Rs 1,250 in total, against Rs 5,300 at Rs 10.60.",
+    "realism": "Rs 2.42 needs a fall of about 77%. The voting share hasn't traded below Rs 10.00 since 2024/25 (its low in that year was Rs 8.40, in April 2024), so the buy price isn't realistic soon. The non-voting share (Rs 8.60) has the same claim on profits and is 19% cheaper, but still far above the buy price."
   },
   "changeMyView": {
     "higher": [
@@ -473,19 +473,19 @@
   "notes": {
     "disclaimer": "These are estimates from the 2025/26 annual report and the interim report to 30 September 2026 (a scanned document read from its page images, so check any figure that matters), with earlier years from the five-year summary. The price is the CSE close of 19 November 2026. This is analysis, not personal financial advice."
   },
-  "fullText": "Summary: LAUGFS Power PLC (LPL.N0000 voting, LPL.X0000 non-voting) sells all its power to the CEB from about 26 MW of solar (Hambantota, Embilipitiya) and mini hydro plants. Last year's Rs 461mn profit (EPS Rs 1.19) came from a Rs 544mn write-back of earlier impairments; without it the group made almost nothing. The first half of 2026/27 was better (profit Rs 87mn, EPS Rs 0.23) thanks to the new 2 MW Pams hydro plant, but underlying return on equity is only about 4%, the solar tax holiday has ended, the solar contracts end in about ten years and the parent owes the company Rs 521mn. No dividend. At Rs 10.20 the share is 1.4x NAV of Rs 7.17. Fair value about Rs 2.83 (was Rs 5.00): buy at up to Rs 2.41, strong buy under Rs 2.13. Business tests: 1 of 4, category 3 (avoid for now), unchanged.\n\nPrice and key figures\nPrice Rs 10.20 voting, Rs 8.30 non-voting (CSE close, 19 November 2026). Market cap about Rs 3.85bn; net debt Rs 1.55bn; EV about Rs 5.40bn, 13.8x last-12-months underlying EBITDA of Rs 0.39bn.\nSix months to 30 September 2026 (unaudited): revenue Rs 480mn (up 17%), operating profit Rs 184mn (Rs 99mn), profit Rs 87mn (Rs 23mn), EPS Rs 0.23 (Rs 0.06). Hydro revenue Rs 91mn (Rs 22mn), solar Rs 389mn (Rs 387mn). Cash from operations Rs 253mn; capex Rs 67mn.\nYear to March 2026 (audited): revenue Rs 765mn, generation 35.2 GWh (down 14%), operating profit Rs 31mn before the Rs 544mn reversal, profit Rs 461mn, EPS Rs 1.19. Effective tax 3% (BOI holiday); 30% from now on.\nNAV Rs 7.17 a share. LAUGFS Holdings owns 74.0% of the voting shares and owed the company Rs 521mn at March.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nWhole-company DCF + parent receivable | 0.01 | 3.20 | 6.69 | 2.94\nP/E | 1.05 | 1.78 | 2.40 | 1.69\nJustified price to book | 1.25 | 1.83 | 2.72 | 1.83\nNAV multiple | 3.59 | 5.02 | 6.45 | 4.88\nAverage | 1.48 | 2.96 | 4.57 | 2.83\nFair value Rs 2.83 (30% bear, 50% base, 20% bull). Buy at up to Rs 2.41 (15% below); strong buy under Rs 2.13 (25% below).\n\nRequired return\nBeta 0.73 (renewable-energy sector beta relevered for LPL's debt; no local betas). Cost of equity 15.7% (bear 17.2%, bull 14.2%); cost of debt 8.3%; WACC 13.5% (14.6% / 12.5%).\n\nAssumptions\nDCF: EBITDA Rs 450 / 520 / 600mn a year, less 30% tax on operating profit and maintenance capex of Rs 200 / 120 / 80mn, gives cash of Rs 0.20 / 0.33 / 0.43bn; −1% / 0% / +1% a year for the ten contract years, then −5% / −3% / +1%. Maintenance is below depreciation (Rs 261mn) because solar panels aren't replaced during the contracts and repairs (Rs 62mn) are already expensed; that's outside the usual 0.8–1.3x range and is explained here. The parent's Rs 521mn debt counts at 50% / 80% / 100%.\nP/E: EPS Rs 0.18 / 0.28 / 0.38 for 2026/27 at justified P/Es of about 6. Price to book: ROE 3 / 4 / 6%. NAV: 0.5 / 0.7 / 0.9x.\nGrowth check: the calculator's supported growth is −5.2% from 2025/26, a year with almost no operating profit and a working-capital release; flat output on fixed tariffs is assumed instead.\nEarnings check: the base EPS is far below the 'run-rate' because that is the reversal year (Rs 1.19) or the monsoon-peak quarter × 4 (Rs 0.68).\n\nWhat stands out\n- Last year's profit was an accounting write-back; underlying returns are about 4%.\n- The parent owes the company Rs 521mn, more than the CEB does; nothing comes back as dividends.\n- The tax holiday has ended, so profit after tax will be lower for the same output.\n- The plan table cancels the 10 MW Hambantota expansion and the 50 MW Mannar wind project.\n- Debt is moderate against equity (0.56x) but about 4x EBITDA.\n\nManagement and plans\nManagement promises better output from existing plants, Phase 2 at Hambantota, storage studies, a possible merger of other LAUGFS renewable companies and a move into MEP contracting. Delivered: the Pams hydro plant. Missed: the 10 MW Hambantota expansion and the Mannar wind project; finance costs rose 16% in the first half.\n\nShareholders\nLAUGFS Holdings 74.0% of voting shares; EPF 12.3%. Almas Holdings sold about 0.6m voting and 0.9m non-voting shares in the half. 8,706 public holders.\n\n500-share plan\n200 shares up to Rs 2.83, 150 up to Rs 2.41, 150 up to Rs 2.13: average about Rs 2.49, about Rs 1,250 in total. Rs 2.41 needs a 76% fall; the voting share's lowest price since April 2024 is Rs 10.00.\n\nWhat would change my view\nHigher: the parent repaying or paying out its debt, contracts extended or plants repowered, Phase 2 earning well, ROE towards 10%.\nLower: more lending to the group, lower output or tariffs, another impairment, higher loan rates.\n\nBusiness tests: 1 of 4 passed (debt): avoid for now (category 3, unchanged).",
+  "fullText": "Summary: LAUGFS Power PLC (LPL.N0000 voting, LPL.X0000 non-voting) sells all its power to the CEB from about 26 MW of solar (Hambantota, Embilipitiya) and mini hydro plants. Last year's Rs 461mn profit (EPS Rs 1.19) came from a Rs 544mn write-back of earlier impairments; without it operating profit was only Rs 31mn. The first half of 2026/27 was better (profit Rs 87mn, EPS Rs 0.23) thanks to the new 2 MW Pams hydro plant, but underlying return on equity is only about 4%, the solar tax holiday has ended, the solar contracts end in about ten years and the parent owes the company Rs 521mn. No dividend. At Rs 10.60 the share is 1.48x NAV of Rs 7.17. Fair value about Rs 2.84 (Rs 2.83 on 19 November; this full redo rebuilt the research record from the printed report lines, with no new results): buy at up to Rs 2.42, strong buy under Rs 2.13. Business tests: 1 of 4, category 3 (avoid for now), unchanged.\n\nPrice and key figures\nPrice Rs 10.60 voting, Rs 8.60 non-voting (CSE close, 17 December 2026). Market cap about Rs 4.00bn; net debt Rs 1.55bn; EV about Rs 5.55bn, 14.2x last-12-months underlying EBITDA of Rs 0.39bn.\nSix months to 30 September 2026 (unaudited): revenue Rs 480mn (up 17%), operating profit Rs 184mn (Rs 99mn), profit Rs 87mn (Rs 23mn), EPS Rs 0.23 (Rs 0.06). Hydro revenue Rs 91mn (Rs 22mn), solar Rs 389mn (Rs 387mn). Cash from operations Rs 253mn; capex Rs 67mn.\nYear to March 2026 (audited): revenue Rs 765mn, generation 35.2 GWh (down 14%), operating profit Rs 31mn before the Rs 544mn reversal, profit Rs 461mn, EPS Rs 1.19. Effective tax 3% (BOI holiday); 30% from now on.\nNAV Rs 7.17 a share. LAUGFS Holdings owns 74.0% of the voting shares and owed the company Rs 521mn at March.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nWhole-company DCF + parent receivable | 0.01 | 3.20 | 6.77 | 2.96\nP/E | 1.05 | 1.79 | 2.42 | 1.69\nJustified price to book | 1.26 | 1.84 | 2.74 | 1.85\nNAV multiple | 3.59 | 5.02 | 6.45 | 4.88\nAverage | 1.48 | 2.96 | 4.59 | 2.84\nFair value Rs 2.84 (30% bear, 50% base, 20% bull). Buy at up to Rs 2.42 (15% below); strong buy under Rs 2.13 (25% below).\n\nRequired return\nBeta 0.72 (renewable-energy sector beta relevered for LPL's debt at today's price; no local betas). Cost of equity 15.6% (bear 17.1%, bull 14.1%); cost of debt 8.3%; WACC 13.5% (14.6% / 12.4%).\n\nAssumptions\nDCF: EBITDA Rs 450 / 520 / 600mn a year, less 30% tax on operating profit and maintenance capex of Rs 200 / 120 / 80mn, gives cash of Rs 0.20 / 0.33 / 0.43bn; −1% / 0% / +1% a year for the ten contract years, then −5% / −3% / +1%. Maintenance is below depreciation (Rs 251mn plus Rs 10mn on leased land) because solar panels aren't replaced during the contracts and repairs (Rs 62mn) are already expensed; that's outside the usual 0.8–1.3x range and is explained here. The parent's Rs 521mn debt counts at 50% / 80% / 100%.\nP/E: EPS Rs 0.18 / 0.28 / 0.38 for 2026/27 at justified P/Es of about 6. Price to book: ROE 3 / 4 / 6%. NAV: 0.5 / 0.7 / 0.9x.\nGrowth check: the calculator's supported growth is −5.5% from 2025/26 (return on capital inflated by the reversal, reinvestment negative from a working-capital release); flat output on fixed tariffs is assumed instead.\nEarnings check: the base EPS is far below the 'run-rate' because the last 12 months (Rs 1.36) include the reversal and the latest quarter × 4 (Rs 0.68) is the monsoon peak.\nHealth checks (from the record): Piotroski 5 of 9, Altman Z″ 3.38 (safe), Beneish −2.18 (borderline: margins fell and overheads rose against sales after 2024/25's one-off billing; no sign of inflated receivables against cash).\n\nWhat stands out\n- Last year's profit was an accounting write-back; underlying returns are about 4%.\n- The parent owes the company Rs 521mn, more than the CEB does; nothing comes back as dividends.\n- The tax holiday has ended, so profit after tax will be lower for the same output.\n- The plan table cancels the 10 MW Hambantota expansion and the 50 MW Mannar wind project.\n- Debt is moderate against equity (0.56x) but about 4x EBITDA.\n\nManagement and plans\nManagement promises better output from existing plants, Phase 2 at Hambantota, storage studies, a possible merger of other LAUGFS renewable companies and a move into MEP contracting. Delivered: the Pams hydro plant. Missed: the 10 MW Hambantota expansion and the Mannar wind project; finance costs rose 16% in the first half.\n\nShareholders\nLAUGFS Holdings 74.0% of voting shares; EPF 12.3%. Almas Holdings sold about 0.6m voting and 0.9m non-voting shares in the half. 8,706 public holders.\n\n500-share plan\n200 shares up to Rs 2.84, 150 up to Rs 2.42, 150 up to Rs 2.13: average about Rs 2.50, about Rs 1,250 in total. Rs 2.42 needs a 77% fall; the voting share's lowest price since April 2024 is Rs 10.00.\n\nWhat would change my view\nHigher: the parent repaying or paying out its debt, contracts extended or plants repowered, Phase 2 earning well, ROE towards 10%.\nLower: more lending to the group, lower output or tariffs, another impairment, higher loan rates.\n\nBusiness tests: 1 of 4 passed (debt): avoid for now (category 3, unchanged).",
   "modelInputs": {
     "costOfEquity": {
-      "bear": 17.2,
-      "base": 15.7,
-      "bull": 14.2
+      "bear": 17.1,
+      "base": 15.6,
+      "bull": 14.1
     },
     "wacc": {
       "bear": 14.6,
       "base": 13.5,
-      "bull": 12.5
+      "bull": 12.4
     },
-    "debtWeight": 28.2,
+    "debtWeight": 27.4,
     "shares": 387.0,
     "netDebt": 1.55,
     "dcf": {
@@ -519,7 +519,16 @@
         "base": 1.08,
         "bull": 1.35
       },
-      "addOnNote": "Rs 0.521bn owed by the parent, LAUGFS Holdings (31 March 2026), counted at 50% / 80% / 100%: Rs 0.67 / 1.08 / 1.35 a share"
+      "addOnNote": "Rs 0.521bn owed by the parent, LAUGFS Holdings (31 March 2026, note 12.2), counted at 50% / 80% / 100%: Rs 0.67 / 1.08 / 1.35 a share",
+      "basis": {
+        "start": "valuationInputs: Cash after maintenance capex (start)",
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "growth": "valuationInputs: Growth and contract life",
+        "longRun": "valuationInputs: Growth and contract life",
+        "roc": "valuationInputs: Growth and contract life",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Parent receivable"
+      }
     },
     "pe": {
       "bear": {
@@ -536,6 +545,11 @@
         "eps": 0.38,
         "roe": 6,
         "longRun": 1
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027 × P/E",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run ROE"
       }
     },
     "pb": {
@@ -551,36 +565,45 @@
       "bull": {
         "roe": 6,
         "longRun": 1
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run ROE"
       }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare"
     }
   },
   "requiredReturn": {
-    "beta": 0.73,
-    "betaBasis": "Provisional. Damodaran's global Green & Renewable Energy unlevered beta 0.57 (January 2026; stand-in, as his emerging-markets file couldn't be opened), relevered at net debt 0.40x market value (Rs 10.20 voting, Rs 8.30 non-voting) with 30% tax: 0.73. No local 5-year betas found. Refresh in January 2027.",
+    "beta": 0.72,
+    "betaBasis": "Provisional. Damodaran's global Green & Renewable Energy unlevered beta 0.57 (January 2026; stand-in, as his emerging-markets file couldn't be opened), relevered at net debt 0.39x market value (Rs 10.60 voting, Rs 8.60 non-voting, 17 Dec 2026) with 30% tax: 0.72. No local 5-year betas found. Refresh in January 2027.",
     "riskFree": 8.24,
     "matureERP": 4.2,
     "countryPremium": 6.08,
     "costOfEquity": {
-      "bear": 17.2,
-      "base": 15.7,
-      "bull": 14.2
+      "bear": 17.1,
+      "base": 15.6,
+      "bull": 14.1
     },
     "costOfDebt": 8.31,
     "wacc": {
       "bear": 14.6,
       "base": 13.5,
-      "bull": 12.5
+      "bull": 12.4
     },
-    "debtWeight": 28.2,
-    "asOf": "2026-11-19",
+    "debtWeight": 27.4,
+    "asOf": "2026-12-17",
     "sources": [
       "10-year rupee bond 12.24%: Cbonds (13 Oct 2026)",
       "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
       "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
       "Cost of debt: interest paid Rs 0.147bn ÷ average borrowings and leases Rs 1.77bn (Annual Report 2025/26, pp. 109, 134, 140)",
-      "Weights: Rs 3.95bn equity (387mn shares at Rs 10.20, CSE close 19 Nov 2026), net debt Rs 1.55bn (30 Sep 2026)"
+      "Weights: Rs 4.10bn equity (387mn shares at Rs 10.60, CSE close 17 Dec 2026), net debt Rs 1.55bn (30 Sep 2026)"
     ],
-    "note": "Cost of equity = 8.24% + 0.73 × (4.2% + 6.08%) = 15.7%; bear +1.5, bull −1.5 points. Inside the 12–22% range. WACC weights equity 71.8% and debt 28.2% at 8.31% less 3.3% tax (2025/26's effective rate, inside the tax holiday; at 30% tax WACC would be about 0.6 points lower). The calculator values both share classes at the voting price."
+    "note": "Cost of equity = 8.24% + 0.72 × (4.2% + 6.08%) = 15.6%; bear +1.5, bull −1.5 points. Inside the 12–22% range. WACC weights equity 72.6% and debt 27.4% at 8.31% less 3.35% tax (2025/26's effective rate, inside the tax holiday; at 30% tax WACC would be about 0.6 points lower). The calculator values both share classes at the voting price."
   },
   "management": {
     "asOf": "2026-11-19",
