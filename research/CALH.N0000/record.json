@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "CALH.N0000",
   "localFolder": null,
-  "updated": "2026-11-13",
+  "updated": "2026-12-17",
   "reportsRead": [
     {
       "file": "reports/CALH.N0000/2026-09-03_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-13",
-      "note": "Financial highlights (p. 8), CEO review (pp. 12–13), financial review (pp. 26–28), directors' report (p. 69), statements (pp. 112–118), Note 14 (p. 141), Note 21 (pp. 151–152), investor information (p. 192). Printed page numbers. Only two years are shown (listed May 2025); no five- or ten-year summary."
+      "readOn": "2026-12-17",
+      "note": "Re-read in full for /redo full: highlights (p. 8), Chairman (pp. 10–11), CEO (pp. 12–14), financial review (pp. 26–29), strategy (pp. 34–41), directors' report and top 20 (pp. 68–69), statements (pp. 112–118), notes on shares, investments, subsidiaries, borrowings, leases, risk and segments (pp. 142–191), shareholders and investor information (pp. 191–192). Printed page numbers (PDF page − 2). Only two years are shown (listed May 2025); no five- or ten-year summary. First read 2026-11-13."
     },
     {
       "file": "reports/CALH.N0000/2026-11-12_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -21,11 +21,26 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Printed page numbers."
+      "readOn": "2026-12-17",
+      "note": "Re-read in full for /redo full: CEO review (pp. 1–2), statements (pp. 3–10), notes (pp. 11–17), investor information, top 20 and directors (p. 18), IPO funds (p. 19). Printed page numbers. First read 2026-11-13."
     }
   ],
   "periods": [
+    {
+      "period": "FY 2023/24",
+      "periodEnd": "2024-03-31",
+      "months": 12,
+      "type": "annual",
+      "audited": true,
+      "figures": {
+        "totalEquity": {
+          "value": 16590.937,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 115",
+          "note": "Owners' equity at 1 April 2024 (statement of changes in equity); non-controlling interests Rs 2,917.352mn. Only this balance is printed for 2023/24."
+        }
+      }
+    },
     {
       "period": "FY 2024/25",
       "periodEnd": "2025-03-31",
@@ -34,84 +49,390 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 17.076,
-          "unit": "Rs bn",
+          "value": 17076.497,
+          "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 112",
-          "note": "Total income, group"
+          "note": "Total income, group (comparative column)"
+        },
+        "interestIncome": {
+          "value": 9336.58,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "Financial highlights; p. 112 prints it in two lines (Rs 667.905mn effective-interest and Rs 8,668.675mn other)"
+        },
+        "interestExpense": {
+          "value": 5968.794,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "netInterestIncome": {
+          "value": 3367.786,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "feeIncome": {
-          "value": 2.534,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 112"
+          "value": 2533.527,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
-        "netTradingIncome": {
-          "value": 6.655,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 112"
+        "tradingGains": {
+          "value": 6655.474,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": "Net gains from trading"
         },
-        "fairValueGainLoss": {
-          "value": -1.518,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 112"
+        "fairValueGains": {
+          "value": -1518.224,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": "Net fair value losses on FVTPL assets"
+        },
+        "totalOperatingIncome": {
+          "value": 11049.243,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "personnelExpenses": {
+          "value": 2015.688,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "depreciationAmortisation": {
+          "value": 102.223,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "otherOperatingExpenses": {
+          "value": 2304.897,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": "Includes withholding tax on dividends of Rs 965mn (financial review, p. 27)"
+        },
+        "operatingProfit": {
+          "value": 6626.436,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "profitBeforeTax": {
-          "value": 6.626,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 112"
+          "value": 6626.436,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "incomeTax": {
+          "value": 2398.615,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "netProfit": {
-          "value": 3.607,
-          "unit": "Rs bn",
+          "value": 4227.82,
+          "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 112",
-          "note": "Attributable to shareholders; group profit Rs 4.228bn"
+          "note": "Group profit for the year, including non-controlling interests"
+        },
+        "netProfitOwners": {
+          "value": 3606.696,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "eps": {
           "value": 1.88,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 112 and Note 14 (p. 141)"
-        },
-        "dividendPerShare": {
-          "value": null,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, cash flow (p. 118)",
-          "note": "Only a total is reported: Rs 2,042,187,568 paid by CALH (about Rs 1.07 a share on 1,914.5mn shares, worked out)"
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "navPerShare": {
           "value": 9.44,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, financial highlights (p. 8)"
+          "source": "Annual Report 2025/26, p. 8",
+          "note": null
         },
         "roe": {
           "value": 21.08,
           "unit": "%",
-          "source": "Annual Report 2025/26, financial highlights (p. 8)"
-        },
-        "totalAssets": {
-          "value": 111.771,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 114"
-        },
-        "totalEquity": {
-          "value": 20.595,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 114",
-          "note": "Parent Rs 18.066bn"
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "Company's figure: profit to owners ÷ average owners' equity (p. 193)"
         },
         "debtToEquity": {
           "value": 4.18,
           "unit": "x",
-          "source": "Annual Report 2025/26, financial highlights (p. 8)"
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "Company's figure: borrowings ÷ equity"
+        },
+        "totalAssets": {
+          "value": 111771.323,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "totalEquity": {
+          "value": 18065.589,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": "Owners' equity"
+        },
+        "nonControllingInterests": {
+          "value": 2528.912,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "repos": {
+          "value": 81875.927,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 160",
+          "note": "Securities sold under repurchase agreements (Note 26)"
+        },
+        "shortTermLoans": {
+          "value": 3888.732,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 160",
+          "note": null
+        },
+        "commercialPapers": {
+          "value": 217.927,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 160",
+          "note": null
+        },
+        "bankOverdrafts": {
+          "value": 402.067,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "cash": {
+          "value": 561.191,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "leaseLiabilities": {
+          "value": 118.764,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
         },
         "operatingCashFlow": {
-          "value": -0.65,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 117"
+          "value": -649.522,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 117",
+          "note": null
+        },
+        "interestPaid": {
+          "value": 5494.899,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 117",
+          "note": "Interest paid; lease interest Rs 9.293mn is a separate line",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 54.575,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 118",
+          "note": null
+        },
+        "purchaseIntangibles": {
+          "value": 24.847,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 118",
+          "note": "Acquisition of software"
+        },
+        "dividendsPaid": {
+          "value": 2042.188,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 115",
+          "note": "Paid by CALH to its shareholders (statement of changes in equity); group cash flow Rs 2,982.417mn includes Rs 940.229mn to non-controlling interests (p. 118). No dividend per share is printed."
+        },
+        "dividendPerShare": {
+          "value": null,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, pp. 115, 118",
+          "note": "Not printed: the reports give only the total paid"
         },
         "sharesOutstanding": {
-          "value": 1914.549,
-          "unit": "",
-          "source": "Annual Report 2025/26, Note 14 (p. 141)",
-          "note": "Million shares"
+          "value": 1914.549345,
+          "unit": "mn shares",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": "Note 14.1"
+        },
+        "segmentPrimaryDealerProfit": {
+          "value": 4420.594,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 190",
+          "note": "Primary dealer segment (CALT) profit after tax"
+        },
+        "caltStakeMarketValue": {
+          "value": 15524.684,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 152",
+          "note": "Market value of the 86% stake in Capital Alliance PLC (283,297,152 shares), Note 21"
+        }
+      }
+    },
+    {
+      "period": "H1 2025/26",
+      "periodEnd": "2025-09-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 8825.838,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column: total income, six months"
+        },
+        "interestIncome": {
+          "value": 5121.731,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "interestExpense": {
+          "value": 3525.559,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "feeIncome": {
+          "value": 1628.992,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "tradingGains": {
+          "value": 2576.0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "fairValueGains": {
+          "value": -562.345,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "operatingProfit": {
+          "value": 3604.545,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "profitBeforeTax": {
+          "value": 3604.545,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "incomeTax": {
+          "value": 1040.909,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfit": {
+          "value": 2563.637,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column; group profit"
+        },
+        "netProfitOwners": {
+          "value": 2283.456,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 1.16,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "totalEquity": {
+          "value": 21941.465,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "Comparative: owners' equity at 30 September 2025 (statement of changes in equity)"
+        },
+        "operatingCashFlow": {
+          "value": -216.033,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Comparative column"
+        },
+        "interestPaid": {
+          "value": 2369.652,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Comparative column; the interim puts interest paid under financing",
+          "section": "financing"
+        },
+        "purchasePPE": {
+          "value": 28.773,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Comparative column"
+        },
+        "purchaseIntangibles": {
+          "value": 4.6,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Comparative column; software"
+        },
+        "segmentPrimaryDealerProfit": {
+          "value": 1913.856,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 17",
+          "note": "Comparative column"
+        },
+        "depreciationAmortisation": {
+          "value": 55.413,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        }
+      }
+    },
+    {
+      "period": "Q2 2025/26",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 3778.256,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column: quarter"
+        },
+        "netProfit": {
+          "value": 777.573,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "netProfitOwners": {
+          "value": 692.758,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
+        },
+        "eps": {
+          "value": 0.35,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Comparative column"
         }
       }
     },
@@ -123,105 +444,323 @@
       "audited": true,
       "figures": {
         "revenue": {
-          "value": 14.979,
-          "unit": "Rs bn",
+          "value": 14979.285,
+          "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 112",
           "note": "Total income, group"
         },
-        "feeIncome": {
-          "value": 3.526,
-          "unit": "Rs bn",
+        "interestIncome": {
+          "value": 9684.051,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "Financial highlights; p. 112 prints it in two lines (Rs 822.622mn and Rs 8,861.429mn)"
+        },
+        "interestExpense": {
+          "value": 6796.632,
+          "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 112",
-          "note": "Up 39%"
+          "note": null
         },
-        "netTradingIncome": {
-          "value": 3.436,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 112"
+        "netInterestIncome": {
+          "value": 2887.419,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
-        "fairValueGainLoss": {
-          "value": -1.773,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 112"
+        "feeIncome": {
+          "value": 3525.948,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "tradingGains": {
+          "value": 3435.508,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": "Net gains from trading; part of the year's gains reversed in March 2026 after the war in Iran began (p. 27)"
+        },
+        "fairValueGains": {
+          "value": -1773.106,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "totalOperatingIncome": {
+          "value": 7958.42,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "personnelExpenses": {
+          "value": 1721.586,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "depreciationAmortisation": {
+          "value": 132.692,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
+        },
+        "otherOperatingExpenses": {
+          "value": 1888.911,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": "Includes withholding tax on dividends of Rs 680mn (p. 27)"
+        },
+        "operatingProfit": {
+          "value": 4215.231,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "profitBeforeTax": {
-          "value": 4.196,
-          "unit": "Rs bn",
+          "value": 4196.493,
+          "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 112",
-          "note": "Segments: primary dealer Rs 2.9bn, asset management Rs 954mn, stockbroking Rs 820mn (CEO review, p. 13)"
+          "note": "After a Rs 18.738mn share of loss from the new associate (Curry King)"
+        },
+        "incomeTax": {
+          "value": 1499.573,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "netProfit": {
-          "value": 2.418,
-          "unit": "Rs bn",
+          "value": 2696.92,
+          "unit": "Rs mn",
           "source": "Annual Report 2025/26, p. 112",
-          "note": "Attributable to shareholders; group profit Rs 2.697bn"
+          "note": "Group profit, including non-controlling interests"
+        },
+        "netProfitOwners": {
+          "value": 2418.378,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 112",
+          "note": null
         },
         "eps": {
           "value": 1.18,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, p. 112 and Note 14 (p. 141)",
-          "note": "Weighted shares 2,046.2mn"
-        },
-        "dividendPerShare": {
-          "value": null,
-          "unit": "Rs",
-          "source": "Annual Report 2025/26, cash flow (p. 118)",
-          "note": "Only a total is reported: Rs 2,072,049,345 paid by CALH (about Rs 1.00 a share on 2,072.0mn shares, worked out)"
+          "source": "Annual Report 2025/26, p. 112",
+          "note": "On 2,046.2mn weighted shares (Note 14.1, p. 142)"
         },
         "navPerShare": {
           "value": 9.61,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, financial highlights (p. 8)"
+          "source": "Annual Report 2025/26, p. 8",
+          "note": null
         },
         "roe": {
           "value": 12.66,
           "unit": "%",
-          "source": "Annual Report 2025/26, financial highlights (p. 8)"
-        },
-        "totalAssets": {
-          "value": 103.941,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 114"
-        },
-        "totalEquity": {
-          "value": 22.02,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 114",
-          "note": "Parent Rs 19.916bn"
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "Company's figure: profit to owners ÷ average owners' equity (p. 193)"
         },
         "debtToEquity": {
           "value": 3.51,
           "unit": "x",
-          "source": "Annual Report 2025/26, financial highlights (p. 8)"
+          "source": "Annual Report 2025/26, p. 8",
+          "note": "Company's figure: borrowings ÷ equity"
+        },
+        "costToIncome": {
+          "value": 47.03,
+          "unit": "%",
+          "source": "Annual Report 2025/26, p. 8",
+          "note": null
+        },
+        "totalAssets": {
+          "value": 103941.113,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "totalEquity": {
+          "value": 19915.766,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": "Owners' equity"
+        },
+        "nonControllingInterests": {
+          "value": 2103.941,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "repos": {
+          "value": 67862.669,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 160",
+          "note": null
+        },
+        "shortTermLoans": {
+          "value": 9167.983,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 160",
+          "note": "Bank loans; CALT's Rs 5.5bn and the holding company's Rs 0.50bn among them (pp. 161–162)"
+        },
+        "commercialPapers": {
+          "value": 199.891,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 160",
+          "note": null
+        },
+        "bankOverdrafts": {
+          "value": 639.473,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "borrowings": {
+          "value": 77870.015,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 12",
+          "note": "Interest-bearing borrowings at 31 March 2026 as the company prints them in its gearing note (Note 4): repos, loans, commercial paper and overdrafts; gearing 3.48"
+        },
+        "cash": {
+          "value": 1328.43,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "leaseLiabilities": {
+          "value": 309.065,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
+        },
+        "treasuryBills": {
+          "value": 39340.814,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": null
+        },
+        "treasuryBonds": {
+          "value": 43964.663,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": null
+        },
+        "unitTrusts": {
+          "value": 6847.395,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": null
+        },
+        "quotedShares": {
+          "value": 1868.962,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 142",
+          "note": null
         },
         "operatingCashFlow": {
-          "value": 2.63,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, p. 117"
+          "value": 2629.654,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 117",
+          "note": null
+        },
+        "interestPaid": {
+          "value": 5875.458,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 117",
+          "note": "Interest paid; lease interest Rs 20.739mn is a separate line",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 36.738,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 118",
+          "note": null
+        },
+        "purchaseIntangibles": {
+          "value": 7.616,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 118",
+          "note": "Acquisition of software"
+        },
+        "dividendsPaid": {
+          "value": 2072.049,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 115",
+          "note": "Paid by CALH to its shareholders; group cash flow Rs 2,809.981mn includes Rs 737.932mn to non-controlling interests (p. 118). No dividend per share is printed (a total equal to Rs 1 a share on the 2,072.0mn shares)."
+        },
+        "dividendPerShare": {
+          "value": null,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, pp. 69, 115, 118",
+          "note": "Not printed: the reports give only the total paid"
         },
         "sharesOutstanding": {
-          "value": 2072.049,
-          "unit": "",
-          "source": "Annual Report 2025/26, Note 14 (p. 141)",
-          "note": "Million shares; 157.5mn issued at Rs 10.00 in the May 2025 IPO"
+          "value": 2072.049345,
+          "unit": "mn shares",
+          "source": "Annual Report 2025/26, p. 69",
+          "note": "157.5mn new shares issued at Rs 10.00 in the May 2025 IPO (Rs 1,575mn)"
+        },
+        "statedCapital": {
+          "value": 4107.798,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 114",
+          "note": null
         },
         "priceYearEnd": {
           "value": 15.0,
           "unit": "Rs",
-          "source": "Annual Report 2025/26, investor information (p. 192)",
-          "note": "Year range Rs 14.00–20.00"
+          "source": "Annual Report 2025/26, p. 192",
+          "note": null
         },
-        "peYearEnd": {
-          "value": 12.7,
-          "unit": "x",
-          "source": "Annual Report 2025/26, p. 192 and p. 112",
-          "note": "Worked out: Rs 15.00 ÷ Rs 1.18"
+        "priceHigh": {
+          "value": 20.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 192",
+          "note": "Highest in 2025/26 (listed 30 May 2025)"
+        },
+        "priceLow": {
+          "value": 14.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025/26, p. 192",
+          "note": null
+        },
+        "publicHolding": {
+          "value": 14.75,
+          "unit": "%",
+          "source": "Annual Report 2025/26, p. 192",
+          "note": "6,213 public shareholders"
+        },
+        "segmentPrimaryDealerProfit": {
+          "value": 2000.848,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 190",
+          "note": "Primary dealer (CALT) profit after tax; PBT Rs 2,853mn"
+        },
+        "segmentAssetManagementPBT": {
+          "value": 954.07,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 190",
+          "note": null
+        },
+        "segmentStockbrokingPBT": {
+          "value": 819.49,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 190",
+          "note": null
+        },
+        "segmentCorporateFinancePBT": {
+          "value": 59.337,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 190",
+          "note": null
         },
         "caltStakeMarketValue": {
-          "value": 14.618,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025/26, Note 21 (pp. 151–152)",
-          "note": "Market value of the 86% stake in Capital Alliance PLC (CALT), 283.3mn shares"
+          "value": 14618.133,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 152",
+          "note": "Market value of the 86% stake in Capital Alliance PLC (283,297,152 shares), Note 21"
+        },
+        "rateSensitivity100bp": {
+          "value": -91.68,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, p. 174",
+          "note": "Group: effect on PBT of a 1-point rise, on variable-rate bank loans and overdrafts only; the report gives no sensitivity for the bond book"
         }
       }
     },
@@ -233,130 +772,420 @@
       "audited": false,
       "figures": {
         "revenue": {
-          "value": 2.014,
-          "unit": "Rs bn",
+          "value": 2014.265,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Total income, year-to-date; Rs 8.826bn a year earlier"
+          "note": "Total income, six months"
+        },
+        "interestIncome": {
+          "value": 3449.108,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "interestExpense": {
+          "value": 2749.504,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "netInterestIncome": {
+          "value": 699.605,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
         },
         "feeIncome": {
-          "value": 1.627,
-          "unit": "Rs bn",
+          "value": 1626.874,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Year-to-date; Rs 1.629bn a year earlier"
+          "note": null
         },
-        "netTradingIncome": {
-          "value": -2.961,
-          "unit": "Rs bn",
+        "tradingGains": {
+          "value": -2961.162,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Year-to-date; gain Rs 2.576bn a year earlier"
+          "note": "Net trading losses, almost all on government securities in the primary dealer"
         },
-        "fairValueGainLoss": {
-          "value": -0.332,
-          "unit": "Rs bn",
+        "fairValueGains": {
+          "value": -331.853,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Year-to-date"
+          "note": null
+        },
+        "totalOperatingIncome": {
+          "value": -796.346,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "personnelExpenses": {
+          "value": 941.784,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "depreciationAmortisation": {
+          "value": 75.609,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "operatingProfit": {
+          "value": -2223.196,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
         },
         "profitBeforeTax": {
-          "value": -2.168,
-          "unit": "Rs bn",
+          "value": -2167.925,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Year-to-date; primary dealer −Rs 3.511bn, rest of group +Rs 1.343bn before tax (p. 17); CEO says Rs 1.5bn excluding CALT"
+          "note": "After a Rs 55.272mn share of profit from the associate"
+        },
+        "incomeTax": {
+          "value": 432.49,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Tax on the profitable subsidiaries; the primary dealer's loss gives no group relief"
         },
         "netProfit": {
-          "value": -2.098,
-          "unit": "Rs bn",
+          "value": -2600.414,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Year-to-date, attributable; Q2 alone −Rs 0.240bn"
+          "note": "Group loss"
+        },
+        "netProfitOwners": {
+          "value": -2097.511,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
         },
         "eps": {
           "value": -1.01,
           "unit": "Rs",
-          "source": "Interim to 30 Sep 2026, p. 3 and Note 3.1 (p. 11)",
-          "note": "Year-to-date; Q2 −Rs 0.12"
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
         },
         "navPerShare": {
           "value": 8.63,
           "unit": "Rs",
-          "source": "Interim to 30 Sep 2026, p. 7"
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": null
         },
         "totalAssets": {
-          "value": 62.687,
-          "unit": "Rs bn",
-          "source": "Interim to 30 Sep 2026, p. 7"
+          "value": 62686.79,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": null
         },
         "totalEquity": {
-          "value": 19.587,
-          "unit": "Rs bn",
+          "value": 17871.971,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 7",
-          "note": "Parent Rs 17.872bn"
+          "note": "Owners' equity"
+        },
+        "nonControllingInterests": {
+          "value": 1714.994,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": null
+        },
+        "borrowings": {
+          "value": 40490.191,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 12",
+          "note": "Interest-bearing borrowings (Note 4): gearing 2.00 against 3.48 in March 2026. Holding company alone: Rs 4,129.248mn, gearing 0.46"
         },
         "repos": {
-          "value": 31.699,
-          "unit": "Rs bn",
-          "source": "Interim to 30 Sep 2026, p. 13"
+          "value": 31698.72,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 13",
+          "note": null
         },
-        "netDebt": {
-          "value": 39.201,
-          "unit": "Rs bn",
-          "source": "Interim to 30 Sep 2026, Note 4 (p. 12)",
-          "note": "Interest-bearing borrowings Rs 40.490bn less cash Rs 1.289bn; gearing 2.00 (3.48 in March 2026). Company only: Rs 4.117bn, gearing 0.46"
+        "shortTermLoans": {
+          "value": 7837.352,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 13",
+          "note": null
+        },
+        "commercialPapers": {
+          "value": 252.353,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 13",
+          "note": null
+        },
+        "bankOverdrafts": {
+          "value": 701.766,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": null
+        },
+        "holdingCompanyLoans": {
+          "value": 4129.248,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "Company balance sheet: short-term loan (Rs 500.151mn in March 2026); the holding company bought Rs 2.5bn of preference shares in subsidiaries and lent Rs 3.7bn to group companies in the half (p. 10)"
+        },
+        "cash": {
+          "value": 1288.742,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": null
+        },
+        "leaseLiabilities": {
+          "value": 274.438,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": null
+        },
+        "treasuryBills": {
+          "value": 28619.795,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 15",
+          "note": null
+        },
+        "treasuryBonds": {
+          "value": 5905.317,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 15",
+          "note": null
+        },
+        "unitTrusts": {
+          "value": 5678.797,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 15",
+          "note": null
+        },
+        "quotedShares": {
+          "value": 1269.454,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 15",
+          "note": null
+        },
+        "investmentInAssociate": {
+          "value": 1287.866,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 7",
+          "note": "Rs 276.264mn in March; Rs 937.592mn invested in the half (p. 10)"
         },
         "operatingCashFlow": {
-          "value": 7.334,
-          "unit": "Rs bn",
+          "value": 7333.836,
+          "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 10",
-          "note": "Year-to-date; driven by selling government securities"
+          "note": "Mostly from selling down the government securities book"
+        },
+        "interestPaid": {
+          "value": 2754.415,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "The interim puts interest paid under financing",
+          "section": "financing"
+        },
+        "purchasePPE": {
+          "value": 23.006,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": null
+        },
+        "purchaseIntangibles": {
+          "value": 2.992,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 10",
+          "note": "Software"
+        },
+        "dividendsPaid": {
+          "value": 0.0,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 8",
+          "note": "No dividend paid in the half"
         },
         "sharesOutstanding": {
-          "value": 2072.049,
-          "unit": "",
-          "source": "Interim to 30 Sep 2026, Note 3 (p. 11)",
-          "note": "Million shares"
-        },
-        "publicHolding": {
-          "value": 14.75,
-          "unit": "%",
-          "source": "Interim to 30 Sep 2026, p. 18"
+          "value": 2072.049345,
+          "unit": "mn shares",
+          "source": "Interim to 30 Sep 2026, p. 11",
+          "note": null
         },
         "priceQuarterEnd": {
           "value": 12.2,
           "unit": "Rs",
           "source": "Interim to 30 Sep 2026, p. 18",
           "note": "Quarter range Rs 12.00–14.20"
+        },
+        "publicHolding": {
+          "value": 14.75,
+          "unit": "%",
+          "source": "Interim to 30 Sep 2026, p. 18",
+          "note": "6,250 public shareholders"
+        },
+        "segmentPrimaryDealerProfit": {
+          "value": -3511.19,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 17",
+          "note": "Primary dealer (CALT) loss after tax"
+        },
+        "segmentAssetManagementPBT": {
+          "value": 467.759,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 17",
+          "note": null
+        },
+        "segmentStockbrokingPBT": {
+          "value": 185.776,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 17",
+          "note": null
+        },
+        "segmentCorporateFinancePBT": {
+          "value": 114.879,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 17",
+          "note": null
+        },
+        "segmentUnallocatedPBT": {
+          "value": 574.573,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 17",
+          "note": "Eliminations/unallocated, mostly the group's own investments outside the dealer (CEO: Rs 575mn from private equity investments, p. 2)"
+        },
+        "forwardPurchases": {
+          "value": 5697.889,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 16",
+          "note": null
+        },
+        "forwardSales": {
+          "value": 6309.335,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 16",
+          "note": null
+        }
+      }
+    },
+    {
+      "period": "Q2 2026/27",
+      "periodEnd": "2026-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "revenue": {
+          "value": 1730.161,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Quarter"
+        },
+        "feeIncome": {
+          "value": 888.806,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "tradingGains": {
+          "value": 43.885,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "fairValueGains": {
+          "value": -708.354,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "profitBeforeTax": {
+          "value": -89.758,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "incomeTax": {
+          "value": 254.274,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "netProfit": {
+          "value": -344.032,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "netProfitOwners": {
+          "value": -239.636,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
+        },
+        "eps": {
+          "value": -0.12,
+          "unit": "Rs",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": null
         }
       }
     }
   ],
   "valuationInputs": [
     {
+      "name": "Beta",
+      "value": "0.98 (provisional)",
+      "since": "2026-12-17",
+      "reason": "8 steps, 17 Dec 2026. (1) Business: a holding company whose profit comes from a government-securities primary dealer (CALT, 86%), stockbroking (Sri Lanka and Bangladesh), unit-trust and wealth management, investment banking and the group's own investments: all capital-markets businesses, so one sector, brokerage and investment banking. (2)–(3) A financial group, so no relevering: the sector's levered beta. Damodaran's emerging-markets file couldn't be opened from this run; his January 2026 global Brokerage & Investment Banking beta 0.98 is used, as for Capital Alliance PLC (CALT.N0000, 25 Nov 2026) and First Capital Holdings (CFVF.N0000). (4) Local 5-year betas: none exist; the share has traded only since 30 May 2025, and 85% is held by insiders and the parent's owners (public holding 14.75%). (5) 0.98. (6) Within 0.3–2. (7)–(8) Into scripts/reinvestment.py; shown as the Required return tile. Replaces the hand-set cost of equity (19% / 17.5% / 16%) of 13 Nov. Refresh in January 2027."
+    },
+    {
       "name": "Cost of equity",
-      "value": "19% / 17.5% / 16%",
-      "reason": "10-year bond about 12.4% plus about 5 points for a leveraged, rate-sensitive group with a growing fee business.",
-      "since": "2026-11-13"
+      "value": "Bear 19.8% / Base 18.3% / Bull 16.8%",
+      "since": "2026-12-17",
+      "reason": "From scripts/reinvestment.py (17 Dec 2026): risk-free 8.24% (10-year bond 12.24% less a 4.0% default spread) + 0.98 × (4.2% + 6.08% country premium) = 18.3%, ±1.5 points. Replaces the hand-set 19% / 17.5% / 16% of 13 Nov. No WACC: a financial group whose repos and loans fund its securities book, so it is valued on equity."
     },
     {
-      "name": "Long-run ROE and growth",
-      "value": "11% / 16% / 22%; growth 5% / 6% / 7%",
-      "reason": "Two audited years at 21% and 13%; fee businesses growing; base set between them.",
-      "since": "2026-11-13"
+      "name": "Long-run ROE",
+      "value": "11% / 16% / 22%",
+      "since": "2026-12-17",
+      "reason": "Company ROE 21.08% (2024/25) and 12.66% (2025/26), Annual Report p. 8; about −9.9% over the twelve months to September 2026 (calculated). Base 16% from the parts: the 86% CALT stake (about Rs 6.5bn of the Rs 17.9bn owners' equity at September 2026; Rs 9.6bn in March) at CALT's through-the-cycle 20% (CALT.N0000 analysis, 25 Nov 2026), and the rest (fee businesses and own investments) at about 13–14%, between 2025/26 (about Rs 0.7bn after tax from the non-dealer segments, p. 190) and the first half of 2026/27 (Rs 0.9bn after tax in six months, Interim p. 17). Bear below the cost of equity; bull near 2024/25. Unchanged from 13 Nov."
     },
     {
-      "name": "Next 12 months ROE",
-      "value": "−6% / 4% / 12%",
-      "reason": "H1 2026/27 loss; second half depends on yields (which had fallen back by early November).",
-      "since": "2026-11-13"
+      "name": "Long-term growth",
+      "value": "5% / 6% / 7%",
+      "since": "2026-12-17",
+      "reason": "Same in every method; below the 12.24% bond yield and the cost of equity, and within 2 points of the supported rate (Growth check). Unchanged from 13 Nov."
+    },
+    {
+      "name": "Growth check",
+      "value": "Assumed 5% / 6% / 7%; supported 1.9% / 2.7% / 3.8% on 2025/26 alone (payout 86%), 3.5% / 5.1% / 7.0% over the two reported years (32% of profit kept × long-run ROE 11% / 16% / 22%). Bear 1.5 pts and base 0.9 pts above the two-year rate; bull level.",
+      "since": "2026-12-17",
+      "reason": "Dividends paid by CALH were Rs 2,042mn (2024/25) and Rs 2,072mn (2025/26) against profit to owners of Rs 3,607mn and Rs 2,418mn (Annual Report pp. 112, 115): Rs 4,114mn of Rs 6,025mn, so about 32% kept (calculated). 2025/26 alone kept 14%, which supports little growth; the two-year rate is used because the dividend follows the subsidiaries' payouts, which swing with the dealer's profit. scripts/reinvestment.py uses 2025/26 only."
+    },
+    {
+      "name": "Normalised EPS",
+      "value": "NAV × long-run ROE: Rs 0.95 / 1.38 / 1.90 (calculated)",
+      "since": "2026-12-17",
+      "reason": "Next year's EPS is no guide: the last twelve months lost Rs 0.99 a share and the latest quarter × 4 is −Rs 0.48 (calculated from the Interim, p. 3). So the P/E and dividend methods use mid-cycle earnings = NAV Rs 8.63 (30 Sep 2026, Interim p. 7) × 11% / 16% / 22%."
     },
     {
       "name": "Normalised EPS × P/E",
-      "value": "0.95 × 5 / 1.38 × 6.5 / 1.90 × 8",
-      "reason": "Long-run ROE × NAV Rs 8.63.",
-      "since": "2026-11-13"
+      "value": "3.6x / 5.0x / 6.9x",
+      "since": "2026-12-17",
+      "reason": "At or below the justified P/E (1 − g ÷ ROE) ÷ (cost of equity − g): 3.69x / 5.08x / 6.96x. The market paid 12.7x at March 2026 (Rs 15.00 ÷ Rs 1.18, Annual Report pp. 112, 192), which needs much higher returns. Was 5x / 6.5x / 8x on 13 Nov, which ran above the justified P/E."
     },
     {
-      "name": "Payout",
-      "value": "60% / 65% / 70%",
-      "reason": "Dividends were 57% and 86% of profit in the two reported years.",
-      "since": "2026-11-13"
+      "name": "Dividends",
+      "value": "Next year Rs 0 / 0.30 / 0.75, growing 5% / 6% / 7% for three years; then the payout becomes 1 − g ÷ ROE (55% / 63% / 68%) of normalised EPS",
+      "since": "2026-12-17",
+      "reason": "Nothing paid in the half year to September 2026 (Interim p. 8). CALH's dividends come from its subsidiaries' dividends (Rs 3,870mn received by the company in 2025/26, p. 118); the dealer (CALT) can pay at most 50% of a year's profit and lost Rs 3.5bn in the half, and the holding company now owes Rs 4.13bn short term (Interim p. 7). The base assumes the fee businesses fund about Rs 0.30 a share (Rs 620mn) next year, against about Rs 1.00 a share in each of the last two years (totals Rs 2,042mn and Rs 2,072mn, worked out)."
+    },
+    {
+      "name": "Residual income path",
+      "value": "ROE from the last twelve months (−9.9%, calculated) back to 11% / 16% / 22% over three years; payout 68%",
+      "since": "2026-12-17",
+      "reason": "Twelve months to September 2026: loss to owners of Rs 1.96bn on average owners' equity of Rs 19.9bn (calculated from FY 2025/26 and the two half years). The second quarter lost only Rs 0.24bn and the CEO says yields had fallen back below their September level by mid-November (Interim pp. 1–3), so a three-year straight-line recovery is used. Payout 68% = share of profit paid over the two reported years (Growth check)."
+    },
+    {
+      "name": "Methods used",
+      "value": "Justified P/B, P/E on normalised earnings, dividend model, residual income",
+      "since": "2026-11-13",
+      "reason": "A leveraged financial group (primary dealer, broker, fund manager): book value (mostly securities at market prices) and return on equity drive the value; no cash-flow DCF (CLAUDE.md: banks and finance companies). The CALT stake at market and at CALT's own fair value is shown as a cross-check, not averaged in."
     },
     {
       "name": "Scenario weights",
@@ -372,12 +1201,13 @@
     }
   ],
   "openQuestions": [
-    "Second-half 2026/27: does the primary dealer return to profit now that yields have fallen back, and does NAV stay above Rs 8?",
-    "Do the non-primary-dealer businesses keep earning about Rs 1.1bn a half?",
-    "Whether any dividend is declared for 2026/27, and whether a per-share figure is published.",
-    "Price and funding of the 51% Asia Frontier Capital acquisition; holding-company short-term loan of Rs 4.13bn.",
-    "Why income tax was Rs 432mn in a half with a pre-tax loss (tax on profitable subsidiaries; no group relief).",
-    "A current CSE closing price (the analysis used 30 September 2026)."
+    "Second half of 2026/27: does the primary dealer return to profit now that yields have fallen back (CEO, November), and does NAV recover above Rs 9?",
+    "Fee income: does it grow again (it was flat at Rs 1.63bn in the first half, with stockbroking fees down 42%)?",
+    "Whether any dividend is declared for 2026/27, and whether a per-share figure is ever published.",
+    "Price, funding and completion of the 51% Asia Frontier Capital acquisition; the holding company's Rs 4.13bn short-term loan.",
+    "The associate (Curry King, Rs 1.29bn at September 2026): what it earns and why the group invested a further Rs 938mn.",
+    "Shareholders: the interim's directors' table gives the CEO 57,236,370 shares (the March 2025 figure) while the top 20 adds up to 57,381,925; check in the next report.",
+    "January 2027: refresh the beta with Damodaran's emerging-markets Brokerage & Investment Banking figure."
   ],
   "changeLog": [
     {
@@ -389,6 +1219,16 @@
       "strongBuyPrice": 5.75,
       "priceAtTime": 12.2,
       "archive": null
+    },
+    {
+      "date": "2026-12-17",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo CALH.N0000 full). Rebuilt the research record from the downloaded 2025/26 annual report and September 2026 interim as printed lines only (Rs mn): comparative columns stored as their own periods (H1 2025/26, Q2 2025/26), owners' equity at March 2024 added for averages, profit to owners, interest paid (operating in the annual, financing in the interim), borrowings as the company's gearing note prints them, segments, CALT stake value. Removed worked-out figures (peYearEnd, netDebt). Analysis rewritten in the current format: cost of equity now from the house formula (beta 0.98, 18.3% instead of a hand-set 17.5%), P/E multiples cut to the justified levels (3.6x / 5.0x / 6.9x from 5x / 6.5x / 8x), dividend model with a smaller near-term payout (Rs 0 / 0.30 / 0.75) over three years, residual income from the −9.9% twelve-month ROE; all four methods calculated by scripts/valuation.py with modelInputs. Added requiredReturn, management, shareholders and a CALT-stake cross-check. Business tests now 2 of 4 (the debt test judged excluding secured repos, as for CALT); still category 3. Price is the CSE close of 17 December 2026. Dividend per share still null (only totals are printed). Only two audited years are available.",
+      "fairValue": 6.46,
+      "buyPrice": 5.49,
+      "strongBuyPrice": 4.84,
+      "priceAtTime": 12.4,
+      "archive": "research/CALH.N0000/history/2026-11-13.json"
     }
   ]
 }
