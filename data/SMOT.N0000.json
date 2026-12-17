@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "ticker": "SMOT.N0000",
+  "company": {
+    "name": "Sathosa Motors PLC",
+    "sector": "Vehicle importer and distributor (Isuzu; Jaguar Land Rover through Access Motors)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "SMOT.N0000",
+      "label": "Voting"
+    }
+  ],
+  "analysisDate": "2026-12-17",
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (CSE download)",
+      "Interim financial statements to 30 June and 30 September 2026 (CSE downloads)"
+    ]
+  },
+  "price": {
+    "value": 1548.0,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 September 2026, Interim to 30 Sep 2026, p. 7",
+    "note": "No CSE close was available to this run (the CSE site was blocked and SMOT wasn't yet in generated/prices.json); web quotes found were undated or months old. The site's next price update replaces this with the latest CSE close. July–September 2026 range Rs 1,200–1,799.50; April–June Rs 999–1,300; 2025/26 range Rs 401–2,300."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Record profit from the reopening of vehicle imports, but it is a peak: at Rs 1,548 the share is about a third above fair value",
+    "text": "Sathosa Motors (SMOT.N0000) imports and sells Isuzu trucks and buses, Isuzu parts and workshop service, and, through its 50%-owned Access Motors, Jaguar and Land Rover. It is 84.4% owned by Access Engineering. When Sri Lanka reopened vehicle imports in 2025 after five years, revenue jumped from Rs 3.0bn to Rs 24.7bn in 2025/26 and EPS from Rs 49 to Rs 344. The first half of 2026/27 added EPS Rs 243.88 (Rs 119.22 a year earlier), so the last twelve months earned Rs 468 a share and a 72% return on equity. At Rs 1,548 (last traded 30 September 2026) the share is only 3.3x those earnings and 1.8x NAV of Rs 859.\n\nThe catch is that this is pent-up demand. Before the ban, in the last open-import years, profit was Rs 176–384mn a year (EPS Rs 22–64), and the company lost money as recently as 2022/23. Every method here lets profit fade over five years to a normal 12% / 16% / 20% return on equity. On that view fair value is about **Rs 1,167**; I'd buy at up to **Rs 992** and treat under **Rs 875** as a strong buy. The business tests pass 2 of 4 (a loss in 2022/23, and returns only high in the boom), so it is 'weak': category 3, avoid for now, even though the balance sheet is strong (Rs 1.2bn in deposits, net debt only Rs 0.6bn). If the boom lasts longer than two or three years, the value is much higher: the residual income and DCF methods give Rs 1,500–1,900."
+  },
+  "valuation": {
+    "fairValue": 1166.54,
+    "buyPrice": 991.56,
+    "strongBuyPrice": 874.9,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 859.09,
+    "note": "Fair value averages five methods, each weighted bear/base/bull 30/50/20: whole-company DCF plus investment property and deposits less the minority (Rs 1,899.59), P/E on normalised earnings (Rs 882.34), the dividend model (Rs 666.73), residual income (Rs 1,524.94) and NAV (Rs 859.09). The four calculated methods come from scripts/valuation.py. Cost of equity 15.8% (beta 0.74, provisional), WACC 15.5%."
+  },
+  "dividend": {
+    "perShare": 25.0,
+    "label": "final for 2025/26 (paid June 2026)",
+    "source": "Annual Report 2025/26, directors' report (p. 119)",
+    "note": "An interim of Rs 15 for 2025/26 was paid in March 2026, so Rs 40 for the year. No interim declared with the September 2026 results."
+  },
+  "keyMetrics": [
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 3.3,
+      "unit": "x",
+      "note": "EPS Rs 468.45 for the twelve months to September 2026, at Rs 1,548"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.8,
+      "unit": "x",
+      "note": "NAV Rs 859.09 at 30 September 2026"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity (12 months)",
+      "value": 72.1,
+      "unit": "%",
+      "note": "On average owners' equity; 50.4% for 2025/26 (company figure), 12.3% for 2024/25"
+    },
+    {
+      "id": "dy",
+      "label": "Dividend yield",
+      "value": 2.6,
+      "unit": "%",
+      "note": "Rs 40 for 2025/26 at Rs 1,548"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt",
+      "value": 0.63,
+      "unit": "Rs bn",
+      "note": "Borrowings and overdraft Rs 0.99bn + leases Rs 0.05bn − cash Rs 0.41bn (30 Sep 2026); Rs 1.2bn of fixed deposits on top"
+    },
+    {
+      "id": "mcap",
+      "label": "Market value",
+      "value": 9.34,
+      "unit": "Rs bn",
+      "note": "6.03mn shares at Rs 1,548; only 15.6% is in public hands"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Three months to 30 September 2026 (unaudited)",
+      "text": "Group revenue Rs 7.66bn, 7% below the Rs 8.21bn a year earlier, but gross profit rose to Rs 1.53bn (Rs 1.39bn) and profit to Rs 817mn (Rs 727mn). Profit to owners Rs 763mn, EPS Rs 126.51 (Rs 97.57): the minority's share fell because Access Motors (Jaguar Land Rover) earned less."
+    },
+    {
+      "title": "Six months to 30 September 2026",
+      "text": "Revenue Rs 15.74bn (+50%), operating profit Rs 2.36bn (+74%), EPS Rs 243.88 (Rs 119.22). Vehicle stock was run down from Rs 6.56bn to Rs 2.94bn, so operating cash flow was Rs 1.40bn (−Rs 1.34bn a year earlier), and Rs 1.2bn went into fixed deposits. NAV per share rose to Rs 859.09 from Rs 648.44 in March."
+    },
+    {
+      "title": "Year to 31 March 2026",
+      "text": "Revenue Rs 24.72bn (Rs 2.97bn), operating profit Rs 3.59bn (Rs 0.57bn), profit Rs 2.38bn, of which Rs 2.07bn to owners: EPS Rs 343.79 (Rs 49.37). Gross margin fell to 19.2% from 41.6% as low-margin vehicle sales replaced parts and service. Dividends Rs 15 interim and Rs 25 final."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          3.31,
+          -5.37,
+          14.11,
+          49.37,
+          343.79,
+          468.45
+        ],
+        "notes": [
+          null,
+          "Loss",
+          "Imports still banned",
+          "Imports reopened Feb 2025",
+          "Boom year",
+          "Twelve months to Sep 2026"
+        ]
+      },
+      {
+        "id": "revenue",
+        "label": "Revenue",
+        "unit": "Rs bn",
+        "values": [
+          3.19,
+          1.93,
+          2.17,
+          2.97,
+          24.72,
+          29.97
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Twelve months to Sep 2026"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          -0.01,
+          -2.6,
+          5.33,
+          12.27,
+          50.37,
+          72.1
+        ],
+        "notes": [
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "Company figure",
+          "Twelve months, on average equity"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          55.9,
+          null,
+          14.2,
+          8.9,
+          3.1,
+          3.3
+        ],
+        "notes": [
+          "At Rs 185",
+          "Loss",
+          "At Rs 200",
+          "At Rs 437.75",
+          "At Rs 1,049.75",
+          "At Rs 1,548"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend paid per share",
+        "unit": "Rs",
+        "values": [
+          0,
+          0,
+          0,
+          5,
+          25,
+          null
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          "Rs 10 final 2024/25 + Rs 15 interim 2025/26",
+          "Rs 25 final for 2025/26 paid June 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 859.09",
+      "reading": "The price is 1.8x NAV (30 September 2026). Book value has grown 2.6x in eighteen months from kept boom profits; it includes investment property at Rs 168 a share and deposits at Rs 201."
+    },
+    {
+      "method": "Return on equity",
+      "value": "72.1%",
+      "reading": "Twelve months to September 2026, on average equity. A boom figure: 5–12% in the three years before, 14–21% in the last open-import years."
+    },
+    {
+      "method": "P/E",
+      "value": "3.3x trailing",
+      "reading": "Cheap only if boom profits last. On a normal 16% ROE (EPS about Rs 137) the price is 11x."
+    },
+    {
+      "method": "Dividends",
+      "value": "Rs 40 (2.6%)",
+      "reading": "The company pays out only about 12% of profit; the cash is going into deposits and working capital."
+    },
+    {
+      "method": "DCF and residual income",
+      "value": "Rs 1,900 / Rs 1,525",
+      "reading": "Higher than the price, because two or three more strong years add a lot of value even as profit fades. They are the optimistic methods here."
+    }
+  ],
+  "modelsNote": "Profit is at the top of a cycle created by five years of import bans, so every method lets earnings fall back over five years to a normal return on equity (12% / 16% / 20%) and then grow at 4% / 5% / 6%. The whole-company DCF and the dividend model fade profit by 25% / 21% / 17% a year; residual income fades ROE in a straight line from 50% to the normal level; the P/E method values normal earnings (normal ROE × today's NAV) at a justified P/E. NAV is shown as printed. All calculated values come from scripts/valuation.py.\n\n**Growth check:** no scenario assumes growth. The growth 2025/26 reinvestment 'supports' (107%) is a boom-year figure, mostly a Rs 2.1bn build-up of vehicle stock, already reversed.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (beta 0.74)",
+        "bear": "17.3%",
+        "base": "15.8%",
+        "bull": "14.3%"
+      },
+      {
+        "label": "WACC",
+        "bear": "16.9%",
+        "base": "15.5%",
+        "bull": "14.1%"
+      },
+      {
+        "label": "After-tax operating profit, start",
+        "bear": "Rs 2.49bn (2025/26)",
+        "base": "Rs 3.19bn (12 months to Sep 2026)",
+        "bull": "Rs 3.33bn (Sep quarter × 4)"
+      },
+      {
+        "label": "Profit fade for five years, then long-term growth",
+        "bear": "−25% a year, then 4%",
+        "base": "−21%, then 5%",
+        "bull": "−17%, then 6%"
+      },
+      {
+        "label": "Normal return on equity",
+        "bear": "12%",
+        "base": "16%",
+        "bull": "20%"
+      },
+      {
+        "label": "EPS next twelve months",
+        "bear": "Rs 360",
+        "base": "Rs 440",
+        "bull": "Rs 500"
+      },
+      {
+        "label": "Dividend next year",
+        "bear": "Rs 35",
+        "base": "Rs 40",
+        "bull": "Rs 50"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 0.37bn",
+        "base": "Rs 0.23bn",
+        "bull": "Rs 0.23bn"
+      }
+    ],
+    "averages": {
+      "bear": 762.41,
+      "base": 1168.74,
+      "bull": 1767.23
+    },
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (the 12.24% 10-year bond less a 4.0% default spread), mature-market premium 4.2% plus country premium 6.08%, beta 0.74 (provisional, Damodaran's automotive retail sector). WACC weights in debt at 6.3% (cost of debt 15.6%, tax 30.6%). Per-share figures use 6,033,622 shares and owners' figures. The DCF values the whole group, so the 50% of Access Motors SMOT doesn't own is taken off at book (Rs 154 a share), and investment property and deposits are added at book."
+  },
+  "sensitivity": {
+    "title": "Whole-company DCF + property and deposits − minority, base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "Yearly profit fade for five years",
+    "rows": [
+      "14.0%",
+      "15.5%",
+      "17.0%"
+    ],
+    "columns": [
+      "−25%",
+      "−21%",
+      "−17%"
+    ],
+    "values": [
+      [
+        1907.5,
+        2173.5,
+        2480.3
+      ],
+      [
+        1759.0,
+        1987.1,
+        2248.3
+      ],
+      [
+        1642.8,
+        1842.3,
+        2069.1
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "The DCF is above the price in every cell, because it keeps three strong years in view. The methods built on normal earnings (P/E, dividends, NAV) are well below it. Calculated with scripts/valuation.py."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 1166.54
+      },
+      {
+        "shares": 150,
+        "maxPrice": 991.56
+      },
+      {
+        "shares": 150,
+        "maxPrice": 874.9
+      }
+    ],
+    "averagePrice": 1026.55,
+    "totalCost": 513277,
+    "note": "About Rs 513,000 in total, against Rs 774,000 at Rs 1,548.",
+    "realism": "Possible but not soon. The buy price (Rs 992) is about 36% below Rs 1,548; the share last traded that low in June 2026 (low Rs 999) and spent most of 2025/26 below it (Rs 401–2,300 range). A weaker quarter as the import boom fades, or new import or tax curbs, could bring it back. The share trades thinly (15.6% public float, about 1,600 holders), so buy with limit orders and expect fills to take time; 500 shares is a large order for this counter."
+  },
+  "changeMyView": {
+    "higher": [
+      "Profit holding near Rs 100 EPS a quarter through 2027: a longer cycle than assumed lifts the fair value towards the DCF and residual income values (Rs 1,500–1,900).",
+      "A higher payout or a special dividend from the Rs 1.2bn in deposits.",
+      "Lower bond yields or a smaller country default spread.",
+      "A lasting gain in market share (over 50% of Japanese imported trucks, p. 19) or a bigger parts and service business."
+    ],
+    "lower": [
+      "New import restrictions or vehicle tax increases if the rupee comes under pressure.",
+      "Quarterly profit falling faster than 20% a year, or vehicle stock left unsold (Rs 2.9bn at September).",
+      "Credit losses on receivables (Rs 2.27bn at September, up from Rs 1.46bn in March).",
+      "Access Engineering using the cash for group purposes rather than paying dividends."
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "A strong balance sheet that turns profit into cash, but returns only reached 15% in the import boom, and there was a loss in 2022/23. 2 of 4: 'weak', category 3 (avoid for now).",
+    "assessed": "2026-12-17",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "72% now; 5–12% before",
+        "note": "Company ROE −0.01%, −2.6%, 5.3% and 12.3% for 2021/22 to 2024/25, then 50.4% in 2025/26 and 72% for the twelve months to September 2026. Over several years it is high only because of the reopening boom."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "12% of equity",
+        "note": "Net debt Rs 0.63bn against owners' equity Rs 5.18bn at 30 September 2026, with Rs 1.2bn in fixed deposits besides."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Loss in 2022/23",
+        "note": "Group loss of Rs 55mn in 2022/23 (owners Rs −32mn), ten-year summary p. 191; profit depends on whether vehicle imports are allowed."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Yes",
+        "note": "Operating cash flow Rs 2.94bn over 2021/22–2025/26 against profit Rs 2.75bn; Rs 3.92bn against Rs 3.10bn over the twelve months to September 2026. Swings with vehicle stock."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.74,
+    "betaBasis": "Provisional. Damodaran's Retail (Automotive) unlevered beta 0.71 (US, January 2026, cash-corrected; a web-search stand-in because his emerging-markets file couldn't be opened), relevered at net debt to market value 0.067. Local betas not used: the share trades thinly. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 17.3,
+      "base": 15.8,
+      "bull": 14.3
+    },
+    "costOfDebt": 15.58,
+    "wacc": {
+      "bear": 16.9,
+      "base": 15.5,
+      "bull": 14.1
+    },
+    "debtWeight": 0.063,
+    "asOf": "2026-12-17",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0% (14 Nov 2026); mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran Retail (Automotive), US, January 2026, via web search (17 Dec 2026)",
+      "Weights: market value Rs 9.34bn at Rs 1,548 (last traded 30 Sep 2026), net debt Rs 0.63bn (30 Sep 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.74 × (4.2% + 6.08%) = 15.8%; bear +1.5, bull −1.5 points. Cost of debt is 2025/26 interest paid ÷ average borrowings and leases (it includes overdraft and import-loan interest)."
+  },
+  "management": {
+    "asOf": "2026-09-30",
+    "source": "Annual Report 2025/26: Chairman's message (p. 17), management review (pp. 19–21), financial capital (pp. 44–48), manufactured capital (p. 50), notes 5 and 12 (pp. 141, 153–154); progress from the interims to 30 June and 30 September 2026",
+    "takeaway": "Management credits the reopening of vehicle imports for a ten-fold jump in sales and plans to widen the Isuzu network and the parts and service business, but gives no view on how long the boom lasts; so far in 2026/27 profit is still rising while revenue has started to slip.",
+    "said": [
+      {
+        "text": "Group revenue rose to Rs 24.7bn from Rs 3.0bn and profit after tax to Rs 2.38bn, driven by the reopening of vehicle imports",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Market share in Japanese imported trucks rose above 50%, and over 60% of vehicle sales were to new customers",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Spare parts and after-sales earned Rs 2.5bn at group level, a steadier, recurring stream",
+        "ref": "p. 19"
+      },
+      {
+        "text": "Gross margin fell to 19.2% as vehicle sales changed the mix; borrowings rose to Rs 1.4bn to fund stock",
+        "ref": "p. 46"
+      },
+      {
+        "text": "The dealer network grew to more than 140 dealers",
+        "ref": "p. 50"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Open a new branch in the Northern Province and widen the nationwide footprint",
+        "ref": "pp. 21, 50"
+      },
+      {
+        "text": "Grow Isuzu's commercial vehicle share and recurring parts and workshop revenue",
+        "ref": "p. 48"
+      },
+      {
+        "text": "Move to IFS Cloud and use KPI-driven, data-led management",
+        "ref": "p. 20"
+      },
+      {
+        "text": "Strengthen treasury and foreign exchange risk management",
+        "ref": "p. 48"
+      },
+      {
+        "text": "Improve return on capital employed and shareholder returns",
+        "ref": "p. 48"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capital expenditure in 2025/26, mainly land bought by Access Motors and vehicles",
+        "amount": "Rs 904mn in 2025/26 (land Rs 537mn)",
+        "ref": "pp. 141, 153–154"
+      },
+      {
+        "text": "Capital expenditure in the first half of 2026/27",
+        "amount": "Rs 232mn in six months",
+        "ref": "Interim Sep 2026, p. 6"
+      },
+      {
+        "text": "Surplus cash placed in fixed deposits",
+        "amount": "Rs 1.2bn in six months to Sep 2026",
+        "ref": "Interim Sep 2026, p. 5"
+      },
+      {
+        "text": "Digital systems (IFS Cloud migration)",
+        "amount": null,
+        "ref": "p. 20"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Grow Isuzu commercial vehicle sales",
+        "result": "Vehicle segment revenue Rs 14.30bn in H1 2026/27, up 54% (Rs 9.29bn), though Q2 group revenue was 7% lower than a year earlier",
+        "status": "on-track",
+        "ref": "Interim Sep 2026, pp. 2, 6"
+      },
+      {
+        "promise": "Grow recurring parts and workshop revenue",
+        "result": "Spare parts Rs 1.12bn (+14%) and workshop Rs 0.31bn (+42%) in H1 2026/27",
+        "status": "on-track",
+        "ref": "Interim Sep 2026, p. 6"
+      },
+      {
+        "promise": "Improve returns to shareholders",
+        "result": "EPS Rs 243.88 in H1 (Rs 119.22) and NAV up to Rs 859; but no interim dividend declared with the results",
+        "status": "on-track",
+        "ref": "Interim Sep 2026, pp. 2–3"
+      },
+      {
+        "promise": "New branch in the Northern Province",
+        "result": "No update in the interims",
+        "status": "too-early",
+        "ref": "p. 50"
+      },
+      {
+        "promise": "IFS Cloud migration",
+        "result": "No update in the interims",
+        "status": "too-early",
+        "ref": "p. 20"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, note 06 (p. 7), against the list in the Interim to 30 Jun 2026 (p. 7). Names as printed.",
+    "takeaway": "Access Engineering PLC controls the company with 84.42%. In the September quarter Lakshmans Housing and Construction sold 176,249 shares (down to 5.15%, from 10.36% in March 2025), and the Jafferjee / J.B. group of holders appeared with about 186,000 shares between them.",
+    "groups": [
+      {
+        "name": "Access Engineering PLC",
+        "pct": 84.42
+      },
+      {
+        "name": "Lakshmans Housing And Construction",
+        "pct": 5.15
+      },
+      {
+        "name": "Other public",
+        "pct": 10.43
+      }
+    ],
+    "publicFloat": 15.5773,
+    "publicHolders": 1576,
+    "publicHoldersPrev": 1690,
+    "directors": [],
+    "top": [
+      {
+        "name": "Access Engineering PLC",
+        "shares": 5093745,
+        "pct": 84.42,
+        "change": 0
+      },
+      {
+        "name": "Lakshmans Housing And Construction Co Pvt Ltd",
+        "shares": 310746,
+        "pct": 5.15,
+        "change": -176249
+      },
+      {
+        "name": "Mr. M.A. Jafferjee",
+        "shares": 78994,
+        "pct": 1.31,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Assetline Finance PLC/M.E.Amarasinghe",
+        "shares": 30204,
+        "pct": 0.5,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "J.B.Securities (Private) Ltd - Trading Account",
+        "shares": 25000,
+        "pct": 0.41,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Jb Capital(Private) Limited",
+        "shares": 25000,
+        "pct": 0.41,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Jb Financial (Pvt) Ltd",
+        "shares": 25000,
+        "pct": 0.41,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "J.B. Cocoshell (Pvt) Ltd",
+        "shares": 15308,
+        "pct": 0.25,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Mr. L.C.D. Peiris",
+        "shares": 11000,
+        "pct": 0.18,
+        "change": -1000
+      },
+      {
+        "name": "Gf Capital Global Limited",
+        "shares": 10512,
+        "pct": 0.17,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Cocoshell Activated Carbon Company (Private) Limited",
+        "shares": 8857,
+        "pct": 0.15,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "People S Leasing And Finance PLC/H.D.D.Madugalla",
+        "shares": 8630,
+        "pct": 0.14,
+        "change": 3
+      },
+      {
+        "name": "Mr. U.I. Suriyabandara",
+        "shares": 8231,
+        "pct": 0.14,
+        "change": 34
+      },
+      {
+        "name": "Mrs. D.B.D.D. Danthanarayana",
+        "shares": 8100,
+        "pct": 0.13,
+        "change": 0
+      },
+      {
+        "name": "Miss H. Abasbhoy",
+        "shares": 8000,
+        "pct": 0.13,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Jafferjees Investments (Pvt) Ltd.",
+        "shares": 8000,
+        "pct": 0.13,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Mr. R.D. Leelaratna",
+        "shares": 7600,
+        "pct": 0.13,
+        "change": 300
+      },
+      {
+        "name": "People S Leasing And Finance Plc/M.E.Amarasinghe",
+        "shares": 7500,
+        "pct": 0.12,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Seylan Bank PLC/Samarakoon Mudiyanselage Prasanna Dissanayake And Omantha Mudiyanselage Upeksha Dharshani Rathnayake",
+        "shares": 7000,
+        "pct": 0.12,
+        "change": 1500,
+        "note": "Listed in June as 'Seylan bank PLC/Samarakoon Mudiyanselage Prasanna Disanayake' (5,500); clearly the same account"
+      },
+      {
+        "name": "Mr. M.A. Valabhji",
+        "shares": 4500,
+        "pct": 0.08,
+        "change": null,
+        "new": true
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr. R. Senthilnathan",
+        "prevShares": 15000
+      },
+      {
+        "name": "Mr. M.P.D. Cooray",
+        "prevShares": 12600
+      },
+      {
+        "name": "Hatton National Bank PLC/Almas Holdings (Private) Limited",
+        "prevShares": 9000
+      },
+      {
+        "name": "Commercial Bank of Ceylon PLC/S.Vasudevan",
+        "prevShares": 7300
+      },
+      {
+        "name": "Dr. A.I. Gunasekera",
+        "prevShares": 6281
+      },
+      {
+        "name": "Mr. J.A.B.P. Kumara",
+        "prevShares": 6019
+      },
+      {
+        "name": "Mr. S.N.D. Abeyagunawardene",
+        "prevShares": 5000
+      },
+      {
+        "name": "Mr. G.C. Goonetilleke",
+        "prevShares": 4050
+      },
+      {
+        "name": "Senkadagala Finance PLC/A.K.G.Indika",
+        "prevShares": 4040
+      },
+      {
+        "name": "Mr. R.D.U.A. Ranamuka",
+        "prevShares": 4000
+      },
+      {
+        "name": "Mr. A.H. Munasinghe",
+        "prevShares": 3998
+      },
+      {
+        "name": "Mr. W.W.D.H. Perera",
+        "prevShares": 3500
+      }
+    ]
+  },
+  "models": [
+    {
+      "id": "sotp",
+      "name": "Whole-company DCF + property and deposits − minority (WACC, less net debt)",
+      "bear": 1269.88,
+      "base": 1987.02,
+      "bull": 2625.58,
+      "weighted": 1899.59,
+      "comment": "Whole group, valued from after-tax operating profit of Rs 2.49 / 3.19 / 3.33bn (2025/26, the twelve months to September 2026, and the September quarter × 4, at the 30.6% tax rate), plus depreciation less maintenance capex (Rs 0.37 / 0.23 / 0.23bn) as starting cash. Profit fades 25% / 21% / 17% a year for five years, releasing capital at a 60% / 70% / 80% return, then grows 4% / 5% / 6% with returns of 18% / 20% / 22%. Discounted at WACC 16.9% / 15.5% / 14.1%, less net debt Rs 0.63bn; plus investment property and deposits, less the minority's 50% of Access Motors, at book (Rs 216 a share net). Value after year five is 26% / 37% / 49% of the DCF. The minority is taken off at book, which probably flatters this method."
+    },
+    {
+      "id": "pe",
+      "name": "P/E on normalised earnings (justified P/E)",
+      "bear": 516.75,
+      "base": 875.0,
+      "bull": 1449.07,
+      "weighted": 882.34,
+      "comment": "Normal EPS = normal ROE 12% / 16% / 20% × NAV Rs 859.09: Rs 103 / 137 / 172. Justified forward P/E = (1 − g ÷ ROE) ÷ (cost of equity − g) with g 4% / 5% / 6%: 5.0x / 6.4x / 8.4x. Ignores the boom years still to come, so it is the low method. Next-twelve-month EPS (Rs 360 / 440 / 500, used in the dividend model) is 13% below the Rs 506 run-rate (September quarter × 4) in the base: Q2 revenue already fell 7% and vehicle stock was halved, signs that pent-up demand is being worked through."
+    },
+    {
+      "id": "ddm",
+      "name": "Two-stage dividend model (earnings fading)",
+      "bear": 341.29,
+      "base": 642.75,
+      "bull": 1214.86,
+      "weighted": 666.73,
+      "comment": "Dividend Rs 35 / 40 / 50 next year (Rs 40 for 2025/26), falling with profit by 25% / 21% / 17% a year for five years; after that EPS grows 4% / 5% / 6% and the payout becomes 1 − g ÷ ROE (67% / 69% / 70%). Low because the company pays out only about 12% of profit today; kept boom profits show up in NAV and residual income instead."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income (ROE fading to normal)",
+      "bear": 825.06,
+      "base": 1479.83,
+      "bull": 2687.53,
+      "weighted": 1524.94,
+      "comment": "Book Rs 859.09 (30 September 2026). ROE starts at 50% (base EPS Rs 440 ÷ book) and falls in a straight line to 12% / 16% / 20% by year five, with 15% paid out; after that the excess return over the cost of equity grows at 4% / 5% / 6%. Bear normal ROE (12%) is below the 17.3% cost of equity, so the bear value is below book."
+    },
+    {
+      "id": "nav",
+      "name": "NAV per share",
+      "bear": 859.09,
+      "base": 859.09,
+      "bull": 859.09,
+      "weighted": 859.09,
+      "comment": "NAV per share as printed, 30 September 2026 (owners only). Includes investment property at an independent valuation (Rs 1,014mn) and Rs 1.2bn of deposits."
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 17.3,
+      "base": 15.8,
+      "bull": 14.3
+    },
+    "wacc": {
+      "bear": 16.9,
+      "base": 15.5,
+      "bull": 14.1
+    },
+    "debtWeight": 0.063,
+    "shares": 6.034,
+    "netDebt": 0.626,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 2.353,
+        "nopat": 2.49,
+        "growth": -25,
+        "longRun": 4,
+        "roc": 60,
+        "stableRoc": 18,
+        "maintenance": 0.368
+      },
+      "base": {
+        "start": 3.22,
+        "nopat": 3.189,
+        "growth": -21,
+        "longRun": 5,
+        "roc": 70,
+        "stableRoc": 20,
+        "maintenance": 0.232
+      },
+      "bull": {
+        "start": 3.357,
+        "nopat": 3.326,
+        "growth": -17,
+        "longRun": 6,
+        "roc": 80,
+        "stableRoc": 22,
+        "maintenance": 0.232
+      },
+      "addOn": {
+        "bear": 215.79,
+        "base": 215.79,
+        "bull": 215.79
+      },
+      "addOnNote": "Investment property Rs 1,014mn + fixed deposits and unit trust Rs 1,215mn − non-controlling interests Rs 927mn, at book on 30 September 2026: about Rs 216 a share in every case",
+      "basis": {
+        "growth": "valuationInputs: Earnings fade",
+        "roc": "valuationInputs: Return on new capital",
+        "stableRoc": "valuationInputs: Return on new capital",
+        "longRun": "valuationInputs: Long-term growth",
+        "start": "valuationInputs: Cash after maintenance capex (start)",
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Property, deposits and minority (add-on)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 103.091,
+        "roe": 12,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 137.454,
+        "roe": 16,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 171.818,
+        "roe": 20,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: Normal ROE",
+        "roe": "valuationInputs: Normal ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 35,
+        "eps": 360,
+        "growth": -25,
+        "roe": 12,
+        "longRun": 4
+      },
+      "base": {
+        "dividend": 40,
+        "eps": 440,
+        "growth": -21,
+        "roe": 16,
+        "longRun": 5
+      },
+      "bull": {
+        "dividend": 50,
+        "eps": 500,
+        "growth": -17,
+        "roe": 20,
+        "longRun": 6
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "eps": "valuationInputs: EPS next twelve months",
+        "growth": "valuationInputs: Earnings fade",
+        "roe": "valuationInputs: Normal ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 5,
+      "book": 859.09,
+      "payout": 15,
+      "roeStart": 50,
+      "bear": {
+        "roe": 12,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 16,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 20,
+        "longRun": 6
+      },
+      "basis": {
+        "book": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roeStart": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Normal ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "dcf.bear.maintenance": "maintenance.base",
+      "dcf.base.maintenance": "maintenance.bull",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": "annual.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": "quarterX4.operatingProfit * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": "nopat + annual.depreciation - maintenance",
+      "dcf.base.start": "nopat + ttm.depreciationAmortisation - maintenance",
+      "dcf.bull.start": "nopat + ttm.depreciationAmortisation - maintenance",
+      "dcf.addOn.bear": {
+        "calc": "(latest.investmentProperty + latest.otherFinancialAssets - latest.nonControllingInterests) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Property, deposits and minority (add-on)"
+      },
+      "dcf.addOn.base": {
+        "calc": "(latest.investmentProperty + latest.otherFinancialAssets - latest.nonControllingInterests) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Property, deposits and minority (add-on)"
+      },
+      "dcf.addOn.bull": {
+        "calc": "(latest.investmentProperty + latest.otherFinancialAssets - latest.nonControllingInterests) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Property, deposits and minority (add-on)"
+      },
+      "pe.bear.eps": {
+        "calc": "latest.navPerShare * 12 / 100",
+        "basis": "valuationInputs: Normal ROE"
+      },
+      "pe.base.eps": {
+        "calc": "latest.navPerShare * 16 / 100",
+        "basis": "valuationInputs: Normal ROE"
+      },
+      "pe.bull.eps": {
+        "calc": "latest.navPerShare * 20 / 100",
+        "basis": "valuationInputs: Normal ROE"
+      },
+      "ri.book": "latest.navPerShare"
+    }
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the unaudited interim reports to June and September 2026. The price used is the last traded price at 30 September 2026 and the beta is provisional, so check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**Sathosa Motors PLC (SMOT.N0000): first analysis, 17 December 2026**\n\n**Summary**\nSathosa Motors imports and sells Isuzu trucks, buses and marine engines, builds lorry bodies, and sells Isuzu parts and workshop service across Sri Lanka. Through its 50%-owned Access Motors it is also the Jaguar and Land Rover distributor. Access Engineering PLC owns 84.42%.\n\nWhen vehicle imports reopened in 2025 after five years, the business was transformed: revenue rose from Rs 2.97bn (2024/25) to Rs 24.72bn (2025/26), and EPS from Rs 49.37 to Rs 343.79. The six months to September 2026 earned EPS Rs 243.88 (Rs 119.22), so the last twelve months earned Rs 468 a share. At Rs 1,548 (last traded 30 September 2026) the share costs 3.3x those earnings and 1.8x NAV.\n\nThis is a cyclical peak, not a new normal. In the last open-import years (2016/17–2018/19) profit was Rs 176–384mn a year, and the group lost money in 2022/23. The valuation lets profit fade back to a normal 12–20% return on equity over five years.\n\n- Fair value: **Rs 1,166.54**\n- Buy price (15% below): **Rs 991.56**\n- Strong-buy price (25% below): **Rs 874.90**\n- Business tests: 2 of 4, 'weak'. Category 3, avoid for now.\n\n**Latest results**\n- September 2026 quarter: revenue Rs 7.66bn (−7%), gross profit Rs 1.53bn (+10%), profit Rs 817mn (+12%), EPS Rs 126.51 (Rs 97.57).\n- Six months to September 2026: revenue Rs 15.74bn (+50%), operating profit Rs 2.36bn (+74%), EPS Rs 243.88. Vehicle stock fell from Rs 6.56bn to Rs 2.94bn, giving operating cash of Rs 1.40bn; Rs 1.2bn went into fixed deposits.\n- 2025/26: revenue Rs 24.72bn, operating profit Rs 3.59bn, profit to owners Rs 2.07bn. Gross margin 19.2% (41.6%) as vehicles replaced parts and service in the mix. Dividends Rs 15 interim + Rs 25 final.\n\n**Valuation (Rs per share; weighted 30/50/20)**\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Whole-company DCF + property and deposits − minority | 1,269.88 | 1,987.02 | 2,625.58 | 1,899.59 |\n| P/E on normalised earnings | 516.75 | 875.00 | 1,449.07 | 882.34 |\n| Dividend model | 341.29 | 642.75 | 1,214.86 | 666.73 |\n| Residual income | 825.06 | 1,479.83 | 2,687.53 | 1,524.94 |\n| NAV | 859.09 | 859.09 | 859.09 | 859.09 |\n| **Fair value (average)** | | | | **1,166.54** |\n\nThe methods disagree because they weigh the boom differently. The DCF and residual income keep two or three strong years in view and give Rs 1,500–1,900. The P/E, dividend and NAV methods are built on normal earnings and give Rs 670–880. The average sits between. All calculated values come from scripts/valuation.py.\n\n**Key assumptions**\n- Required return: cost of equity 15.8% (bear 17.3%, bull 14.3%) from a provisional beta of 0.74 (Damodaran's automotive retail sector, relevered); WACC 15.5%.\n- Profit fades 25% / 21% / 17% a year for five years, ending near a 12% / 16% / 20% ROE on today's book; then grows 4% / 5% / 6%.\n- Next-twelve-month EPS Rs 360 / 440 / 500. The base is 13% below the Rs 506 run-rate (September quarter × 4) because the September quarter's revenue already fell 7% and the stock run-down suggests pent-up demand is being worked through.\n- Growth check: no scenario assumes growth. The 107% that 2025/26 reinvestment 'supports' is a boom figure (mainly a Rs 2.1bn stock build, since reversed).\n- Maintenance capex Rs 0.23bn (depreciation) in base and bull; Rs 0.37bn (capex booked less the land bought) in bear. Capex in 2024/25 and 2025/26 (Rs 1.24bn and Rs 0.90bn) was mostly land and buildings, which is investment, not upkeep.\n- The DCF values the whole group, so the minority's 50% of Access Motors is taken off at book (Rs 154 a share); investment property (Rs 168) and deposits (Rs 201) are added at book.\n\n**Ratio checks**\n- Return on equity 72% (twelve months) and 50% (2025/26) are far above the 15% test, but they are one-off boom returns: 5–12% in the three years before.\n- Cost of debt 15.6% is 3.3 points above the bond yield, inside the house range; it includes overdraft and import-loan interest.\n- Value after year five is 26% / 37% / 49% of the DCF, under the 75% flag.\n- Dividend cover: 2025/26 cash after maintenance capex (Rs 1.08bn) covered dividends paid (Rs 0.15bn) about 7x.\n\n**Health checks (2025/26)**\n- Piotroski F-score 7 of 9 (green). Misses: profit ahead of cash (stock build) and a lower gross margin.\n- Altman Z″-score 4.08 (green, safe).\n- Beneish M-score 4.23 (red zone). This is the import reopening, not a sign of manipulation: sales grew 8.3x and gross margin fell from 41.6% to 19.2% because low-margin vehicle sales came back, and profit ran ahead of cash because of a Rs 5.8bn stock build. The stock has since been sold down. Receivables jumped to Rs 2.27bn in September (Rs 1.46bn in March) and are worth watching.\n\n**Business tests**\n- Return on equity of 15% or more: fail over several years (5–12% before the boom, 50–72% in it).\n- Net debt no more than equity: pass (12% of equity, plus Rs 1.2bn deposits).\n- Steady profit: fail (loss in 2022/23).\n- Profit turns into cash: pass (operating cash Rs 2.94bn against profit Rs 2.75bn over five years).\n\n**Buy plan (500 shares)**\n- 200 shares up to Rs 1,166.54\n- 150 shares up to Rs 991.56\n- 150 shares up to Rs 874.90\nAverage about Rs 1,026.55, about Rs 513,000 in all. The share last traded near the buy price in June 2026 (low Rs 999). It trades thinly (15.6% public float), so use limit orders and be patient.\n\n**Management and owners**\nManagement credits the reopening of imports and plans more branches (one in the Northern Province), more parts and service revenue and a move to IFS Cloud. It gives no forecast for how long demand lasts. Access Engineering owns 84.42%. In the September quarter Lakshmans Housing and Construction sold 176,249 shares (now 5.15%) and holders linked to the Jafferjee / J.B. group bought about 186,000.\n\n**What would change the view**\nHigher: profit holding near Rs 100 EPS a quarter through 2027; a higher payout or special dividend; lower interest rates.\nLower: new import curbs or vehicle tax increases; profit falling faster than 20% a year; bad debts on the larger receivables; cash kept for group purposes rather than paid out.\n\n**Uncertain**\n- Price: no CSE close was available to this run; Rs 1,548 is the last traded price at 30 September 2026. The site replaces it with the latest close.\n- Beta 0.74 rests on a web-search extract of Damodaran's US automotive retail sector; refresh in January 2027.\n- The June 2026 balance sheet is a poor scan and wasn't used; the September balance sheet was read from the page image.\n- Figures before 2024/25 come from the ten-year summary only (rounded, Rs mn).\n"
+}
