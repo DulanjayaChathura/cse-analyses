@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "PKME.N0000",
   "localFolder": "pick me",
-  "updated": "2026-11-21",
+  "updated": "2026-12-17",
   "reportsRead": [
     {
       "file": "Pick me Annual Report as at  2025.pdf",
@@ -1211,13 +1211,13 @@
     {
       "name": "Cost of equity",
       "value": "Bear 20.3% / Base 18.8% / Bull 17.3%",
-      "reason": "From scripts/reinvestment.py (21 Nov 2026): 8.24% + 1.03 × (4.2% + 6.08%) = 18.8%, ±1.5 points. Unchanged from 15 Nov.",
+      "reason": "From scripts/reinvestment.py (17 Dec 2026): 8.24% + 1.03 × (4.2% + 6.08%) = 18.8%, ±1.5 points. Unchanged since 15 Nov: the 10-year bond is still 12.24%.",
       "since": "2026-11-15"
     },
     {
       "name": "WACC",
       "value": "Bear 20.3% / Base 18.8% / Bull 17.3%",
-      "reason": "From scripts/reinvestment.py (21 Nov 2026): net cash Rs 1.40bn (Rs 0.32bn leases less Rs 1.72bn cash and bank, 30 Sep 2026; the Rs 2.28bn fixed deposits are valued separately) against market value Rs 58.75bn at Rs 176, so debt weight 0% and WACC = cost of equity. Lease cost of debt 13.66% (interest Rs 46.5mn ÷ average leases, FY 2026) carries no weight.",
+      "reason": "From scripts/reinvestment.py (17 Dec 2026): net cash Rs 1.40bn (Rs 0.32bn leases less Rs 1.72bn cash and bank, 30 Sep 2026; the Rs 2.28bn fixed deposits are valued separately) against market value Rs 61.67bn at Rs 184.75, so debt weight 0% and WACC = cost of equity. Lease cost of debt 13.66% (interest Rs 46.5mn ÷ average leases, FY 2026) carries no weight.",
       "since": "2026-11-15"
     },
     {
@@ -1314,6 +1314,7 @@
   "openQuestions": [
     "Q3 results (to December 2026, due by mid-February): does profit growth stay above 35%, and does the September quarter's 36% operating margin hold?",
     "Beta: refresh in January 2027 with Damodaran's emerging-markets file (Software (Internet), Transportation); the current 1.03 is a stand-in.",
+    "Health-check figures: add total assets and receivables for FY 2026 (and current assets and liabilities, retained earnings, PPE) from the 2025/26 balance sheet (p. 123) so scripts/scores.py can score Piotroski, Altman and Beneish; the CSE download was blocked in the 17 Dec run.",
     "Capitalised software development: does it keep pace with revenue (Rs 0.43bn in H1 FY2027 against Rs 0.38bn)? Any write-off?",
     "Tax and VAT assessments under appeal: contingent liabilities Rs 837mn (income tax) and Rs 1.66bn (VAT) at March 2026 (note 23). Any ruling against the company?",
     "Do fuel supply problems come back and hit driver numbers (they cut trips in the June 2026 quarter)?",
@@ -1351,6 +1352,16 @@
       "strongBuyPrice": 62.44,
       "priceAtTime": 176.0,
       "archive": "research/PKME.N0000/history/2026-11-15.json"
+    },
+    {
+      "date": "2026-12-17",
+      "basedOn": "H1 FY2027 (to Sep 2026)",
+      "summary": "Requested from Telegram (/redo PKME.N0000, sent twice; the second with the note 'redo', handled by this same redo). Redo from the saved record, no new reports. Every assumption re-checked against the recorded figures: growth, return on capital, EPS (base 0.9% below the Rs 9.40 run-rate), dividends and maintenance capex all still hold; the 10-year bond is unchanged at 12.24%, so cost of equity and WACC stay at 18.8%; scripts/valuation.py reproduces the same values. Price Rs 176 → Rs 184.75 (CSE close 17 Dec 2026): P/E 23.1x, the price now needs about 34% growth for seven years or a 13.4% WACC. Added the framework sections other analyses have (decision box, business and moat, management and governance, Sri Lanka checks, sell rules, suggested alerts, what isn't covered). Corrected the beta sensitivity to about Rs 8 per 0.1 (was 'roughly Rs 10'). Business tests still 3/4: good, watch list. Health checks still can't be scored (FY 2026 total assets and receivables missing; the CSE report download was blocked). Fair value Rs 83.25 unchanged.",
+      "fairValue": 83.25,
+      "buyPrice": 70.76,
+      "strongBuyPrice": 62.44,
+      "priceAtTime": 184.75,
+      "archive": "research/PKME.N0000/history/2026-11-21.json"
     }
   ]
 }
