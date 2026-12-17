@@ -1,504 +1,906 @@
 {
-  "schemaVersion": 1,
-  "ticker": "ABL.N0000",
-  "company": {
-    "name": "Amana Bank PLC",
-    "sector": "Banks",
-    "fiscalYearEnd": "12-31"
+ "schemaVersion": 1,
+ "ticker": "ABL.N0000",
+ "analysisDate": "2026-12-17",
+ "company": {
+  "name": "Amana Bank PLC",
+  "sector": "Banks",
+  "fiscalYearEnd": "12-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "ABL.N0000",
+   "label": "Voting"
+  }
+ ],
+ "resultsCovered": {
+  "label": "Nine months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual report 2025",
+   "Interim financial statements to 31 Mar, 30 Jun and 30 Sep 2026"
+  ]
+ },
+ "price": {
+  "value": 23.0,
+  "date": "2026-12-17",
+  "source": "CSE closing price",
+  "note": "Last traded Rs 26.00 on 30 September 2026. 2026 range to September Rs 25.60–33.20 (quarterly highs and lows in the interims); 2025 range Rs 21.70–33.20. The December close is below this year's reported range."
+ },
+ "summary": {
+  "verdict": "fair",
+  "headline": "Fair value Rs 22.60: at Rs 23.00 the share is about fairly priced; buy at Rs 19.20 or lower",
+  "text": "Amana Bank (ABL.N0000) is a small Islamic (non-interest) bank, 28% owned by the Islamic Development Bank group, shifting its lending towards retail customers and small businesses. Business is growing but profit has stalled: net financing income rose 11% in the nine months to September 2026, but costs rose 16% (depreciation +41% after a big property purchase) and impairment turned into a Rs 279mn charge after a write-back a year earlier, so profit rose only 3% to Rs 1.66bn (EPS Rs 3.01), and the September quarter alone was down 24%. Return on equity is about 10% (9.9% for the last twelve months), well below the 15% test. I value it at about Rs 22.60 a share (Rs 17.30 before). Most of the rise is the cost of equity: the first analysis used a hand-set 19%, and this redo uses the site's formula, 15.4% (beta 0.70). Buy price Rs 19.20, strong buy Rs 17.00. At Rs 23.00 (0.48x book, 5.0x trailing earnings, 5.7% dividend yield) the share is close to fair value, not cheap. Watch the total capital ratio: 13.6% against a 12.5% minimum."
+ },
+ "quality": {
+  "rating": "good",
+  "passed": 3,
+  "outOf": 4,
+  "reason": "Profit every year, a steady dividend and capital above the minimums, but return on equity is only about 10%. Unchanged: 3 of 4, still category 2 (watch list).",
+  "assessed": "2026-12-17",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "About 10%",
+    "note": "9.9% for the twelve months to September 2026 (code-worked); 10.4% in 2025 (helped by a Rs 640mn write-back), 8.0% in 2024, 8.6% annualised for 9M 2026. Equity is 12.5% of assets, a lot for a bank, which keeps ROE down."
+   },
+   {
+    "id": "debt",
+    "label": "Capital comfortably above the minimum (bank)",
+    "pass": true,
+    "value": "CET1 12.2%",
+    "note": "A bank, so judged on capital: CET1 12.2% (minimum 7%), leverage 9.7% (minimum 3%), liquidity coverage 157%. A thin pass: total capital 13.6% is only 1.1 points above its 12.5% minimum (14.7% at end-2025, 17.6% at end-2024), because loans grew 36% in 2025 and intangibles are deducted."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit: no loss in five years, no one-offs",
+    "pass": true,
+    "value": "Profit every year",
+    "note": "Profit in every year of the ten-year summary (2016–2025), from Rs 0.79–0.82bn in 2021–2022 to Rs 2.48bn in 2025. 2025 was helped by the Rs 640mn impairment write-back; 2026 runs at about Rs 2.2bn without it."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash and dividends",
+    "pass": true,
+    "value": "5.7% yield",
+    "note": "A dividend every year since 2018: Rs 1.20 for 2024 and Rs 1.30 for 2025 (29% of profit, Rs 716mn). No 2026 dividend declared by 30 September (last year's came in late September)."
+   }
+  ]
+ },
+ "valuation": {
+  "fairValue": 22.62,
+  "buyPrice": 19.23,
+  "strongBuyPrice": 16.97,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
   },
-  "shareClasses": [
-    {
-      "symbol": "ABL.N0000",
-      "label": "Voting"
-    }
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": 48.36,
+  "note": "Fair value weights the bear/base/bull values of four methods 30/50/20 and averages them (about 0.47x NAV), all worked by scripts/valuation.py from modelInputs. The low multiple of book reflects an ROE of about 10% against a 15.4% cost of equity."
+ },
+ "dividend": {
+  "perShare": 1.3,
+  "label": "interim for 2025 (paid October 2025)",
+  "source": "Annual Report 2025, p. 32 (financial highlights)",
+  "note": "Paid once a year as an interim. No 2026 dividend declared in the reports to September 2026, and none found by a web search on 17 December 2026."
+ },
+ "keyMetrics": [
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": 48.36,
+   "unit": "Rs",
+   "note": "30 September 2026; Rs 45.52 at end-2025"
+  },
+  {
+   "id": "pnav",
+   "label": "Price to NAV",
+   "value": 0.48,
+   "unit": "x",
+   "note": "At Rs 23.00"
+  },
+  {
+   "id": "pe",
+   "label": "P/E (trailing)",
+   "value": 5.0,
+   "unit": "x",
+   "note": "Trailing EPS Rs 4.59 (code-worked), which includes Q4 2025's write-back"
+  },
+  {
+   "id": "roe",
+   "label": "Return on equity (12 months to Sep 2026)",
+   "value": 9.9,
+   "unit": "%",
+   "note": "On average equity (code-worked); 8.6% annualised for 9M 2026"
+  },
+  {
+   "id": "dividendYield",
+   "label": "Dividend yield",
+   "value": 5.7,
+   "unit": "%",
+   "note": "Rs 1.30 for 2025"
+  },
+  {
+   "id": "payout",
+   "label": "Payout ratio",
+   "value": 29,
+   "unit": "%",
+   "note": "2025 (printed 28.88%)"
+  },
+  {
+   "id": "nim",
+   "label": "Financing margin",
+   "value": 4.3,
+   "unit": "%",
+   "note": "9M 2026; 4.3% in 2025"
+  },
+  {
+   "id": "cet1",
+   "label": "CET1 capital ratio",
+   "value": 12.2,
+   "unit": "%",
+   "note": "Minimum 7%; total capital 13.6% (minimum 12.5%)"
+  },
+  {
+   "id": "stage3",
+   "label": "Net Stage 3 financing",
+   "value": 1.3,
+   "unit": "%",
+   "note": "Gross 3.0%; coverage 57.6%"
+  },
+  {
+   "id": "costOfEquity",
+   "label": "Cost of equity",
+   "value": 15.4,
+   "unit": "%",
+   "note": "Beta 0.70 (provisional)"
+  },
+  {
+   "id": "marketCap",
+   "label": "Market cap",
+   "value": 12.7,
+   "unit": "Rs bn",
+   "display": "~Rs 12.7bn",
+   "note": "551.2mn shares at Rs 23.00"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Nine months to September 2026 (unaudited)",
+   "text": "Profit Rs 1.66bn, up 3%; EPS Rs 3.01 against Rs 2.92. The September quarter alone fell 24% to Rs 536mn (EPS Rs 0.97 against Rs 1.28)."
+  },
+  {
+   "title": "Income up, costs and provisions up more",
+   "text": "Net financing income +11% to Rs 6.74bn (margin 4.3%), fees +8%, trading +42%. Operating costs +16%: staff +10%, other costs +18%, depreciation +41% (+56% in Q3). Impairment was a Rs 279mn charge against a Rs 112mn write-back a year earlier."
+  },
+  {
+   "title": "A Rs 3bn property purchase",
+   "text": "Rs 3.04bn was spent on property and equipment in nine months (Rs 2.99bn in the June quarter), almost doubling property and equipment to Rs 6.0bn. The interim doesn't say what was bought; the annual report mentions the move to a new corporate office at 353 Galle Road and no significant capital commitments at end-2025."
+  },
+  {
+   "title": "Slower lending growth, capital tighter",
+   "text": "Net financing +6% in nine months to Rs 160.4bn (after +36% in 2025), deposits +4% to Rs 179.7bn, CASA 43%. Total capital ratio 13.6% (14.7% at end-2025) against 12.5% required; net Stage 3 1.3%."
+  },
+  {
+   "title": "Owners",
+   "text": "The IsDB group holds 28.2% and Senthilverl Holdings 19.8% (through accounts at Sampath and Cargills banks). The September quarter was quiet; since end-2025 the Kassim family accounts and E.W. Balasuriya have sold about 6mn shares."
+  }
+ ],
+ "history": {
+  "periods": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Latest"
   ],
-  "analysisDate": "2026-11-13",
-  "resultsCovered": {
-    "label": "Nine months to 30 September 2026",
-    "periodEnd": "2026-09-30",
-    "audited": false,
-    "sources": [
-      "Annual report 2025",
-      "Interim reports to 31 Mar, 30 Jun and 30 Sep 2026"
-    ]
-  },
-  "price": {
-    "value": 26.0,
-    "date": "2026-09-30",
-    "source": "Last traded price in the interim report to 30 Sep 2026 (p. 15)",
-    "note": "The CSE price feed couldn't be reached from this run; the daily CSE close replaces this when available. Range January–September 2026: Rs 25.60–33.20. Closed 2025 at Rs 30.00."
-  },
-  "summary": {
-    "verdict": "overpriced",
-    "headline": "A clean, well-capitalised Islamic bank, but returns are too low for its price",
-    "text": "Amãna Bank (ABL.N0000) is Sri Lanka's only fully Islamic (non-interest) commercial bank, with Rs 214bn of assets, 33 branches and the IsDB Group as its main shareholder (about 28%). It is a clean, well-capitalised small bank: gross Stage 3 loans 3.0% (net 1.3%), equity of 12.5% of assets, a 43% current-and-savings deposit share and a Rs 1.30 dividend for 2025. Its weakness is returns: ROE was 8.6% in the nine months to September 2026 and 10.4% in its record 2025, well below a cost of equity near 19%, because costs take 52% of income and taxes take more than half of operating profit. At Rs 26.00 (last trade on 30 September 2026, from the interim report) it trades at 0.54x NAV of Rs 48.36 and 5.7x trailing earnings. That looks cheap, but four methods put fair value at about Rs 17.30, because a bank earning 9–11% on equity is worth less than its book value. I'd buy at up to Rs 14.70 and treat under Rs 13.00 as a strong buy. Third-quarter profit fell 24% as impairments returned and costs rose after a property purchase, and the total capital ratio (13.6%) is now only 1.1 points above its 12.5% minimum."
-  },
-  "quality": {
-    "rating": "good",
-    "passed": 3,
-    "outOf": 4,
-    "reason": "Sound capital, profit every year and a steady dividend, but return on equity is well below 15%.",
-    "assessed": "2026-11-13",
-    "tests": [
-      {
-        "id": "returns",
-        "label": "Return on equity of 15% or more",
-        "pass": false,
-        "value": "About 9%",
-        "note": "8.6% (9 months 2026), 10.4% (2025), 8.0% (2024); about 6–8% in 2021–2023 (worked out from profit and equity)."
-      },
-      {
-        "id": "debt",
-        "label": "Capital comfortably above the minimum (bank)",
-        "pass": true,
-        "value": "CET1 12.2%",
-        "note": "Minimum 7%; leverage ratio 9.7% (minimum 3%). But total capital 13.6% is only 1.1 points above its 12.5% minimum, down from 17.6% at end-2024."
-      },
-      {
-        "id": "steady",
-        "label": "Steady profit: no loss in five years, no one-offs",
-        "pass": true,
-        "value": "Profit every year",
-        "note": "Profit rose from Rs 0.82bn (2021) to Rs 2.48bn (2025); 2025 was helped by a Rs 640mn impairment write-back."
-      },
-      {
-        "id": "cash",
-        "label": "Profit turns into cash and dividends",
-        "pass": true,
-        "value": "5.0% yield",
-        "note": "Dividend paid every year since 2018; Rs 1.30 for 2025, about 29% of profit."
-      }
-    ]
-  },
-  "valuation": {
-    "fairValue": 17.3,
-    "buyPrice": 14.7,
-    "strongBuyPrice": 13.0,
-    "marginOfSafety": {
-      "buy": 15,
-      "strongBuy": 25
-    },
-    "scenarioWeights": {
-      "bear": 30,
-      "base": 50,
-      "bull": 20
-    },
-    "nav": 48.36,
-    "note": "Fair value weights the bear/base/bull averages of four methods 30/50/20 (about 0.36x NAV). The low multiple of book reflects an ROE of about 9–11% against a cost of equity of about 19%."
-  },
-  "dividend": {
-    "perShare": 1.3,
-    "label": "for 2025 (interim, paid October 2025)",
-    "source": "Annual Report 2025, p. 32 and directors' report (p. 197)",
-    "note": "No 2026 dividend had been declared in the September 2026 interim; the bank usually declares in September–October."
-  },
-  "keyMetrics": [
-    {
-      "id": "nav",
-      "label": "NAV per share",
-      "value": 48.36,
-      "unit": "Rs",
-      "note": "30 September 2026"
-    },
-    {
-      "id": "pnav",
-      "label": "Price to NAV",
-      "value": 0.54,
-      "unit": "x"
-    },
-    {
-      "id": "pe",
-      "label": "P/E (trailing)",
-      "value": 5.7,
-      "unit": "x",
-      "note": "EPS Rs 4.59 (12 months to Sep 2026)"
-    },
-    {
-      "id": "roe",
-      "label": "Return on equity (9M 2026)",
-      "value": 8.6,
-      "unit": "%",
-      "note": "Annualised"
-    },
-    {
-      "id": "dividendYield",
-      "label": "Dividend yield",
-      "value": 5.0,
-      "unit": "%",
-      "note": "Rs 1.30 for 2025"
-    },
-    {
-      "id": "nim",
-      "label": "Financing margin",
-      "value": 4.3,
-      "unit": "%"
-    },
-    {
-      "id": "cet1",
-      "label": "CET1 capital ratio",
-      "value": 12.2,
-      "unit": "%",
-      "note": "Minimum 7%; total capital 13.6% (minimum 12.5%)"
-    },
-    {
-      "id": "stage3",
-      "label": "Gross Stage 3 financing",
-      "value": 3.0,
-      "unit": "%",
-      "note": "Net 1.3%; coverage 57.6%"
-    },
-    {
-      "id": "costIncome",
-      "label": "Cost to income",
-      "value": 52.4,
-      "unit": "%"
-    },
-    {
-      "id": "marketCap",
-      "label": "Market cap",
-      "value": 14.3,
-      "unit": "Rs bn",
-      "display": "~Rs 14.3bn"
-    }
-  ],
-  "highlights": [
-    {
-      "title": "Nine months to September 2026",
-      "text": "Profit up 3% to Rs 1.66bn (EPS Rs 3.01 against Rs 2.92). Net financing income up 11% to Rs 6.74bn; total operating income up 11%. Operating costs up 16%; cost-to-income 52.4%. ROE 8.6%."
-    },
-    {
-      "title": "Weak third quarter",
-      "text": "July–September profit fell 24% to Rs 536mn (EPS Rs 0.97). Impairments were a Rs 119mn charge against a Rs 256mn write-back a year earlier, and depreciation rose 56% after the bank bought property (Rs 3.0bn of property and Rs 0.8bn of intangibles bought in nine months)."
-    },
-    {
-      "title": "2025: record year",
-      "text": "Profit up 40% to Rs 2.48bn (EPS Rs 4.50), helped by a Rs 640mn impairment write-back. Financing up 36% to Rs 151bn. ROE 10.4%. Dividend Rs 1.30 (highest so far)."
-    },
-    {
-      "title": "Capital and asset quality",
-      "text": "CET1 12.2% and total capital 13.6% at September 2026, down from 15.0% and 17.6% at end-2024 as financing grew. Gross Stage 3 3.0%, net 1.3%: among the lowest in the industry."
-    }
-  ],
-  "history": {
-    "periods": [
-      "2021",
-      "2022",
-      "2023",
-      "2024",
-      "2025",
-      "Last 12 months"
-    ],
-    "series": [
-      {
-        "id": "eps",
-        "label": "EPS",
-        "unit": "Rs",
-        "values": [
-          null,
-          null,
-          2.52,
-          3.22,
-          4.5,
-          4.59
-        ],
-        "notes": [
-          "Rs 0.28 on the old share count; not comparable",
-          "Rs 0.28 on the old share count; not comparable",
-          "Rights issue in 2023",
-          null,
-          "Helped by impairment write-back",
-          "To Sep 2026"
-        ]
-      },
-      {
-        "id": "roe",
-        "label": "Return on equity",
-        "unit": "%",
-        "values": [
-          6.3,
-          5.6,
-          7.7,
-          8.0,
-          10.4,
-          8.6
-        ],
-        "notes": [
-          "Worked out from profit and average equity",
-          "Worked out from profit and average equity",
-          "Worked out from profit and average equity",
-          null,
-          null,
-          "9M 2026, annualised"
-        ]
-      },
-      {
-        "id": "pe",
-        "label": "P/E (year-end)",
-        "unit": "x",
-        "values": [
-          null,
-          null,
-          null,
-          7.6,
-          6.7,
-          5.7
-        ],
-        "notes": [
-          "Year-end price not read",
-          "Year-end price not read",
-          "Year-end price not read",
-          "At Rs 24.50",
-          "At Rs 30.00",
-          "At Rs 26.00"
-        ]
-      },
-      {
-        "id": "dps",
-        "label": "Dividend per share",
-        "unit": "Rs",
-        "values": [
-          null,
-          null,
-          1.2,
-          1.2,
-          1.3,
-          null
-        ],
-        "notes": [
-          "Rs 0.10 on the old share count",
-          "Rs 0.10 on the old share count",
-          null,
-          null,
-          "Paid October 2025",
-          "2026 not yet declared"
-        ]
-      }
-    ]
-  },
-  "methodReadings": [
-    {
-      "method": "NAV",
-      "value": "Rs 48.36",
-      "reading": "30 September 2026; price is 0.54x book."
-    },
-    {
-      "method": "Return on equity",
-      "value": "8.6%",
-      "reading": "Nine months 2026, annualised; 10.4% in 2025. Well below my 19% cost of equity, so the bank is worth less than book."
-    },
-    {
-      "method": "P/E",
-      "value": "5.7x",
-      "reading": "Trailing EPS Rs 4.59; year-end P/E 7.6x (2024), 6.7x (2025)."
-    },
-    {
-      "method": "Dividends",
-      "value": "5.0% yield",
-      "reading": "Rs 1.30 for 2025, about 29% of profit; paid every year since 2018."
-    },
-    {
-      "method": "Capital",
-      "value": "CET1 12.2%",
-      "reading": "Equity is a high 12.5% of assets, but the total capital ratio has fallen to 13.6% against a 12.5% minimum."
-    },
-    {
-      "method": "Asset quality",
-      "value": "Stage 3 3.0%",
-      "reading": "Net 1.3%, among the lowest in the industry; impairments turned from write-backs to charges in 2026."
-    }
-  ],
-  "models": [
-    {
-      "id": "pb",
-      "name": "Justified price to book",
-      "bear": 12.1,
-      "base": 18.6,
-      "bull": 32.2,
-      "weighted": 19.4,
-      "comment": "Book value Rs 48.36 × (ROE − growth) ÷ (cost of equity − growth): ROE 9% / 11% / 14%."
-    },
-    {
-      "id": "pe",
-      "name": "P/E method",
-      "bear": 19.0,
-      "base": 24.6,
-      "bull": 30.8,
-      "weighted": 24.2,
-      "comment": "2026 EPS of Rs 3.80 / 4.10 / 4.40 at 5 / 6 / 7 times."
-    },
-    {
-      "id": "ddm",
-      "name": "Dividend model",
-      "bear": 7.9,
-      "base": 11.1,
-      "bull": 15.2,
-      "weighted": 11.0,
-      "comment": "Rs 1.30 / 1.40 / 1.50 a share, growing 4% / 7% / 9% for five years, then 5% / 6% / 7%."
-    },
-    {
-      "id": "ri",
-      "name": "Residual income",
-      "bear": 9.6,
-      "base": 14.1,
-      "bull": 23.8,
-      "weighted": 14.7,
-      "comment": "ROE moving from 9% to 9% / 11% / 14% over ten years; 29% payout."
-    }
-  ],
-  "modelsNote": "A bank's cash flows are mostly financing and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, alongside P/E and dividends (same approach as the other banks on the site).",
-  "scenarios": {
-    "assumptions": [
-      {
-        "label": "Cost of equity",
-        "bear": "21%",
-        "base": "19%",
-        "bull": "17.5%"
-      },
-      {
-        "label": "Long-run ROE",
-        "bear": "9%",
-        "base": "11%",
-        "bull": "14%"
-      },
-      {
-        "label": "Long-term growth",
-        "bear": "5%",
-        "base": "6%",
-        "bull": "7%"
-      },
-      {
-        "label": "2026 EPS × P/E",
-        "bear": "3.80 × 5",
-        "base": "4.10 × 6",
-        "bull": "4.40 × 7"
-      },
-      {
-        "label": "Dividend per share, growth",
-        "bear": "Rs 1.30, 4%",
-        "base": "Rs 1.40, 7%",
-        "bull": "Rs 1.50, 9%"
-      }
-    ],
-    "averages": {
-      "bear": 12.2,
-      "base": 17.1,
-      "bull": 25.5
-    },
-    "common": "10-year government bond about 12.4% plus a premium for a small, BBB-(lka)-rated bank (one point above Commercial Bank). Base 2026 EPS assumes a fourth quarter a little better than the third (9M EPS Rs 3.01). Bull ROE assumes the bank uses its spare equity to grow financing faster."
-  },
-  "sensitivity": {
-    "title": "Residual income base case, Rs per share",
-    "rowLabel": "Cost of equity",
-    "columnLabel": "Long-run ROE",
-    "rows": [
-      "17.5%",
-      "19%",
-      "21%"
-    ],
-    "columns": [
-      "9%",
-      "11%",
-      "14%"
-    ],
+  "series": [
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
     "values": [
-      [
-        11.8,
-        16.4,
-        24.4
-      ],
-      [
-        10.4,
-        14.1,
-        20.5
-      ],
-      [
-        8.9,
-        11.8,
-        16.7
-      ]
+     null,
+     null,
+     null,
+     8.0,
+     10.4,
+     9.9
     ],
-    "base": {
-      "row": 1,
-      "column": 1
-    },
-    "note": "Today's Rs 26.00 isn't reached anywhere in this table: it needs a long-run ROE of about 15% at a 17.5% cost of equity."
-  },
-  "buyPlan": {
-    "totalShares": 500,
-    "tiers": [
-      {
-        "shares": 200,
-        "maxPrice": 17.3
-      },
-      {
-        "shares": 150,
-        "maxPrice": 14.7
-      },
-      {
-        "shares": 150,
-        "maxPrice": 13.0
-      }
-    ],
-    "averagePrice": 15.23,
-    "totalCost": 7615,
-    "note": "About Rs 7,615 in total, against Rs 13,000 at Rs 26.00.",
-    "realism": "Rs 14.70 is far below this year's range (Rs 25.60–33.20, January–September 2026) and the 2025 low of Rs 21.70, so it would need a large market fall. More realistic: wait for ROE to rise toward 13–14%, which would lift fair value."
-  },
-  "changeMyView": {
-    "higher": [
-      "ROE rising to 13–14% as the bank uses its spare equity (each point of long-run ROE adds about Rs 2–4 a share).",
-      "Interest rates falling (each point off the cost of equity adds about Rs 1.50 a share).",
-      "A bigger dividend or a lower tax burden."
-    ],
-    "lower": [
-      "Impairments rising further after the third-quarter charge.",
-      "Total capital falling toward the 12.5% minimum, forcing a rights issue.",
-      "Costs staying above half of income after the property purchase."
+    "notes": [
+     "Not printed in the reports read",
+     "Not printed in the reports read",
+     "Not printed in the reports read",
+     "Financial highlights",
+     "Helped by a Rs 640mn write-back",
+     "Twelve months to September 2026, code-worked"
     ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E",
+    "unit": "x",
+    "values": [
+     null,
+     null,
+     null,
+     7.6,
+     6.67,
+     5.01
+    ],
+    "notes": [
+     "Old share count",
+     "Old share count",
+     "Year-end price not in the reports read",
+     "Year-end, Rs 24.50 ÷ 3.22",
+     "Year-end, Rs 30.00 ÷ 4.50",
+     "Trailing, at Rs 23.00"
+    ]
+   },
+   {
+    "id": "pb",
+    "label": "Price to book",
+    "unit": "x",
+    "values": [
+     null,
+     null,
+     null,
+     0.59,
+     0.66,
+     0.48
+    ],
+    "notes": [
+     "Old share count",
+     "Old share count",
+     "Year-end price not in the reports read",
+     "Year-end",
+     "Year-end",
+     "At Rs 23.00"
+    ]
+   },
+   {
+    "id": "profit",
+    "label": "Profit for the year",
+    "unit": "Rs bn",
+    "values": [
+     0.82,
+     0.79,
+     1.39,
+     1.77,
+     2.48,
+     2.53
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     "Includes a Rs 640mn pre-tax write-back",
+     "Twelve months to September 2026, code-worked"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV",
+   "value": "Rs 48.36",
+   "reading": "Book value per share at 30 September 2026. The share is at 0.48x."
   },
-  "notes": {
-    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to September 2026. The price is the 30 September 2026 last trade from the interim report, because the CSE feed couldn't be reached. This is analysis, not personal financial advice."
+  {
+   "method": "Return on equity",
+   "value": "9.9%",
+   "reading": "Twelve months to September 2026 on average equity (code-worked); 10.4% in 2025 and 8.0% in 2024. Below the 15.4% cost of equity, so the bank is worth less than its book."
   },
-  "Decision box": {
-    "Verdict": "Overpriced: about 50% above fair value of Rs 17.30, even though it trades at about half of book.",
-    "Expected yearly return at Rs 26.00": "About 5–6% a year: dividend 5% + book growth about 6% − about 5% a year if the price moved to fair value over eight years.",
-    "Compared with": "One-year T-bill about 9.1%; 10-year bond about 12.4%.",
-    "Downside / upside": "Bear case −53% (Rs 12.20); bull case −2% (Rs 25.50).",
-    "Confidence": "Medium: the figures are clean; the key question is whether ROE can rise to the mid-teens.",
-    "Margin of safety": "Buy 15% below fair value (Rs 14.70), strong buy 25% below (Rs 13.00)."
+  {
+   "method": "P/E",
+   "value": "5.0x",
+   "reading": "On trailing EPS of Rs 4.59, which includes the Q4 2025 write-back; about 5.7x on a normal Rs 4.0. Year-end P/E 7.6x (2024) and 6.7x (2025)."
   },
-  "Business and moat": {
-    "What it does": "Islamic (non-interest) commercial bank: SME, business and retail financing, gold financing, trade finance; 33 branches.",
-    "Moat": "Narrow: the only fully Islamic bank in Sri Lanka, a loyal deposit base (43% current and savings accounts) and IsDB backing; but small scale."
+  {
+   "method": "Dividends",
+   "value": "5.7% yield",
+   "reading": "Rs 1.30 for 2025, 29% of profit; paid every year since 2018."
   },
-  "Management and governance": {
-    "Ownership": "IB Growth Fund (IsDB Group) 24.9% and Islamic Development Bank 3.3%; Senthilverl Holdings through Sampath Bank and Cargills Bank 19.8%; Bank Islam Malaysia and AB Bank 3.8% each. Public holding 44.7%.",
-    "Rating": "OK: Fitch BBB-(lka), Lanka Rating Agency BBB+."
+  {
+   "method": "Required return",
+   "value": "15.4%",
+   "reading": "Cost of equity from beta 0.70 (provisional), risk-free 8.24% and a 10.28% equity premium; 16.9% / 13.9% in the bear / bull cases."
+  }
+ ],
+ "models": [
+  {
+   "id": "pb",
+   "name": "Justified price to book",
+   "bear": 16.26,
+   "base": 25.72,
+   "bull": 42.05,
+   "weighted": 26.15,
+   "comment": "(Long-run ROE − growth) ÷ (cost of equity − growth) × NAV Rs 48.36: 0.34x / 0.53x / 0.87x book, with ROE 9% / 11% / 13% and growth 5% / 6% / 7%. The price implies a long-run ROE of about 10.5% at the base cost of equity."
   },
-  "Sri Lanka checks": {
-    "Interest rates": "Watch: financing margin steady at 4.3%.",
-    "Taxes": "Risk: VAT on financial services, the levy and income tax took 54% of operating profit in 9M 2026.",
-    "Liquidity": "Thin: float-adjusted market cap about Rs 6.4bn."
+  {
+   "id": "pe",
+   "name": "P/E method",
+   "bear": 14.82,
+   "base": 22.0,
+   "bull": 32.5,
+   "weighted": 21.95,
+   "comment": "2027 EPS Rs 3.80 / 4.40 / 5.00 × 3.9 / 5.0 / 6.5. Base is 4% below the Rs 4.59 trailing run-rate; bear is 17% below it because the trailing year holds Q4 2025's write-back (about Rs 0.58 a share after tax) and Q3 2026 profit fell 24%. P/Es at or below the justified 3.9x / 5.1x / 7.1x, and below the 6.7–7.6x year-ends of 2024–2025."
   },
-  "Investment case and sell rules": {
-    "Why own it": "Clean balance sheet and a 5% yield; worth owning only well below book unless ROE rises.",
-    "Sell triggers": "Price more than 30% above fair value (above Rs 22.50); total capital ratio below 13%; Stage 3 above 5%."
+  {
+   "id": "ddm",
+   "name": "Dividend model",
+   "bear": 12.1,
+   "base": 19.5,
+   "bull": 32.39,
+   "weighted": 19.86,
+   "comment": "Next dividend Rs 1.20 / 1.35 / 1.50 (about 30% of EPS, as in 2025), growing 4% / 7% / 9% for five years (supported 7.4%), then 5% / 6% / 7% with the payout rising to 1 − growth ÷ ROE (44% / 45% / 46%)."
   },
-  "Suggested Telegram alerts (not set; needs your approval)": {
-    "Buy": "Rs 14.70 or lower",
-    "Strong buy": "Rs 13.00 or lower"
-  },
-  "Key ratios (five-year trend)": {
-    "ROE": "2021 6.3% · 2022 5.6% · 2023 7.7% · 2024 8.0% · 2025 10.4% · 9M 2026 8.6%",
-    "Profit after tax": "2021 Rs 0.82bn · 2022 Rs 0.79bn · 2023 Rs 1.39bn · 2024 Rs 1.77bn · 2025 Rs 2.48bn · 9M 2026 Rs 1.66bn",
-    "NAV per share": "2023 Rs 39.37 · 2024 Rs 41.45 · 2025 Rs 45.52 · Sep 2026 Rs 48.36",
-    "CET1": "2024 15.0% · 2025 13.0% · Sep 2026 12.2%",
-    "Gross Stage 3": "2024 1.3% (net) · 2025 2.8% gross / 1.2% net · Sep 2026 3.0% / 1.3%"
-  },
-  "What this analysis doesn't cover": [
-    "A current CSE price (the feed couldn't be reached; the site will replace the 30 September price).",
-    "Any 2026 dividend declared after 30 September 2026.",
-    "Per-share figures before 2023, which are on the old share count (before the 2023 rights issue and share-count change)."
+  {
+   "id": "ri",
+   "name": "Residual income",
+   "bear": 14.31,
+   "base": 21.92,
+   "bull": 36.37,
+   "weighted": 22.53,
+   "comment": "Used instead of a cash-flow DCF, which doesn't suit a bank. Book Rs 48.36 plus profit above (here below) the cost of equity: ROE moves in a straight line from 9.9% (trailing, code-worked) to 9% / 11% / 13% over ten years, 29% payout, then the excess return grows at 5% / 6% / 7%. Because ROE stays below the cost of equity in every case, the value is below book."
+  }
+ ],
+ "modelsNote": "A bank's cash flows are mostly financing and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, with P/E and dividends, all at the 15.4% cost of equity (16.9% / 13.9% bear / bull) and all worked by scripts/valuation.py. Growth check: assumed 4% / 7% / 9% a year for the next five years against 7.4% supported (71% of profit kept × 10.4% ROE in 2025); all within 2 points. Long-run growth 5–7% stays below the 12.24% bond yield and needs 54–56% of profit kept.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Cost of equity",
+    "bear": "16.9%",
+    "base": "15.4%",
+    "bull": "13.9%"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "9%",
+    "base": "11%",
+    "bull": "13%"
+   },
+   {
+    "label": "Return on equity path (residual income)",
+    "bear": "9.9% → 9%",
+    "base": "9.9% → 11%",
+    "bull": "9.9% → 13%"
+   },
+   {
+    "label": "Profit and dividend growth, next five years",
+    "bear": "4%",
+    "base": "7%",
+    "bull": "9%"
+   },
+   {
+    "label": "Long-run growth",
+    "bear": "5%",
+    "base": "6%",
+    "bull": "7%"
+   },
+   {
+    "label": "2027 EPS × P/E",
+    "bear": "3.80 × 3.9",
+    "base": "4.40 × 5.0",
+    "bull": "5.00 × 6.5"
+   },
+   {
+    "label": "Next dividend",
+    "bear": "Rs 1.20",
+    "base": "Rs 1.35",
+    "bull": "Rs 1.50"
+   },
+   {
+    "label": "Payout after five years",
+    "bear": "44%",
+    "base": "45%",
+    "bull": "46%"
+   }
   ],
-  "fullText": "Summary: Amãna Bank (ABL.N0000) is Sri Lanka's only fully Islamic (non-interest) commercial bank, with Rs 214bn of assets, 33 branches and the IsDB Group as its main shareholder (about 28%). It is a clean, well-capitalised small bank: gross Stage 3 loans 3.0% (net 1.3%), equity of 12.5% of assets, a 43% current-and-savings deposit share and a Rs 1.30 dividend for 2025. Its weakness is returns: ROE was 8.6% in the nine months to September 2026 and 10.4% in its record 2025, well below a cost of equity near 19%, because costs take 52% of income and taxes take more than half of operating profit. At Rs 26.00 (last trade on 30 September 2026, from the interim report) it trades at 0.54x NAV of Rs 48.36 and 5.7x trailing earnings. That looks cheap, but four methods put fair value at about Rs 17.30, because a bank earning 9–11% on equity is worth less than its book value. I'd buy at up to Rs 14.70 and treat under Rs 13.00 as a strong buy. Third-quarter profit fell 24% as impairments returned and costs rose after a property purchase, and the total capital ratio (13.6%) is now only 1.1 points above its 12.5% minimum.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 12.1 | 18.6 | 32.2 | 19.4\nP/E method | 19.0 | 24.6 | 30.8 | 24.2\nDividend model | 7.9 | 11.1 | 15.2 | 11.0\nResidual income | 9.6 | 14.1 | 23.8 | 14.7\nAverage | 12.2 | 17.1 | 25.5 | 17.3\n\nBusiness tests: 3 of 4 passed (fails return on equity), so it counts as a good business, but the price is well above the buy price: watch list.\n\n500-share plan\n200 shares up to Rs 17.30, 150 up to Rs 14.70, 150 up to Rs 13.00. About Rs 7,615 in total.\n\nWhat would change my view: ROE rising to 13–14% would lift fair value toward Rs 22–25; capital falling toward the minimum or rising impairments would lower it."
+  "averages": {
+   "bear": 14.37,
+   "base": 22.29,
+   "bull": 35.83
+  },
+  "common": "Cost of equity from the house formula (risk-free 8.24% + beta 0.70 × 10.28% equity premium). 2026 EPS about Rs 4.0 (Rs 3.01 for nine months); 2027 assumes financing keeps growing at about 10% and provisions stay at a normal charge. Per-share figures use 551.22mn shares."
+ },
+ "sensitivity": {
+  "title": "Residual income base case, Rs per share",
+  "rowLabel": "Cost of equity",
+  "columnLabel": "Long-run ROE",
+  "rows": [
+   "13.9%",
+   "15.4%",
+   "16.9%"
+  ],
+  "columns": [
+   "9%",
+   "11%",
+   "13%"
+  ],
+  "values": [
+   [
+    18.37,
+    27.04,
+    36.85
+   ],
+   [
+    15.33,
+    21.92,
+    29.36
+   ],
+   [
+    13.13,
+    18.29,
+    24.1
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 1
+  },
+  "note": "Long-run growth 6%, ROE starting at 9.9%. Rs 23.00 needs a long-run ROE of about 11.3% at the 15.4% cost of equity."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 200,
+    "maxPrice": 19.2
+   },
+   {
+    "shares": 150,
+    "maxPrice": 18.0
+   },
+   {
+    "shares": 150,
+    "maxPrice": 17.0
+   }
+  ],
+  "averagePrice": 18.18,
+  "totalCost": 9090,
+  "note": "About Rs 9,090 in total. A small sum either way; the point is to buy only well below fair value, since ROE is below the cost of equity.",
+  "realism": "Needs a fall of about 16% from Rs 23.00 for the first tier and 26% for the last. The share hasn't traded that low in the periods the reports cover: 2026 range to September Rs 25.60–33.20, 2025 low Rs 21.70 (June quarter 2025). It has, though, slid from Rs 26.00 at end-September to Rs 23.00, so the first tier is possible if the December results disappoint; the strong-buy price looks unlikely without a market fall."
+ },
+ "changeMyView": {
+  "higher": [
+   "ROE above 12% for a full year without write-backs (the retail and SME shift lifting margins).",
+   "Q4 2026 profit back to growth after the 24% fall in Q3.",
+   "A 2026 dividend of more than Rs 1.30.",
+   "A Tier 2 issue or other capital that frees the spare equity to lend.",
+   "Lower interest rates, which would lower the cost of equity."
+  ],
+  "lower": [
+   "Total capital falling towards 12.5%, forcing slower growth, a smaller dividend or a rights issue.",
+   "Costs staying 16% higher a year (the new property's depreciation) while income grows 11%.",
+   "The 2025 lending surge (financing +36%) turning into bad loans: gross Stage 3 already up to 3.0% from 2.8%.",
+   "No 2026 dividend.",
+   "Higher taxes on banks (VAT and levies already take Rs 892mn of Rs 3.6bn operating profit)."
+  ]
+ },
+ "requiredReturn": {
+  "beta": 0.7,
+  "betaBasis": "Provisional. A bank, so the sector's levered beta is used without relevering: Damodaran's January 2026 Bank (Money Center) beta 0.70 (web-search extract; his site couldn't be opened). No local 5-year betas could be checked from this run. Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 16.9,
+   "base": 15.4,
+   "bull": 13.9
+  },
+  "costOfDebt": null,
+  "wacc": null,
+  "debtWeight": null,
+  "asOf": "2026-12-17",
+  "sources": [
+   "10-year rupee bond 12.24%: research/market-inputs.json (Cbonds, 13 Oct 2026)",
+   "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Beta: web-search extract of Damodaran's sector betas (January 2026), as used for SAMP, HNB and NTB"
+  ],
+  "note": "Cost of equity = 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%; bear +1.5, bull −1.5 points. No WACC: a bank's deposits are its raw material, so it is valued on equity (P/B, P/E, dividends, residual income)."
+ },
+ "management": {
+  "asOf": "2026-12-17",
+  "source": "Annual Report 2025: Chairman's message (pp. 40–43), Managing Director/CEO's review (pp. 50–54), strategic commitments (p. 68), commitments note (p. 307); progress from the interim to 30 Sep 2026 (PDF pp. 2–3, 13). Page numbers are the printed ones.",
+  "takeaway": "Management is moving the bank from corporate lending to retail and SME customers and spending on property, branches and systems; lending growth has slowed to 6% this year and costs are rising faster than income, so the promised lift in profitability hasn't come yet.",
+  "said": [
+   {
+    "text": "Best year since starting in 2011: pre-tax profit up 47% to Rs 4.1bn, profit up 40% to Rs 2.5bn, ROE 10.4%",
+    "ref": "pp. 41, 52"
+   },
+   {
+    "text": "Financing grew 36% in 2025: retail +43% to Rs 43.7bn, SME +46% to Rs 58bn, corporate +17% to Rs 57.5bn",
+    "ref": "p. 52"
+   },
+   {
+    "text": "A Rs 640mn impairment write-back helped; net Stage 3 1.2% with 56.1% coverage",
+    "ref": "p. 52"
+   },
+   {
+    "text": "Cost-to-income improved to 51.8% from 53.0%",
+    "ref": "p. 52"
+   },
+   {
+    "text": "Record dividend of more than Rs 700mn (Rs 1.30 a share), the eighth year in a row",
+    "ref": "pp. 41–42"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Reorient the loan book towards retail and SME customers, away from the corporate concentration built up in 2020–2024",
+    "ref": "p. 41"
+   },
+   {
+    "text": "Medium term: raise profitability in line with the industry; long term: grow financing and deposits faster than the industry to gain market share",
+    "ref": "p. 68"
+   },
+   {
+    "text": "Reach more of the island through self-banking centres rather than branches, especially in under-served areas",
+    "ref": "pp. 42, 52"
+   },
+   {
+    "text": "More digital banking and automation; ISO 20000 and ISO 27035 certification under way",
+    "ref": "pp. 42, 53"
+   },
+   {
+    "text": "Cautious 2026: guard the balance sheet and grow with discipline given Middle East tensions and possible rate rises",
+    "ref": "p. 54"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Moved to a new corporate office at 353 Galle Road, Colombo 3",
+    "amount": null,
+    "ref": "pp. 53, 94"
+   },
+   {
+    "text": "Seven self-banking centres opened in 2025 (41 in all)",
+    "amount": null,
+    "ref": "p. 52"
+   },
+   {
+    "text": "Core systems and card platform (Visa primary membership, Visa Cloud Connect), the Amana Bank Connect app",
+    "amount": null,
+    "ref": "pp. 52–53"
+   },
+   {
+    "text": "Employee share options, tranche 3, at Rs 22.70 a share",
+    "amount": "2,783,950 options (June 2025)",
+    "ref": "p. 338"
+   },
+   {
+    "text": "Property and equipment bought in nine months of 2026 (not explained in the interim)",
+    "amount": "Rs 3.04bn (9M 2026)",
+    "ref": "Interim to 30 Sep 2026, PDF p. 8"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Shift lending to retail and SME customers",
+    "result": "Consumer banking assets Rs 49.3bn at September 2026 against Rs 33.8bn a year earlier; business banking Rs 111.2bn against Rs 100.3bn",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, PDF p. 14"
+   },
+   {
+    "promise": "Improve profitability in line with the industry",
+    "result": "ROE 8.6% annualised for 9M 2026, against 10.4% in 2025 and an industry 16.6% (2025)",
+    "status": "missed",
+    "ref": "Interim to 30 Sep 2026, PDF p. 13; Annual Report 2025, p. 51"
+   },
+   {
+    "promise": "Keep improving efficiency (cost-to-income 51.8% in 2025)",
+    "result": "52.4% for 9M 2026; costs +16% against income +11%",
+    "status": "missed",
+    "ref": "Interim to 30 Sep 2026, PDF pp. 4, 13"
+   },
+   {
+    "promise": "Grow financing and deposits faster than the industry",
+    "result": "Net financing +6% and deposits +4% in nine months, after +36% and +11% in 2025; industry figures for 2026 not in the reports",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, PDF p. 6"
+   },
+   {
+    "promise": "Keep asset quality among the best in the industry",
+    "result": "Net Stage 3 1.3% (1.2% at end-2025), gross 3.0% (2.8%)",
+    "status": "on-track",
+    "ref": "Interim to 30 Sep 2026, PDF p. 13"
+   },
+   {
+    "promise": "Keep the dividend record (eight years in a row)",
+    "result": "No 2026 dividend declared by 30 September; the 2025 one was declared in late September",
+    "status": "too-early",
+    "ref": "Interim to 30 Sep 2026, PDF p. 8"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-06-30",
+  "source": "Interim to 30 Sep 2026: twenty largest shareholders, public holding and directors' holdings (PDF p. 16), against the interim to 30 Jun 2026 (PDF p. 16). One share class.",
+  "takeaway": "The Islamic Development Bank group (IB Growth Fund 24.90% and IsDB 3.33%) is the principal shareholder, and Senthilverl Holdings holds 19.75% through accounts at Sampath Bank and Cargills Bank. The September quarter was quiet: E.W. Balasuriya sold about 0.48mn shares; since end-2025 it has sold 3.7mn and the Osman Kassim account 1.35mn.",
+  "groups": [
+   {
+    "name": "Islamic Development Bank group",
+    "pct": 28.23
+   },
+   {
+    "name": "Senthilverl Holdings (via Sampath and Cargills Bank accounts)",
+    "pct": 19.75
+   },
+   {
+    "name": "Other top-20 holders",
+    "pct": 34.45
+   },
+   {
+    "name": "Other shareholders",
+    "pct": 17.57
+   }
+  ],
+  "publicFloat": 44.66,
+  "publicHolders": 10365,
+  "publicHoldersPrev": 10269,
+  "directors": [
+   {
+    "name": "Mr. Mohamed Azmeer (Managing Director/CEO)",
+    "shares": 300000
+   },
+   {
+    "name": "Mr. Ali Asghar Akbarally (Chairman) and the other nine directors listed",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "IB Growth Fund (Labuan) LLP",
+    "shares": 137277245,
+    "pct": 24.9,
+    "change": 0,
+    "note": "Part of the Islamic Development Bank Group"
+   },
+   {
+    "name": "Sampath Bank PLC / Senthilverl Holdings (Pvt) Ltd",
+    "shares": 79802630,
+    "pct": 14.48,
+    "change": 0,
+    "note": "Up from 60.9mn at end-2024"
+   },
+   {
+    "name": "Cargills Bank Limited / Senthilverl Holdings (Pvt) Ltd",
+    "shares": 29022673,
+    "pct": 5.27,
+    "change": 0
+   },
+   {
+    "name": "Mr. O. Kassim / Mrs. K. Kassim / Mr. A.O. Kassim",
+    "shares": 23039824,
+    "pct": 4.18,
+    "change": 0,
+    "note": "Same joint account as 'Mr. Osman Kassim / Mrs. Khairunnissa Kassim / Mr. Abdullah O Kassim' in June; 24.39mn at end-2025"
+   },
+   {
+    "name": "Bank Islam Malaysia Berhad",
+    "shares": 20949916,
+    "pct": 3.8,
+    "change": 0
+   },
+   {
+    "name": "AB Bank PLC",
+    "shares": 20949916,
+    "pct": 3.8,
+    "change": 0
+   },
+   {
+    "name": "Quick Tea Pvt Ltd",
+    "shares": 20476459,
+    "pct": 3.71,
+    "change": 0
+   },
+   {
+    "name": "Islamic Development Bank",
+    "shares": 18339298,
+    "pct": 3.33,
+    "change": 0
+   },
+   {
+    "name": "Akbar Brothers Pvt Ltd",
+    "shares": 18302459,
+    "pct": 3.32,
+    "change": 0
+   },
+   {
+    "name": "Domon Ltd",
+    "shares": 11573996,
+    "pct": 2.1,
+    "change": 0
+   },
+   {
+    "name": "Mr. Feroz Omar",
+    "shares": 9684895,
+    "pct": 1.76,
+    "change": 0
+   },
+   {
+    "name": "E.W. Balasuriya & Co. (Pvt) Ltd Acc No 01",
+    "shares": 9348553,
+    "pct": 1.7,
+    "change": -481242,
+    "note": "13.0mn at end-2025"
+   },
+   {
+    "name": "P M Mohamedali & Co",
+    "shares": 8753665,
+    "pct": 1.59,
+    "change": 0
+   },
+   {
+    "name": "Mrs. Shahida Hamid",
+    "shares": 8238697,
+    "pct": 1.49,
+    "change": 0
+   },
+   {
+    "name": "Mrs. Tarab Iqbal Ismail",
+    "shares": 8238697,
+    "pct": 1.49,
+    "change": 0
+   },
+   {
+    "name": "Millennium Capital Investments Pte Ltd",
+    "shares": 8138133,
+    "pct": 1.48,
+    "change": 0
+   },
+   {
+    "name": "Mr. Hanif Yusoof",
+    "shares": 6547749,
+    "pct": 1.19,
+    "change": -77
+   },
+   {
+    "name": "Mr. Shafik Kassim",
+    "shares": 6445236,
+    "pct": 1.17,
+    "change": 0
+   },
+   {
+    "name": "Mr. Sattar Kassim / Mrs. S. S. Kassim",
+    "shares": 4688975,
+    "pct": 0.85,
+    "change": 0
+   },
+   {
+    "name": "Mr. Farook Kassim",
+    "shares": 4546000,
+    "pct": 0.82,
+    "change": 0,
+    "note": "New to the top 20 in June 2026, when Mrs. Farhat Farook Kassim (7.16mn in March) dropped out"
+   }
+  ],
+  "gone": []
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the 2025 annual report and the 2026 interim reports. The interim figures are unaudited, and the price is from 2026-12-17 (CSE closing price), so check it before ordering. This is analysis, not personal financial advice."
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 16.9,
+   "base": 15.4,
+   "bull": 13.9
+  },
+  "wacc": null,
+  "debtWeight": null,
+  "shares": 551.223,
+  "netDebt": null,
+  "pb": {
+   "book": 48.36,
+   "bear": {
+    "roe": 9,
+    "longRun": 5
+   },
+   "base": {
+    "roe": 11,
+    "longRun": 6
+   },
+   "bull": {
+    "roe": 13,
+    "longRun": 7
+   },
+   "basis": {
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth",
+    "book": "periods: 9M 2026.navPerShare"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": 3.8,
+    "pe": 3.9
+   },
+   "base": {
+    "eps": 4.4,
+    "pe": 5.0
+   },
+   "bull": {
+    "eps": 5.0,
+    "pe": 6.5
+   },
+   "basis": {
+    "eps": "valuationInputs: 2027 EPS × P/E",
+    "pe": "valuationInputs: 2027 EPS × P/E"
+   }
+  },
+  "ddm": {
+   "years": 5,
+   "bear": {
+    "dividend": 1.2,
+    "growth": 4,
+    "longRun": 5,
+    "eps": 3.8,
+    "roe": 9
+   },
+   "base": {
+    "dividend": 1.35,
+    "growth": 7,
+    "longRun": 6,
+    "eps": 4.4,
+    "roe": 11
+   },
+   "bull": {
+    "dividend": 1.5,
+    "growth": 9,
+    "longRun": 7,
+    "eps": 5.0,
+    "roe": 13
+   },
+   "basis": {
+    "dividend": "valuationInputs: Dividends",
+    "growth": "valuationInputs: Growth check",
+    "eps": "valuationInputs: 2027 EPS × P/E",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "ri": {
+   "years": 10,
+   "book": 48.36,
+   "payout": 29,
+   "roeStart": 9.866,
+   "bear": {
+    "roe": 9,
+    "longRun": 5
+   },
+   "base": {
+    "roe": 11,
+    "longRun": 6
+   },
+   "bull": {
+    "roe": 13,
+    "longRun": 7
+   },
+   "basis": {
+    "payout": "valuationInputs: Dividends",
+    "roe": "valuationInputs: ROE path (residual income)",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "derive": {
+   "pb.book": "latest.navPerShare",
+   "ri.book": "latest.navPerShare",
+   "ri.roeStart": "ttm.roe",
+   "shares": "latest.sharesOutstanding"
+  }
+ },
+ "fullText": "Summary: Amana Bank (ABL.N0000) is a small Islamic (non-interest) bank, 28% owned by the Islamic Development Bank group and 20% by Senthilverl Holdings, moving its lending from large companies to retail customers and small businesses. Business is growing but profit has stalled: in the nine months to September 2026 net financing income rose 11%, but costs rose 16% and impairment became a Rs 279mn charge after a Rs 112mn write-back a year earlier, so profit rose only 3% to Rs 1.66bn (EPS Rs 3.01), and the September quarter alone fell 24%. Return on equity is about 10%, well below the 15% test and the 15.4% cost of equity. I value it at about Rs 22.60 a share (Rs 17.30 before); buy price Rs 19.20, strong buy Rs 17.00. At Rs 23.00 the share is about fairly priced.\n\nWhy the value went up\nThis is a full redo from the same four reports. The business figures are almost the same as in November; what changed is the method. The first analysis used a hand-set cost of equity of 19% (21% / 17.5% bear / bull). This redo uses the site's formula for every company: risk-free 8.24% plus beta 0.70 times a 10.28% equity premium, which gives 15.4% (16.9% / 13.9%). At a lower required return, an ROE of about 10% is worth more, so every method rises: justified P/B Rs 18.6 → 25.7 (base), residual income 14.1 → 21.9, dividends 11.1 → 19.5. The P/E method falls (24.6 → 22.0) because the 2027 EPS and P/E are now checked against the run-rate and the justified P/E. Every method is now worked by scripts/valuation.py, and the record holds only printed report figures.\n\nPrice and key figures\nPrice: Rs 23.00 (CSE close, 17 December 2026), down from Rs 26.00 on 30 September. 2026 range to September Rs 25.60–33.20; 2025 Rs 21.70–33.20.\nNAV per share Rs 48.36 (0.48x). Trailing EPS Rs 4.59 (P/E 5.0x), but that includes Q4 2025's write-back; about Rs 4.0 is the normal level for 2026 (5.7x). Dividend Rs 1.30 for 2025 (5.7% yield, 29% payout).\n\nNine months to 30 September 2026 (unaudited)\n- Financing income Rs 13.81bn (+11%); net financing income Rs 6.74bn (+11%); financing margin 4.3%.\n- Net fees Rs 1.07bn (+8%); trading income Rs 424mn (+42%); total operating income Rs 8.24bn (+11%).\n- Impairment: Rs 279mn charge (Rs 112mn write-back a year earlier); Q3 alone Rs 119mn charge against a Rs 256mn write-back.\n- Operating costs Rs 4.32bn (+16%): staff +10%, other costs +18%, depreciation +41% (+56% in Q3). Cost to income 52.4% (51.8% for 2025).\n- VAT on financial services and SSCL Rs 892mn; pre-tax profit Rs 2.75bn (flat); tax Rs 1.09bn; profit Rs 1.66bn (+3%). Q3 profit Rs 536mn (−24%), EPS Rs 0.97 against Rs 1.28.\n- Balance sheet: net financing Rs 160.4bn (+6% since December; gross Rs 166.3bn), deposits Rs 179.7bn (+4%), CASA 43%, total assets Rs 213.7bn, equity Rs 26.65bn.\n- Property and equipment bought: Rs 3.04bn (Rs 2.99bn in the June quarter), plus Rs 0.78bn of software. Property, plant, equipment and right-of-use assets rose to Rs 6.0bn from Rs 3.3bn. The interim doesn't say what was bought. It adds about Rs 0.1bn a year of depreciation and shows in the cost growth.\n- Capital: CET1 and Tier 1 12.2% (minimums 7% and 8.5%), total capital 13.6% (minimum 12.5%), leverage 9.7%. All down from end-2025 (13.0% / 14.7% / 10.4%). Liquidity coverage 298% (rupee) and 157% (all currency).\n- Asset quality: gross Stage 3 3.0% (2.8%), net 1.3% (1.2%), coverage 57.6%.\n\nTrack record\nProfit: Rs 0.82bn (2021), 0.79bn (2022), 1.39bn (2023), 1.77bn (2024), 2.48bn (2025); twelve months to September 2026 Rs 2.53bn. EPS Rs 2.52 (2023), 3.22 (2024), 4.50 (2025); earlier years are on the old share count from before the 2023 rights issue. ROE 8.0% (2024), 10.4% (2025), 9.9% for the twelve months to September 2026 (code-worked). 2025 was lifted by a Rs 640mn impairment write-back (2024: Rs 290mn charge; 2023: Rs 2.12bn charge). Dividend Rs 1.20 (2023), 1.20 (2024), 1.30 (2025).\n\nBusiness tests (3 of 4: good, category 2, watch list, unchanged)\n- Return on equity of 15% or more: fail. About 10%. Equity is 12.5% of assets, a lot for a bank, and that keeps ROE down.\n- Capital comfortably above the minimum: pass, but thin. CET1 12.2% against 7%, leverage 9.7% against 3%. Total capital 13.6% is only 1.1 points above its 12.5% minimum, down from 17.6% at end-2024, because lending grew 36% in 2025. This is the test most at risk.\n- Steady profit: pass. Profit in every year of the ten-year summary.\n- Profit into cash and dividends: pass. A dividend every year since 2018.\nHealth checks (Piotroski, Altman, Beneish) are not used for banks.\n\nRequired return\nBeta 0.70 (provisional): Damodaran's bank sector beta; local 5-year betas couldn't be checked from this run. Cost of equity 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%; bear 16.9%, bull 13.9%. No WACC or cash-flow DCF for a bank.\n\nValuation (Rs per share: bear / base / bull → weighted 30/50/20)\n- Justified price to book: 16.26 / 25.72 / 42.05 → 26.15. (ROE − g) ÷ (cost of equity − g) × book Rs 48.36, with long-run ROE 9% / 11% / 13% and growth 5% / 6% / 7%.\n- P/E: 14.82 / 22.00 / 32.50 → 21.95. 2027 EPS Rs 3.80 / 4.40 / 5.00 × 3.9 / 5.0 / 6.5. Base EPS is 4% below the Rs 4.59 run-rate; bear is 17% below because the run-rate includes the Q4 2025 write-back and Q3 2026 fell 24%. P/Es are at or below the justified 3.9x / 5.1x / 7.1x.\n- Dividend model: 12.10 / 19.50 / 32.39 → 19.86. Next dividend Rs 1.20 / 1.35 / 1.50, growing 4% / 7% / 9% for five years, then 5% / 6% / 7% with payout 1 − growth ÷ ROE.\n- Residual income: 14.31 / 21.92 / 36.37 → 22.53. ROE from 9.9% to 9% / 11% / 13% over ten years, 29% payout, then the excess return grows at 5% / 6% / 7%.\nScenario averages: bear Rs 14.37, base Rs 22.29, bull Rs 35.83. Fair value Rs 22.62; buy (−15%) Rs 19.23; strong buy (−25%) Rs 16.97.\nGrowth check: assumed 4% / 7% / 9% against 7.4% supported (71% of 2025 profit kept × 10.4% ROE); all within 2 points. Long-run growth stays below the 12.24% bond yield.\nRatio ranges: beta, cost of equity, long-run growth and the base EPS are all inside the ranges in docs/ratio-ranges.md. The bear EPS is 17% below the run-rate, for the reason given above.\n\nSensitivity (residual income, base): at a 15.4% cost of equity a long-run ROE of 9% / 11% / 13% gives Rs 15.33 / 21.92 / 29.36. The Rs 23.00 price needs about 11.3%, a little above anything the bank has earned.\n\nManagement and plans\nThe 2025 annual report promised a move from corporate lending to retail and SME customers, more self-banking centres and digital channels, and profitability \"in line with the industry\". Retail and SME lending is growing (consumer banking assets Rs 49.3bn against Rs 33.8bn a year earlier). Profitability hasn't followed: ROE 8.6% annualised against 16.6% for the industry in 2025, and cost to income worse at 52.4%. Management sounded cautious about 2026 (Middle East tensions, possible rate rises).\n\nShareholders\nThe IsDB group holds 28.2% (IB Growth Fund 24.90%, IsDB 3.33%). Senthilverl Holdings holds 19.75% through accounts at Sampath Bank (14.48%, up from 11.05% at end-2024) and Cargills Bank (5.27%). Public holding 44.66%, 10,365 public holders. The September quarter was quiet; E.W. Balasuriya sold 0.48mn shares (3.7mn since end-2025) and the Osman Kassim account has sold 1.35mn since end-2025. The MD/CEO holds 300,000 shares; no other director holds any.\n\nBuy plan (500 shares)\n200 at up to Rs 19.20, 150 at up to Rs 18.00, 150 at up to Rs 17.00: average about Rs 18.18, about Rs 9,090 in total. That needs a 16–26% fall from Rs 23.00. The share hasn't been that low in the periods the reports cover (2025 low Rs 21.70), but it has fallen from Rs 26.00 since September, so the first tier is possible if the December quarter disappoints.\n\nWhat would change my view\nHigher: ROE above 12% without write-backs; Q4 profit growing again; a 2026 dividend above Rs 1.30; new Tier 2 capital; lower interest rates.\nLower: total capital falling towards 12.5% (slower growth, a smaller dividend or a rights issue); costs growing faster than income; the 2025 lending surge turning into bad loans (gross Stage 3 already 3.0%); no 2026 dividend; higher bank taxes.\n\nWhat's uncertain\n- No 2026 dividend had been declared by 30 September, and none was found by a web search on 17 December; the CSE site couldn't be reached from this run.\n- What the Rs 3.0bn of property bought in the June 2026 quarter was isn't stated in the interim.\n- The beta is provisional (sector figure only).\n- ROE for 2021–2023 and the 2023 year-end price aren't printed in the reports read, so the history charts start in 2024."
 }
