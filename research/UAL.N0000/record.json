@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "UAL.N0000",
   "localFolder": null,
-  "updated": "2026-11-13",
+  "updated": "2026-12-17",
   "reportsRead": [
     {
       "file": "reports/UAL.N0000/2026-03-06_annual_Annual-Report-as-at-31st-December-2025.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-13",
-      "note": "Key figures (pp. 76–77), MD&A (pp. 82–83), actuary's report (p. 246), EPS and dividend notes (pp. 303–304), Decade at a Glance (pp. 352–354). Page numbers are the printed page numbers."
+      "readOn": "2026-12-17",
+      "note": "Re-read in full for /redo full on 17 Dec 2026 (first read 13 Nov 2026): Chairperson's message (pp. 44–47), CEO's review (pp. 48–50), financial highlights (p. 76), primary statements (pp. 253–259), segment note (p. 271), tax, EPS and dividend notes (pp. 301–304), intangibles (p. 310), Decade at a Glance (pp. 352–353). Page numbers are the printed ones (PDF page = printed + 2)."
     },
     {
       "file": "reports/UAL.N0000/2026-05-11_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-31st-Marc.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-03-31",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Headline figures and share information only."
+      "readOn": "2026-12-17",
+      "note": "Read in full on 17 Dec 2026 (headline figures only on 13 Nov). Printed page numbers (equal to PDF pages)."
     },
     {
       "file": "reports/UAL.N0000/2026-08-14_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -31,8 +31,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Headline figures and share information only."
+      "readOn": "2026-12-17",
+      "note": "Read in full on 17 Dec 2026 (headline figures only on 13 Nov). Printed page numbers (equal to PDF pages)."
     },
     {
       "file": "reports/UAL.N0000/2026-11-03_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -41,8 +41,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-13",
-      "note": "Read in full. Page numbers are the printed page numbers."
+      "readOn": "2026-12-17",
+      "note": "Read in full on 13 Nov and again on 17 Dec 2026. Printed page numbers (equal to PDF pages)."
     }
   ],
   "periods": [
@@ -54,57 +54,81 @@
       "audited": true,
       "figures": {
         "grossWrittenPremium": {
-          "value": 15.406,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 15406.161,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         },
-        "lifeSurplusTransfer": {
-          "value": 1.6,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+        "netWrittenPremium": {
+          "value": 14680.352,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "surplusTransfer": {
+          "value": 1600,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Surplus from life insurance fund"
         },
         "netProfit": {
-          "value": 2.054,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 2053.585,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "totalEquity": {
+          "value": 15455.093,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "totalAssets": {
+          "value": 70761.636,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "insuranceLiabilityLife": {
+          "value": 48918.147,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Insurance contract liabilities – Life"
         },
         "eps": {
           "value": 3.48,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "navPerShare": {
-          "value": 26.23,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "roe": {
-          "value": 13.44,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Return on net assets"
-        },
-        "peYearEnd": {
-          "value": 8.44,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "totalEquity": {
-          "value": 15.455,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "sharesOutstanding": {
-          "value": 58.929,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Shares rose tenfold in 2022; the decade table restates EPS but not 2021 NAV, price or DPS"
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         },
         "dividendPerShare": {
           "value": 22.0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Before the 2022 tenfold increase in shares"
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Per share before the share subdivision (the summary shows 58,929 thousand shares for 2021 and 589,286 thousand from 2022)"
+        },
+        "navPerShare": {
+          "value": 26.23,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "priceYearEnd": {
+          "value": 294.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Before the subdivision"
+        },
+        "roe": {
+          "value": 13.44,
+          "unit": "%",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's 'Return on Net Assets' (kept for reference)"
+        },
+        "peYearEnd": {
+          "value": 8.44,
+          "unit": "x",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's figure"
+        },
+        "sharesOutstanding": {
+          "value": 58.929,
+          "unit": "mn shares",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Before the subdivision; 589.286mn from 2022"
         }
       }
     },
@@ -116,56 +140,79 @@
       "audited": true,
       "figures": {
         "grossWrittenPremium": {
-          "value": 16.675,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 16675.053,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         },
-        "lifeSurplusTransfer": {
-          "value": 2.3,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+        "netWrittenPremium": {
+          "value": 15787.507,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "surplusTransfer": {
+          "value": 2300,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Surplus from life insurance fund"
         },
         "netProfit": {
-          "value": 2.747,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 2747.104,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "totalEquity": {
+          "value": 14213.789,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "totalAssets": {
+          "value": 75969.007,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "insuranceLiabilityLife": {
+          "value": 55430.893,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Insurance contract liabilities – Life"
         },
         "eps": {
           "value": 4.66,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "navPerShare": {
-          "value": 24.12,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "roe": {
-          "value": 18.52,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Return on net assets"
-        },
-        "peYearEnd": {
-          "value": 5.98,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "totalEquity": {
-          "value": 14.214,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "sharesOutstanding": {
-          "value": 589.286,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         },
         "dividendPerShare": {
           "value": 0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Shown as '-' (none)"
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Printed as '-': no dividend for 2022"
+        },
+        "navPerShare": {
+          "value": 24.12,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "priceYearEnd": {
+          "value": 27.9,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "roe": {
+          "value": 18.52,
+          "unit": "%",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's 'Return on Net Assets' (kept for reference)"
+        },
+        "peYearEnd": {
+          "value": 5.98,
+          "unit": "x",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's figure"
+        },
+        "sharesOutstanding": {
+          "value": 589.286,
+          "unit": "mn shares",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         }
       }
     },
@@ -177,55 +224,93 @@
       "audited": true,
       "figures": {
         "grossWrittenPremium": {
-          "value": 18.867,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 18866.985,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         },
-        "lifeSurplusTransfer": {
-          "value": 2.8,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+        "netWrittenPremium": {
+          "value": 17834.395,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "surplusTransfer": {
+          "value": 2800,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Surplus from life insurance fund"
         },
         "netProfit": {
-          "value": 3.758,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 3758.365,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "totalEquity": {
+          "value": 24161.071,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "totalAssets": {
+          "value": 95669.661,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "insuranceLiabilityLife": {
+          "value": 65043.384,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Insurance contract liabilities – Life"
         },
         "eps": {
           "value": 6.38,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "navPerShare": {
-          "value": 41.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "roe": {
-          "value": 19.59,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Return on net assets"
-        },
-        "peYearEnd": {
-          "value": 6.3,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "totalEquity": {
-          "value": 24.161,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "sharesOutstanding": {
-          "value": 589.286,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         },
         "dividendPerShare": {
           "value": 8.75,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "navPerShare": {
+          "value": 41.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "priceYearEnd": {
+          "value": 40.2,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "roe": {
+          "value": 19.59,
+          "unit": "%",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's 'Return on Net Assets' (kept for reference)"
+        },
+        "peYearEnd": {
+          "value": 6.3,
+          "unit": "x",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's figure"
+        },
+        "sharesOutstanding": {
+          "value": 589.286,
+          "unit": "mn shares",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "car": {
+          "value": 291,
+          "unit": "%",
+          "source": "Annual Report 2025, Financial Highlights, p. 76"
+        },
+        "annualisedNewBusinessPremium": {
+          "value": 7560,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 76"
+        },
+        "lifeFund": {
+          "value": 64130,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 76"
         }
       }
     },
@@ -237,57 +322,269 @@
       "audited": true,
       "figures": {
         "grossWrittenPremium": {
-          "value": 21.647,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 21646.969,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
-        "lifeSurplusTransfer": {
-          "value": 3.0,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+        "premiumCeded": {
+          "value": -1491.725,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "netWrittenPremium": {
+          "value": 20155.244,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "investmentIncome": {
+          "value": 11756.691,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Net investment income"
+        },
+        "realisedGains": {
+          "value": 862.097,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "fairValueGains": {
+          "value": 1999.211,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "otherIncome": {
+          "value": 45.22,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "totalOtherRevenue": {
+          "value": 14663.219,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "netBenefitsAndClaims": {
+          "value": -6692.988,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Net insurance benefits and claims paid"
+        },
+        "changeInLifeFund": {
+          "value": -13637.246,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Change in insurance contract liabilities"
+        },
+        "acquisitionCost": {
+          "value": -4000.274,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "operatingExpenses": {
+          "value": -4910.477,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Other operating, administrative and selling expenses"
+        },
+        "depreciationAmortisation": {
+          "value": 661.573,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "operatingProfit": {
+          "value": 4890.963,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Profit from operations"
+        },
+        "associateProfit": {
+          "value": 337.223,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Share of results of Fairfirst Insurance, net of tax"
+        },
+        "profitBeforeTax": {
+          "value": 5228.186,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "incomeTax": {
+          "value": 1486.968,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
         "netProfit": {
-          "value": 3.741,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "value": 3741.218,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
         "eps": {
           "value": 6.35,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "source": "Annual Report 2025, p. 253"
+        },
+        "surplusTransfer": {
+          "value": 3000,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 271",
+          "note": "Surplus distributed to shareholders (segment note 6.2)"
+        },
+        "shareholderInvestmentIncomeNet": {
+          "value": 1956.561,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 303",
+          "note": "Investment income of the shareholder fund, net of expenses (tax computation 22.7)"
+        },
+        "intangibleAssets": {
+          "value": 784.599,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "investmentInAssociate": {
+          "value": 2419.176,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "financialInvestments": {
+          "value": 95567.444,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "totalAssets": {
+          "value": 109459.341,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "statedCapital": {
+          "value": 1000,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "retainedEarnings": {
+          "value": 12398.147,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "availableForSaleReserve": {
+          "value": 4255.977,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "totalEquity": {
+          "value": 23667.991,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "insuranceLiabilityLife": {
+          "value": 78399.507,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "leaseLiabilities": {
+          "value": 606.916,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "bankOverdraft": {
+          "value": 134.529,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "cash": {
+          "value": 1614.403,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255",
+          "note": "Cash in hand and at bank"
         },
         "navPerShare": {
           "value": 40.16,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "source": "Annual Report 2025, p. 255"
         },
-        "roe": {
-          "value": 15.64,
+        "shareholderFundEquity": {
+          "value": 18292.814,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 271",
+          "note": "Segment equity and reserves, shareholder fund"
+        },
+        "car": {
+          "value": 264,
           "unit": "%",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Return on net assets"
+          "source": "Annual Report 2025, p. 76",
+          "note": "Capital adequacy ratio; minimum 120%"
         },
-        "peYearEnd": {
-          "value": 9.75,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+        "lifeFund": {
+          "value": 77514,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 76"
         },
-        "totalEquity": {
-          "value": 23.668,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
-        },
-        "sharesOutstanding": {
-          "value": 589.286,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+        "annualisedNewBusinessPremium": {
+          "value": 8015,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 76"
         },
         "dividendPerShare": {
           "value": 5.0,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "source": "Annual Report 2025, p. 304",
+          "note": "First and final for 2024 (note 24.1)"
+        },
+        "dividendsPaid": {
+          "value": 5156.25,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Paid in 2024 (for 2023, Rs 8.75)"
+        },
+        "operatingCashFlow": {
+          "value": 13661.592,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Net cash flow from operating activities"
+        },
+        "interestPaid": {
+          "value": 53.838,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 131.804,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258"
+        },
+        "purchaseIntangibles": {
+          "value": 54.56,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258"
+        },
+        "leasePrincipal": {
+          "value": 150.689,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Settlement of lease liabilities"
+        },
+        "sharesOutstanding": {
+          "value": 589.286,
+          "unit": "mn shares",
+          "source": "Annual Report 2025, p. 304"
+        },
+        "priceYearEnd": {
+          "value": 61.9,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "roe": {
+          "value": 15.64,
+          "unit": "%",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's 'Return on Net Assets'"
+        },
+        "peYearEnd": {
+          "value": 9.75,
+          "unit": "x",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
         }
-      }
+      },
+      "note": "Comparative column of the 2025 annual report"
     },
     {
       "period": "FY 2025",
@@ -297,96 +594,416 @@
       "audited": true,
       "figures": {
         "grossWrittenPremium": {
-          "value": 25.75,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76",
-          "note": "Up 19%"
+          "value": 25749.667,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "premiumCeded": {
+          "value": -1697.889,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
         "netWrittenPremium": {
-          "value": 24.052,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76"
+          "value": 24051.778,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
-        "annualisedNewBusinessPremium": {
-          "value": 10.082,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76",
-          "note": "Up 26%"
+        "investmentIncome": {
+          "value": 12350.908,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Net investment income"
         },
-        "lifeSurplusTransfer": {
-          "value": 3.4,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76"
+        "realisedGains": {
+          "value": 1307.593,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "fairValueGains": {
+          "value": 1998.775,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "otherIncome": {
+          "value": 52.635,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "gainOnSaleOfAssociate": {
+          "value": 43.919,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Gain from sale of Fairfirst Insurance"
+        },
+        "totalOtherRevenue": {
+          "value": 15753.83,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "netBenefitsAndClaims": {
+          "value": -7848.3,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Net insurance benefits and claims paid"
+        },
+        "changeInLifeFund": {
+          "value": -15483.115,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Change in insurance contract liabilities"
+        },
+        "acquisitionCost": {
+          "value": -4906.249,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "operatingExpenses": {
+          "value": -5837.709,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Other operating, administrative and selling expenses"
+        },
+        "depreciationAmortisation": {
+          "value": 783.41,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "operatingProfit": {
+          "value": 4965.478,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Profit from operations"
+        },
+        "associateProfit": {
+          "value": 203.792,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253",
+          "note": "Share of results of Fairfirst Insurance to its sale in September 2025"
+        },
+        "profitBeforeTax": {
+          "value": 5169.27,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
+        },
+        "incomeTax": {
+          "value": 1799.356,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
         "netProfit": {
-          "value": 3.37,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76",
-          "note": "Down 10%: Fairfirst sold, capital-gains tax of Rs 0.31bn"
+          "value": 3369.914,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 253"
         },
         "eps": {
           "value": 5.72,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 303"
+          "source": "Annual Report 2025, p. 253"
         },
-        "dividendPerShare": {
-          "value": 5.0,
-          "unit": "Rs",
-          "source": "Annual Report 2025, p. 303–304",
-          "note": "Final, paid 2026"
+        "capitalGainsTax": {
+          "value": 311.509,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 302",
+          "note": "Capital gain tax on the Fairfirst sale, inside income tax (note 22.6)"
+        },
+        "surplusTransfer": {
+          "value": 3400,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 271",
+          "note": "Surplus distributed to shareholders (segment note 6.2; also p. 303)"
+        },
+        "shareholderInvestmentIncomeNet": {
+          "value": 1559.489,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 303",
+          "note": "Investment income of the shareholder fund, net of expenses (tax computation 22.7)"
+        },
+        "intangibleAssets": {
+          "value": 7274.896,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "contractualRelationshipsAcquired": {
+          "value": 6791.346,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 310",
+          "note": "Bancassurance access rights acquired in 2025 (note 26.1); three such agreements (note 26.2)"
+        },
+        "ppe": {
+          "value": 3383.567,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "investmentInAssociate": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255",
+          "note": "Printed '-': Fairfirst stake sold"
+        },
+        "financialInvestments": {
+          "value": 108252.636,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "totalAssets": {
+          "value": 127248.926,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "statedCapital": {
+          "value": 1000,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "retainedEarnings": {
+          "value": 12823.282,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "availableForSaleReserve": {
+          "value": 3357.792,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "totalEquity": {
+          "value": 23372.593,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "insuranceLiabilityLife": {
+          "value": 93758.787,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "otherLiabilities": {
+          "value": 7712.135,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "leaseLiabilities": {
+          "value": 510.588,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "bankOverdraft": {
+          "value": 199.076,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255"
+        },
+        "cash": {
+          "value": 1698.143,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 255",
+          "note": "Cash in hand and at bank"
         },
         "navPerShare": {
           "value": 39.66,
           "unit": "Rs",
-          "source": "Annual Report 2025, p. 77"
+          "source": "Annual Report 2025, p. 255"
         },
-        "roe": {
-          "value": 14.3,
-          "unit": "%",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Return on net assets; 14% in the key-figures table, p. 77"
-        },
-        "peYearEnd": {
-          "value": 13.52,
-          "unit": "x",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Price Rs 77.30"
-        },
-        "totalEquity": {
-          "value": 23.373,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76"
+        "shareholderFundEquity": {
+          "value": 18347.451,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 271",
+          "note": "Segment equity and reserves, shareholder fund"
         },
         "car": {
           "value": 215,
           "unit": "%",
-          "source": "Annual Report 2025, p. 246 (actuary's report)",
-          "note": "Minimum 120%; 264% in 2024"
+          "source": "Annual Report 2025, p. 76",
+          "note": "Capital adequacy ratio; minimum 120%"
+        },
+        "lifeFund": {
+          "value": 92807,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 76"
+        },
+        "annualisedNewBusinessPremium": {
+          "value": 10082,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 76"
+        },
+        "dividendPerShare": {
+          "value": 5.0,
+          "unit": "Rs",
+          "source": "Annual Report 2025, p. 304",
+          "note": "First and final for 2025, approved after the year end (note 24.1), paid March 2026"
+        },
+        "dividendsPaid": {
+          "value": 2946.125,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Paid in 2025 (for 2024)"
         },
         "operatingCashFlow": {
-          "value": 16.89,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 76",
-          "note": "Cash generated from operating activities (mostly policyholder money)"
+          "value": 15108.239,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Net cash flow from operating activities (cash generated before interest, tax and gratuity Rs 16,889.876mn)"
         },
-        "intangibleAssets": {
-          "value": 7.275,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)",
-          "note": "Mainly the exclusive Sampath Bank partnership (p. 83)"
+        "interestPaid": {
+          "value": 58.256,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 338.546,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258"
+        },
+        "purchaseIntangibles": {
+          "value": 5141.136,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Mostly the Sampath Bank bancassurance access fee"
+        },
+        "leasePrincipal": {
+          "value": 218.256,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258",
+          "note": "Settlement of lease liabilities"
+        },
+        "proceedsSaleOfAssociate": {
+          "value": 2638.08,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025, p. 258"
         },
         "sharesOutstanding": {
           "value": 589.286,
-          "unit": "mn",
-          "source": "Annual Report 2025, p. 354 (Decade at a Glance)"
+          "unit": "mn shares",
+          "source": "Annual Report 2025, p. 304"
         },
-        "lifeFundSurplusRetained": {
-          "value": 11.611,
-          "unit": "Rs bn",
-          "source": "Annual Report 2025, p. 246 (actuary's report)",
-          "note": "Surplus in conventional business before shareholder transfer"
+        "priceYearEnd": {
+          "value": 77.3,
+          "unit": "Rs",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "roe": {
+          "value": 14.33,
+          "unit": "%",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353",
+          "note": "Company's 'Return on Net Assets'"
+        },
+        "peYearEnd": {
+          "value": 13.52,
+          "unit": "x",
+          "source": "Annual Report 2025, Decade at a Glance, pp. 352–353"
+        },
+        "rdExpensed": {
+          "value": null,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025",
+          "note": "Not disclosed"
         }
       }
+    },
+    {
+      "period": "Q1 2025",
+      "periodEnd": "2025-03-31",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 5735.461,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "netWrittenPremium": {
+          "value": 5334.457,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "investmentIncome": {
+          "value": 2911.241,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "realisedGains": {
+          "value": 283.01,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "fairValueGains": {
+          "value": -282.215,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 619.203,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 704.215,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 187.723,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "netProfit": {
+          "value": 516.492,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "eps": {
+          "value": 0.88,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "totalEquity": {
+          "value": 20844.418,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 5",
+          "note": "Statement of changes in equity, 31 March 2025"
+        },
+        "operatingCashFlow": {
+          "value": 2976.908,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "interestPaid": {
+          "value": 14.431,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 47.396,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "purchaseIntangibles": {
+          "value": 5000.0,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "dividendsPaid": {
+          "value": 2493.011,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "priceLastTraded": {
+          "value": 54.9,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 16"
+        },
+        "priceHigh": {
+          "value": 68.9,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 16"
+        },
+        "priceLow": {
+          "value": 52.0,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 16"
+        }
+      },
+      "note": "Comparative column"
     },
     {
       "period": "Q1 2026",
@@ -396,34 +1013,249 @@
       "audited": false,
       "figures": {
         "grossWrittenPremium": {
-          "value": 6.677,
-          "unit": "Rs bn",
-          "source": "Interim Q1 2026",
-          "note": "Year to date"
+          "value": 6676.569,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "netWrittenPremium": {
+          "value": 6195.09,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "investmentIncome": {
+          "value": 3283.652,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "realisedGains": {
+          "value": -21.226,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "fairValueGains": {
+          "value": -876.191,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 382.331,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 382.331,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 115.925,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
         },
         "netProfit": {
-          "value": 0.266,
-          "unit": "Rs bn",
-          "source": "Interim Q1 2026",
-          "note": "Year to date; no life-fund surplus transferred yet (comes at year-end)"
+          "value": 266.406,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 2"
         },
         "eps": {
           "value": 0.45,
           "unit": "Rs",
-          "source": "Interim Q1 2026",
-          "note": "Year to date"
+          "source": "Interim Q1 2026, p. 2"
+        },
+        "totalEquity": {
+          "value": 20088.315,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 4"
+        },
+        "intangibleAssets": {
+          "value": 7243.183,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 4"
+        },
+        "cash": {
+          "value": 1559.721,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 4"
+        },
+        "leaseLiabilities": {
+          "value": 538.778,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 4"
+        },
+        "bankOverdraft": {
+          "value": 145.246,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 4"
+        },
+        "totalAssets": {
+          "value": 127239.757,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 4"
+        },
+        "shareholderFundEquity": {
+          "value": 15612.433,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 12"
         },
         "navPerShare": {
           "value": 34.09,
           "unit": "Rs",
-          "source": "Interim Q1 2026"
+          "source": "Interim Q1 2026, p. 16"
         },
-        "totalEquity": {
-          "value": 20.088,
-          "unit": "Rs bn",
-          "source": "Interim Q1 2026"
+        "operatingCashFlow": {
+          "value": 4045.076,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "interestPaid": {
+          "value": 14.623,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 84.453,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "purchaseIntangibles": {
+          "value": 49.406,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "dividendsPaid": {
+          "value": 2506.319,
+          "unit": "Rs mn",
+          "source": "Interim Q1 2026, p. 7"
+        },
+        "priceLastTraded": {
+          "value": 70.0,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 16"
+        },
+        "priceHigh": {
+          "value": 83.2,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 16"
+        },
+        "priceLow": {
+          "value": 60.0,
+          "unit": "Rs",
+          "source": "Interim Q1 2026, p. 16"
+        },
+        "publicFloatPct": {
+          "value": 10.0,
+          "unit": "%",
+          "source": "Interim Q1 2026, p. 18"
+        },
+        "publicHolders": {
+          "value": 3264,
+          "unit": "",
+          "source": "Interim Q1 2026, p. 18"
         }
       }
+    },
+    {
+      "period": "H1 2025",
+      "periodEnd": "2025-06-30",
+      "months": 6,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 11604.833,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "netWrittenPremium": {
+          "value": 10775.501,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "investmentIncome": {
+          "value": 5929.622,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "realisedGains": {
+          "value": 305.794,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "fairValueGains": {
+          "value": 633.301,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 907.565,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 1078.383,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 275.384,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "netProfit": {
+          "value": 802.999,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "eps": {
+          "value": 1.36,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "depreciationAmortisation": {
+          "value": 368.408,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "totalEquity": {
+          "value": 21202.142,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 7",
+          "note": "Statement of changes in equity, 30 June 2025"
+        },
+        "operatingCashFlow": {
+          "value": 6815.388,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "interestPaid": {
+          "value": 29.658,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 95.125,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "purchaseIntangibles": {
+          "value": 5099.816,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "dividendsPaid": {
+          "value": 2945.742,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "leasePrincipal": {
+          "value": 143.157,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        }
+      },
+      "note": "Comparative column"
     },
     {
       "period": "H1 2026",
@@ -433,34 +1265,411 @@
       "audited": false,
       "figures": {
         "grossWrittenPremium": {
-          "value": 13.39,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026",
-          "note": "Year to date"
+          "value": 13389.768,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "netWrittenPremium": {
+          "value": 12399.195,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "investmentIncome": {
+          "value": 6875.124,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "realisedGains": {
+          "value": -84.887,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "fairValueGains": {
+          "value": 458.148,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 723.879,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 723.879,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 219.64,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
         },
         "netProfit": {
-          "value": 0.504,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026",
-          "note": "Year to date; no life-fund surplus transferred yet (comes at year-end)"
+          "value": 504.239,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
         },
         "eps": {
           "value": 0.86,
           "unit": "Rs",
-          "source": "Interim Q2 2026",
-          "note": "Year to date"
+          "source": "Interim H1 2026, p. 2"
+        },
+        "depreciationAmortisation": {
+          "value": 319.735,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 2"
+        },
+        "totalEquity": {
+          "value": 19090.376,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 6"
+        },
+        "intangibleAssets": {
+          "value": 7197.471,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 6"
+        },
+        "cash": {
+          "value": 1491.663,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 6"
+        },
+        "leaseLiabilities": {
+          "value": 545.495,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 6"
+        },
+        "bankOverdraft": {
+          "value": 187.512,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 6"
+        },
+        "totalAssets": {
+          "value": 131523.135,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 6"
+        },
+        "shareholderFundEquity": {
+          "value": 15750.743,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 14"
         },
         "navPerShare": {
           "value": 32.4,
           "unit": "Rs",
-          "source": "Interim Q2 2026"
+          "source": "Interim H1 2026, p. 18"
         },
-        "totalEquity": {
-          "value": 19.09,
-          "unit": "Rs bn",
-          "source": "Interim Q2 2026"
+        "operatingCashFlow": {
+          "value": 8049.413,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "interestPaid": {
+          "value": 28.832,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 171.906,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "purchaseIntangibles": {
+          "value": 90.335,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "dividendsPaid": {
+          "value": 2946.175,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "leasePrincipal": {
+          "value": 111.485,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 9"
+        },
+        "publicFloatPct": {
+          "value": 10.0,
+          "unit": "%",
+          "source": "Interim H1 2026, p. 20"
+        },
+        "publicHolders": {
+          "value": 3286,
+          "unit": "",
+          "source": "Interim H1 2026, p. 20"
         }
       }
+    },
+    {
+      "period": "Q2 2025",
+      "periodEnd": "2025-06-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 5869.372,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "investmentIncome": {
+          "value": 3018.381,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "profitBeforeTax": {
+          "value": 374.168,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 87.661,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "netProfit": {
+          "value": 286.507,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "eps": {
+          "value": 0.49,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "priceLastTraded": {
+          "value": 64.0,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 18"
+        },
+        "priceHigh": {
+          "value": 67.5,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 18"
+        },
+        "priceLow": {
+          "value": 49.0,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 18"
+        }
+      },
+      "note": "Comparative column (quarter)"
+    },
+    {
+      "period": "Q2 2026",
+      "periodEnd": "2026-06-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 6713.199,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "investmentIncome": {
+          "value": 3591.472,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "fairValueGains": {
+          "value": 1334.339,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "profitBeforeTax": {
+          "value": 341.548,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 103.715,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "netProfit": {
+          "value": 237.833,
+          "unit": "Rs mn",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "eps": {
+          "value": 0.4,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 4"
+        },
+        "priceLastTraded": {
+          "value": 74.5,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 18"
+        },
+        "priceHigh": {
+          "value": 82.0,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 18"
+        },
+        "priceLow": {
+          "value": 69.0,
+          "unit": "Rs",
+          "source": "Interim H1 2026, p. 18"
+        }
+      },
+      "note": "Quarter"
+    },
+    {
+      "period": "9M 2025",
+      "periodEnd": "2025-09-30",
+      "months": 9,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 18462.228,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "premiumCeded": {
+          "value": -1261.626,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "netWrittenPremium": {
+          "value": 17200.602,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "investmentIncome": {
+          "value": 9056.123,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "realisedGains": {
+          "value": 1005.373,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "fairValueGains": {
+          "value": 1700.179,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "gainOnSaleOfAssociate": {
+          "value": 43.919,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "totalOtherRevenue": {
+          "value": 11828.733,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "netBenefitsAndClaims": {
+          "value": -5773.087,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "changeInLifeFund": {
+          "value": -13771.866,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "acquisitionCost": {
+          "value": -3610.628,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "operatingExpenses": {
+          "value": -4086.154,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "depreciationAmortisation": {
+          "value": 570.731,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 1249.418,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "associateProfit": {
+          "value": 203.792,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 1453.21,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 677.309,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "capitalGainsTax": {
+          "value": 312.521,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 15",
+          "note": "Capital gain tax on the Fairfirst sale (note 8)"
+        },
+        "netProfit": {
+          "value": 775.901,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "eps": {
+          "value": 1.32,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "shareholderFundRevenue": {
+          "value": 1212.418,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 14",
+          "note": "Total investment income and other revenue, shareholder fund"
+        },
+        "totalEquity": {
+          "value": 20689.319,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 7",
+          "note": "Statement of changes in equity, 30 September 2025"
+        },
+        "operatingCashFlow": {
+          "value": 10931.432,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "interestPaid": {
+          "value": 44.168,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 253.291,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "purchaseIntangibles": {
+          "value": 5109.071,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "dividendsPaid": {
+          "value": 2946.125,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "leasePrincipal": {
+          "value": 184.375,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        }
+      },
+      "note": "Comparative column"
     },
     {
       "period": "9M 2026",
@@ -470,138 +1679,476 @@
       "audited": false,
       "figures": {
         "grossWrittenPremium": {
-          "value": 20.827,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 2",
-          "note": "Year to date"
+          "value": 20827.13,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "premiumCeded": {
+          "value": -1494.732,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "netWrittenPremium": {
+          "value": 19332.398,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "investmentIncome": {
+          "value": 10539.766,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "realisedGains": {
+          "value": -60.523,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "fairValueGains": {
+          "value": -239.532,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "totalOtherRevenue": {
+          "value": 10256.736,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "netBenefitsAndClaims": {
+          "value": -6527.578,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "changeInLifeFund": {
+          "value": -13669.699,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "acquisitionCost": {
+          "value": -3443.739,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "operatingExpenses": {
+          "value": -4438.108,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "depreciationAmortisation": {
+          "value": 465.471,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "operatingProfit": {
+          "value": 1071.728,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "profitBeforeTax": {
+          "value": 1071.728,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "incomeTax": {
+          "value": 325.347,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
         },
         "netProfit": {
-          "value": 0.746,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 2",
-          "note": "Year to date; no life-fund surplus transferred yet (comes at year-end)"
+          "value": 746.381,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 2"
         },
         "eps": {
           "value": 1.27,
           "unit": "Rs",
-          "source": "Interim Q3 2026, p. 2",
-          "note": "Year to date"
+          "source": "Interim Q3 2026, p. 2"
+        },
+        "surplusTransfer": {
+          "value": 0,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 15",
+          "note": "Note 9: no surplus transferred from the life fund during the period"
+        },
+        "shareholderFundRevenue": {
+          "value": 1027.539,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 14",
+          "note": "Total investment income and other revenue, shareholder fund"
+        },
+        "intangibleAssets": {
+          "value": 7124.837,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "intangibleAssetsLifeFund": {
+          "value": 448.171,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 11",
+          "note": "Intangible assets held in the life insurance fund"
+        },
+        "ppe": {
+          "value": 3482.929,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "financialInvestments": {
+          "value": 115816.929,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "totalAssets": {
+          "value": 135724.018,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "statedCapital": {
+          "value": 1000,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "restrictedRegulatoryReserve": {
+          "value": 3381.934,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "availableForSaleReserve": {
+          "value": 950.752,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "retainedEarnings": {
+          "value": 10623.234,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "totalEquity": {
+          "value": 18791.944,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "insuranceLiabilityLife": {
+          "value": 107527.337,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "otherLiabilities": {
+          "value": 6767.89,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "leaseLiabilities": {
+          "value": 533.94,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "bankOverdraft": {
+          "value": 210.476,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6"
+        },
+        "cash": {
+          "value": 1714.368,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 6",
+          "note": "Cash in hand and at bank"
+        },
+        "lifeInsuranceFund": {
+          "value": 106478.878,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 15",
+          "note": "Note 12: life insurance fund within insurance contract liabilities (Rs 92,807.484mn at Dec 2025)"
+        },
+        "policyholderFundReserves": {
+          "value": 2851.581,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 11",
+          "note": "Revaluation, AFS and other reserves held in the life fund (Rs 5,025.141mn at Dec 2025)"
+        },
+        "shareholderFundEquity": {
+          "value": 15940.363,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 14",
+          "note": "Segment equity and reserves, shareholder fund"
         },
         "navPerShare": {
           "value": 31.89,
           "unit": "Rs",
           "source": "Interim Q3 2026, p. 19"
         },
-        "totalEquity": {
-          "value": 18.792,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 6"
-        },
-        "netInvestmentIncome": {
-          "value": 10.54,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 2",
-          "note": "Year to date, up 16%"
-        },
-        "realisedAndFairValueGains": {
-          "value": -0.3,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 2",
-          "note": "Year to date (9M 2025: +2.706)"
+        "sharesOutstanding": {
+          "value": 589.28572,
+          "unit": "mn shares",
+          "source": "Interim Q3 2026, p. 19",
+          "note": "589,285,720 ordinary shares (note 20)"
         },
         "operatingCashFlow": {
-          "value": 13.349,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 9",
-          "note": "Year to date"
+          "value": 13349.251,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
         },
-        "sharesOutstanding": {
-          "value": 589.286,
-          "unit": "mn",
+        "interestPaid": {
+          "value": 42.947,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9",
+          "section": "operating"
+        },
+        "purchasePPE": {
+          "value": 190.102,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "purchaseIntangibles": {
+          "value": 114.838,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "dividendsPaid": {
+          "value": 2946.175,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "leasePrincipal": {
+          "value": 156.622,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 9"
+        },
+        "capitalCommitments": {
+          "value": 124,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 18",
+          "note": "Approved and contracted (note 16)"
+        },
+        "taxAssessmentsUnderAppeal2024": {
+          "value": 944,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 18",
+          "note": "VAT on financial services Rs 820mn and SSCL Rs 124mn for 2024, with penalties (note 17)"
+        },
+        "publicFloatPct": {
+          "value": 10.0,
+          "unit": "%",
+          "source": "Interim Q3 2026, p. 21"
+        },
+        "publicHolders": {
+          "value": 3318,
+          "unit": "",
+          "source": "Interim Q3 2026, p. 21"
+        }
+      }
+    },
+    {
+      "period": "Q3 2025",
+      "periodEnd": "2025-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 6857.395,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "investmentIncome": {
+          "value": 3126.501,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "realisedGains": {
+          "value": 699.579,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "fairValueGains": {
+          "value": 1066.878,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "profitBeforeTax": {
+          "value": 374.827,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 401.925,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "netProfit": {
+          "value": -27.098,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "eps": {
+          "value": -0.05,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "priceLastTraded": {
+          "value": 78.4,
+          "unit": "Rs",
           "source": "Interim Q3 2026, p. 19"
         },
-        "intangibleAssets": {
-          "value": 7.125,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 6"
+        "priceHigh": {
+          "value": 83.0,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 19"
         },
-        "shareholderFundEquity": {
-          "value": 15.94,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 14"
+        "priceLow": {
+          "value": 63.0,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 19"
+        }
+      },
+      "note": "Comparative column (quarter)"
+    },
+    {
+      "period": "Q3 2026",
+      "periodEnd": "2026-09-30",
+      "months": 3,
+      "type": "interim",
+      "audited": false,
+      "figures": {
+        "grossWrittenPremium": {
+          "value": 7437.362,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
         },
-        "quarterProfit": {
-          "value": 0.242,
-          "unit": "Rs bn",
-          "source": "Interim Q3 2026, p. 4",
-          "note": "Q3 alone (Q3 2025: loss of 0.027 after capital-gains tax)"
+        "investmentIncome": {
+          "value": 3664.642,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "realisedGains": {
+          "value": 24.364,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "fairValueGains": {
+          "value": -697.68,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "profitBeforeTax": {
+          "value": 347.849,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "incomeTax": {
+          "value": 105.707,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "netProfit": {
+          "value": 242.142,
+          "unit": "Rs mn",
+          "source": "Interim Q3 2026, p. 4"
+        },
+        "eps": {
+          "value": 0.41,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 4"
         },
         "priceLastTraded": {
           "value": 68.0,
           "unit": "Rs",
-          "source": "Interim Q3 2026, p. 19",
-          "note": "30 Sep 2026; quarter range 67.90–75.60"
+          "source": "Interim Q3 2026, p. 19"
+        },
+        "priceHigh": {
+          "value": 75.6,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 19"
+        },
+        "priceLow": {
+          "value": 67.9,
+          "unit": "Rs",
+          "source": "Interim Q3 2026, p. 19"
         }
-      }
+      },
+      "note": "Quarter"
     }
   ],
   "valuationInputs": [
     {
+      "name": "Beta",
+      "value": "0.80 (provisional)",
+      "reason": "8 steps, 17 Dec 2026. (1) Business: one business, a life insurer (no subsidiaries; the 22% Fairfirst Insurance stake was sold in September 2025, Annual Report 2025 p. 45), so one sector beta, life insurance. (2)–(3) An insurer, so the sector's levered beta is used without relevering. Damodaran's emerging-markets file (betaEmerg) isn't reachable from these runs; his January 2026 global Insurance (Life) levered beta is 0.80 (143 firms), the figure already used for JINS.N0000. (4) Local 5-year betas: none checked from this run, and the share trades thinly (public float 10.00%, 3,318 public holders, Interim Q3 2026 p. 21), so a local beta wouldn't be relied on. (5) 0.80. (6) Within 0.3–2. (7)–(8) Put into scripts/reinvestment.py and shown in the Required return tile. Refresh in January 2027 with the emerging-markets figure.",
+      "since": "2026-12-17"
+    },
+    {
       "name": "Cost of equity",
-      "value": "17.5% / 16% / 15%",
-      "reason": "10-year bond about 12.4% plus 2.5–5 points; steady actuarial surplus and JKH parent.",
+      "value": "Bear 18.0% / Base 16.5% / Bull 15.0%",
+      "reason": "From scripts/reinvestment.py (17 Dec 2026): 8.24% + 0.80 × (4.2% + 6.08%) = 16.5%, ±1.5 points. Replaces the hand-set 17.5% / 16% / 15% of 13 Nov 2026. No WACC: an insurer is valued on equity.",
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Surplus transfer and shareholder income",
+      "value": "2027: surplus Rs 3.4bn / 4.0bn / 4.4bn; shareholder-fund income before tax Rs 1.1bn / 1.3bn / 1.5bn",
+      "reason": "Surplus from the life fund Rs 1.6bn (2021), 2.3bn, 2.8bn, 3.0bn, 3.4bn (2025) (Decade at a Glance, pp. 352–353), about 14% a year since 2022; none is transferred before the year end (Interim Q3 2026 note 9). Gross written premium up 19% in 2025 and 12.8% in nine months of 2026 (Rs 20.83bn against 18.46bn); the life fund grew 20% in 2025 and to Rs 106.5bn at Sep 2026. Shareholder-fund net investment income Rs 1.96bn (2024) and 1.56bn (2025) (p. 303); shareholder-fund revenue Rs 1.03bn in nine months of 2026 against 1.21bn, smaller after the Fairfirst sale and the Rs 5.1bn Sampath access fee. Bear: no surplus growth for two years (lower bond yields, SLFRS 17); base about 8–9% a year; bull about 14%.",
+      "since": "2026-12-17"
+    },
+    {
+      "name": "2027 EPS (normal profit)",
+      "value": "Rs 5.35 / 6.30 / 7.01 (profit about Rs 3.15bn / 3.71bn / 4.13bn on 589.3mn shares)",
+      "reason": "(Surplus + shareholder-fund income) × (1 − 30% tax on life insurance profits, note 22.1, p. 301), from the line above: (3.4 + 1.1) × 0.7, (4.0 + 1.3) × 0.7, (4.4 + 1.5) × 0.7. No realised or fair value gains assumed. EPS was Rs 6.38 (2023), 6.35 (2024), 5.72 (2025, after Rs 312mn of capital gains tax on the Fairfirst sale); twelve months to Sep 2026 Rs 5.67. Base is 11% above that run-rate because it includes a full year of a larger surplus; bear 5.6% below.",
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Long-run ROE",
+      "value": "14% / 18% / 22%",
+      "reason": "Return on net assets 13.4% (2021), 18.5%, 19.6%, 15.6%, 14.3% (2025) (pp. 352–353); 16.9% on the twelve months to Sep 2026 (derived.py). Book value is now smaller (Rs 18.79bn against 23.37bn at Dec 2025) after Rs 2.95bn of dividends and Rs 2.41bn of fair value losses on bonds, most of it in the policyholder fund's reserves, so the same profit is a higher return: base 2027 EPS Rs 6.30 ÷ NAV Rs 31.89 = 19.8%. Was 13% / 17% / 21% (13 Nov).",
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Long-term growth",
+      "value": "4% / 6% / 7%",
+      "reason": "Same in every method; below the 12.24% bond yield and the cost of equity, and paid for by profit kept (payout 1 − g ÷ ROE after the growth years). Premiums grew 15–19% a year in 2024–2025 and 12.8% in nine months of 2026, with life insurance penetration at 0.6% (CEO's review, p. 48). Unchanged.",
       "since": "2026-11-13"
     },
     {
-      "name": "Surplus transferred in 2026",
-      "value": "Rs 3.0bn / 3.6bn / 4.0bn",
-      "reason": "Rs 3.4bn for 2025, growing about 14% a year since 2022; bear assumes a cut after CAR fell to 215%.",
-      "since": "2026-11-13"
+      "name": "Dividends",
+      "value": "Next year Rs 4.50 / 5.00 / 5.50, growing 0% / 1.8% / 1.8% for five years, then 1 − g ÷ ROE",
+      "reason": "Rs 8.75 for 2023, Rs 5.00 for 2024 and Rs 5.00 for 2025 (paid March 2026; note 24.1, p. 304), 87% of 2025 profit. One first-and-final dividend a year, so none is declared yet for 2026. Growth capped at the 1.8% supported by profit kept (Growth check).",
+      "since": "2026-12-17"
     },
     {
-      "name": "Surplus growth (10 years) and long-term growth",
-      "value": "4%/4% · 8%/6% · 11%/7%",
-      "reason": "Premiums grew 15–19% a year in 2024–2025 and 13% in 2026 so far.",
-      "since": "2026-11-13"
+      "name": "Growth check",
+      "value": "Assumed 0% / 1.8% / 1.8% dividend growth for the next five years; supported 1.8% (share of profit kept × ROE, FY 2025: 12.6% × 14.3%). All within 2 pts.",
+      "reason": "From scripts/reinvestment.py on FY 2025 (dividend Rs 5.00 on EPS Rs 5.72). Dividend growth is capped at the supported rate. The surplus itself has grown faster (about 14% a year since 2022) because the life fund grows from policyholders' premiums, not from profit the shareholders keep; the methods count that only through next year's EPS and the long-run ROE. Residual income lets book value grow only by profit kept (15%), and after the growth years every method pays out 1 − g ÷ ROE, so long-run growth of 4–7% is paid for.",
+      "since": "2026-12-17"
     },
     {
-      "name": "Normal EPS and P/E",
-      "value": "Rs 5.00 × 9 / 5.90 × 11 / 6.60 × 13",
-      "reason": "Surplus plus about Rs 1.4bn shareholder income before tax at about 30% tax; year-end P/E 6.3–13.5x in 2023–2025.",
-      "since": "2026-11-13"
+      "name": "Residual income path",
+      "value": "ROE from 16.9% (twelve months to Sep 2026) to 14% / 18% / 22% over ten years; payout 85%",
+      "reason": "Start ROE worked out by scripts/derived.py (ttm.roe). Payout: 87% in 2025 and 79% in 2024 (Rs 5.00 on EPS 5.72 and 6.35).",
+      "since": "2026-12-17"
     },
     {
-      "name": "Dividend per share",
-      "value": "Rs 4.50 / 5.00 / 5.50",
-      "reason": "Rs 5.00 for both 2024 and 2025.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Long-run ROE (residual income)",
-      "value": "13% / 17% / 21%",
-      "reason": "Return on net assets 13–20% in 2021–2025.",
-      "since": "2026-11-13"
-    },
-    {
-      "name": "Shareholder-fund net assets less intangibles",
-      "value": "Rs 9.26bn",
-      "reason": "Shareholder-fund equity Rs 15.94bn less Rs 6.68bn intangibles held outside the life fund (Rs 7.12bn total less Rs 0.45bn in the life fund), Sep 2026.",
-      "since": "2026-11-13"
+      "name": "Methods used",
+      "value": "Justified price to book, P/E (justified at the cost of equity), dividend model, residual income",
+      "reason": "An insurer: no cash-flow DCF and no WACC (CLAUDE.md). The 13 Nov analysis's hand-built 'life-fund transfer DCF' is dropped: scripts/valuation.py has no such method and the formula rules forbid improvising one. No embedded value or SLFRS 17 contractual service margin is published, so book value and normal profit are the anchors. All four worked by scripts/valuation.py.",
+      "since": "2026-12-17"
     },
     {
       "name": "Scenario weights",
       "value": "Bear 30 / Base 50 / Bull 20",
       "reason": "Standard.",
       "since": "2026-11-13"
+    },
+    {
+      "name": "Margins of safety",
+      "value": "Buy 15% / Strong buy 25%",
+      "reason": "Standard.",
+      "since": "2026-11-13"
     }
   ],
   "openQuestions": [
-    "Size of the 2026 life-fund surplus transfer (Rs 3.4bn for 2025) and full-year EPS.",
+    "Size of the 2026 surplus moved from the life fund (Rs 3.4bn for 2025; base case assumes about Rs 3.7bn for 2026 and Rs 4.0bn for 2027) and full-year EPS.",
     "Final dividend for 2026 (Rs 5.00 for 2025).",
     "CAR at December 2026 (215% a year earlier).",
-    "SLFRS 17 / SLFRS 9 transition effect on equity and any contractual service margin disclosed.",
-    "Outcome of the 2024 VAT and SSCL assessments (Rs 0.94bn with penalties).",
-    "Premium growth from the Sampath Bank partnership."
+    "SLFRS 17 / SLFRS 9 transition: effect on equity, the contractual service margin, and how profit will be reported from 2026.",
+    "Outcome of the 2024 VAT and SSCL assessments (Rs 0.94bn with penalties) and the IRD's Supreme Court appeal on 2010/11, 2011/12 and 2015/16.",
+    "Premium growth from the Sampath Bank channel (the September 2026 quarter slowed to 8.5%).",
+    "Refresh the beta in January 2027 (emerging-markets life insurance beta; local 5-year betas)."
   ],
   "changeLog": [
     {
@@ -613,6 +2160,16 @@
       "strongBuyPrice": 40.2,
       "priceAtTime": 68.0,
       "archive": null
+    },
+    {
+      "date": "2026-12-17",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo UAL.N0000 full). Rebuilt the research record and the analysis from the four CSE downloads (Annual Report 2025, interims to March, June and September 2026): printed figures only, comparatives as their own periods, FY 2021–2023 from the Decade at a Glance. Replaced the old record's worked-out or mislabelled figures: operating cash flow for 2025 is now the net Rs 15.11bn (the old Rs 16.89bn was cash generated before interest and tax), 2021 shares are stored as printed before the subdivision, and quarter-only lines are now separate Q2/Q3 periods. Cost of equity now from the house formula (beta 0.80 provisional, 16.5% base; was a hand-set 16%). The hand-built life-fund transfer DCF is dropped (no such method in scripts/valuation.py); all four methods (justified P/B, justified P/E, dividend model, residual income) now worked by code. Long-run ROE 14% / 18% / 22% (was 13% / 17% / 21%) on the smaller book; dividend growth capped at the 1.8% supported. Added requiredReturn, management (promises vs delivery: none missed yet; surplus, CAR and SLFRS 17 too early) and shareholders. Business tests 4 of 4 (unchanged); category 2, watch list, unchanged. Not found: CAR after December 2025, embedded value, SLFRS 17 impact, local 5-year betas.",
+      "fairValue": 37.39,
+      "buyPrice": 31.78,
+      "strongBuyPrice": 28.04,
+      "priceAtTime": 69.0,
+      "archive": "research/UAL.N0000/history/2026-11-13.json"
     }
   ]
 }

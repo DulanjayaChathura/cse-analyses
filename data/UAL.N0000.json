@@ -12,7 +12,7 @@
       "label": "Voting"
     }
   ],
-  "analysisDate": "2026-11-13",
+  "analysisDate": "2026-12-17",
   "resultsCovered": {
     "label": "Nine months to 30 September 2026",
     "periodEnd": "2026-09-30",
@@ -23,57 +23,57 @@
     ]
   },
   "price": {
-    "value": 68.0,
-    "date": "2026-09-30",
-    "source": "Last traded price on 30 September 2026, Interim Q3 2026, p. 19",
-    "note": "The CSE close couldn't be fetched for this analysis (the share wasn't yet in the site's daily prices, cse.lk was not reachable, and no dated November 2026 quote was found on the web); the site's daily CSE close will replace this. 2026 range so far Rs 60.00–83.20 (quarterly reports); closed 2025 at Rs 77.30 and 2024 at Rs 61.90."
+    "value": 69.0,
+    "date": "2026-12-17",
+    "source": "CSE close, 17 December 2026 (generated/prices.json)",
+    "note": "2026 range to September Rs 60.00–83.20 (quarterly share information); closed 2025 at Rs 77.30 and 2024 at Rs 61.90."
   },
   "summary": {
     "verdict": "overpriced",
-    "headline": "A steady, well-run life insurer, but the price is ahead of its earnings",
-    "text": "Union Assurance (UAL.N0000) is a life insurer, 90% owned by John Keells Holdings. Its profit comes mainly from a yearly surplus that the actuary releases from the life fund to shareholders, and that surplus has grown steadily: Rs 2.3bn (2022), Rs 2.8bn, Rs 3.0bn and Rs 3.4bn (2025). Premiums grew 19% in 2025 to Rs 25.75bn and 13% in January–September 2026, helped by a new exclusive bancassurance deal with Sampath Bank. Profit for 2025 was Rs 3.37bn (EPS Rs 5.72), down 10% after the sale of its Fairfirst stake. Nine-month 2026 profit was Rs 746m (EPS Rs 1.27, against Rs 1.32), because the surplus transfer comes at the year-end. The capital ratio is 215% against a 120% minimum. Book value fell to Rs 31.89 a share in September 2026, from Rs 39.66, because of the Rs 5.00 dividend and fair-value losses on bonds. At Rs 68.00 (last trade on 30 September 2026, from the Q3 report) it trades at 12.0x trailing earnings, 2.1x book, with a 7.4% dividend yield. Four methods put fair value at about Rs 53.60, so the price is about 27% above it. I'd buy at up to Rs 45.60 and treat under Rs 40.20 as a strong buy."
+    "headline": "A steady, well-run life insurer, but the price asks for far more than its profit and book value support",
+    "text": "Union Assurance (UAL.N0000) is a life insurer, 90% owned by John Keells Holdings. Most of its profit is a yearly surplus the actuary releases from the life fund at the year end: Rs 1.6bn (2021), 2.3bn, 2.8bn, 3.0bn and 3.4bn (2025). Premiums grew 19% in 2025 and 12.8% in January–September 2026 (Rs 20.83bn), helped by an exclusive bancassurance deal with Sampath Bank. Nine-month profit was Rs 746mn (EPS Rs 1.27, against Rs 1.32) because no surplus is moved before December. Book value fell to Rs 31.89 a share at September from Rs 39.66, after the Rs 5.00 dividend and Rs 2.41bn of fair value losses on bonds. At Rs 69.00 (CSE close, 17 December 2026) it trades at 12.2x trailing earnings and 2.2x book, with a 7.2% dividend yield. Four methods worked by code put fair value at about Rs 37.39, so the price is about 85% above it; the price only works with a required return of about 12%, no more than a government bond. I'd buy at up to Rs 31.78 and treat under Rs 28.04 as a strong buy. A good business (4 of 4 tests), so it stays on the watch list."
   },
   "quality": {
     "rating": "good",
     "passed": 4,
     "outOf": 4,
-    "reason": "Returns around 15–20%, strong capital, profit every year from a steady surplus, and most profit paid as dividends.",
-    "assessed": "2026-11-13",
+    "assessed": "2026-12-17",
+    "reason": "Returns around 15–20%, strong capital, a profit every year from a rising surplus, and most profit paid out in cash.",
     "tests": [
       {
         "id": "returns",
         "label": "Return on equity of 15% or more",
         "pass": true,
-        "value": "16% average 2021–2025",
-        "note": "Return on net assets 13.4% (2021), 18.5%, 19.6%, 15.6% and 14.3% (2025), Annual Report 2025, p. 354. Falling since 2023, so it's a borderline pass; about 16% on the last 12 months (estimated)."
+        "value": "16.3% average 2021–2025; 16.9% now",
+        "note": "Return on net assets 13.4% (2021), 18.5%, 19.6%, 15.6% and 14.3% (2025) (Annual Report 2025, p. 353); 16.9% on the twelve months to September 2026 (derived.py), on a book shrunk by bond losses. A borderline pass: two of the last three years were below 16%."
       },
       {
         "id": "debt",
         "label": "Capital comfortably above the minimum (insurer)",
         "pass": true,
         "value": "CAR 215%",
-        "note": "Minimum 120% (December 2025; 264% a year earlier). No borrowings apart from a Rs 0.21bn overdraft."
+        "note": "Capital adequacy ratio 215% at December 2025 (264% a year earlier, 291% in 2023) against a 120% minimum (p. 76); the Sampath access fee used capital. No borrowings: only a Rs 0.21bn overdraft and Rs 0.53bn of leases at September 2026, against Rs 1.71bn cash. The interims don't give the CAR."
       },
       {
         "id": "steady",
         "label": "Steady profit: no loss in five years, no one-offs",
         "pass": true,
         "value": "Profit every year 2016–2025",
-        "note": "The life-fund surplus is set by the actuary and has risen every year since 2020. 2025 included the Fairfirst share of profit and capital-gains tax on its sale; quarters swing with fair-value gains and losses."
+        "note": "The surplus, set by the actuary, has risen every year since 2020. 2025 included Rs 204mn from Fairfirst and Rs 312mn of capital gains tax on its sale; quarters swing with fair value results (−Rs 0.30bn in nine months of 2026 against +Rs 2.71bn)."
       },
       {
         "id": "cash",
         "label": "Profit turns into cash and dividends",
         "pass": true,
         "value": "87% payout (2025)",
-        "note": "Rs 2.95bn paid for 2025 (Rs 5.00 a share) against profit of Rs 3.37bn; 79% for 2024. No dividend was paid for 2022."
+        "note": "Rs 2.95bn paid for 2025 (Rs 5.00 a share) against profit of Rs 3.37bn; 79% for 2024. Operating cash flow Rs 15.1bn in 2025 and Rs 13.3bn in nine months of 2026 (mostly policyholder money). No dividend for 2022."
       }
     ]
   },
   "valuation": {
-    "fairValue": 53.6,
-    "buyPrice": 45.6,
-    "strongBuyPrice": 40.2,
+    "fairValue": 37.39,
+    "buyPrice": 31.78,
+    "strongBuyPrice": 28.04,
     "marginOfSafety": {
       "buy": 15,
       "strongBuy": 25
@@ -84,13 +84,13 @@
       "bull": 20
     },
     "nav": 31.89,
-    "note": "Fair value weights the bear/base/bull averages of four methods 30/50/20 (about 1.7x NAV and 9x base EPS). No embedded value is published, so the yearly life-fund surplus and normal earnings are the anchors."
+    "note": "Average of four methods (justified price to book, justified P/E, dividend model, residual income), each weighting bear/base/bull 30/50/20; all from scripts/valuation.py. About 1.2x NAV and 5.9x base 2027 EPS. No embedded value is published, so the value of policies already in force beyond book value isn't counted."
   },
   "dividend": {
     "perShare": 5.0,
-    "label": "final for 2025 (paid 2026)",
-    "source": "Annual Report 2025, p. 303–304; Interim Q3 2026, note 22",
-    "note": "Also Rs 5.00 for 2024. The company pays one final dividend a year, so none is declared yet for 2026."
+    "label": "first and final for 2025 (paid March 2026)",
+    "source": "Annual Report 2025, note 24.1, p. 304; Interim Q3 2026, note 22",
+    "note": "Also Rs 5.00 for 2024 and Rs 8.75 for 2023. One dividend a year, declared with the annual results, so none yet for 2026."
   },
   "keyMetrics": [
     {
@@ -103,27 +103,28 @@
     {
       "id": "pnav",
       "label": "Price to NAV",
-      "value": 2.13,
-      "unit": "x"
+      "value": 2.16,
+      "unit": "x",
+      "note": "At Rs 69.00"
     },
     {
       "id": "pe",
       "label": "P/E (trailing)",
-      "value": 12.0,
+      "value": 12.2,
       "unit": "x",
-      "note": "EPS Rs 5.67, 12 months to September 2026"
+      "note": "EPS Rs 5.67, twelve months to September 2026"
     },
     {
       "id": "roe",
       "label": "Return on equity",
-      "value": 14.3,
+      "value": 16.9,
       "unit": "%",
-      "note": "2025 (company figure: return on net assets)"
+      "note": "Twelve months to September 2026, on average equity (14.3% in 2025)"
     },
     {
       "id": "dividendYield",
       "label": "Dividend yield",
-      "value": 7.4,
+      "value": 7.2,
       "unit": "%",
       "note": "Rs 5.00 for 2025"
     },
@@ -137,42 +138,50 @@
     {
       "id": "gwpGrowth",
       "label": "Premium growth",
-      "value": 13,
+      "value": 12.8,
       "unit": "%",
-      "note": "January–September 2026"
+      "note": "January–September 2026 (Q3 alone 8.5%)"
+    },
+    {
+      "id": "surplus",
+      "label": "Life fund surplus",
+      "value": 3.4,
+      "unit": "Rs bn",
+      "note": "For 2025 (Rs 3.0bn for 2024); moved at the year end"
     },
     {
       "id": "marketCap",
       "label": "Market cap",
-      "value": 40.1,
+      "value": 40.66,
       "unit": "Rs bn",
-      "display": "~Rs 40bn"
+      "note": "589.3mn shares at Rs 69.00"
     }
   ],
   "highlights": [
     {
       "title": "January–September 2026 (unaudited)",
-      "text": "Gross written premium up 13% to Rs 20.83bn (Q3 alone up 8% to Rs 7.44bn). Net investment income up 16% to Rs 10.54bn, but realised and fair-value results swung to a Rs 0.30bn loss from a Rs 2.71bn gain. Profit Rs 746m against Rs 776m (EPS Rs 1.27 against Rs 1.32); last year's figure was cut by Rs 313m of capital-gains tax on the Fairfirst sale. No life-fund surplus has been transferred yet: it comes at the year-end (Rs 3.4bn for 2025)."
+      "text": "Gross written premium up 12.8% to Rs 20.83bn (Q3 alone up 8.5% to Rs 7.44bn). Net investment income up 16% to Rs 10.54bn, but realised and fair value results swung to a Rs 0.30bn loss from a Rs 2.71bn gain (Q3: −Rs 0.70bn of fair value losses). Profit Rs 746mn against Rs 776mn (EPS Rs 1.27 against Rs 1.32); last year's was cut by Rs 313mn of capital gains tax on the Fairfirst sale. No surplus moved yet: it comes at the year end (Rs 3.4bn for 2025)."
     },
     {
       "title": "Book value down 20% this year",
-      "text": "Equity fell from Rs 23.37bn to Rs 18.79bn (NAV Rs 39.66 → Rs 31.89): the Rs 2.95bn dividend and Rs 2.41bn of fair-value losses on available-for-sale bonds (mostly in the policyholder fund), against Rs 0.75bn of profit."
+      "text": "Equity fell from Rs 23.37bn to Rs 18.79bn (NAV Rs 39.66 → Rs 31.89): the Rs 2.95bn dividend and Rs 2.41bn of fair value losses on available-for-sale bonds, Rs 2.17bn of it in the policyholder fund's reserves, against Rs 0.75bn of profit. Shareholder-fund equity is Rs 15.94bn, of which Rs 6.68bn is intangible assets (mostly the bancassurance rights)."
     },
     {
       "title": "2025 (audited)",
-      "text": "Premium Rs 25.75bn (up 19%), new business up 26%. Surplus from the life fund Rs 3.4bn (Rs 3.0bn in 2024). Profit Rs 3.37bn (Rs 3.74bn), EPS Rs 5.72. Dividend Rs 5.00. CAR 215% (264%)."
+      "text": "Premium Rs 25.75bn (up 19%; first-year premiums up 27%, renewals up 17%). Surplus from the life fund Rs 3.4bn (Rs 3.0bn). Profit Rs 3.37bn (Rs 3.74bn), EPS Rs 5.72, after the Fairfirst sale and Rs 312mn of tax on it. Dividend Rs 5.00. CAR 215% (264%). Life fund Rs 92.8bn (up 20%)."
     },
     {
       "title": "Sampath partnership and Fairfirst sale",
-      "text": "An exclusive bancassurance deal with Sampath Bank (January 2025) lifted intangible assets to Rs 7.27bn and added future payments to other liabilities. The 22% stake in Fairfirst Insurance was sold in 2025 (Rs 2.64bn received)."
+      "text": "An exclusive bancassurance deal with Sampath Bank (January 2025) added Rs 6.79bn of contractual rights to intangible assets (Rs 5.1bn paid in cash in 2025) and future payments to other liabilities. The 22% stake in Fairfirst Insurance was sold in September 2025 for Rs 2.64bn."
     },
     {
       "title": "New accounting standards",
-      "text": "SLFRS 17 and SLFRS 9 are coming; the company is 'substantially ready' and doesn't expect a material effect on total equity at transition, but profit will be recognised differently."
+      "text": "SLFRS 17 and SLFRS 9 apply from 2026; the interims still use SLFRS 4 under ICASL's relief. The company says it is 'substantially ready' and doesn't expect a material effect on total equity at transition, but profit will be recognised differently and the 2026 annual report will look different."
     }
   ],
   "history": {
     "periods": [
+      "2021",
       "2022",
       "2023",
       "2024",
@@ -185,6 +194,7 @@
         "label": "EPS",
         "unit": "Rs",
         "values": [
+          3.48,
           4.66,
           6.38,
           6.35,
@@ -196,7 +206,29 @@
           null,
           null,
           null,
+          "After Rs 312mn tax on the Fairfirst sale",
           "To Sep 2026"
+        ]
+      },
+      {
+        "id": "surplus",
+        "label": "Life fund surplus",
+        "unit": "Rs bn",
+        "values": [
+          1.6,
+          2.3,
+          2.8,
+          3.0,
+          3.4,
+          null
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Moved at the year end"
         ]
       },
       {
@@ -204,18 +236,20 @@
         "label": "Return on equity",
         "unit": "%",
         "values": [
-          18.5,
-          19.6,
-          15.6,
-          14.3,
-          15.8
+          13.44,
+          18.52,
+          19.59,
+          15.64,
+          14.33,
+          16.9
         ],
         "notes": [
+          "Return on net assets (company)",
           "Return on net assets",
           "Return on net assets",
           "Return on net assets",
           "Return on net assets",
-          "Estimated on average equity"
+          "On average equity (derived.py)"
         ]
       },
       {
@@ -223,18 +257,20 @@
         "label": "P/E (year-end)",
         "unit": "x",
         "values": [
+          8.44,
           5.98,
           6.3,
           9.75,
           13.52,
-          12.0
+          12.2
         ],
         "notes": [
           null,
           null,
           null,
           null,
-          "At Rs 68.00"
+          null,
+          "At Rs 69.00"
         ]
       },
       {
@@ -242,6 +278,7 @@
         "label": "Dividend per share",
         "unit": "Rs",
         "values": [
+          null,
           0,
           8.75,
           5.0,
@@ -249,11 +286,12 @@
           null
         ],
         "notes": [
+          "Rs 22.00 before the 2022 share subdivision",
           "None paid",
-          "Annual Report 2025, p. 354",
-          "For 2024",
-          "For 2025",
-          "Paid once a year; none yet for 2026"
+          null,
+          null,
+          "Paid March 2026",
+          "One a year; none yet for 2026"
         ]
       }
     ]
@@ -262,201 +300,656 @@
     {
       "method": "NAV",
       "value": "Rs 31.89",
-      "reading": "2.1x book. Life insurers are usually worth more than book because profits on existing policies aren't counted, but Union Assurance doesn't publish an embedded value."
+      "reading": "2.2x book. Life insurers are usually worth more than book because profits on policies already sold aren't counted, but Union Assurance publishes no embedded value."
     },
     {
       "method": "Return on equity",
-      "value": "14% (2025)",
-      "reading": "13–20% over five years; about 16% on the last 12 months on a smaller equity base. I assume 17% in a normal year."
+      "value": "16.9% (last 12 months)",
+      "reading": "13–20% over five years, 16.3% on average. I assume 18% in a normal year (14–22%), a little above the average because book value is smaller after this year's bond losses."
     },
     {
       "method": "P/E",
-      "value": "12.0x",
-      "reading": "On trailing EPS of Rs 5.67; 6.3x at end-2023 and 13.5x at end-2025."
+      "value": "12.2x",
+      "reading": "On trailing EPS of Rs 5.67; 6.3x at end-2023, 9.8x at end-2024, 13.5x at end-2025. The returns justify about 6.3x base 2027 EPS at a 16.5% required return."
     },
     {
       "method": "Dividends",
-      "value": "7.4% yield",
-      "reading": "Rs 5.00 a year, about 80–90% of profit; room to grow with the surplus."
+      "value": "7.2% yield",
+      "reading": "Rs 5.00 a year, 80–90% of profit, so little is kept to grow book value."
     },
     {
-      "method": "Life-fund surplus",
+      "method": "Life fund surplus",
       "value": "Rs 3.4bn (2025)",
-      "reading": "Grew about 14% a year from 2022 to 2025; the actuary reported a further Rs 11.6bn of surplus kept in the conventional fund before the transfer."
+      "reading": "Grew about 14% a year from 2022 to 2025, from a life fund growing on policyholders' premiums. The 2026 figure is the key number in the next report."
     },
     {
       "method": "Capital",
       "value": "CAR 215%",
-      "reading": "Down from 264% after the Sampath payment; still well above 120%."
+      "reading": "Down from 264% after the Sampath payment; still well above the 120% minimum."
     }
   ],
   "models": [
     {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 22.78,
+      "base": 36.45,
+      "bull": 59.79,
+      "weighted": 37.02,
+      "comment": "NAV Rs 31.89 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 14% / 18% / 22% against 18.0% / 16.5% / 15.0%, growth 4% / 6% / 7%, so 0.71x / 1.14x / 1.88x book."
+    },
+    {
       "id": "pe",
-      "name": "P/E method",
-      "bear": 45.0,
-      "base": 64.9,
-      "bull": 85.8,
-      "weighted": 63.1,
-      "comment": "Normal EPS of Rs 5.00 / 5.90 / 6.60 at 9 / 11 / 13 times (year-end P/E was 6.3x in 2023, 9.8x in 2024 and 13.5x in 2025)."
+      "name": "P/E method (justified)",
+      "bear": 27.3,
+      "base": 40.0,
+      "bull": 59.74,
+      "weighted": 40.14,
+      "comment": "2027 EPS Rs 5.35 / 6.30 / 7.01 (surplus Rs 3.4bn / 4.0bn / 4.4bn plus shareholder income Rs 1.1bn / 1.3bn / 1.5bn, taxed at 30%) × the P/E the returns justify, payout 1 − g ÷ ROE: 5.1x / 6.3x / 8.5x. Base is 11% above the Rs 5.67 run-rate because the run-rate has only one surplus (2025's Rs 3.4bn) and the base assumes 2027's Rs 4.0bn."
     },
     {
       "id": "ddm",
       "name": "Dividend model",
-      "bear": 33.4,
-      "base": 55.1,
-      "bull": 79.8,
-      "weighted": 53.5,
-      "comment": "Rs 4.50 / 5.00 / 5.50 a share, growing 3% / 7% / 9% for five years, then 4% / 6% / 7%."
-    },
-    {
-      "id": "dcf",
-      "name": "Life-fund transfer DCF",
-      "bear": 42.1,
-      "base": 63.5,
-      "bull": 91.3,
-      "weighted": 62.7,
-      "comment": "Yearly surplus transferred to shareholders of Rs 3.0bn / 3.6bn / 4.0bn, taxed at 30%, growing 4% / 8% / 11% for ten years, then 4% / 6% / 7%; plus shareholder-fund net assets less intangibles (Rs 9.26bn, Rs 15.71 a share)."
+      "bear": 26.48,
+      "base": 37.9,
+      "bull": 53.15,
+      "weighted": 37.52,
+      "comment": "Next year's dividend Rs 4.50 / 5.00 / 5.50, growing 0% / 1.8% / 1.8% for five years (capped at the 1.8% the 13% of profit kept supports), then the payout becomes 1 − g ÷ ROE (71%, 67%, 68%) with growth 4% / 6% / 7%."
     },
     {
       "id": "ri",
       "name": "Residual income",
-      "bear": 25.5,
-      "base": 35.4,
-      "bull": 48.6,
-      "weighted": 35.1,
-      "comment": "Book value Rs 31.89; ROE moving to 13% / 17% / 21% over ten years; 85% payout. Understates a life insurer because the value of policies in force isn't on the balance sheet."
+      "bear": 26.06,
+      "base": 34.66,
+      "bull": 48.62,
+      "weighted": 34.87,
+      "comment": "Used instead of a cash-flow DCF, which doesn't suit an insurer. Book Rs 31.89 plus profit above the cost of equity: ROE moves from 16.9% (last 12 months) to 14% / 18% / 22% over ten years with an 85% payout, then the excess return grows at 4% / 6% / 7%."
     }
   ],
-  "modelsNote": "An insurer, so like a bank: no cash-flow DCF of the whole business. Instead a DCF of the yearly surplus released to shareholders, plus P/E, dividends and residual income. Normal earnings assume a rising surplus transfer and shareholder-fund income of about Rs 1.4bn before tax, not fair-value gains.",
+  "modelsNote": "An insurer's cash flows are mostly premiums and policy reserves, so instead of a cash-flow DCF I used residual income and a justified price to book, alongside P/E and dividends, all at the 16.5% cost of equity (18.0% / 15.0% bear / bull) and all worked by scripts/valuation.py. The 13 November analysis also had a hand-built DCF of the yearly surplus; the code has no such method, so it is dropped, which is most of the fall in fair value. Growth check: dividend growth of 0% / 1.8% / 1.8% for five years against 1.8% supported (12.6% of 2025 profit kept × 14.3% ROE); all within 2 points. The surplus has grown faster (about 14% a year) because the life fund grows on policyholders' premiums; that shows up only in 2027 EPS and the long-run ROE. Long-run growth of 4% / 6% / 7% stays below the 12.24% bond yield and is paid for by profit kept (1 − g ÷ ROE). Ratio check (docs/ratio-ranges.md): beta 0.80 and cost of equity 16.5% in range; ROE 14–22% around the 15% test.",
   "scenarios": {
     "assumptions": [
       {
-        "label": "Cost of equity",
-        "bear": "17.5%",
-        "base": "16%",
-        "bull": "15%"
+        "label": "Cost of equity (beta 0.80)",
+        "bear": "18.0%",
+        "base": "16.5%",
+        "bull": "15.0%"
       },
       {
-        "label": "Surplus transferred (2026)",
-        "bear": "Rs 3.0bn",
-        "base": "Rs 3.6bn",
-        "bull": "Rs 4.0bn"
+        "label": "Surplus moved to shareholders (2027)",
+        "bear": "Rs 3.4bn",
+        "base": "Rs 4.0bn",
+        "bull": "Rs 4.4bn"
       },
       {
-        "label": "Surplus growth (10 years)",
+        "label": "Shareholder-fund income before tax",
+        "bear": "Rs 1.1bn",
+        "base": "Rs 1.3bn",
+        "bull": "Rs 1.5bn"
+      },
+      {
+        "label": "2027 EPS",
+        "bear": "Rs 5.35",
+        "base": "Rs 6.30",
+        "bull": "Rs 7.01"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "14%",
+        "base": "18%",
+        "bull": "22%"
+      },
+      {
+        "label": "Long-run growth",
         "bear": "4%",
-        "base": "8%",
-        "bull": "11%"
-      },
-      {
-        "label": "Long-term growth",
-        "bear": "4–5%",
         "base": "6%",
         "bull": "7%"
       },
       {
-        "label": "Long-run ROE",
-        "bear": "13%",
-        "base": "17%",
-        "bull": "21%"
+        "label": "Next year's dividend, then growth",
+        "bear": "Rs 4.50, 0%",
+        "base": "Rs 5.00, +1.8%",
+        "bull": "Rs 5.50, +1.8%"
       },
       {
-        "label": "Normal EPS × P/E",
-        "bear": "5.00 × 9",
-        "base": "5.90 × 11",
-        "bull": "6.60 × 13"
-      },
-      {
-        "label": "Dividend per share",
-        "bear": "Rs 4.50",
-        "base": "Rs 5.00",
-        "bull": "Rs 5.50"
+        "label": "ROE path (residual income)",
+        "bear": "16.9% → 14%",
+        "base": "16.9% → 18%",
+        "bull": "16.9% → 22%"
       }
     ],
     "averages": {
-      "bear": 36.5,
-      "base": 54.8,
-      "bull": 76.4
+      "bear": 25.66,
+      "base": 37.25,
+      "bull": 55.33
     },
-    "common": "10-year government bond about 12.4% plus 2.5–5 points for a life insurer (base 16%: steadier than most, with a strong parent). Normal EPS of Rs 5.90 is about Rs 3.5bn of profit: a Rs 3.6bn surplus plus about Rs 1.4bn of shareholder income, taxed at about 30%."
+    "common": "Bond yield 12.24%; required return from the beta (CAPM with a 6.08% country premium). Profit = (surplus + shareholder income) × 70%, as life insurance profits are taxed at 30%; no realised or fair value gains assumed. 589.3mn shares. Stated under SLFRS 4; SLFRS 17 from 2026 may change book value and the timing of profit."
   },
   "sensitivity": {
-    "title": "Life-fund transfer DCF, Rs per share",
+    "title": "Justified P/E value, Rs per share (base 2027 EPS Rs 6.30, long-run growth 6%)",
     "rowLabel": "Cost of equity",
-    "columnLabel": "Surplus growth (10 years)",
+    "columnLabel": "Long-run ROE",
     "rows": [
-      "15%",
-      "16%",
-      "17.5%"
+      "15.0%",
+      "16.5%",
+      "18.0%"
     ],
     "columns": [
-      "4%",
-      "8%",
-      "11%"
+      "14%",
+      "18%",
+      "22%"
     ],
     "values": [
       [
-        58.1,
-        69.1,
-        79.4
+        40.0,
+        46.7,
+        50.9
       ],
       [
-        54.0,
-        63.5,
-        72.5
+        34.3,
+        40.0,
+        43.6
       ],
       [
-        49.2,
-        57.1,
-        64.4
+        30.0,
+        35.0,
+        38.2
       ]
     ],
     "base": {
       "row": 1,
       "column": 1
     },
-    "note": "Starting surplus Rs 3.6bn, long-term growth 6%. Today's Rs 68.00 needs the surplus to grow about 9–10% a year for ten years at a 16% cost of equity."
+    "note": "Today's Rs 69.00 needs a cost of equity of about 12% at an 18% ROE (Rs 70.0), no more than the 12.24% government bond yield, or much faster growth than profit kept can pay for."
   },
   "buyPlan": {
     "totalShares": 500,
     "tiers": [
       {
         "shares": 200,
-        "maxPrice": 53.6
+        "maxPrice": 37.39
       },
       {
         "shares": 150,
-        "maxPrice": 45.6
+        "maxPrice": 31.78
       },
       {
         "shares": 150,
-        "maxPrice": 40.2
+        "maxPrice": 28.04
       }
     ],
-    "averagePrice": 47.18,
-    "totalCost": 23590,
-    "note": "About Rs 23,590 in total, against Rs 34,000 at Rs 68.00.",
-    "realism": "Unlikely without a market fall: the 2026 low so far is Rs 60.00 and the low in April–June 2025 was Rs 49.00. The share closed 2023 at Rs 40.20 and 2024 at Rs 61.90, so these prices were last seen in 2024 or earlier. Even the first tier (Rs 53.60) is 11% below this year's low."
+    "averagePrice": 32.9,
+    "totalCost": 16451,
+    "note": "About Rs 16,451 in total (average Rs 32.90), against Rs 34,500 at Rs 69.00.",
+    "realism": "Not realistic without a crash: the 2026 low so far is Rs 60.00 (January–March) and the low in 2025 was Rs 49.00 (April–June). The share last closed a year near these prices at end-2023 (Rs 40.20) and end-2022 (Rs 27.90). Even the first tier is 38% below this year's low."
   },
   "changeMyView": {
     "higher": [
-      "A 2026 surplus transfer well above Rs 3.6bn (it was Rs 3.4bn for 2025).",
-      "An embedded value or SLFRS 17 contractual service margin showing large future profits on existing policies.",
-      "Premium growth from the Sampath partnership staying above 15%.",
-      "A higher dividend for 2026."
+      "A 2026 surplus well above Rs 3.8bn (Rs 3.4bn for 2025), showing the Sampath channel is paying off.",
+      "An embedded value or SLFRS 17 contractual service margin showing large future profits on policies already written.",
+      "Book value recovering as bond prices rise, with ROE staying near 18%.",
+      "A higher dividend for 2026 without a lower capital ratio."
     ],
     "lower": [
-      "A flat or smaller surplus transfer for 2026.",
+      "A flat or smaller 2026 surplus.",
       "CAR falling much below 200%.",
-      "SLFRS 17 reducing equity or profit more than expected.",
+      "SLFRS 17 cutting equity or profit more than the company expects.",
       "Rising lapses or claims on the fast-grown bancassurance book.",
-      "Tax disputes going against the company (Rs 0.94bn of VAT and SSCL assessments for 2024 are under appeal)."
+      "The Rs 0.94bn of 2024 VAT and SSCL assessments going against the company."
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.8,
+    "betaBasis": "Provisional. An insurer, so the sector's levered beta is used without relevering: Damodaran's January 2026 global Insurance (Life) levered beta 0.80 (as for JINS.N0000; his emerging-markets file isn't reachable from these runs). No local 5-year beta used: the share trades thinly (10% public float). Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 18.0,
+      "base": 16.5,
+      "bull": 15.0
+    },
+    "costOfDebt": null,
+    "wacc": null,
+    "debtWeight": null,
+    "asOf": "2026-12-17",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran global Insurance (Life) levered beta, January 2026 (web-search extract)"
+    ],
+    "note": "Cost of equity 8.24% + 0.80 × (4.2% + 6.08%) = 16.5%, ±1.5 points for bear and bull (scripts/reinvestment.py). No WACC: an insurer is valued on equity (P/B, P/E, dividends, residual income)."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.0,
+      "base": 16.5,
+      "bull": 15.0
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 589.286,
+    "netDebt": null,
+    "pb": {
+      "book": 31.89,
+      "bear": {
+        "roe": 14,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 18,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 22,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: 9M 2026.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 5.35,
+        "roe": 14,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 6.3,
+        "roe": 18,
+        "longRun": 6
+      },
+      "bull": {
+        "eps": 7.01,
+        "roe": 22,
+        "longRun": 7
+      },
+      "basis": {
+        "eps": "valuationInputs: 2027 EPS (normal profit)",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 4.5,
+        "growth": 0,
+        "longRun": 4,
+        "eps": 5.35,
+        "roe": 14
+      },
+      "base": {
+        "dividend": 5.0,
+        "growth": 1.8,
+        "longRun": 6,
+        "eps": 6.3,
+        "roe": 18
+      },
+      "bull": {
+        "dividend": 5.5,
+        "growth": 1.8,
+        "longRun": 7,
+        "eps": 7.01,
+        "roe": 22
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividends",
+        "growth": "valuationInputs: Growth check",
+        "eps": "valuationInputs: 2027 EPS (normal profit)",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 31.89,
+      "payout": 85,
+      "roeStart": 16.921,
+      "bear": {
+        "roe": 14,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 18,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 22,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: 9M 2026.navPerShare",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "management": {
+    "asOf": "2026-12-17",
+    "source": "Annual Report 2025: Chairperson's message (pp. 44–47), CEO's review (pp. 48–50), financial highlights (p. 76), intangible assets note (p. 310); progress from the interims to 31 Mar, 30 Jun and 30 Sep 2026",
+    "takeaway": "Management is betting on bancassurance, above all an exclusive Sampath Bank deal booked at Rs 6.8bn, to keep the yearly surplus growing; premiums are still up 12.8% in 2026, but slower, and the surplus that shows whether it pays is only known at the year end.",
+    "said": [
+      {
+        "text": "Premiums up 19% to Rs 25.75bn in 2025: first-year premiums up 27%, renewals up 17%, corporate and single-premium business down 9% by choice",
+        "ref": "pp. 45, 48"
+      },
+      {
+        "text": "Surplus from the life fund Rs 3.4bn (Rs 3.0bn); recurring business profit up 13%",
+        "ref": "pp. 45, 48"
+      },
+      {
+        "text": "Sold the 22% Fairfirst Insurance stake to focus on life insurance: a one-off hit to 2025 profit, but a stronger capital ratio",
+        "ref": "p. 45"
+      },
+      {
+        "text": "Lower interest rates make high investment returns harder to keep and raise the reserves needed for policies",
+        "ref": "pp. 45, 54"
+      },
+      {
+        "text": "Capital ratio 215% against a 120% minimum; life fund up 20% to Rs 92.8bn",
+        "ref": "p. 45"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Grow through exclusive bancassurance with Sampath Bank (linked into the bank's core system), Nations Trust Bank and Union Bank",
+        "ref": "pp. 45, 48, 50"
+      },
+      {
+        "text": "Keep growing the agency channel (over 70% of premiums), after five new branches in 2025",
+        "ref": "p. 49"
+      },
+      {
+        "text": "Steady, less volatile profit from regular-premium, 'value-centric' business rather than volume",
+        "ref": "pp. 45, 48"
+      },
+      {
+        "text": "Comply fully with SLFRS 17 in 2026",
+        "ref": "p. 50"
+      },
+      {
+        "text": "Become a fully digital insurer",
+        "ref": "p. 50"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Exclusive bancassurance rights with Sampath Bank (contractual relationships added in 2025)",
+        "amount": "Rs 6,791mn booked in 2025; Rs 5.1bn paid in cash for intangibles that year",
+        "ref": "p. 310; cash flow p. 258"
+      },
+      {
+        "text": "Digital: core-banking integration, a digital agent onboarding system and health services in the Clicklife app",
+        "amount": null,
+        "ref": "p. 50"
+      },
+      {
+        "text": "Branch network: five new branches in 2025",
+        "amount": null,
+        "ref": "p. 49"
+      },
+      {
+        "text": "Capital commitments approved and contracted at September 2026",
+        "amount": "Rs 124mn",
+        "ref": "Interim Q3 2026, note 16, p. 18"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Sampath partnership to drive sustained premium growth",
+        "result": "Gross written premium up 12.8% in nine months of 2026 (Rs 20.83bn), against 19% in 2025; the September quarter grew 8.5%.",
+        "status": "on-track",
+        "ref": "Interim Q3 2026, pp. 2, 4"
+      },
+      {
+        "promise": "Stable, consistent profit with less volatility",
+        "result": "Nine-month profit Rs 746mn against Rs 776mn (−4%), but realised and fair value results swung to −Rs 0.30bn from +Rs 2.71bn and equity fell 20% on bond losses.",
+        "status": "on-track",
+        "ref": "Interim Q3 2026, pp. 2, 6"
+      },
+      {
+        "promise": "Dividend in line with profit growth",
+        "result": "Rs 5.00 for 2025 (Rs 2.95bn, paid March 2026), the same as for 2024 although profit fell 10%.",
+        "status": "done",
+        "ref": "Interim Q3 2026, note 22, p. 20"
+      },
+      {
+        "promise": "Keep a higher surplus from the life fund (Rs 3.4bn for 2025)",
+        "result": "No surplus is moved before the year end; the 2026 figure comes with the annual results.",
+        "status": "too-early",
+        "ref": "Interim Q3 2026, note 9, p. 15"
+      },
+      {
+        "promise": "Keep capital well above the 120% minimum",
+        "result": "CAR 215% at December 2025; the interims don't give it.",
+        "status": "too-early",
+        "ref": "Annual Report 2025, p. 76"
+      },
+      {
+        "promise": "Full SLFRS 17 compliance in 2026",
+        "result": "Interims still under SLFRS 4 with ICASL's relief; 'substantially ready', no figures on the effect yet.",
+        "status": "too-early",
+        "ref": "Interim Q3 2026, note 5, pp. 12–13"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim Q3 2026: twenty largest shareholders (note 21, p. 20), directors' and CEO's holdings and public holding (notes 23–25, p. 21), against the interim to 30 June 2026 (note 21, p. 19)",
+    "takeaway": "John Keells Holdings controls the company with 90.0%; Mr S.N.P. Palihena holds 2.4% and the public 10.00% (3,318 holders). A quiet quarter: only small buys (M.A. Omar +44,853, J.P. Paul +24,569, Dr S. Selliah +30,000 shares), and no director owns shares.",
+    "groups": [
+      {
+        "name": "John Keells Holdings PLC (parent)",
+        "pct": 90.0
+      },
+      {
+        "name": "Mr S.N.P. Palihena",
+        "pct": 2.4
+      },
+      {
+        "name": "Other shareholders",
+        "pct": 7.6
+      }
+    ],
+    "publicFloat": 10.0,
+    "publicHolders": 3318,
+    "publicHoldersPrev": 3286,
+    "directors": [
+      {
+        "name": "Mr. K. N. J. Balendra (Chairperson)",
+        "shares": 0
+      },
+      {
+        "name": "Mr. D. P. Gamlath",
+        "shares": 0
+      },
+      {
+        "name": "Mr. D. H. Fernando",
+        "shares": 0
+      },
+      {
+        "name": "Mr. S. A. Appleyard",
+        "shares": 0
+      },
+      {
+        "name": "Mr. P.T. Wanigasekara",
+        "shares": 0
+      },
+      {
+        "name": "Ms. C. M. L. D. Bandaranaike",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Senath Jayatilake (Director / CEO)",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "John Keells Holdings PLC",
+        "shares": 530357150,
+        "pct": 90.0,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. S.N.P. Palihena",
+        "shares": 14000000,
+        "pct": 2.4,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "People's Leasing & Finance PLC / L.P. Hapangama",
+        "shares": 5573090,
+        "pct": 0.9,
+        "change": 15425,
+        "new": false
+      },
+      {
+        "name": "J.B. Cocoshell (PVT) LTD",
+        "shares": 3133867,
+        "pct": 0.5,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Corporate Holdings (Private) Limited A/C No.01",
+        "shares": 1513730,
+        "pct": 0.3,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Standard Chartered Bank DIFC Branch S/A EFG HERMES UAE L.L.C",
+        "shares": 1326975,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "MR. J.P. Paul",
+        "shares": 1116700,
+        "pct": 0.2,
+        "change": 24569,
+        "new": false
+      },
+      {
+        "name": "Mrs. A. Selliah",
+        "shares": 1100000,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. J.D. Bandaranayake & Miss. N. Bandaranayake & Dr. (Mrs.) V. Bandaranayake",
+        "shares": 1017095,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. J.D. Bandaranayake & Dr. (Mrs.) V. Bandaranayake & Miss. I. Bandaranayake",
+        "shares": 982905,
+        "pct": 0.2,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Dr. S. Selliah",
+        "shares": 740000,
+        "pct": 0.1,
+        "change": 30000,
+        "new": false
+      },
+      {
+        "name": "People's Leasing & Finance PLC / L.H.L.M.P. Haradasa",
+        "shares": 591498,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. J.W. Nanayakkara",
+        "shares": 562500,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. H.A.D. Ratnapala / Hewa Algiriyage Dias",
+        "shares": 562500,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Amana Bank PLC/Hi-Line Trading pvt LTD",
+        "shares": 548956,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. M.A.Omar & Mrs. M.Ashroff Omar",
+        "shares": 507174,
+        "pct": 0.1,
+        "change": 44853,
+        "new": false
+      },
+      {
+        "name": "Arunodhaya Investments (Private) Limited",
+        "shares": 450000,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Arunodhaya (Private) Limited",
+        "shares": 450000,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Arunodhaya Industries (Private) Limited",
+        "shares": 450000,
+        "pct": 0.1,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. S. Sivajeevan",
+        "shares": 425000,
+        "pct": 0.1,
+        "change": null,
+        "new": true,
+        "note": "Not in the June top 20; the September report shows 400,000 shares at 30 June"
+      }
+    ],
+    "gone": [
+      {
+        "name": "Odyssey Capital Partners (Private) Limited",
+        "prevShares": 400000
+      }
     ]
   },
   "notes": {
-    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to September 2026 (unaudited). The price used is the last trade on 30 September 2026 from the Q3 report, because the CSE close couldn't be fetched. This is analysis, not personal financial advice."
+    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to September 2026 (unaudited, under SLFRS 4). The beta is provisional and the price is the CSE close of 17 December 2026, so check it before ordering. This is analysis, not personal financial advice."
   },
+  "fullText": "**Union Assurance PLC (UAL.N0000): full rebuild, 17 December 2026**\n\n**Summary.** A steady, well-run life insurer, 90% owned by John Keells Holdings, at a price that asks for far more than its profit and book value support. Most of the profit is a yearly surplus released from the life fund at the year end: Rs 1.6bn (2021), 2.3bn, 2.8bn, 3.0bn and 3.4bn (2025). Premiums rose 19% in 2025 and 12.8% in January–September 2026. Nine-month profit was Rs 746mn (EPS Rs 1.27) because no surplus is moved before December. At Rs 69.00 (CSE close, 17 December 2026) the share trades at 12.2x trailing earnings and 2.2x book, with a 7.2% dividend yield. Four methods worked by code put fair value at **Rs 37.39**; buy at up to **Rs 31.78**, strong buy under **Rs 28.04**. Business tests 4 of 4: a good business on the watch list (category 2).\n\n**Valuation table (Rs per share)**\n\nMethod | Bear | Base | Bull | Weighted\nJustified price to book | 22.78 | 36.45 | 59.79 | 37.02\nP/E method (justified) | 27.30 | 40.00 | 59.74 | 40.14\nDividend model | 26.48 | 37.90 | 53.15 | 37.52\nResidual income | 26.06 | 34.66 | 48.62 | 34.87\nAverage | 25.66 | 37.25 | 55.33 | 37.39\n\nFair value Rs 37.39 (30/50/20), buy Rs 31.78 (15% below), strong buy Rs 28.04 (25% below). The 13 November analysis said Rs 53.60 / 45.60 / 40.20.\n\n**Why fair value fell from Rs 53.60.** Three reasons. (1) That analysis had a hand-built DCF of the yearly surplus (Rs 62.70 weighted); the site's valuation code has no such method and the formula rules don't allow improvising one, so it is dropped. (2) The required return now comes from the house formula: beta 0.80 (Damodaran's life insurance beta) gives 16.5% (bear 18.0%, bull 15.0%), against a hand-set 16%. (3) Dividend growth for the next five years is capped at the 1.8% that profit kept supports (only 13% of 2025's profit was kept). In the other direction, long-run ROE goes up a point (14% / 18% / 22%) because book value is now smaller after this year's bond losses.\n\n**How the profit works.** The actuary certifies a surplus in the life fund each December and part of it is moved to shareholders, taxed at 30% together with the shareholder fund's own investment income. That's why nine months show only Rs 746mn against Rs 3.37bn for 2025. The surplus has grown about 14% a year since 2022 because the life fund itself grows on policyholders' premiums (Rs 92.8bn at December 2025, Rs 106.5bn at September 2026).\n\n**Normal earnings.** 2027 EPS Rs 5.35 / 6.30 / 7.01: a surplus of Rs 3.4bn / 4.0bn / 4.4bn plus shareholder-fund income of Rs 1.1bn / 1.3bn / 1.5bn before tax, taxed at 30%, with no investment gains. The base is 11% above the Rs 5.67 run-rate (twelve months to September), because the run-rate contains only 2025's Rs 3.4bn surplus.\n\n**Why the price looks high.** At a 16.5% required return and an 18% long-run ROE, the returns justify about 6.3x base 2027 EPS (Rs 40). Rs 69.00 needs a required return of about 12%, no more than the 12.24% ten-year government bond, or much faster growth than profit kept can pay for. Part of the gap is real: the methods don't count profits on policies already written beyond book value (no embedded value is published), and the Sampath deal could lift the surplus faster than assumed. Even so, there's no margin of safety at today's price.\n\n**Expected return at Rs 69.00.** Dividend about 7.2% plus growth of about 6% gives about 13% a year, below the 16.5% asked.\n\n**Business tests (4 of 4, unchanged).** Returns: 16.3% average return on net assets 2021–2025 and 16.9% now, a borderline pass. Capital: CAR 215% against 120%, no borrowings. Steady: a profit every year since 2016, surplus rising since 2020. Cash: 87% of 2025 profit paid as dividends. Health-check scores (Piotroski, Altman, Beneish) aren't used for insurers.\n\n**Management and plans.** The 2025 report sells bancassurance (an exclusive Sampath Bank deal, Rs 6.79bn of rights booked), agency growth and SLFRS 17 readiness. So far: premiums still growing (on track, but slower: 8.5% in the September quarter), dividend kept at Rs 5.00 (done), surplus, capital ratio and SLFRS 17 effect still unknown until the annual report (too early).\n\n**Shareholders.** John Keells Holdings 90.0%, Mr S.N.P. Palihena 2.4%, public 10.00% (3,318 holders, up from 3,286). Only small buys in the September quarter; Odyssey Capital Partners left the top 20 and Mr S. Sivajeevan joined.\n\n**Buy plan (500 shares).** 200 up to Rs 37.39, 150 up to Rs 31.78 and 150 up to Rs 28.04: about Rs 16,451 in total (average Rs 32.90), against Rs 34,500 at Rs 69.00. Not realistic without a crash: the 2026 low is Rs 60.00 and the 2025 low Rs 49.00.\n\n**What would change the view.** Higher: a 2026 surplus well above Rs 3.8bn, an embedded value or SLFRS 17 contractual service margin showing large future profits, book value recovering as bond prices rise. Lower: a flat surplus, CAR well below 200%, SLFRS 17 cutting equity, rising lapses on the bancassurance book, the Rs 0.94bn 2024 VAT and SSCL assessments going against the company.\n\n**Uncertain.** The beta is provisional (a global life insurance figure; no local 5-year beta). The interims are unaudited and still under SLFRS 4. No CAR is given after December 2025, and no embedded value is published.",
   "Decision box": {
     "Verdict": "Overpriced: about 27% above fair value of Rs 53.60.",
     "Downside / upside": "Bear case -46% (Rs 36.5); bull case +12% (Rs 76.4).",
@@ -499,6 +992,5 @@
     "The SLFRS 17 transition figures (not yet disclosed).",
     "The exact cost and term of the Sampath Bank partnership (not extracted).",
     "A November 2026 CSE price."
-  ],
-  "fullText": "Union Assurance (UAL.N0000) is a life insurer, 90% owned by John Keells Holdings. Its profit comes mainly from a yearly surplus that the actuary releases from the life fund to shareholders, and that surplus has grown steadily: Rs 2.3bn (2022), Rs 2.8bn, Rs 3.0bn and Rs 3.4bn (2025). Premiums grew 19% in 2025 to Rs 25.75bn and 13% in January–September 2026, helped by a new exclusive bancassurance deal with Sampath Bank. Profit for 2025 was Rs 3.37bn (EPS Rs 5.72), down 10% after the sale of its Fairfirst stake. Nine-month 2026 profit was Rs 746m (EPS Rs 1.27, against Rs 1.32), because the surplus transfer comes at the year-end. The capital ratio is 215% against a 120% minimum. Book value fell to Rs 31.89 a share in September 2026, from Rs 39.66, because of the Rs 5.00 dividend and fair-value losses on bonds. At Rs 68.00 (last trade on 30 September 2026, from the Q3 report) it trades at 12.0x trailing earnings, 2.1x book, with a 7.4% dividend yield. Four methods put fair value at about Rs 53.60, so the price is about 27% above it. I'd buy at up to Rs 45.60 and treat under Rs 40.20 as a strong buy.\n\nValuation table (Rs per share)\nMethod | Bear | Base | Bull | Weighted\nP/E method | 45.0 | 64.9 | 85.8 | 63.1\nDividend model | 33.4 | 55.1 | 79.8 | 53.5\nLife-fund transfer DCF | 42.1 | 63.5 | 91.3 | 62.7\nResidual income | 25.5 | 35.4 | 48.6 | 35.1\nAverage | 36.5 | 54.8 | 76.4 | 53.6\n\nHow the profit works: most of the profit is a yearly transfer of surplus from the life fund, certified by the actuary at the year-end. That's why the nine-month profit (Rs 746m) looks small next to the full-year 2025 profit of Rs 3.37bn. The transfer has grown from Rs 1.6bn (2021) to Rs 3.4bn (2025), and the actuary reported a further Rs 11.6bn of surplus kept in the conventional fund before the transfer.\n\nWhy the price looks high: with a 16% cost of equity (10-year bond about 12.4% plus about 3.5 points) the methods give about Rs 35–64 in the base case. Today's Rs 68.00 needs the surplus to grow about 9–10% a year for a decade, or a P/E of 11.5x on normal earnings of about Rs 5.90. Possible, given 19% premium growth and the Sampath deal, but it leaves no margin of safety.\n\nExpected return at Rs 68.00: dividend about 7.4% plus growth of about 7% gives about 14% a year, below the 16% I ask.\n\nBuy plan: 200 shares up to Rs 53.60, 150 up to Rs 45.60 and 150 up to Rs 40.20, about Rs 23,590 in total (average Rs 47.18), against Rs 34,000 at Rs 68.00. This year's low is Rs 60.00, so the plan needs a market fall.\n\nBusiness tests: 4 of 4 passed (returns are a borderline pass at about 16% on average), so it's a good business at a high price: watch list (category 2).\n\nUncertain: the price is the last trade on 30 September 2026 because the CSE close couldn't be fetched; the site will show the daily close. No embedded value is published."
+  ]
 }
