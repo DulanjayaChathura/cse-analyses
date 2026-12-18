@@ -4,8 +4,12 @@ nothing is read from or written to the real portfolio.
 
 Run:  python -m unittest discover -s tests
 """
+import contextlib
+import io
+import json
 import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -92,3 +96,69 @@ class EditTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HeldReplyTest(unittest.TestCase):
+    """The ✅ waits for the save (PORTFOLIO_REPLY_FILE): on 18 Dec 2026 two trades were confirmed
+    but never saved. Telegram is replaced by a recorder; the portfolio is in memory."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.keep = str(Path(self.tmp.name) / "reply.json")
+        self.sent, self.saved = [], []
+        import telegram
+        patches = [
+            mock.patch.dict(os.environ, {"PORTFOLIO_OFFLINE": "1", "TELEGRAM_BOT_TOKEN": "x", "TELEGRAM_CHAT_ID": "-100",
+                                         "GITHUB_ACTIONS": "", "GITHUB_OUTPUT": ""}),
+            mock.patch.object(telegram, "call", lambda method, params=None, retries=2: self.sent.append(params)),
+            mock.patch.object(pc.ps, "load", book),
+            mock.patch.object(pc.ps, "save", lambda data, *a: self.saved.append(data)),
+            mock.patch.object(pc, "unseal", lambda text: text),
+            mock.patch.object(pc, "today", lambda: pc.datetime.date(2026, 12, 8)),
+        ]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+
+    def run_main(self, *argv, keep=True):
+        env = {"PORTFOLIO_REPLY_FILE": self.keep} if keep else {}
+        with mock.patch.dict(os.environ, env), mock.patch.object(sys, "argv", ["portfolio_command.py", *argv]), \
+                contextlib.redirect_stdout(io.StringIO()):
+            return pc.main()
+
+    def test_a_change_keeps_its_reply_until_saved(self):
+        self.assertEqual(self.run_main("/buy COMB 10 100 2026-12-01", "77"), pc.HELD)
+        self.assertEqual(len(self.saved), 1)
+        self.assertEqual(self.sent, [])                                  # no ✅ yet
+        kept = json.loads(Path(self.keep).read_text())
+        self.assertEqual(kept["message_id"], "77")
+        self.assertTrue(kept["reply"].startswith("✅"))
+        self.assertEqual(self.run_main("--send-held", self.keep), 0)
+        [msg] = self.sent
+        self.assertEqual((msg["text"], msg["reply_to_message_id"]), (kept["reply"], "77"))
+
+    def test_not_saved_says_so_instead_of_the_tick(self):
+        self.run_main("/buy COMB 10 100 2026-12-01", "77")
+        self.run_main("--not-saved", self.keep)
+        [msg] = self.sent
+        self.assertEqual((msg["text"], msg["reply_to_message_id"]), (pc.NOT_SAVED, "77"))
+
+    def test_not_saved_without_a_kept_reply(self):
+        self.run_main("--not-saved", str(Path(self.tmp.name) / "none.json"))
+        [msg] = self.sent
+        self.assertEqual(msg["text"], pc.NOT_SAVED)
+        self.assertNotIn("reply_to_message_id", msg)
+        self.assertEqual(self.run_main("--send-held", str(Path(self.tmp.name) / "none.json")), 0)
+        self.assertEqual(len(self.sent), 1)                              # nothing to send
+
+    def test_a_refused_command_replies_at_once(self):
+        self.assertEqual(self.run_main("/edit 99 buy COMB 1 1", "78"), 0)
+        self.assertEqual(self.saved, [])
+        [msg] = self.sent
+        self.assertIn("There's no trade #99", msg["text"])
+
+    def test_without_the_file_it_replies_at_once_as_before(self):
+        self.assertEqual(self.run_main("/buy COMB 10 100 2026-12-01", "77", keep=False), 0)
+        self.assertEqual(len(self.saved), 1)
+        self.assertTrue(self.sent[0]["text"].startswith("✅"))
