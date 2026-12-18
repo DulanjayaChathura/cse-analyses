@@ -1,0 +1,941 @@
+{
+  "schemaVersion": 1,
+  "ticker": "SEYB.N0000",
+  "analysisDate": "2026-12-18",
+  "company": {
+    "name": "Seylan Bank PLC",
+    "sector": "Banks",
+    "fiscalYearEnd": "12-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "SEYB.N0000",
+      "label": "Voting"
+    },
+    {
+      "symbol": "SEYB.X0000",
+      "label": "Non-voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Nine months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual report 2025",
+      "Interim financial statements to 31 Mar, 30 Jun and 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 94.6,
+    "date": "2026-09-30",
+    "source": "Interim to 30 Sep 2026, PDF p. 12 (market price at 30 September 2026)",
+    "note": "Voting share; non-voting Rs 66.30. The CSE feed isn't reachable from this run and SEYB isn't yet in the site's price file; a web search found nothing newer than Rs 98.30 (25 August 2026, Zonebourse). The site's daily CSE close replaces this price once the build fetches it. 2026 quarterly ranges (voting): Rs 95.00–118.00, 100.00–109.00, 94.50–103.75; 2025 range Rs 63.00–116.00."
+  },
+  "summary": {
+    "verdict": "buy",
+    "headline": "Fair value Rs 119: at Rs 94.60 the voting share is below the Rs 101 buy price; the non-voting share (Rs 66.30) is cheaper still",
+    "text": "Seylan Bank (SEYB) is a mid-sized Sri Lankan commercial bank with Rs 1.01 trillion of assets, 172 banking centres and a large pawning, SME and corporate book. It is controlled by no one: the LOLC/Brown group holds about 23% of the votes (and 44% of the non-voting shares), and the Central Bank has told it to cut that to 15% by March 2027. Profit is growing steadily but more slowly: group profit to shareholders rose 9% to Rs 9.09bn in the nine months to September 2026 (EPS Rs 14.30), helped by a Rs 233mn impairment write-back, while net interest income grew only 7% as the margin fell to 3.99% from 4.50% and costs rose 14%. Return on equity is about 15% (15.3% for the last twelve months, 15.9% in 2025), close to the 15.4% cost of equity. I value it at about Rs 119 a share; buy price Rs 101, strong buy Rs 89.50. At Rs 94.60 (0.68x book, 4.7x trailing earnings, 4.2% yield) the voting share is between the two. The non-voting share gets the same dividend at Rs 66.30 (0.47x book, 6.0% yield). Watch capital: CET1 11.4%, down from 12.7% at end-2025 as loans grew 15% in nine months."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 4,
+    "outOf": 4,
+    "reason": "Profit every year for ten years, capital above the minimums, a dividend every year, and return on equity of about 15% in 2024–2026. First analysis: 4 of 4, category 1 (buy now) at Rs 94.60.",
+    "assessed": "2026-12-18",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": true,
+        "value": "About 15%",
+        "note": "Group 15.3% for the twelve months to September 2026 (code-worked); bank 15.89% in 2025 and 15.35% in 2024, 14.44% annualised for 9M 2026. A borderline pass, as for HNB: 8.9–10.9% in 2021–2023 (bank), and 2024 included a Rs 4.86bn sovereign-bond write-back against a Rs 2.71bn restructuring loss."
+      },
+      {
+        "id": "debt",
+        "label": "Capital comfortably above the minimum (bank)",
+        "pass": true,
+        "value": "Total capital 15.4%",
+        "note": "A bank, so judged on capital: group CET1 11.38% (minimum 7%), total capital 15.39% (minimum 12.5%), leverage 7.10% (minimum 3%), liquidity coverage 163%. Falling: CET1 12.69% and total capital 18.18% at end-2025, because loans grew 30% in 2025 and 15% in nine months of 2026 and Rs 6bn of subordinated debt was repaid."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": true,
+        "value": "Profit every year",
+        "note": "Profit after tax in every year of the ten-year summary (bank, 2016–2025): Rs 3.0–4.7bn in 2018–2022, Rs 6.3bn in 2023, Rs 10.1bn in 2024, Rs 12.1bn in 2025. 2026 is helped by a small write-back (Rs 233mn) rather than built on one."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "4.2% yield",
+        "note": "A cash dividend every year in the ten-year summary: Rs 3.50 for 2024 and Rs 4.00 for 2025 (Rs 2.54bn, 21% of profit). Low payout: 79% of profit is kept to fund loan growth. Seylan normally pays once a year, after the annual results."
+      }
+    ]
+  },
+  "valuation": {
+    "fairValue": 119.31,
+    "buyPrice": 101.42,
+    "strongBuyPrice": 89.49,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 140.09,
+    "note": "Fair value weights the bear/base/bull values of four methods 30/50/20 and averages them (about 0.85x NAV), all worked by scripts/valuation.py from modelInputs. The same value applies to both share classes, which share profits and dividends equally; the non-voting share usually trades about 30% below the voting share."
+  },
+  "dividend": {
+    "perShare": 4.0,
+    "label": "for 2025 (paid 2026)",
+    "source": "Annual Report 2025, p. 358 (investor information)",
+    "note": "Cash, the same on voting and non-voting shares; Rs 3.50 for 2024. No 2026 dividend in the reports to September 2026: Seylan pays once a year after the annual results."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 140.09,
+      "unit": "Rs",
+      "note": "Group, 30 September 2026; Rs 132.33 at end-2025"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.68,
+      "unit": "x",
+      "note": "Voting at Rs 94.60; non-voting 0.47x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 4.65,
+      "unit": "x",
+      "note": "Trailing group EPS Rs 20.33 (code-worked); non-voting 3.3x"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity (12 months to Sep 2026)",
+      "value": 15.3,
+      "unit": "%",
+      "note": "Group, on average equity (code-worked); bank 14.44% annualised for 9M 2026"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 4.2,
+      "unit": "%",
+      "note": "Rs 4.00 for 2025 at Rs 94.60; 6.0% on the non-voting share"
+    },
+    {
+      "id": "payout",
+      "label": "Payout ratio",
+      "value": 21,
+      "unit": "%",
+      "note": "2025 (printed 21.00%)"
+    },
+    {
+      "id": "nim",
+      "label": "Net interest margin",
+      "value": 3.99,
+      "unit": "%",
+      "note": "Bank, 9M 2026; 4.50% in 2025, 4.90% in 2024"
+    },
+    {
+      "id": "cet1",
+      "label": "CET1 capital ratio",
+      "value": 11.38,
+      "unit": "%",
+      "note": "Group; minimum 7%. Total capital 15.39% (minimum 12.5%)"
+    },
+    {
+      "id": "stage3",
+      "label": "Net Stage 3 loans",
+      "value": 1.02,
+      "unit": "%",
+      "note": "Bank; coverage 85%"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Cost of equity",
+      "value": 15.4,
+      "unit": "%",
+      "note": "Beta 0.70 (provisional)"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 50.8,
+      "unit": "Rs bn",
+      "display": "~Rs 50.8bn",
+      "note": "305.2mn voting at Rs 94.60 plus 330.4mn non-voting at Rs 66.30"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Nine months to September 2026 (unaudited)",
+      "text": "Group profit to shareholders Rs 9.09bn, up 9%; EPS Rs 14.30 against Rs 13.11. The September quarter alone was up 6% (EPS Rs 4.82 against Rs 4.54)."
+    },
+    {
+      "title": "Margins squeezed, fees and write-backs help",
+      "text": "Interest income +20% but interest costs +31%, so net interest income rose only 7% to Rs 29.1bn and was flat in Q3; margin 3.99% (4.50% in 2025). Net fees +18% to Rs 7.1bn. Impairment was a Rs 233mn write-back (Q3 Rs 965mn) against a Rs 645mn charge a year earlier. Costs +14%, cost-to-income 49.8% (44.5%)."
+    },
+    {
+      "title": "Fast loan growth, capital falling",
+      "text": "Net loans +15% in nine months to Rs 689bn (pawning +38% to Rs 68bn), deposits +11% to Rs 811bn; assets passed Rs 1 trillion. CET1 11.38% and total capital 15.39% (12.69% and 18.18% at end-2025); Rs 6bn of subordinated debt was repaid."
+    },
+    {
+      "title": "Asset quality steady",
+      "text": "Net Stage 3 loans 1.02% (1.03% at end-2025), coverage 85%. Management overlays were added for borrowers hit by the Middle East crisis."
+    },
+    {
+      "title": "Owners",
+      "text": "NDB sold its 8.7% voting stake in the June quarter; Phantom Investments now holds 9.99% through HNB. The Central Bank wants the LOLC/Brown group's 23% of votes cut to 15% by March 2027, so more large blocks may change hands."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          9.07,
+          8.85,
+          10.88,
+          15.35,
+          15.89,
+          15.27
+        ],
+        "notes": [
+          "Bank, printed",
+          "Bank, printed",
+          "Bank, printed",
+          "Bank, printed; sovereign-bond write-back less restructuring loss",
+          "Bank, printed",
+          "Group, twelve months to September 2026, code-worked"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          6.1,
+          4.26,
+          4.46,
+          4.93,
+          5.51,
+          4.65
+        ],
+        "notes": [
+          "Voting, year-end Rs 44.00 ÷ bank EPS 7.21",
+          "Rs 31.60 ÷ 7.41",
+          "Rs 43.90 ÷ 9.84",
+          "Printed (voting)",
+          "Printed (voting)",
+          "Rs 94.60 ÷ trailing Rs 20.33"
+        ]
+      },
+      {
+        "id": "pb",
+        "label": "Price to book",
+        "unit": "x",
+        "values": [
+          0.45,
+          0.34,
+          0.45,
+          0.7,
+          0.81,
+          0.68
+        ],
+        "notes": [
+          "Voting, bank NAV",
+          "Voting, bank NAV",
+          "Voting, bank NAV",
+          "Voting, bank NAV",
+          "Voting, bank NAV",
+          "Voting, group NAV Rs 140.09"
+        ]
+      },
+      {
+        "id": "profit",
+        "label": "Profit for the year",
+        "unit": "Rs bn",
+        "values": [
+          4.58,
+          4.71,
+          6.26,
+          10.11,
+          12.17,
+          12.93
+        ],
+        "notes": [
+          "Bank",
+          "Bank",
+          "Bank",
+          "Group, shareholders",
+          "Group, shareholders",
+          "Group, twelve months to September 2026, code-worked"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 140.09",
+      "reading": "Group book value per share at 30 September 2026. The voting share is at 0.68x, the non-voting at 0.47x."
+    },
+    {
+      "method": "Return on equity",
+      "value": "15.3%",
+      "reading": "Twelve months to September 2026 on average equity (code-worked); 15.9% in 2025, 15.4% in 2024, 9–11% in 2021–2023. About equal to the 15.4% cost of equity."
+    },
+    {
+      "method": "P/E",
+      "value": "4.7x",
+      "reading": "On trailing EPS of Rs 20.33; year-end P/Es were 4.9x (2024) and 5.5x (2025). The non-voting share is at 3.3x."
+    },
+    {
+      "method": "Dividends",
+      "value": "4.2% yield",
+      "reading": "Rs 4.00 for 2025, 21% of profit; paid every year. 6.0% on the non-voting share."
+    },
+    {
+      "method": "Required return",
+      "value": "15.4%",
+      "reading": "Cost of equity from beta 0.70 (provisional), risk-free 8.24% and a 10.28% equity premium; 16.9% / 13.9% in the bear / bull cases."
+    }
+  ],
+  "models": [
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "comment": "(Long-run ROE − growth) ÷ (cost of equity − growth) × NAV Rs 140.09: about 0.55x / 0.83x / 1.36x book, with ROE 12% / 14% / 16% and growth 6% / 7% / 8%. At the base cost of equity, Rs 94.60 implies a long-run ROE of about 12.7%.",
+      "bear": 77.11,
+      "base": 116.74,
+      "bull": 189.95,
+      "weighted": 119.49
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "comment": "2027 EPS Rs 19.00 / 21.50 / 23.50 × 4.8 / 5.5 / 7.0. Run-rate Rs 20.33 (trailing twelve months, higher than Q3 × 4 = Rs 19.28); base 6% above it on about 10% loan growth, bear 7% below it (margin squeeze, impairment back to a charge). P/Es at or below the justified 4.8x / 6.3x / 9.1x and in line with the 4.9–5.5x year-ends of 2024–2025.",
+      "bear": 91.2,
+      "base": 118.25,
+      "bull": 164.5,
+      "weighted": 119.38
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "comment": "Next dividend Rs 4.00 / 4.50 / 5.00 (about 21% of EPS, as in 2025), growing 7% / 10% / 12% for five years (supported 12.6%), then 6% / 7% / 8% with the payout rising to 1 − growth ÷ ROE (50% each case).",
+      "bear": 69.92,
+      "base": 115.72,
+      "bull": 197.78,
+      "weighted": 118.39
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "comment": "Used instead of a cash-flow DCF, which doesn't suit a bank. Book Rs 140.09 plus profit above the cost of equity: ROE moves in a straight line from 15.3% (trailing, code-worked) to 12% / 14% / 16% over ten years, 21% payout, then the excess return grows at 6% / 7% / 8%.",
+      "bear": 72.06,
+      "base": 115.16,
+      "bull": 204.01,
+      "weighted": 120.0
+    }
+  ],
+  "modelsNote": "A bank's cash flows are mostly loans and deposits, so instead of a cash-flow DCF I used residual income and a justified price-to-book, with P/E and dividends, all at the 15.4% cost of equity (16.9% / 13.9% bear / bull) and all worked by scripts/valuation.py. Growth check: assumed 7% / 10% / 12% a year for the next five years against 12.6% supported (79% of profit kept × 15.9% ROE in 2025); all within 2 points, and below it because falling capital ratios will limit how fast loans can grow. Long-run growth 6–8% stays below the 12.24% bond yield and needs 50% of profit kept.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "16.9%",
+        "base": "15.4%",
+        "bull": "13.9%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "12%",
+        "base": "14%",
+        "bull": "16%"
+      },
+      {
+        "label": "Return on equity path (residual income)",
+        "bear": "15.3% → 12%",
+        "base": "15.3% → 14%",
+        "bull": "15.3% → 16%"
+      },
+      {
+        "label": "Profit and dividend growth, next five years",
+        "bear": "7%",
+        "base": "10%",
+        "bull": "12%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "6%",
+        "base": "7%",
+        "bull": "8%"
+      },
+      {
+        "label": "2027 EPS × P/E",
+        "bear": "19.00 × 4.8",
+        "base": "21.50 × 5.5",
+        "bull": "23.50 × 7.0"
+      },
+      {
+        "label": "Next dividend",
+        "bear": "Rs 4.00",
+        "base": "Rs 4.50",
+        "bull": "Rs 5.00"
+      },
+      {
+        "label": "Payout after five years",
+        "bear": "50%",
+        "base": "50%",
+        "bull": "50%"
+      }
+    ],
+    "averages": {
+      "bear": 77.57,
+      "base": 116.47,
+      "bull": 189.06
+    },
+    "common": "Cost of equity from the house formula (risk-free 8.24% + beta 0.70 × 10.28% equity premium). 2026 EPS about Rs 19 (Rs 14.30 for nine months); 2027 assumes loans grow about 10–12% while the margin stays near 4% and impairment returns to a modest charge. Long-run ROE below the recent 15–16% because the margin is falling and the 2025–2026 profit had help from write-backs. Per-share figures use 635.65mn shares (voting and non-voting together)."
+  },
+  "sensitivity": {
+    "title": "Residual income base case, Rs per share",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "13.9%",
+      "15.4%",
+      "16.9%"
+    ],
+    "columns": [
+      "12%",
+      "14%",
+      "16%"
+    ],
+    "values": [
+      [
+        107.32,
+        149.54,
+        197.7
+      ],
+      [
+        84.12,
+        115.16,
+        150.5
+      ],
+      [
+        68.39,
+        92.03,
+        118.9
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Long-run growth 7%, ROE starting at 15.3%. Rs 94.60 needs a long-run ROE of only about 12.8% at the 15.4% cost of equity."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 101.0
+      },
+      {
+        "shares": 150,
+        "maxPrice": 95.0
+      },
+      {
+        "shares": 150,
+        "maxPrice": 89.5
+      }
+    ],
+    "averagePrice": 95.75,
+    "totalCost": 47875,
+    "note": "About Rs 47,900 for 500 voting shares. If you don't need a vote, 500 non-voting shares at about Rs 66 (Rs 33,000) give the same dividend for 30% less, though they have usually stayed at that discount.",
+    "realism": "Realistic. The voting share closed the September quarter at Rs 94.60, already below the first two tiers; 2026 quarterly lows were Rs 95.00, 100.00 and 94.50, and the 2025 low was Rs 63.00. The strong-buy tier (Rs 89.50) is about 5% below the September close, reachable in a weak market or if the December results show a further margin squeeze. Check the current CSE price first: a web search found Rs 98.30 on 25 August, nothing later."
+  },
+  "changeMyView": {
+    "higher": [
+      "Net interest margin settling at about 4% while loans keep growing 10% or more.",
+      "ROE staying above 15% without write-backs in 2027.",
+      "A clean sale of LOLC/Brown's excess stake to a strong bank or investor, ending the ownership overhang.",
+      "A 2026 dividend well above Rs 4.00.",
+      "Lower interest rates, which cut the cost of equity."
+    ],
+    "lower": [
+      "CET1 falling towards 10%, forcing slower growth, a smaller dividend or a rights issue.",
+      "Margins falling further as deposit costs keep rising (interest costs +39% in Q3).",
+      "Pawning (+38% in nine months) or the 2025 loan surge turning into bad loans.",
+      "A forced, discounted sale of the LOLC/Brown stake, or regulatory action against it.",
+      "Higher taxes on banks (VAT and SSCL already take Rs 4.9bn of Rs 19.0bn operating profit)."
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.7,
+    "betaBasis": "Provisional. A bank, so the sector's levered beta is used without relevering: Damodaran's January 2026 Bank (Money Center) beta 0.70 (web-search extract; his site couldn't be opened). No local 5-year betas could be checked from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.9,
+      "base": 15.4,
+      "bull": 13.9
+    },
+    "costOfDebt": null,
+    "wacc": null,
+    "debtWeight": null,
+    "asOf": "2026-12-18",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (Cbonds, 13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: web-search extract of Damodaran's sector betas (January 2026), as used for SAMP, NTB and ABL"
+    ],
+    "note": "Cost of equity = 8.24% + 0.70 × (4.2% + 6.08%) = 15.4%; bear +1.5, bull −1.5 points. No WACC: a bank's deposits are its raw material, so it is valued on equity (P/B, P/E, dividends, residual income)."
+  },
+  "management": {
+    "asOf": "2026-12-18",
+    "source": "Annual Report 2025: Chairman's message (pp. 12–14), CEO's review (pp. 15–17), strategic progress and outlook (pp. 29–32), investor information (pp. 356–357); progress from the interim to 30 Sep 2026 (PDF pp. 2–3, 19, 22). Printed page numbers for the annual report.",
+    "takeaway": "Management is growing loans fast (offshore lending, SMEs, pawning) and leaning on fees and digital channels as margins narrow; it delivered record profit in 2025, but in 2026 costs are rising faster than income and capital ratios are falling.",
+    "said": [
+      {
+        "text": "Record profit after tax of Rs 12.1bn in 2025 (bank), up 20%, the highest in its 37 years",
+        "ref": "pp. 12, 15"
+      },
+      {
+        "text": "Loans grew 30% to Rs 600bn and deposits 13% to Rs 733bn; CASA grew 18%",
+        "ref": "p. 15"
+      },
+      {
+        "text": "Net fees grew 16% as the bank pushed fee income against narrowing margins",
+        "ref": "pp. 15–16"
+      },
+      {
+        "text": "Net Stage 3 loans cut to 1.03%, helped by restructuring some large corporate loans",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Fitch raised the national rating two notches to A+(lka) in January 2025",
+        "ref": "p. 12"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Expects another good year for credit growth in 2026, with GDP growth of 4–5%",
+        "ref": "p. 17"
+      },
+      {
+        "text": "Raise foreign-currency banking's share of profit, mainly offshore lending, with partner international banks",
+        "ref": "p. 17"
+      },
+      {
+        "text": "Keep SMEs as a key growth driver; pilot 72-hour credit decisions on SME loans up to Rs 25mn",
+        "ref": "pp. 16–17"
+      },
+      {
+        "text": "Grow CASA through transaction banking, payment gateways, payroll and POS terminals",
+        "ref": "pp. 17, 29"
+      },
+      {
+        "text": "Re-brand the whole branch network over three years; use the new AI and Transformation team to cut costs",
+        "ref": "p. 17"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Tier 2 listed debenture to support loan growth, completed mid-2025",
+        "amount": "Rs 15bn",
+        "ref": "pp. 13, 15"
+      },
+      {
+        "text": "25 new cash recycler machines, two new branches and a second trade hub (Pettah)",
+        "amount": null,
+        "ref": "pp. 15–16"
+      },
+      {
+        "text": "Branch re-branding programme",
+        "amount": "over 3 years",
+        "ref": "p. 17"
+      },
+      {
+        "text": "Capital commitments at 30 September 2026",
+        "amount": "Rs 1.45bn (Rs 0.33bn rupee, Rs 1.11bn foreign currency)",
+        "ref": "Interim to 30 Sep 2026, PDF p. 19"
+      },
+      {
+        "text": "Seylan Pahasara school libraries (CSR)",
+        "amount": "300 libraries by 2026",
+        "ref": "p. 17"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Another favourable year for credit growth",
+        "result": "Net loans +14.9% in nine months to Rs 689bn",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 8"
+      },
+      {
+        "promise": "Grow fee income",
+        "result": "Net fees +18% to Rs 7.1bn in 9M 2026",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 6"
+      },
+      {
+        "promise": "Keep cost growth under control (cost-to-income 44.52% in 2025)",
+        "result": "49.81% for 9M 2026; costs +14% against income +9%",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, PDF pp. 6, 22"
+      },
+      {
+        "promise": "Grow low-cost CASA deposits (29.94% of deposits at end-2025)",
+        "result": "CASA ratio 26% at September 2026; fixed deposits +19% in nine months",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, PDF pp. 3, 20; Annual Report 2025, p. 29"
+      },
+      {
+        "promise": "Keep impaired loans low (net Stage 3 1.03%)",
+        "result": "1.02%, coverage 85%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 22"
+      },
+      {
+        "promise": "300 Seylan Pahasara libraries by 2026",
+        "result": "299 by September 2026",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, PDF p. 3"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026: twenty largest voting and non-voting shareholders, public holding and directors' holdings (PDF pp. 12–13), against the interim to 30 Jun 2026 (PDF pp. 12–13). The top 20 listed are the voting shares (21 names, two tied at 19th). Non-voting: LOLC Holdings holds 44.41% through Sampath Bank, 4.43% through DFCC Bank and 2.76% directly (the DFCC account was moved from its direct holding in the September quarter; total unchanged).",
+    "takeaway": "No single owner controls Seylan: the LOLC/Brown group holds 23.2% of the votes (and 51.6% of the non-voting shares), Sri Lanka Insurance 14.9%, Phantom Investments 10.0%, EPF 9.9% and Ambeon 9.6%. The Central Bank has ordered LOLC/Brown to cut to 15% of the votes by March 2027. The September quarter was quiet: M.A. Yaseen added 2mn shares; the big change came in June, when NDB sold its 8.7% and Phantom took about 10%.",
+    "groups": [
+      {
+        "name": "LOLC / Brown & Company group",
+        "pct": 23.24
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation",
+        "pct": 14.86
+      },
+      {
+        "name": "Phantom Investments",
+        "pct": 9.99
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "pct": 9.86
+      },
+      {
+        "name": "Ambeon Holdings",
+        "pct": 9.6
+      },
+      {
+        "name": "Other top-20 holders",
+        "pct": 20.84
+      },
+      {
+        "name": "Other shareholders",
+        "pct": 11.61
+      }
+    ],
+    "publicFloat": 54.88,
+    "publicHolders": 12473,
+    "publicHoldersPrev": 12315,
+    "directors": [
+      {
+        "name": "Mr. R. J. Jayasekara (Director/CEO): 728 voting and 35,174 non-voting",
+        "shares": 35902
+      },
+      {
+        "name": "Justice B. P. Aluwihare PC (Chairman) and the other six directors",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Brown & Company PLC A/C No. 1",
+        "shares": 31979642,
+        "pct": 10.48,
+        "change": 0,
+        "note": "LOLC/Brown group; voting rights capped at 9.55% by the Central Bank"
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Ltd-General Fund",
+        "shares": 30523687,
+        "pct": 10.0,
+        "change": 0
+      },
+      {
+        "name": "Hatton National Bank PLC/Phantom Investments (Private) Limited",
+        "shares": 30493163,
+        "pct": 9.99,
+        "change": 0,
+        "note": "Up from 2.62mn in March (plus 15.11mn through Commercial Bank), as NDB's 8.72% left the register in the June quarter"
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 30088766,
+        "pct": 9.86,
+        "change": 0
+      },
+      {
+        "name": "Sampath Bank PLC/ LOLC Investments Ltd",
+        "shares": 28559742,
+        "pct": 9.36,
+        "change": 0,
+        "note": "LOLC/Brown group"
+      },
+      {
+        "name": "Sampath Bank PLC/ Ambeon Holdings PLC",
+        "shares": 25000000,
+        "pct": 8.19,
+        "change": 0
+      },
+      {
+        "name": "Seylan Bank PLC A/C No.04-Employees Gratuity Trust Fund",
+        "shares": 20272555,
+        "pct": 6.64,
+        "change": 0
+      },
+      {
+        "name": "Bank of Ceylon No. 1 Account",
+        "shares": 17169574,
+        "pct": 5.62,
+        "change": 0
+      },
+      {
+        "name": "Sri Lanka Insurance Corporation Life Ltd Participating Portfolio A/C 01",
+        "shares": 14820082,
+        "pct": 4.86,
+        "change": -441759,
+        "note": "Taken as the same holder as 'Sri Lanka Insurance Corporation Ltd-Life Fund' (15,261,841 in June), renamed with the life business; the change is the difference"
+      },
+      {
+        "name": "Sampath Bank PLC/Brown And Company Plc",
+        "shares": 10371776,
+        "pct": 3.4,
+        "change": 0,
+        "note": "LOLC/Brown group"
+      },
+      {
+        "name": "Mr. M.A. Yaseen",
+        "shares": 8000000,
+        "pct": 2.62,
+        "change": 2000000,
+        "note": "Mrs. L.E.M. Yaseen's 2.0mn left the top 20 in the same quarter"
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 5235318,
+        "pct": 1.72,
+        "change": 0
+      },
+      {
+        "name": "Ambeon Holdings PLC",
+        "shares": 4296829,
+        "pct": 1.41,
+        "change": 0
+      },
+      {
+        "name": "First Capital Holdings PLC",
+        "shares": 4044795,
+        "pct": 1.33,
+        "change": 0
+      },
+      {
+        "name": "NDB Capital Holdings Limited Account No-02",
+        "shares": 2391656,
+        "pct": 0.78,
+        "change": 0
+      },
+      {
+        "name": "Deutsche Bank Ag as Trustee to Assetline Income Plus Growth Fund",
+        "shares": 2000000,
+        "pct": 0.66,
+        "change": 0
+      },
+      {
+        "name": "Asia Securities (Pvt) Ltd (Trading Account)",
+        "shares": 1499609,
+        "pct": 0.49,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Commercial Bank of Ceylon PLC/P. A. De Silva",
+        "shares": 1046171,
+        "pct": 0.34,
+        "change": 0
+      },
+      {
+        "name": "JN Lanka Holdings Company (Pvt) Ltd",
+        "shares": 1000000,
+        "pct": 0.33,
+        "change": 0
+      },
+      {
+        "name": "Mr. Y.S.H.I. Silva",
+        "shares": 1000000,
+        "pct": 0.33,
+        "change": 0
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mrs. L.E.M. Yaseen",
+        "prevShares": 2000000
+      },
+      {
+        "name": "Mandala Ventures Pvt Ltd",
+        "prevShares": 1500000
+      },
+      {
+        "name": "DFCC Bank PLC/Ambeon Holdings PLC",
+        "prevShares": 1000000
+      },
+      {
+        "name": "Indra Traders (Pvt) Ltd",
+        "prevShares": 1000000
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025 annual report and the 2026 interim reports. The interim figures are unaudited, and the price is the 30 September 2026 close from the interim report (the live CSE price wasn't reachable), so check the current price before ordering. This is analysis, not personal financial advice."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.9,
+      "base": 15.4,
+      "bull": 13.9
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 635.647,
+    "netDebt": null,
+    "pb": {
+      "book": 140.09,
+      "bear": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "base": {
+        "roe": 14,
+        "longRun": 7
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 8
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth",
+        "book": "periods: 9M 2026.navPerShare"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 19.0,
+        "pe": 4.8
+      },
+      "base": {
+        "eps": 21.5,
+        "pe": 5.5
+      },
+      "bull": {
+        "eps": 23.5,
+        "pe": 7.0
+      },
+      "basis": {
+        "eps": "valuationInputs: 2027 EPS × P/E",
+        "pe": "valuationInputs: 2027 EPS × P/E"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 4.0,
+        "growth": 7,
+        "longRun": 6,
+        "eps": 19.0,
+        "roe": 12
+      },
+      "base": {
+        "dividend": 4.5,
+        "growth": 10,
+        "longRun": 7,
+        "eps": 21.5,
+        "roe": 14
+      },
+      "bull": {
+        "dividend": 5.0,
+        "growth": 12,
+        "longRun": 8,
+        "eps": 23.5,
+        "roe": 16
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividends",
+        "growth": "valuationInputs: Growth check",
+        "eps": "valuationInputs: 2027 EPS × P/E",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 140.09,
+      "payout": 21,
+      "roeStart": 15.268,
+      "bear": {
+        "roe": 12,
+        "longRun": 6
+      },
+      "base": {
+        "roe": 14,
+        "longRun": 7
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 8
+      },
+      "basis": {
+        "payout": "valuationInputs: Dividends",
+        "roe": "valuationInputs: ROE path (residual income)",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "shares": "latest.sharesOutstanding"
+    }
+  },
+  "fullText": "Summary: Seylan Bank (SEYB) is a mid-sized Sri Lankan commercial bank (Rs 1.01 trillion of assets, 172 banking centres) with no controlling owner. Profit is still growing but more slowly: group profit to shareholders rose 9% to Rs 9.09bn in the nine months to September 2026 (EPS Rs 14.30), while the interest margin fell to 3.99% and costs rose 14%. Return on equity is about 15%, roughly equal to the 15.4% cost of equity. I value it at about Rs 119 a share; buy price Rs 101, strong buy Rs 89.50. At Rs 94.60 the voting share is below the buy price (category 1, buy now); the non-voting share at Rs 66.30 gets the same dividend for 30% less.\n\nThe business\nSeylan lends to SMEs, corporates and households (term loans Rs 437bn, overdrafts Rs 72bn, pawning Rs 68bn, leases Rs 45bn of Rs 751bn gross loans at September 2026) and funds itself mostly with fixed deposits (CASA only 26%). It has one subsidiary, Seylan Developments PLC (74.69%), a small property company. There are two share classes: 305.2mn voting (SEYB.N0000) and 330.4mn non-voting (SEYB.X0000), with equal rights to profit and dividends.\n\nLatest results (nine months to September 2026, unaudited, group)\n- Net interest income Rs 29.1bn, +7%: interest income +20% but interest costs +31% as deposit rates rose; Q3 alone flat. Margin 3.99% against 4.50% in 2025 and 4.90% in 2024.\n- Net fees Rs 7.1bn, +18% (cards, remittances, trade, loans).\n- Trading lost Rs 1.19bn (Rs 2.31bn in Q3), largely offset by Rs 2.37bn of other operating income (Q3 Rs 2.27bn).\n- Impairment: a Rs 233mn write-back (Q3 Rs 965mn) against a Rs 645mn charge a year earlier.\n- Costs Rs 18.7bn, +14% (staff +13%); cost-to-income 49.8% (44.5% in 2025).\n- Profit before tax Rs 14.1bn (+9%), profit to shareholders Rs 9.09bn (+9%), EPS Rs 14.30. Twelve-month EPS Rs 20.33, ROE 15.3% (code-worked).\n- Balance sheet: net loans Rs 689bn (+15% in nine months), deposits Rs 811bn (+11%), NAV per share Rs 140.09.\n- Capital: CET1 11.38%, total capital 15.39% (12.69% and 18.18% at end-2025). Net Stage 3 1.02%, coverage 85%.\n\n2025 in brief (audited, group): profit to shareholders Rs 12.17bn (+20%), EPS Rs 19.14, NAV Rs 132.33, dividend Rs 4.00 (Rs 3.50 for 2024). Loans +30%, deposits +13%. Bank ROE 15.89% (15.35% in 2024, 8.9–10.9% in 2021–2023).\n\nValuation\nRequired return: cost of equity 15.4% (risk-free 8.24% + beta 0.70 × 10.28% equity premium); 16.9% bear, 13.9% bull. A bank is valued on its equity: justified price to book, P/E, the dividend model and residual income (instead of a cash-flow DCF), all worked by scripts/valuation.py.\n- Justified P/B: Rs 77.11 / 116.74 / 189.95 (weighted Rs 119.49).\n- P/E: Rs 91.20 / 118.25 / 164.50 (weighted Rs 119.38). 2027 EPS Rs 19.00 / 21.50 / 23.50 × 4.8 / 5.5 / 7.0.\n- Dividend model: Rs 69.92 / 115.72 / 197.78 (weighted Rs 118.39).\n- Residual income: Rs 72.06 / 115.16 / 204.01 (weighted Rs 120.00).\nFair value Rs 119.31 (bear/base/bull 30/50/20, methods averaged), about 0.85x NAV. Buy price (15% below) Rs 101.42; strong buy (25% below) Rs 89.49.\n\nAssumptions and why\n- Long-run ROE 12% / 14% / 16%: below the 15–16% of 2024–2026 because the margin is falling, costs are rising faster than income, and 2024 and 2026 had help from write-backs; above 2021–2023's 9–11%, when the economy was in crisis.\n- Growth 7% / 10% / 12% for five years, then 6% / 7% / 8%. Supported growth is 12.6% (79% of profit kept × 15.9% ROE); all scenarios are within it, and below it on purpose, because CET1 has fallen 1.3 points in nine months and will limit lending growth without new capital.\n- 2027 EPS: run-rate Rs 20.33 (trailing twelve months; Q3 × 4 = Rs 19.28). Base Rs 21.50 (+6%), bear Rs 19.00 (−7%).\n- P/E 4.8 / 5.5 / 7.0: at or below the justified 4.8x / 6.3x / 9.1x and close to the 4.9x and 5.5x year-ends of 2024–2025.\n- Dividend Rs 4.00 / 4.50 / 5.00 next, about 21% of earnings as in 2025.\nAt the base cost of equity, Rs 94.60 implies a long-run ROE of about 12.7–12.8%, below what the bank has earned in the last three years.\n\nBusiness tests: 4 of 4 (good). ROE about 15% (a borderline pass), capital above the minimums, profit every year for ten years, a dividend every year. Category 1 (buy now) at Rs 94.60.\n\nOwnership\nNo single owner. LOLC/Brown group 23.2% of the votes (51.6% of the non-voting shares), Sri Lanka Insurance 14.9%, Phantom Investments 10.0% (bought NDB's 8.7% stake in the June quarter), EPF 9.9%, Ambeon 9.6%. The Central Bank ordered Brown & Company to cut to 9.55% and the LOLC/Brown group to 15% within two years of March 2025, and in January 2026 warned of stringent measures for failing to submit a credible plan. A sale of about 8% of the votes is therefore due by March 2027: a strong buyer could help the share, a forced sale could weigh on it.\n\nBuy plan (500 voting shares)\n200 at up to Rs 101, 150 at up to Rs 95, 150 at up to Rs 89.50: average about Rs 95.75, total about Rs 47,900. The September close (Rs 94.60) was already below the first two tiers. Non-voting shares are an alternative at about Rs 66 if the vote doesn't matter.\n\nWhat would change the view\nHigher: margin settling near 4% with 10%+ loan growth; ROE above 15% without write-backs; a clean sale of the LOLC/Brown excess stake; lower interest rates.\nLower: CET1 falling towards 10% (rights issue or slower growth); further margin squeeze; bad loans from the fast pawning and 2025 loan growth; a forced discounted block sale.\n\nUncertain\nThe price is the 30 September 2026 close from the interim report: the CSE couldn't be reached from this run. Beta 0.70 is provisional (no local 5-year betas checked). The 2021–2023 figures are bank only (the ten-year summary has no group figures)."
+}
