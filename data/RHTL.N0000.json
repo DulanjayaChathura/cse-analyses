@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "ticker": "RHTL.N0000",
+  "analysisDate": "2026-12-18",
+  "company": {
+    "name": "The Fortress Resorts PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "RHTL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim report to 30 Jun 2026",
+      "Interim to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 26.5,
+    "date": "2026-12-18",
+    "source": "CSE close on 18 Dec 2026 (cse.lk trade summary, generated/market.json)",
+    "note": "Up from Rs 21.90 at 30 Sep 2026 and Rs 21.60 at 31 Mar 2026. 2025/26 range Rs 20.00–37.50; July–September 2026 range Rs 20.60–25.90."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Freshly refurbished boutique resort, priced for more than it earns",
+    "text": "The Fortress Resorts PLC (RHTL.N0000) owns one 55-room luxury boutique resort at Koggala through its subsidiary La Forteresse, plus land at Weligama for a 92-room hotel that has been 'in planning' since 2016. The Vallibel (Dhammika Perera) group holds about 54% and M.J.F. Holdings 26%; the Hayleys Leisure group took over management in 2025/26. The hotel closed from May to mid-July 2025 for a Rs 573mn refurbishment paid from its own deposits, and the results since have been good: the twelve months to September 2026 earned Rs 279mn, EPS Rs 2.52, a 13.5% return on equity, with occupancy of 75% in the December–February peak. The first half of 2026/27 (the off season) made a small profit of Rs 8.6mn, against a Rs 119.5mn loss during the closure. The company has net cash of Rs 726mn (Rs 6.55 a share) and pays no dividend. At Rs 26.50 the share trades at 1.33x its NAV of Rs 19.86 and 10.5x the last twelve months' earnings. But even its best year in ten earned 12–13.5% on equity, below the 15% a shareholder should demand, so the methods put fair value at about Rs 17.85; I'd buy only at up to about Rs 15.17 and treat under Rs 13.39 as a strong buy. Category 3: avoid for now (2 of 4 business tests)."
+  },
+  "valuation": {
+    "fairValue": 17.85,
+    "buyPrice": 15.17,
+    "strongBuyPrice": 13.39,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 19.86,
+    "note": "Fair value weights the bear/base/bull values of four methods (NAV multiple, whole-company DCF, justified P/E, justified price to book) 30/50/20 and averages them: about 0.90x NAV. The DCF, P/E and price to book come from scripts/valuation.py; the NAV multiple is written by hand."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, directors' report (p. 90) and cash flow statement (p. 113)",
+    "note": "No dividend paid for 2024/25 or 2025/26, and none in the first half of 2026/27. The ten-year summary doesn't list dividends for earlier years."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price (18 Dec 2026)",
+      "value": 26.5,
+      "unit": "Rs"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 19.86,
+      "unit": "Rs",
+      "note": "30 Sep 2026; at historical cost, no revaluation"
+    },
+    {
+      "id": "pb",
+      "label": "Price to book",
+      "value": 1.33,
+      "unit": "x"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": 2.52,
+      "unit": "Rs",
+      "note": "October 2025–September 2026, the first year after the refurbishment; Rs 1.36 for 2025/26"
+    },
+    {
+      "id": "pe",
+      "label": "P/E, last 12 months",
+      "value": 10.5,
+      "unit": "x"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity, last 12 months",
+      "value": 13.5,
+      "unit": "%",
+      "note": "7% in 2025/26 (closure), 12% in 2024/25 (company figures)"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt (net cash)",
+      "value": -726.5,
+      "unit": "Rs mn",
+      "display": "Net cash Rs 726mn",
+      "note": "Cash Rs 52mn and deposits Rs 775mn less overdraft Rs 25mn and land leases Rs 75mn (30 Sep 2026): Rs 6.55 a share"
+    },
+    {
+      "id": "occupancy",
+      "label": "Peak occupancy, Dec 2025–Feb 2026",
+      "value": 75,
+      "unit": "%",
+      "note": "56% from September 2025 to March 2026, after reopening; 55 rooms"
+    },
+    {
+      "id": "capex",
+      "label": "Capex 2025/26",
+      "value": 634.1,
+      "unit": "Rs mn",
+      "note": "Rs 572.8mn of it the refurbishment; Rs 88.5mn in 2024/25"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share 2025/26",
+      "value": 0,
+      "unit": "Rs",
+      "note": "None for 2024/25 or 2025/26"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity (base)",
+      "value": 15.0,
+      "unit": "%"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Back in profit after the refurbishment",
+      "text": "Six months to Sep 2026: revenue Rs 409.1mn (+88%), profit Rs 8.6mn, EPS Rs 0.08, against a Rs 119.5mn loss (−Rs 1.08) a year earlier when the hotel was shut from early May to mid-July 2025. July–September alone: revenue Rs 226.5mn (+66%), profit Rs 2.4mn (a Rs 50.5mn loss). April–September is the off season on the south coast."
+    },
+    {
+      "title": "A strong first winter after reopening",
+      "text": "2025/26: revenue Rs 989.0mn (−2%) and profit after tax Rs 151.0mn (Rs 236.1mn) despite three months closed. October 2025–March 2026 earned Rs 270.5mn (EPS Rs 2.44); occupancy 56% from September to March and 75% in December–February, at higher room rates. Room revenue rose 9% to Rs 648.0mn while food and beverage fell 13%."
+    },
+    {
+      "title": "Rs 634mn spent, paid from deposits",
+      "text": "Capex Rs 634.1mn in 2025/26 (Rs 88.5mn in 2024/25): Rs 572.8mn for the refurbishment (rebuilt rooms and suites, two new premium room types, Japanese and Italian restaurants, pool and public areas; 53 → 55 rooms). Deposits fell from Rs 1,030mn to Rs 655mn and interest income from Rs 76.4mn to Rs 45.7mn; no bank loans were taken. Depreciation is up from Rs 68mn to about Rs 114mn a year."
+    },
+    {
+      "title": "Cash parked with group finance companies",
+      "text": "Net cash Rs 726mn at 30 Sep 2026 (Rs 6.55 a share). The auditors made it a key audit matter: Rs 625.4mn of the March 2026 deposits (24% of total assets) were with related-party finance companies (LB Finance Rs 259mn, Vallibel Finance Rs 52mn, Singer Finance Rs 69mn) and Pan Asia Bank Rs 246mn."
+    },
+    {
+      "title": "No dividend, a hotel still on paper",
+      "text": "No dividend for 2024/25 or 2025/26. The 92-room Summer Season Mirissa hotel on land bought at Weligama in December 2016 is 'still in the planning stage'; there are no significant capital commitments."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY 2017",
+      "FY 2018",
+      "FY 2019",
+      "FY 2020",
+      "FY 2021",
+      "FY 2022",
+      "FY 2023",
+      "FY 2024",
+      "FY 2025",
+      "FY 2026"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          8,
+          8,
+          11,
+          2,
+          -11,
+          2,
+          -1,
+          12,
+          12,
+          7
+        ],
+        "notes": [
+          "Company figure (ten-year summary, p. 148)",
+          "",
+          "",
+          "Easter attacks year",
+          "COVID",
+          "",
+          "Economic crisis",
+          "",
+          "",
+          "Closed three months for refurbishment"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          11.51,
+          15.86
+        ],
+        "notes": [
+          "Not printed",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Company figure",
+          "Company figure"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          1.22,
+          1.27,
+          1.89,
+          0.25,
+          -1.58,
+          0.3,
+          null,
+          1.91,
+          2.13,
+          1.36
+        ],
+        "notes": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Printed figure repeats 2024's; loss of Rs 19.8mn (about −Rs 0.18)",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV multiple",
+      "value": 20.36,
+      "reading": "About 1.0x a book that is mostly the refurbished hotel at cost and Rs 6.55 a share of net cash."
+    },
+    {
+      "method": "DCF (whole company)",
+      "value": 22.48,
+      "reading": "The most generous method: it assumes the post-refurbishment year repeats and grows 5% a year, plus the net cash."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 14.48,
+      "reading": "With a long-run ROE of about 12% against a 15% required return, earnings justify about 6x."
+    },
+    {
+      "method": "Justified price to book",
+      "value": 14.07,
+      "reading": "About 0.73x book: what a 12% return on Rs 19.86 of book is worth to a shareholder wanting 15%."
+    }
+  ],
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 15.89,
+      "base": 20.85,
+      "bull": 25.82,
+      "weighted": 20.36,
+      "comment": "0.80x / 1.05x / 1.30x NAV of Rs 19.86 (30 Sep 2026). NAV is at historical cost: Rs 6.55 a share is net cash, the rest mostly the hotel buildings rebuilt in 2025/26 and land at cost (Rs 359.7mn, including the Weligama site bought in 2016). The share closed at 1.09x NAV in March 2026, 1.33x in March 2025 and 1.33x today."
+    },
+    {
+      "id": "dcf",
+      "name": "DCF (whole company, at WACC)",
+      "bear": 14.37,
+      "base": 22.2,
+      "bull": 35.32,
+      "weighted": 22.48,
+      "comment": "Whole company at WACC 16.5% / 15.0% / 13.5% (equal to the cost of equity: net cash), plus net cash Rs 726.5mn (Rs 6.55 a share). After-tax operating profit Rs 150mn / 187mn / 206mn (twelve months to Sep 2026, without interest, exchange gains and asset-sale profits, taxed at 23.9%). Start cash Rs 156mn / 242mn / 310mn after upkeep of Rs 114mn / 95mn / 61mn. Growth 2/5/8% for five years, then 3/4/5%, reinvesting growth ÷ 10/12.5/15% return on capital. 50% / 63% / 73% of the operating value comes after year 5."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "bear": 9.38,
+      "base": 14.55,
+      "bull": 21.93,
+      "weighted": 14.48,
+      "comment": "EPS to March 2027 Rs 1.90 / 2.40 / 2.90 × justified P/E 4.9x / 6.1x / 7.6x (long-run ROE 9 / 12 / 14%, growth 3/4/5%, cost of equity 16.5 / 15.0 / 13.5%). Base EPS is 4.8% below the Rs 2.52 run-rate (twelve months to Sep 2026): interest income is falling with rates, and costs run higher after the refurbishment."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 8.83,
+      "base": 14.44,
+      "bull": 21.03,
+      "weighted": 14.07,
+      "comment": "NAV Rs 19.86 × (ROE − growth) ÷ (cost of equity − growth): ROE 9 / 12 / 14% against 16.5 / 15.0 / 13.5%, so about 0.44x / 0.73x / 1.06x book."
+    }
+  ],
+  "modelsNote": "Growth check: assumed 2% / 5% / 8% against a supported 48.8% (reinvestment rate 410% × return on capital 11.9%, 2025/26). The supported rate is inflated by the one-off Rs 573mn refurbishment; in 2024/25 reinvestment was about 15% of after-tax operating profit, supporting about 2%. The base and bull growth rest on the refurbishment already built (higher room rates and the two new premium room types) and rupee prices, not new rooms, and the DCF still charges reinvestment for them. The NAV method is written by hand; the others come from scripts/valuation.py.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (= WACC, net cash)",
+        "bear": "16.5%",
+        "base": "15.0%",
+        "bull": "13.5%"
+      },
+      {
+        "label": "After-tax operating profit",
+        "bear": "Rs 150mn",
+        "base": "Rs 187mn",
+        "bull": "Rs 206mn"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "Rs 156mn",
+        "base": "Rs 242mn",
+        "bull": "Rs 310mn"
+      },
+      {
+        "label": "Upkeep capex",
+        "bear": "Rs 114mn",
+        "base": "Rs 95mn",
+        "bull": "Rs 61mn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "2% / 3%",
+        "base": "5% / 4%",
+        "bull": "8% / 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "10%",
+        "base": "12.5%",
+        "bull": "15%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 1.90",
+        "base": "Rs 2.40",
+        "bull": "Rs 2.90"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "12%",
+        "bull": "14%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.80x",
+        "base": "1.05x",
+        "bull": "1.30x"
+      }
+    ],
+    "averages": {
+      "bear": 12.12,
+      "base": 18.01,
+      "bull": 26.03
+    },
+    "common": "Cost of equity = 8.24% + 0.66 × (4.2% + 6.08%) = 15.0%, ±1.5 points. With net cash, WACC equals the cost of equity. Net cash Rs 726.5mn, 110.9mn shares and NAV Rs 19.86 at 30 Sep 2026. Operating profit excludes interest, exchange gains and asset-sale profits and is taxed at 23.9% (2025/26 effective rate)."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Cost of equity and WACC (base)",
+    "columnLabel": "Long-run growth (base)",
+    "rows": [
+      "13.5%",
+      "15.0%",
+      "16.5%"
+    ],
+    "columns": [
+      "3%",
+      "4%",
+      "5%"
+    ],
+    "values": [
+      [
+        19.74,
+        19.77,
+        19.82
+      ],
+      [
+        17.99,
+        17.85,
+        17.68
+      ],
+      [
+        16.66,
+        16.43,
+        16.16
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth). Growth barely matters because new capital earns about 12.5% against a 15% required return. Every cell stays well below the Rs 26.50 price."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 15.17
+      },
+      {
+        "shares": 150,
+        "maxPrice": 14.28
+      },
+      {
+        "shares": 150,
+        "maxPrice": 13.39
+      }
+    ],
+    "averagePrice": 14.37,
+    "totalCost": 7184.5,
+    "note": "About Rs 7,200 in total, against Rs 13,250 at Rs 26.50. Thin trading: place limit orders and expect to wait.",
+    "realism": "Unrealistic for now. Rs 15.17 is 43% below today's Rs 26.50 and below every low of the last two years (Rs 19.10 in September 2024, Rs 20.00 in March 2026, Rs 20.60 in July–September 2026). It would take a market fall or a bad peak season."
+  },
+  "changeMyView": {
+    "higher": [
+      "Return on equity above 15% for a full year without exchange gains, from room rates the refurbished hotel can hold",
+      "A dividend that pays out cash the hotel doesn't need (net cash is Rs 6.55 a share)",
+      "The Mirissa land valued or sold well above its cost, or a clear plan for the 92-room hotel with a return above 15%",
+      "October 2026–March 2027 EPS well above last year's Rs 2.44"
+    ],
+    "lower": [
+      "A weaker peak season if Middle East disruption cuts long-haul flights (the Chairman's main named risk)",
+      "More of the cash placed with related-party finance companies, or any trouble at one of them",
+      "Building the Mirissa hotel at a return below the 15% required",
+      "Costs rising faster than revenue, or room rates slipping once the refurbishment is no longer new"
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "No debt and profit turns into cash, but returns have stayed below 15% in every one of the last ten years, and profit has been patchy, with losses in 2020/21 and 2022/23.",
+    "assessed": "2026-12-18",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "13.5%",
+        "note": "Twelve months to Sep 2026, the first full year after the refurbishment, helped by about Rs 49mn of deposit interest. Company figures: 7% in 2025/26 (closure), 12% in 2023/24 and 2024/25, 8–11% before COVID; ten-year best 12%."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net cash",
+        "note": "Cash and deposits Rs 827mn against an overdraft of Rs 25mn and land leases of Rs 75mn (30 Sep 2026); the refurbishment was paid from deposits."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Loss in 2022/23",
+        "note": "Loss of Rs 19.8mn in 2022/23 and Rs 175.6mn in 2020/21; a Rs 119.5mn loss in the half to Sep 2025 while the hotel was closed."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Yes, but no dividend",
+        "note": "Operating cash flow Rs 228.7mn in 2025/26 (Rs 231.4mn in 2024/25) against profit Rs 151.0mn (Rs 236.1mn). No dividend, so the pass is on cash only."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.66,
+    "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered beta (cash-corrected, January 2026) 0.66, not relevered because the company has net cash (D/E taken as 0). No local 5-year betas; the share trades thinly. Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "costOfDebt": 0.01,
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-18",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Hotel/Gaming beta: Damodaran global sector table, January 2026 (same stand-in as other CSE hotels)",
+      "Weights: market cap Rs 2.94bn at Rs 26.50 (18 Dec 2026), net debt −Rs 726.5mn (30 Sep 2026)",
+      "Cost of debt: interest paid Rs 0.005mn ÷ average borrowings and leases, 2025/26 annual report"
+    ],
+    "note": "Cost of equity 8.24% + 0.66 × 10.28% = 15.0%. The cost of debt (0.01%) is meaningless (lease interest isn't shown as paid and the overdraft is small) but has no weight, as net debt is negative."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "shares": 110.887,
+    "netDebt": -0.727,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.156,
+        "nopat": 0.15,
+        "growth": 2,
+        "longRun": 3,
+        "roc": 10,
+        "maintenance": 0.114
+      },
+      "base": {
+        "start": 0.242,
+        "nopat": 0.187,
+        "growth": 5,
+        "longRun": 4,
+        "roc": 12.5,
+        "maintenance": 0.095
+      },
+      "bull": {
+        "start": 0.31,
+        "nopat": 0.206,
+        "growth": 8,
+        "longRun": 5,
+        "roc": 15,
+        "maintenance": 0.061
+      },
+      "basis": {
+        "roc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-run growth",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 1.9,
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 2.4,
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 2.9,
+        "roe": 14,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: Next-year EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "pb": {
+      "book": 19.86,
+      "bear": {
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 14,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "ttm.depreciationAmortisation",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome - ttm.otherIncome) * (1 - annual.taxRate / 100) * 0.8",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.nopat": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome - ttm.otherIncome) * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": {
+        "calc": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome - ttm.otherIncome) * (1 - annual.taxRate / 100) * 1.1",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bear.start": {
+        "calc": "(ttm.cashBeforeInterest + ttm.workingCapitalChange) * 0.8 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.start": "(ttm.cashBeforeInterest + ttm.workingCapitalChange) - maintenance",
+      "dcf.bull.start": {
+        "calc": "(ttm.cashBeforeInterest + ttm.workingCapitalChange) * 1.1 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      }
+    }
+  },
+  "management": {
+    "asOf": "2026-11-11",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 8–10), strategy (pp. 31–32), financial capital (pp. 34–37), manufactured capital (p. 48), directors' report (pp. 86–90), notes (pp. 107, 138, 140); Interim to 30 Sep 2026",
+    "takeaway": "Management says the Rs 573mn refurbishment has made The Fortress a premium resort, and the first year back supports that (13.5% return on equity), but it sets no targets, pays no dividend and keeps its spare cash with group finance companies, while the Mirissa hotel has stayed on paper for ten years.",
+    "said": [
+      {
+        "text": "Revenue of Rs 989mn and profit before tax of Rs 198mn despite closing for refurbishment for about three months.",
+        "ref": "p. 8"
+      },
+      {
+        "text": "About Rs 572mn rebuilt the rooms and suites, added Ocean Premium and Beach Premium rooms, two fine-dining restaurants and new pool and public areas.",
+        "ref": "p. 9"
+      },
+      {
+        "text": "Occupancy recovered to 56% from September to March and averaged 75% in the December–February peak, with higher room rates.",
+        "ref": "pp. 9, 35"
+      },
+      {
+        "text": "The hotel came under Hayleys Leisure group management during the year.",
+        "ref": "p. 8"
+      },
+      {
+        "text": "Middle East conflict could disrupt flights from Europe; its high-end independent travellers should be less affected.",
+        "ref": "p. 10"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Consolidate the gains from the refurbishment and grow through occupancy, room rates and high-value independent travellers.",
+        "ref": "pp. 10, 31"
+      },
+      {
+        "text": "Keep refining food, wellness and digital guest experiences.",
+        "ref": "p. 32"
+      },
+      {
+        "text": "Build a 92-room hotel, Summer Seasons Mirissa, on land bought at Weligama in December 2016; still at the planning stage.",
+        "ref": "p. 86"
+      },
+      {
+        "text": "No dividend for 2025/26.",
+        "ref": "p. 90"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Refurbishment and repositioning of the hotel.",
+        "amount": "Rs 572.8mn of Rs 634.1mn capex in 2025/26",
+        "ref": "p. 48"
+      },
+      {
+        "text": "Upkeep: preventive and predictive maintenance.",
+        "amount": "Rs 50.8mn spent on maintenance and upkeep in 2025/26",
+        "ref": "p. 48"
+      },
+      {
+        "text": "Surplus cash in fixed deposits, most with related-party finance companies.",
+        "amount": "Rs 655.4mn at March 2026, Rs 625.4mn of it with related parties",
+        "ref": "pp. 107, 138"
+      },
+      {
+        "text": "No significant capital commitments at the year end.",
+        "amount": null,
+        "ref": "p. 140"
+      }
+    ],
+    "track": [
+      {
+        "promise": "The refurbishment lifts results",
+        "result": "Revenue for the six months to Sep 2026 up 88% to Rs 409.1mn (closure-hit Rs 217.4mn a year earlier); July–September up 66% to Rs 226.5mn",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Strong cost containment",
+        "result": "Administrative costs up 12% to Rs 229.8mn and marketing up 54% to Rs 37.8mn while revenue rose 88%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Capture the next phase of growth in leisure travel",
+        "result": "Profit Rs 8.6mn in the off-season half (loss Rs 119.5mn), but only Rs 2.4mn in July–September; the October–March peak decides the year",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Build the 92-room Mirissa hotel (planned since 2016)",
+        "result": "No sign of building: Rs 11.6mn of PPE bought in the half and no capital commitments",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 6"
+      },
+      {
+        "promise": "Keep a strong financial position",
+        "result": "Net cash Rs 726.5mn at 30 Sep 2026 (Rs 678.9mn at March 2026)",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, p. 8; compared with Annual Report 2025/26, pp. 146–147.",
+    "takeaway": "The Vallibel (Dhammika Perera) group controls the company with about 54% (Vallibel Leisure 22.02%, Vallibel One 18.59%, K.A.D.D. Perera 9.32%, LB Finance 3.65%, Royal Ceramics 0.30%), and M.J.F. Holdings holds 25.81%; the top five didn't trade. Since March the estate of the late M.J. Fernando (2.12m shares) left the list as M.J. Fernando and D.C. Fernando added 0.85m and 0.44m shares.",
+    "groups": [
+      {
+        "name": "Vallibel group (incl. K.A.D.D. Perera, LB Finance, Royal Ceramics)",
+        "pct": 53.88
+      },
+      {
+        "name": "M.J.F. Holdings (Private) Limited",
+        "pct": 25.81
+      },
+      {
+        "name": "Directors",
+        "pct": 0.01
+      },
+      {
+        "name": "Other non-public holders",
+        "pct": 0.02
+      },
+      {
+        "name": "Public",
+        "pct": 20.28
+      }
+    ],
+    "publicFloat": 20.28,
+    "publicHolders": 1909,
+    "publicHoldersPrev": 1879,
+    "directors": [
+      {
+        "name": "J A S S Adhihetty",
+        "shares": 13741
+      },
+      {
+        "name": "J R Gunaratne (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "C V Cabraal",
+        "shares": 0
+      },
+      {
+        "name": "C U Weerawardena",
+        "shares": 0
+      },
+      {
+        "name": "J P V Twest",
+        "shares": 0
+      },
+      {
+        "name": "A A K Amarasinghe",
+        "shares": 0
+      },
+      {
+        "name": "V Leelananda",
+        "shares": 0
+      },
+      {
+        "name": "K A D B Perera",
+        "shares": 0
+      },
+      {
+        "name": "A M J Fernando",
+        "shares": 0
+      },
+      {
+        "name": "R N Pallegama",
+        "shares": 0
+      },
+      {
+        "name": "A Y E Joseph",
+        "shares": 0
+      },
+      {
+        "name": "K D Weerasinghe",
+        "shares": 0
+      },
+      {
+        "name": "R J Karunarajah",
+        "shares": 0
+      },
+      {
+        "name": "K A D T Perera (appointed 27 Jul 2026)",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "M.J.F. Holdings (Private) Limited",
+        "shares": 28616411,
+        "pct": 25.81,
+        "change": 0
+      },
+      {
+        "name": "Vallibel Leisure (Private) Limited",
+        "shares": 24417932,
+        "pct": 22.02,
+        "change": 0
+      },
+      {
+        "name": "Vallibel One PLC",
+        "shares": 20618257,
+        "pct": 18.59,
+        "change": 0
+      },
+      {
+        "name": "Mr. K.A.D.D. Perera",
+        "shares": 10329317,
+        "pct": 9.32,
+        "change": 0
+      },
+      {
+        "name": "L B Finance PLC",
+        "shares": 4051100,
+        "pct": 3.65,
+        "change": 0
+      },
+      {
+        "name": "People's Leasing & Finance PLC/L.P.Hapangama",
+        "shares": 2690717,
+        "pct": 2.43,
+        "change": 196173
+      },
+      {
+        "name": "Mr. M.J. Fernando",
+        "shares": 1683093,
+        "pct": 1.52,
+        "change": 849760,
+        "note": "A different holder from the 'Est. of late M.J. Fernando' (2,124,400 shares in March), which has left the list"
+      },
+      {
+        "name": "Mr. D.C. Fernando",
+        "shares": 1274640,
+        "pct": 1.15,
+        "change": 441307
+      },
+      {
+        "name": "People's Leasing & Finance PLC/M.E.Amarasinghe",
+        "shares": 1199620,
+        "pct": 1.08,
+        "change": 0
+      },
+      {
+        "name": "Mr. A.P.L. Fernando",
+        "shares": 1172811,
+        "pct": 1.06,
+        "change": 0
+      },
+      {
+        "name": "People's Leasing & Finance PLC/L.H.L.M.P.Haradasa",
+        "shares": 1039859,
+        "pct": 0.94,
+        "change": 2259
+      },
+      {
+        "name": "Mr. S. Vasudevan & Mrs. S.Vasudevan",
+        "shares": 893333,
+        "pct": 0.81,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Hatton National Bank PLC/Mushtaq Mohamed Fuad",
+        "shares": 603083,
+        "pct": 0.54,
+        "change": 100
+      },
+      {
+        "name": "People's Leasing & Finance PLC/Dr.H.S.D.Soysa & Mrs.G.Soysa",
+        "shares": 551993,
+        "pct": 0.5,
+        "change": 0
+      },
+      {
+        "name": "People's Leasing & Finance PLC/U.L.B.Ariyaratna",
+        "shares": 519257,
+        "pct": 0.47,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Dawi Investment Trust (Pvt) Ltd",
+        "shares": 382518,
+        "pct": 0.34,
+        "change": -73001
+      },
+      {
+        "name": "Royal Ceramics Lanka PLC",
+        "shares": 336100,
+        "pct": 0.3,
+        "change": 0
+      },
+      {
+        "name": "Sakuvi Investment Trust (Pvt) Ltd",
+        "shares": 311666,
+        "pct": 0.28,
+        "change": 0
+      },
+      {
+        "name": "Dr. D. Jayanntha",
+        "shares": 300000,
+        "pct": 0.27,
+        "change": -318740
+      },
+      {
+        "name": "People's Leasing & Finance PLC/C.D.Kohombanwickramage",
+        "shares": 274802,
+        "pct": 0.25,
+        "change": 0
+      }
+    ],
+    "gone": [
+      {
+        "name": "Est. of late M.J. Fernando",
+        "prevShares": 2124400
+      },
+      {
+        "name": "Sandwave Limited",
+        "prevShares": 505000
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim reports to June and September 2026. The interim figures are unaudited; check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**The Fortress Resorts PLC (RHTL.N0000): long-term valuation, 18 December 2026**\n\n**Short summary**\n\nThe Fortress owns one 55-room luxury boutique resort at Koggala (through La Forteresse (Private) Limited) and land at Weligama for a 92-room hotel planned since 2016. The Vallibel group controls about 54% and M.J.F. Holdings 25.8%; the Hayleys Leisure group has managed the hotel since 2025/26. The hotel closed from May to mid-July 2025 for a Rs 573mn refurbishment, paid for from deposits. The first twelve months after reopening (October 2025–September 2026) earned Rs 279mn, EPS Rs 2.52, a 13.5% return on equity. Net cash is Rs 726mn (Rs 6.55 a share) and no dividend is paid.\n\nAt Rs 26.50 the share is 1.33x NAV (Rs 19.86) and 10.5x trailing earnings. The return on equity has never reached the 15% a shareholder should demand, so the methods give a fair value of about **Rs 17.85**. **Buy price Rs 15.17; strong buy Rs 13.39.** Verdict: overpriced. Business tests 2 of 4: category 3, avoid for now.\n\n| | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV multiple (0.80x / 1.05x / 1.30x) | 15.89 | 20.85 | 25.82 | 20.36 |\n| DCF (whole company, at WACC) | 14.37 | 22.20 | 35.32 | 22.48 |\n| Justified P/E | 9.38 | 14.55 | 21.93 | 14.48 |\n| Justified price to book | 8.83 | 14.44 | 21.03 | 14.07 |\n| Average | 12.12 | 18.01 | 26.03 | **17.85** |\n\n**The business and the latest results**\n\n- 2025/26 (closed about three months): revenue Rs 989.0mn (−2%), profit after tax Rs 151.0mn (Rs 236.1mn), EPS Rs 1.36 (Rs 2.13). Room revenue Rs 648.0mn (+9%), food and beverage Rs 297.0mn (−13%). Interest income fell to Rs 45.7mn (Rs 76.4mn) as about Rs 500mn of deposits paid for the refurbishment.\n- After reopening: occupancy 56% from September to March and 75% in December–February, at higher rates. October 2025–March 2026 earned Rs 270.5mn, EPS Rs 2.44.\n- Six months to Sep 2026 (off season): revenue Rs 409.1mn (+88%), profit Rs 8.6mn (loss Rs 119.5mn during the closure). July–September: revenue Rs 226.5mn (+66%), profit Rs 2.4mn.\n- Capex Rs 634.1mn in 2025/26, of which Rs 572.8mn was the refurbishment (53 → 55 rooms, two premium room types, two restaurants). Before that, capex was only Rs 11–88mn a year against depreciation of Rs 65–77mn: the hotel had been under-investing, and the refurbishment caught up. Mostly it is renewal of a 54-year-old property, partly growth (new room types, higher rates). Depreciation is now about Rs 114mn a year.\n- Balance sheet (30 Sep 2026): cash Rs 52mn and deposits Rs 775mn against an overdraft of Rs 25mn and land-lease liabilities of Rs 75mn: net cash Rs 726.5mn. Rs 625mn of the March deposits were with related-party finance companies, a key audit matter. Assets are at historical cost: the Weligama land is at its cost within Rs 359.7mn of land, and the hotel stands on land leased from the SLTDA until 2045 (renewable for ten years).\n- The calculator flags \"net debt rose by half of capex\": that's the deposits being spent, not borrowing. No loans were taken.\n\n**Valuation assumptions**\n\n- Required return: beta 0.66 (Damodaran's global hotel beta, net cash so not relevered), cost of equity 8.24% + 0.66 × 10.28% = 15.0%, bear 16.5%, bull 13.5%. With net cash, WACC equals the cost of equity.\n- DCF: after-tax operating profit Rs 150mn / 187mn / 206mn. That's the twelve months to Sep 2026 without interest, exchange gains or asset-sale profits, taxed at 23.9%. Start cash Rs 156mn / 242mn / 310mn: operating cash before interest less the Rs 135mn working-capital release, less upkeep of Rs 114mn / 95mn / 61mn. Growth 2% / 5% / 8% for five years, then 3% / 4% / 5%. Reinvestment is growth ÷ 10% / 12.5% / 15% return on capital. 63% of the base value comes after year 5 (73% bull). Net cash of Rs 726.5mn is added.\n- Growth check: the calculator's supported 48.8% only reflects the one-off refurbishment; in a normal year (2024/25) reinvestment supports about 2%. Base and bull growth rest on the refurbishment already built and rupee prices.\n- P/E: EPS to March 2027 Rs 1.90 / 2.40 / 2.90 × justified P/E 4.9x / 6.1x / 7.6x (long-run ROE 9% / 12% / 14%, growth 3% / 4% / 5%). Base EPS is 4.8% below the Rs 2.52 run-rate, allowing for lower interest income and higher costs.\n- Price to book: NAV Rs 19.86 × (ROE − growth) ÷ (cost of equity − growth) = 0.44x / 0.73x / 1.06x.\n- NAV multiple: 0.80x / 1.05x / 1.30x. The share closed at 1.09x in March 2026 and 1.33x in March 2025.\n\nRatio checks: beta 0.66, cost of equity 15.0% and long-run growth (3–5%, below the 12.24% bond yield) are within range. Maintenance capex in the bull case (Rs 61mn) is 0.64x depreciation, below the usual 0.8–1.3x, because it's 2025/26's capex outside the refurbishment; the base uses depreciation. The cost of debt isn't meaningful (no loans) and has no weight.\n\n**Sensitivity**: fair value Rs 16.2–19.8 across ±1.5 points of required return and ±1 point of long-run growth, always well below the price.\n\n**Health checks** (warnings only): Piotroski 5 of 9 (middle), Altman Z″ 8.75 (safe), Beneish −2.80 (no sign of manipulation).\n\n**Business tests (2 of 4: weak, category 3)**\n\n- Return on equity 15%+: fail. 13.5% in the last twelve months, 12% at best in the past ten years.\n- Net debt no more than equity: pass. Net cash Rs 726mn.\n- Steady profit: fail. Losses in 2020/21 and 2022/23, and in the closure half of 2025/26.\n- Profit into cash: pass. Operating cash Rs 228.7mn against profit Rs 151.0mn, but no dividend.\n\n**Buy plan for 500 shares**\n\n200 shares up to Rs 15.17, 150 up to Rs 14.28, 150 up to Rs 13.39: average Rs 14.37, about Rs 7,200. That's unrealistic for now: Rs 15.17 is 43% below today's price and below every low of the past two years (Rs 19.10 in September 2024, Rs 20.00 in March 2026).\n\n**What would change the view**\n\nHigher: return on equity above 15% for a year without exchange gains; a dividend from the surplus cash; the Weligama land sold or valued well above cost; a strong October–March peak (above last year's Rs 2.44).\nLower: a weaker peak season from flight disruption; more cash placed with group finance companies; building Mirissa at a poor return; costs outrunning revenue.\n\n**Uncertain or missing**: the ten-year summary repeats 2024's revenue, EPS and EBIT in the 2023 column, and its NAV per share for 2023–2024 doesn't match; those cells are left out. Room rates (ADR) and full-year occupancy aren't disclosed. The market value of the Weligama land isn't disclosed. R&D: not disclosed. Beta is a provisional stand-in."
+}
