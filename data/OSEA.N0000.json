@@ -1,0 +1,1012 @@
+{
+  "schemaVersion": 1,
+  "ticker": "OSEA.N0000",
+  "analysisDate": "2026-12-18",
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 33.79,
+      "base": 45.06,
+      "bull": 56.32,
+      "weighted": 43.93,
+      "comment": "0.60x / 0.80x / 1.00x NAV of Rs 56.32 (30 Sep 2026). NAV is almost all investment property at the valuer's DCF value (Rs 74.24bn, capitalisation rates 7.00–7.25%). The share traded at 0.52x NAV at end-2024, 0.73x at end-2025 and 0.90x now; about 0.3–0.8x in 2016–2023."
+    },
+    {
+      "id": "dcf",
+      "name": "DCF (whole company, at WACC)",
+      "bear": 26.11,
+      "base": 39.19,
+      "bull": 59.35,
+      "weighted": 39.3,
+      "comment": "Whole company at WACC 15.4% / 13.9% / 12.5%, less net debt Rs 1.065bn. Start cash = operating profit before working-capital changes less tax paid, twelve months to Sep 2026 (Rs 7.86bn), less upkeep of Rs 85mn / 66mn / 66mn, cut by 25% / 10% / 0% for the end of the tax concessions (2035 company, about 2038 Havelock City): Rs 5.81bn / 7.01bn / 7.80bn. After-tax operating profit without revaluation Rs 5.68bn / 6.82bn / 7.57bn. Growth 2/4/6% for five years, then 3/4/5%, reinvesting growth ÷ 9/12/15%. 52% / 63% / 73% of the operating value comes after year 5."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "bear": 29.44,
+      "base": 39.6,
+      "bull": 54.68,
+      "weighted": 39.57,
+      "comment": "EPS for 2027 without revaluation Rs 5.30 / 6.00 / 6.60 × justified P/E 5.6x / 6.6x / 8.3x (long-run ROE 10 / 12 / 13.5%, growth 3/4/5%, cost of equity 15.6 / 14.1 / 12.6%). Base EPS is 12.5% below the Rs 6.86 twelve-month figure because that includes Rs 1.59 a share of revaluation gains; it is 9% below Q3 × 4 (Rs 6.60)."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model (two-stage)",
+      "bear": 21.89,
+      "base": 32.26,
+      "bull": 48.93,
+      "weighted": 32.48,
+      "comment": "Dividend for 2026 Rs 1.75 / 2.00 / 2.25, growing 2/4/6% for five years; then EPS grows 3/4/5% with the payout set to 1 − growth ÷ ROE (70% / 67% / 63%). Low because today's payout is only about a third of normal profit."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 31.29,
+      "base": 44.61,
+      "bull": 62.99,
+      "weighted": 44.29,
+      "comment": "NAV Rs 56.32 × (ROE − growth) ÷ (cost of equity − growth): ROE 10 / 12 / 13.5% against 15.6 / 14.1 / 12.6%, so about 0.56x / 0.79x / 1.12x book."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 27.95,
+      "base": 41.33,
+      "bull": 61.72,
+      "weighted": 41.39,
+      "comment": "Book Rs 56.32 plus ten years of (ROE − cost of equity) on growing book, ROE moving from 12% to 10 / 12 / 13.5%, 33% payout, then the excess return grows at 3/4/5%."
+    }
+  ],
+  "valuation": {
+    "fairValue": 40.16,
+    "buyPrice": 34.14,
+    "strongBuyPrice": 30.12,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 56.32,
+    "note": "Fair value weights the bear/base/bull averages of six methods 30/50/20 (Rs 28.41 / 40.34 / 57.33), giving Rs 40.16 (0.71x NAV). Methods: NAV at 0.60–1.00x, whole-company DCF at WACC, justified P/E, two-stage dividend model, justified price to book and residual income, the last five from scripts/valuation.py."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 15.6,
+      "base": 14.1,
+      "bull": 12.6
+    },
+    "wacc": {
+      "bear": 15.4,
+      "base": 13.9,
+      "bull": 12.5
+    },
+    "debtWeight": 1.6,
+    "shares": 1243.03,
+    "netDebt": 1.065,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 5.813,
+        "nopat": 5.68,
+        "growth": 2,
+        "longRun": 3,
+        "roc": 9,
+        "maintenance": 0.085
+      },
+      "base": {
+        "start": 7.011,
+        "nopat": 6.816,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 12,
+        "maintenance": 0.066
+      },
+      "bull": {
+        "start": 7.798,
+        "nopat": 7.574,
+        "growth": 6,
+        "longRun": 5,
+        "roc": 15,
+        "maintenance": 0.066
+      },
+      "basis": {
+        "roc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-run growth",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 5.3,
+        "roe": 10,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 6.0,
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 6.6,
+        "roe": 13.5,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: Next-year EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 1.75,
+        "eps": 5.3,
+        "growth": 2,
+        "roe": 10,
+        "longRun": 3
+      },
+      "base": {
+        "dividend": 2.0,
+        "eps": 6.0,
+        "growth": 4,
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "dividend": 2.25,
+        "eps": 6.6,
+        "growth": 6,
+        "roe": 13.5,
+        "longRun": 5
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend this year",
+        "eps": "valuationInputs: Next-year EPS",
+        "growth": "valuationInputs: Growth check",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "pb": {
+      "book": 56.32,
+      "bear": {
+        "roe": 10,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 13.5,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 56.32,
+      "payout": 33,
+      "roeStart": 12,
+      "bear": {
+        "roe": 10,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 12,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 13.5,
+        "longRun": 5
+      },
+      "basis": {
+        "payout": "valuationInputs: Dividend this year",
+        "roeStart": "valuationInputs: Long-run ROE",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "(ttm.operatingProfit - ttm.fairValueGain) * (1 - annual.taxRate / 100) * 0.75",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.nopat": {
+        "calc": "(ttm.operatingProfit - ttm.fairValueGain) * (1 - annual.taxRate / 100) * 0.9",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.nopat": "(ttm.operatingProfit - ttm.fairValueGain) * (1 - annual.taxRate / 100)",
+      "dcf.bear.start": {
+        "calc": "(ttm.operatingProfitBeforeWC - ttm.incomeTaxPaid) * 0.75 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.start": {
+        "calc": "(ttm.operatingProfitBeforeWC - ttm.incomeTaxPaid) * 0.9 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.start": "(ttm.operatingProfitBeforeWC - ttm.incomeTaxPaid) - maintenance"
+    }
+  },
+  "company": {
+    "name": "Overseas Realty (Ceylon) PLC",
+    "sector": "Real estate (office and mall rentals, apartments)",
+    "fiscalYearEnd": "12-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "OSEA.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Nine months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025 (audited, year to 31 December 2025)",
+      "Interim report to 31 March 2026",
+      "Interim report to 30 June 2026",
+      "Interim report to 30 September 2026"
+    ]
+  },
+  "price": {
+    "value": 50.7,
+    "date": "2026-12-18",
+    "source": "CSE close on 18 Dec 2026 (cse.lk trade summary, generated/market.json)",
+    "note": "Rs 50.20 the day before. 2026 quarterly ranges: Rs 38.40–50.00 (Jan–Mar), Rs 40.00–54.50 (Apr–Jun), Rs 47.00–54.50 (Jul–Sep, closed Rs 51.70). 2025 range Rs 21.70–44.30, Rs 38.70 at 31 Dec 2025. The beta and WACC weights use the 30 September close, the date of the net debt."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A nearly debt-free landlord (World Trade Center, Mireka Tower, Havelock City Mall) with rising rents, but at 0.9x NAV the price already assumes the good years continue",
+    "text": "Overseas Realty owns 185 units of the World Trade Center Colombo, the 50-storey Mireka Tower and the Havelock City Mall, and is finishing the sale of its Havelock City apartments (18 of 1,070 left at end-2025). Rents now drive the business: leasing revenue rose 35% to Rs 7.98bn in the nine months to September 2026, and profit before tax without revaluation gains rose 29% to Rs 5.78bn. Reported profit was flat at Rs 6.37bn (EPS Rs 5.12) only because the revaluation gain halved. Net debt is just Rs 1.07bn: the US-dollar loan from the controlling Shing Kwan group (Rs 9.9bn, due by 2029) is almost matched by Rs 8.87bn of cash.\n\nWithout revaluation gains the group earns about Rs 6 a share a year, roughly 11% on its fair-value equity of Rs 56.32 a share, against a 14.1% required return (beta 0.57). Six methods give a fair value of **Rs 40.16**, buy price **Rs 34.14** and strong-buy price **Rs 30.12**. At Rs 50.70 (18 December close) the share is 26% above fair value, at 0.90x NAV and about 8.5x normal earnings. Business tests: 3 of 4 passed (only the 15% ROE test fails), so category 2, watch list."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 3,
+    "outOf": 4,
+    "assessed": "2026-12-18",
+    "reason": "Almost no net debt, a profit every year for ten years and cash that covers the dividend; but returns on the fair-value equity are 11–14%, below the 15% bar.",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "11–14% reported, about 11% normal",
+        "note": "The company's ROE: 5%, 12%, 7%, 11%, 14% for 2021–2025 (Annual Report 2025, p. 172), with revaluation gains included (Rs 3.22bn of the Rs 8.63bn 2025 profit). Without them profit is about Rs 7.3–7.5bn a year now, roughly 10.5–11% of equity of Rs 70.0bn. Equity is carried at the valuer's fair value, which keeps the ratio low."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.02x equity",
+        "note": "Net debt Rs 1.07bn at 30 Sep 2026: Shing Kwan Investment (Singapore) dollar loan Rs 9.91bn + bank loan Rs 0.03bn − cash Rs 8.87bn, against owners' equity Rs 70.01bn (Interim Q3 2026, p. 1). The loan fell from Rs 15.04bn at end-2024 and Rs 10.88bn at end-2025; it must be repaid by end-2029 (AR 2025, note 19.1)."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": true,
+        "value": "Profit every year 2016–2025",
+        "note": "Profit after tax Rs 1.7–8.6bn every year for ten years, and EPS without revaluation gains Rs 1.59–4.64 (AR 2025, p. 172). Revaluation gains and apartment sales make the reported figure lumpy, but rents (Rs 8.2bn in 2025, up from Rs 2.1bn in 2021) are recurring."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Cash above normal profit",
+        "note": "2025 operating cash Rs 3.75bn is after Rs 4.42bn of Shing Kwan loan repayments that the company shows inside operating activities; before them, Rs 8.18bn against profit of Rs 5.41bn without the revaluation gain (AR 2025, p. 126). Nine months to Sep 2026: Rs 5.20bn after Rs 1.77bn of repayments. Dividends (Rs 1.68bn in 2025, Rs 2.18bn in 2026) were paid from cash while the loan came down."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.57,
+    "betaBasis": "Provisional. One business (commercial property). Damodaran's Real Estate (Development) unlevered beta 0.56 (web-search extract, January 2026, the stand-in this site uses for property companies; his emerging-markets file couldn't be reached), relevered at net debt of 1.7% of market value: 0.57. No local beta: only 11% of the shares are public. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 15.6,
+      "base": 14.1,
+      "bull": 12.6
+    },
+    "costOfDebt": 5.03,
+    "wacc": {
+      "bear": 15.4,
+      "base": 13.9,
+      "bull": 12.5
+    },
+    "debtWeight": 1.6,
+    "asOf": "2026-12-18",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Sector beta: Damodaran, Real Estate (Development) 0.56, web-search extract used across this site",
+      "Cost of debt: interest paid Rs 656.7mn ÷ average related-party and bank loans (Annual Report 2025, pp. 124, 126)",
+      "Weights: market cap Rs 64.26bn at Rs 51.70 (30 Sep 2026 close), net debt Rs 1.065bn (30 Sep 2026)"
+    ],
+    "note": "Cost of equity 8.24% + 0.57 × (4.2% + 6.08%) = 14.1%, ±1.5 points for bear and bull. WACC 13.9% is almost the same because net debt is tiny. The 5.0% cost of debt is below the usual range because the loan is in US dollars at SOFR + 2%; the rupee's fall adds exchange losses (Rs 511mn in 2025, Rs 323mn in the nine months to September 2026) on top."
+  },
+  "dividend": {
+    "perShare": 1.75,
+    "label": "first and final for 2025",
+    "source": "Annual Report 2025, Chairperson's message (p. 11); paid in 2026 (Interim Q3 2026, p. 5)",
+    "note": "Rs 2,175mn. Rs 1.35 for 2024, Rs 1.25 for 2021–2023."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 56.32,
+      "unit": "Rs",
+      "note": "30 Sep 2026; almost all investment property at fair value"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.9,
+      "unit": "x",
+      "note": "At Rs 50.70"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": 6.86,
+      "unit": "Rs",
+      "note": "About Rs 6.0 a year without revaluation gains"
+    },
+    {
+      "id": "pe",
+      "label": "P/E, last 12 months",
+      "value": 7.4,
+      "unit": "x",
+      "display": "7.4x (about 8.5x normal)"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 14,
+      "unit": "%",
+      "note": "2025, company's figure; about 11% without revaluation"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share",
+      "value": 1.75,
+      "unit": "Rs",
+      "note": "For 2025; yield 3.5%"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt",
+      "value": 1.07,
+      "unit": "Rs bn",
+      "note": "0.02x equity; gross dollar loan Rs 9.9bn, cash Rs 8.9bn"
+    },
+    {
+      "id": "ke",
+      "label": "Required return",
+      "value": 14.1,
+      "unit": "%",
+      "note": "Beta 0.57"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Nine months 2026: rents up 35%",
+      "text": "Leasing revenue Rs 7.98bn (Rs 5.89bn a year earlier) as Mireka Tower filled and WTC and mall rents rose; group revenue Rs 10.15bn (+13%) even though apartment sales fell 60% to Rs 0.99bn with few units left."
+    },
+    {
+      "title": "Profit flat only because the revaluation halved",
+      "text": "Profit after tax Rs 6.37bn (EPS Rs 5.12) vs Rs 6.47bn. The fair value gain was Rs 1.09bn vs Rs 2.33bn; profit before tax without it rose 29% to Rs 5.78bn."
+    },
+    {
+      "title": "September quarter: Rs 1.65 a share with no revaluation",
+      "text": "Profit Rs 2.05bn (Rs 1.99bn a year earlier) and tax of only Rs 54mn; the clean run-rate is about Rs 6 a share a year."
+    },
+    {
+      "title": "Dollar loan shrinking, cash growing",
+      "text": "The Shing Kwan loan fell to Rs 9.91bn (Rs 10.88bn at December) while cash rose to Rs 8.87bn, so net debt is Rs 1.07bn. Exchange losses on the loan were Rs 323mn in nine months."
+    },
+    {
+      "title": "New projects",
+      "text": "Mireka Seascape (168 beachfront units at Dodanduwa) now has Rs 7.03bn of contracts committed, and the company bought Colombo land for Rs 759mn in the quarter and another plot for Rs 2.0bn after September."
+    },
+    {
+      "title": "2025: record year, dividend up 30%",
+      "text": "Revenue Rs 11.94bn (+49%), profit Rs 8.63bn (EPS Rs 6.94, Rs 4.35 without revaluation); dividend Rs 1.75 (Rs 1.35)."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "Latest"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          5,
+          12,
+          7,
+          11,
+          14,
+          null
+        ],
+        "notes": [
+          "Company's figure",
+          "Large apartment hand-overs",
+          "Mall and Mireka Tower opened",
+          "Company's figure",
+          "Includes Rs 3.2bn revaluation; about 9% without",
+          "Not worked out: the Sep 2025 equity isn't printed"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year end)",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          4.9,
+          5.6,
+          7.4
+        ],
+        "notes": [
+          "Year-end price not recorded",
+          "Year-end price not recorded",
+          "Year-end price not recorded",
+          "Rs 24.50",
+          "Rs 38.70",
+          "Trailing, Rs 50.70"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          2.01,
+          4.89,
+          3.1,
+          5.0,
+          6.94,
+          6.86
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          "Rs 4.35 without revaluation",
+          "12 months to Sep 2026"
+        ]
+      },
+      {
+        "id": "epsclean",
+        "label": "EPS without revaluation gains",
+        "unit": "Rs",
+        "values": [
+          2.36,
+          4.64,
+          2.7,
+          3.53,
+          4.35,
+          null
+        ],
+        "notes": [
+          "Company's figure (ten-year summary)",
+          null,
+          null,
+          null,
+          null,
+          "About Rs 6.0 a year at the 2026 pace"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 56.32",
+      "reading": "The price is 0.90x NAV, the highest in at least ten years (0.52x at end-2024, 0.73x at end-2025). NAV rests on the valuer's 7.00–7.25% capitalisation rates; one point higher would take Rs 5.56 a share off it."
+    },
+    {
+      "method": "Return on equity",
+      "value": "14% reported, about 11% normal",
+      "reading": "Below the 15% bar and the 14.1% required return without revaluation gains; rising as Mireka Tower and the mall fill."
+    },
+    {
+      "method": "P/E",
+      "value": "7.4x trailing, about 8.5x normal",
+      "reading": "On Rs 6.0 of normal EPS the justified P/E is 6.6x (12% ROE, 4% growth, 14.1% required return), so the price assumes more growth or a lower risk."
+    },
+    {
+      "method": "Dividends",
+      "value": "Rs 1.75, yield 3.5%",
+      "reading": "Payout is only about 30% of normal earnings; the dividend model is the lowest method because so much profit is kept for Seascape, land and the loan."
+    },
+    {
+      "method": "DCF",
+      "value": "Rs 39.19 base",
+      "reading": "Rent cash of about Rs 7.9bn a year before interest is worth about Rs 39 a share at a 13.9% WACC once the end of the tax concessions is allowed for."
+    },
+    {
+      "method": "Residual income / P-B",
+      "value": "Rs 41–45 base",
+      "reading": "With ROE of 12% against a 14.1% required return the business is worth a bit less than its book."
+    }
+  ],
+  "modelsNote": "Growth check: assumed 2% / 4% / 6% for five years against a supported −3.1% (2025 reinvestment was negative: apartment stock sold, tenant deposits up, capex only Rs 66mn). All three are above it on purpose: the growth comes from buildings already built (Mireka Tower 89% let, WTC 83%, valuer's market rents up 7–21% in the first half of 2026), and the DCF still charges reinvestment at growth ÷ 9 / 12 / 15% return on capital. The NAV method is written by hand; the others come from scripts/valuation.py.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Required return (cost of equity) / WACC",
+        "bear": "15.6% / 15.4%",
+        "base": "14.1% / 13.9%",
+        "bull": "12.6% / 12.5%"
+      },
+      {
+        "label": "EPS for 2027 (no revaluation)",
+        "bear": "Rs 5.30",
+        "base": "Rs 6.00",
+        "bull": "Rs 6.60"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "10%",
+        "base": "12%",
+        "bull": "13.5%"
+      },
+      {
+        "label": "Growth for 5 years, then long-run",
+        "bear": "2%, then 3%",
+        "base": "4%, then 4%",
+        "bull": "6%, then 5%"
+      },
+      {
+        "label": "DCF start cash (after tax step-up allowance)",
+        "bear": "Rs 5.81bn (×0.75)",
+        "base": "Rs 7.01bn (×0.90)",
+        "bull": "Rs 7.80bn"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "9%",
+        "base": "12%",
+        "bull": "15%"
+      },
+      {
+        "label": "Dividend for 2026",
+        "bear": "Rs 1.75",
+        "base": "Rs 2.00",
+        "bull": "Rs 2.25"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.60x",
+        "base": "0.80x",
+        "bull": "1.00x"
+      }
+    ],
+    "averages": {
+      "bear": 28.41,
+      "base": 40.34,
+      "bull": 57.33
+    },
+    "common": "Book Rs 56.32 a share (30 Sep 2026); 1,243.03mn shares; net debt Rs 1.065bn; payout 33% in residual income; maintenance capex Rs 66–85mn. Bear: occupancy slips, the rupee falls (exchange losses on the dollar loan) and full tax arrives early. Bull: Mireka Tower and WTC fill and rents keep rising."
+  },
+  "sensitivity": {
+    "title": "Justified price to book (base), Rs per share",
+    "rowLabel": "Required return",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "11.1%",
+      "12.6%",
+      "14.1%",
+      "15.6%",
+      "17.1%"
+    ],
+    "columns": [
+      "10%",
+      "11%",
+      "12%",
+      "13%",
+      "14%"
+    ],
+    "values": [
+      [
+        47.59,
+        55.53,
+        63.46,
+        71.39,
+        79.32
+      ],
+      [
+        39.29,
+        45.84,
+        52.39,
+        58.94,
+        65.49
+      ],
+      [
+        33.46,
+        39.03,
+        44.61,
+        50.19,
+        55.76
+      ],
+      [
+        29.13,
+        33.99,
+        38.84,
+        43.7,
+        48.55
+      ],
+      [
+        25.8,
+        30.09,
+        34.39,
+        38.69,
+        42.99
+      ]
+    ],
+    "base": {
+      "row": 2,
+      "column": 2
+    },
+    "note": "Book Rs 56.32, long-run growth 4%. Today's Rs 50.70 needs about a 13% ROE at a 14.1% required return, or 12% ROE at about 13%: more than the business earns without revaluation gains."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 34.14
+      },
+      {
+        "shares": 150,
+        "maxPrice": 32.0
+      },
+      {
+        "shares": 150,
+        "maxPrice": 30.12
+      }
+    ],
+    "averagePrice": 32.29,
+    "totalCost": 16146.0,
+    "note": "About Rs 16,150 in total, against Rs 25,350 at Rs 50.70. Re-check after the 2026 annual report (due around March 2027), which brings the December revaluation and the dividend.",
+    "realism": "Not realistic soon: Rs 34.14 is 33% below the Rs 50.70 close and below every 2026 trade (lowest Rs 38.40 in the March quarter). The share was last there in the second half of 2025 (2025 range Rs 21.70–44.30). It would take a market fall, a weaker rupee or higher interest rates."
+  },
+  "changeMyView": {
+    "higher": [
+      "Occupancy above 90% at WTC and full at Mireka Tower with rents still rising, lifting normal EPS above Rs 7",
+      "A higher payout (50% or more of normal profit) once the dollar loan is repaid",
+      "Mireka Seascape sells well at a good margin, showing the land bank can earn well above the property yield",
+      "A clear tax position after 2035, or a lower required return as Sri Lanka's risk falls"
+    ],
+    "lower": [
+      "A sharp fall in the rupee: the Rs 9.9bn loan is in US dollars",
+      "Higher capitalisation rates or falling Grade A rents (new office supply, Port City): +1 point cuts NAV by Rs 5.56 a share",
+      "Large new projects that earn only the property yield, or more dealings with the controlling shareholder's group",
+      "The BOI tax concessions ending (2035 for the company, about 2038 for Havelock City) with no growth to offset 30% tax"
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the annual report to December 2025 and the interim reports to March, June and September 2026 (unaudited). The beta is provisional (no local beta or Damodaran file could be reached). This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-18",
+    "source": "Annual Report 2025: Chairperson's message (pp. 10–11), segmental review (pp. 23–25), financial capital (pp. 26–28) and manufactured capital (pp. 29–30); progress from the interims to March, June and September 2026. The 2024 report wasn't read, so the track list follows the 2025 report's own plans.",
+    "takeaway": "With the big buildings nearly full and the dollar loan shrinking, management is turning to new projects (Mireka Seascape and new Colombo land); how well that money earns will decide the next decade.",
+    "said": [
+      {
+        "text": "Group revenue rose 49% to Rs 11.9bn on more apartment sales and higher rents",
+        "ref": "p. 10"
+      },
+      {
+        "text": "Year-end occupancy: WTC 83% (85% in 2024), Mireka Tower 89%, Havelock City Mall 98%",
+        "ref": "pp. 10–11, 23"
+      },
+      {
+        "text": "Only 18 of 1,070 Havelock City apartments were left unsold",
+        "ref": "p. 11"
+      },
+      {
+        "text": "Mireka Seascape (168 units at Dodanduwa) launched in June 2025 with strong early demand",
+        "ref": "pp. 11, 24"
+      },
+      {
+        "text": "Dividend of Rs 1.75 a share (Rs 2,175mn) recommended, up from Rs 1.35",
+        "ref": "p. 11"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Reduce exposure to US-dollar liabilities",
+        "ref": "p. 28"
+      },
+      {
+        "text": "Look for new property developments and build a land bank",
+        "ref": "pp. 11, 28, 30"
+      },
+      {
+        "text": "Start piling at Mireka Seascape in the first quarter of 2026",
+        "ref": "p. 11"
+      },
+      {
+        "text": "Faster apartment sales in 2026 as the economy recovers",
+        "ref": "p. 24"
+      },
+      {
+        "text": "Cut costs through sustainability measures and upgrade the buildings",
+        "ref": "pp. 28, 30"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Mireka Seascape apartment project, contracts committed",
+        "amount": "Rs 7,025mn (at 30 Sep 2026)",
+        "ref": "Interim Q3 2026, note 7"
+      },
+      {
+        "text": "Land in Colombo (29.20 perches) bought in the September quarter",
+        "amount": "Rs 759mn",
+        "ref": "Interim Q3 2026, note 8.3"
+      },
+      {
+        "text": "Another Colombo land bought after 30 September",
+        "amount": "Rs 2,003mn",
+        "ref": "Interim Q3 2026, note 6"
+      },
+      {
+        "text": "Havelock City Phase 05 development, contracts committed",
+        "amount": "Rs 191mn (at 30 Sep 2026)",
+        "ref": "Interim Q3 2026, note 7"
+      },
+      {
+        "text": "Furniture, fittings, equipment and IT upgrades at WTC and Havelock City in 2025",
+        "amount": "about Rs 39mn",
+        "ref": "p. 30"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Reduce US-dollar liabilities",
+        "result": "Shing Kwan loan Rs 10.88bn → Rs 9.91bn by Sep 2026 (Rs 1.77bn repaid in nine months); US$ 34.7mn at end-2025, due by end-2029",
+        "status": "on-track",
+        "ref": "Interim Q3 2026, pp. 1, 6"
+      },
+      {
+        "promise": "Start building Mireka Seascape in Q1 2026",
+        "result": "Commitments rose from Rs 133mn (March) to Rs 256mn (June) and Rs 7,025mn (September), so the main contract is signed; no sales or progress figures yet",
+        "status": "on-track",
+        "ref": "Interims Q1–Q3 2026, note 7"
+      },
+      {
+        "promise": "New development opportunities and a land bank",
+        "result": "Colombo land bought for Rs 759mn (Q3) and Rs 2,003mn (after September); the project isn't named",
+        "status": "on-track",
+        "ref": "Interim Q3 2026, notes 6, 8.3"
+      },
+      {
+        "promise": "Faster apartment sales in 2026",
+        "result": "Property trading revenue Rs 990mn in nine months vs Rs 2,500mn a year earlier (−60%), as few completed units are left",
+        "status": "missed",
+        "ref": "Interim Q3 2026, note 3"
+      },
+      {
+        "promise": "High occupancy and rising rents across the buildings",
+        "result": "Leasing revenue Rs 7.98bn in nine months, +35%; valuer's market rent at WTC Rs 537 → 652 a sq ft (Dec 2025 → Jun 2026)",
+        "status": "on-track",
+        "ref": "Interim Q3 2026, notes 3, 8.1"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, p. 10 (top 20 at 30 Sep and 30 Jun 2026, directors, public holding).",
+    "takeaway": "The Shing Kwan group of Hong Kong and Singapore and its affiliates (Unity Builder, Orthopaedic Clinic, Peeli) hold about 85.5%, and two directors another 3%; only 11% is public. In the September quarter J.B. Cocoshel nearly doubled its stake to 0.69% and a JB Vantage fund came in, while Able Trend Ventures (counted with the parent) sold 1.1mn shares.",
+    "groups": [
+      {
+        "name": "Shing Kwan Investment Company",
+        "pct": 38.43
+      },
+      {
+        "name": "Unity Builder",
+        "pct": 18.66
+      },
+      {
+        "name": "Orthopaedic Clinic",
+        "pct": 13.12
+      },
+      {
+        "name": "Peeli",
+        "pct": 12.21
+      },
+      {
+        "name": "Shing Kwan Investment (Singapore)",
+        "pct": 3.08
+      },
+      {
+        "name": "Directors and other related holders",
+        "pct": 3.27
+      },
+      {
+        "name": "Public",
+        "pct": 11.23
+      }
+    ],
+    "publicFloat": 11.23,
+    "publicHolders": 9902,
+    "publicHoldersPrev": 8609,
+    "directors": [
+      {
+        "name": "Mr En Ping Ong",
+        "shares": 20914890
+      },
+      {
+        "name": "Mr Pravir Dhanoush Samarasinghe (Group CEO)",
+        "shares": 15892093
+      }
+    ],
+    "top": [
+      {
+        "name": "Shing Kwan Investment Company Limited",
+        "shares": 477655116,
+        "pct": 38.43,
+        "change": 0
+      },
+      {
+        "name": "Unity Builder Limited",
+        "shares": 231951090,
+        "pct": 18.66,
+        "change": 0
+      },
+      {
+        "name": "Orthopaedic Clinic (Pte.) Ltd",
+        "shares": 163032386,
+        "pct": 13.12,
+        "change": 0
+      },
+      {
+        "name": "Peeli Limited",
+        "shares": 151835993,
+        "pct": 12.21,
+        "change": 0
+      },
+      {
+        "name": "Shing Kwan Investment (Singapore) Pte Ltd",
+        "shares": 38323522,
+        "pct": 3.08,
+        "change": 0
+      },
+      {
+        "name": "Peoples Bank Manager-Treasury-OPS",
+        "shares": 30538203,
+        "pct": 2.46,
+        "change": 0
+      },
+      {
+        "name": "Mr. E.P. Ong",
+        "shares": 20914890,
+        "pct": 1.68,
+        "change": 0
+      },
+      {
+        "name": "Mr. P.D. Samarasinghe",
+        "shares": 15892093,
+        "pct": 1.28,
+        "change": 0
+      },
+      {
+        "name": "J.B. Cocoshel (Pvt) Ltd",
+        "shares": 8625113,
+        "pct": 0.69,
+        "change": 3963655
+      },
+      {
+        "name": "Ivenco Capital (Private) Limited",
+        "shares": 5000000,
+        "pct": 0.4,
+        "change": 0
+      },
+      {
+        "name": "Hatton National Bank PLC/NDB Wealth Growth & Income Fund",
+        "shares": 4000000,
+        "pct": 0.32,
+        "change": 0
+      },
+      {
+        "name": "Able Trend Ventures Limited",
+        "shares": 3891502,
+        "pct": 0.31,
+        "change": -1109498
+      },
+      {
+        "name": "Mr. A.M. Weerasinghe",
+        "shares": 2977116,
+        "pct": 0.24,
+        "change": 0
+      },
+      {
+        "name": "Seylan Bank PLC/JN Lanka Holdings Company (Pvt) Ltd",
+        "shares": 2877089,
+        "pct": 0.23,
+        "change": 100000
+      },
+      {
+        "name": "Deutsche Bank AG as Trustee for JB Vantage Value Equity Fund",
+        "shares": 2533262,
+        "pct": 0.2,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Mr. L.J.M.A. Jayasundara",
+        "shares": 2155801,
+        "pct": 0.17,
+        "change": 0
+      },
+      {
+        "name": "Mr. Gautam Rahul",
+        "shares": 1725224,
+        "pct": 0.14,
+        "change": 200
+      },
+      {
+        "name": "Mr. Mithila Meepal Somasiri",
+        "shares": 1251128,
+        "pct": 0.1,
+        "change": 0
+      },
+      {
+        "name": "Peoples Leasing & Finance PLC/Nagoya Ceylon Trading (Pvt) Ltd",
+        "shares": 1201000,
+        "pct": 0.1,
+        "change": 0
+      },
+      {
+        "name": "Mr. L.J.M.C.C. Jayasundara",
+        "shares": 1140000,
+        "pct": 0.09,
+        "change": 0
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr. Hanif Yusoof",
+        "prevShares": 1465000
+      }
+    ]
+  },
+  "fullText": "**Overseas Realty (Ceylon) PLC (OSEA.N0000): analysis of 18 December 2026**\n\n**Short summary**\n- Price Rs 50.70 (CSE close, 18 Dec 2026). Fair value **Rs 40.16**, buy price **Rs 34.14**, strong-buy price **Rs 30.12**. The share is 26% above fair value: **overpriced**.\n- A good business (3 of 4 tests): almost no net debt, profit every year for ten years, cash covers the dividend. It fails the 15% ROE test because its buildings are carried at fair value (ROE 11–14%).\n- Category 2: watch list. The buy price is below every trade in 2026.\n\n**What the company is**\nOverseas Realty, controlled by the Shing Kwan group of Hong Kong and Singapore (about 85.5% with its affiliates), owns 185 units of the World Trade Center Colombo (Echelon Square), the 50-storey Mireka Tower (587,000 sq ft of offices) and the 190,000 sq ft Havelock City Mall in Colombo 5, plus the club house. It has sold almost all of its 1,070 Havelock City apartments (18 left at end-2025) and is now building Mireka Seascape, 168 beachfront apartments and villas at Dodanduwa near Galle. In 2025 rents and services were 76% of revenue and apartment sales 24%.\n\n**Latest results (nine months to 30 September 2026, unaudited)**\n| | 9M 2026 | 9M 2025 | Change |\n|---|---|---|---|\n| Revenue | Rs 10.15bn | Rs 8.98bn | +13% |\n| of which leasing | Rs 7.98bn | Rs 5.89bn | +35% |\n| of which apartment sales | Rs 0.99bn | Rs 2.50bn | −60% |\n| Fair value gain | Rs 1.09bn | Rs 2.33bn | −53% |\n| Profit before tax without the gain | Rs 5.78bn | Rs 4.48bn | +29% |\n| Profit after tax | Rs 6.37bn | Rs 6.47bn | −2% |\n| EPS | Rs 5.12 | Rs 5.20 | |\n| NAV per share (30 Sep) | Rs 56.32 | | Rs 52.96 at Dec 2025 |\n\nThe September quarter alone earned Rs 1.65 a share with no revaluation. The Shing Kwan dollar loan fell to Rs 9.91bn and cash rose to Rs 8.87bn, so net debt is Rs 1.07bn. The company committed Rs 7.03bn to Mireka Seascape and bought Colombo land for Rs 0.76bn, then another plot for Rs 2.0bn after September.\n\n**2025 (audited)**: revenue Rs 11.94bn (+49%), profit Rs 8.63bn (EPS Rs 6.94; Rs 4.35 without the Rs 3.22bn revaluation gain), dividend Rs 1.75 (Rs 1.35 for 2024). Occupancy at year-end: WTC 83%, Mireka Tower 89%, mall 98%.\n\n**Business tests**\n| Test | Result | Figure |\n|---|---|---|\n| ROE 15% or more | Fail | 5–14% for 2021–2025; about 11% without revaluation |\n| Net debt no more than equity | Pass | 0.02x (Rs 1.07bn vs Rs 70.0bn) |\n| Steady profit | Pass | Profit every year 2016–2025 |\n| Profit turns into cash | Pass | 2025 cash Rs 8.18bn before loan repayments vs Rs 5.41bn profit without revaluation |\n\nHealth checks (scripts/scores.py, 2025 vs 2024): Piotroski 7 of 9 (weaker on accruals and liquidity), Altman Z″ 6.77 (safe), Beneish −2.13 (borderline: the accruals check is flagged because the Rs 3.2bn revaluation gain is profit without cash, and the company shows its loan repayments inside operating cash flow; the other seven checks are normal).\n\n**Required return**\nBeta 0.57 (Damodaran's real estate beta 0.56, relevered at almost no debt; provisional). Cost of equity 8.24% + 0.57 × 10.28% = 14.1% (bear 15.6%, bull 12.6%). WACC 13.9%. The loan costs about 5% in dollars, but the rupee's fall added Rs 511mn of exchange losses in 2025.\n\n**Valuation**\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV (0.60 / 0.80 / 1.00x) | 33.79 | 45.06 | 56.32 | 43.93 |\n| DCF (whole company) | 26.11 | 39.19 | 59.35 | 39.30 |\n| Justified P/E | 29.44 | 39.60 | 54.68 | 39.57 |\n| Dividend model | 21.89 | 32.26 | 48.93 | 32.48 |\n| Justified P/B | 31.29 | 44.61 | 62.99 | 44.29 |\n| Residual income | 27.95 | 41.33 | 61.72 | 41.39 |\n| **Fair value** | | | | **40.16** |\n\nMain assumptions: EPS for 2027 without revaluation Rs 5.30 / 6.00 / 6.60 (2026 runs at about Rs 6.0); long-run ROE 10 / 12 / 13.5%; growth 2 / 4 / 6% for five years, then 3 / 4 / 5%; dividend for 2026 Rs 1.75 / 2.00 / 2.25.\n\n- **NAV.** NAV is almost all investment property valued by an independent valuer with a DCF at 7.00–7.25% capitalisation rates. That is far below a shareholder's 14.1%, and a 1-point rise in the rate would cut NAV by Rs 5.56 a share. The share has usually traded at 0.3–0.8x NAV; 0.80x is the base.\n- **DCF.** Rent cash before interest, working capital and loan repayments was about Rs 7.86bn in the twelve months to September. The company pays only 2% of turnover in tax until 2035 and Havelock City is tax-free for 15 years from about 2023; after that leasing profit is taxed at 30%. The DCF can't step tax up, so the bear cuts the cash by 25% and the base by 10%. 63% of the base value comes after year 5.\n- **Growth check.** The calculator's supported growth is −3.1% (2025 reinvestment was negative). The 2–6% assumed growth comes from buildings already built: space still to let at WTC and Mireka Tower and rents re-priced upwards (the valuer's WTC market rent rose from Rs 537 to Rs 652 a sq ft in the first half of 2026). The DCF still charges reinvestment for it.\n- **P/E and dividends.** At 12% ROE and 4% growth the payout should be 67% in the long run; today it is about 30%, as cash goes to Seascape, land and the loan. That makes the dividend model the lowest method.\n\n**Buy plan (500 shares)**\n| Shares | Up to |\n|---|---|\n| 200 | Rs 34.14 |\n| 150 | Rs 32.00 |\n| 150 | Rs 30.12 |\nAverage about Rs 32.29, about Rs 16,150 in total. Not realistic soon: the 2026 low was Rs 38.40 and the share last traded below Rs 34 in the second half of 2025.\n\n**What would change the view**\nHigher: WTC above 90% let and Mireka Tower full with rising rents (normal EPS above Rs 7); a bigger payout after the loan is repaid; Seascape selling well; a lower country risk.\nLower: a sharp fall in the rupee (dollar loan); higher capitalisation rates or new office supply (Port City); new projects earning only the property yield; the tax concessions ending without growth to offset.\n\n**Things to watch**\n- The December 2026 revaluation and the 2026 dividend in the annual report (around March 2027).\n- Mireka Seascape sales and the use of the Rs 2.0bn Colombo land.\n- Repayment of the Rs 9.9bn dollar loan by 2029 and exchange losses.\n- Two VAT cases (Rs 190mn plus penalties, Rs 324mn of input VAT) under appeal in the Court of Appeal.\n\nThis is analysis, not personal financial advice."
+}
