@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 1,
+  "ticker": "BRR.N0000",
+  "analysisDate": "2026-12-18",
+  "company": {
+    "name": "Bansei Royal Resorts Hikkaduwa PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "BRR.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim to 30 Jun 2026",
+      "Interim to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 20.1,
+    "date": "2026-12-18",
+    "source": "CSE close on 18 Dec 2026 (generated/market.json)",
+    "note": "Down from Rs 21.20 the day before; Rs 20.80 at 30 Sep 2026 and Rs 21.00 at 31 Mar 2026. 2025/26 range Rs 16.60–26.00; April–September 2026 range Rs 17.10–26.30."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Debt-free beach hotel on valuable land, but the price is far above what it earns or owns",
+    "text": "Bansei Royal Resorts Hikkaduwa PLC (BRR.N0000) owns one hotel, the 30-room Coral Rock by Bansei on the beach at Hikkaduwa, plus two small plots nearby. The Japanese Bansei group controls it (Bansei Securities 39%, Hikkaduwa Hotel Holdings 31%, Bansei Holdings 10%) and Veritas Holdings holds 10%, leaving only 10% with the public. It has no debt and Rs 108.7mn of cash and deposits (Rs 2.02 a share), but the hotel earns little: profit was Rs 15.6mn in 2025/26 (EPS Rs 0.29), almost half of it deposit interest, and Rs 11.4mn (EPS Rs 0.22) in the twelve months to September 2026, a 4.1% return on equity. At Rs 20.10 the share trades at 3.9x its book NAV of Rs 5.14 and about 91x trailing earnings. Even counting the 2023 valuation of its land and buildings in full (Rs 11.35 a share) the price is 77% higher. The methods put fair value at about Rs 3.03; I'd buy only at up to Rs 2.57 and treat under Rs 2.27 as a strong buy, prices the share hasn't seen in years. Business tests 3 of 4 (no debt, profit every year, cash backs the profit; returns fail), so it's category 2: watch list, far too expensive."
+  },
+  "valuation": {
+    "fairValue": 3.03,
+    "buyPrice": 2.57,
+    "strongBuyPrice": 2.27,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 5.14,
+    "note": "Fair value weights the bear/base/bull values of four methods (NAV with the revaluation surplus, whole-company DCF, justified P/E, dividend model) 30/50/20 and averages them. The DCF, P/E and dividend model come from scripts/valuation.py; the NAV is written by hand."
+  },
+  "dividend": {
+    "perShare": 0.2,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, directors' report (p. 12) and notice of meeting (p. 73)",
+    "note": "First and final dividend, paid in the half to Sep 2026 (Rs 10.7mn). Rs 0.30 for 2024/25 and 2023/24."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price (18 Dec 2026)",
+      "value": 20.1,
+      "unit": "Rs"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 5.14,
+      "unit": "Rs",
+      "note": "30 Sep 2026, at cost; Rs 11.35 with the land and buildings at their March 2023 valuation"
+    },
+    {
+      "id": "pb",
+      "label": "Price to book",
+      "value": 3.91,
+      "unit": "x",
+      "note": "1.77x the revalued NAV"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": 0.22,
+      "unit": "Rs",
+      "note": "October 2025–September 2026; Rs 0.29 for 2025/26"
+    },
+    {
+      "id": "pe",
+      "label": "P/E, last 12 months",
+      "value": 91.4,
+      "unit": "x"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity, last 12 months",
+      "value": 4.1,
+      "unit": "%",
+      "note": "5.2% in 2025/26, 7.2% in 2024/25"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt (net cash)",
+      "value": -108.7,
+      "unit": "Rs mn",
+      "display": "Net cash Rs 109mn",
+      "note": "Cash Rs 5.5mn and deposits Rs 103.2mn, no borrowings (30 Sep 2026): Rs 2.02 a share"
+    },
+    {
+      "id": "interest",
+      "label": "Deposit interest, share of profit before tax 2025/26",
+      "value": 47,
+      "unit": "%",
+      "note": "Rs 10.7mn of Rs 22.6mn"
+    },
+    {
+      "id": "rooms",
+      "label": "Rooms",
+      "value": 30,
+      "unit": "",
+      "note": "16 sea-view deluxe, 14 standard; 31 staff"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share 2025/26",
+      "value": 0.2,
+      "unit": "Rs",
+      "note": "Yield 1.0%; Rs 0.30 for 2024/25"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity (base)",
+      "value": 15.0,
+      "unit": "%"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "A weaker year and a deeper off-season loss",
+      "text": "2025/26: revenue Rs 136.0mn (−2.5%), profit after tax Rs 15.6mn (Rs 21.4mn), EPS Rs 0.29. Six months to Sep 2026: revenue Rs 34.3mn (−0.6%), loss Rs 11.4mn (Rs 7.3mn), as administrative costs rose 13%. The report notes arrivals slowed from March 2026 with the Middle East conflict."
+    },
+    {
+      "title": "Half the profit is deposit interest",
+      "text": "Operating profit Rs 11.9mn and deposit interest Rs 10.7mn made up the Rs 22.6mn profit before tax in 2025/26. Tax losses ran out, so Rs 7.0mn of current tax was paid at 30%. The hotel's own operating profit was about Rs 4.4mn in the twelve months to September 2026."
+    },
+    {
+      "title": "No debt, Rs 109mn of cash",
+      "text": "Cash and deposits Rs 108.7mn (Rs 2.02 a share) at 30 Sep 2026, down from Rs 149.3mn in March after the Rs 10.7mn dividend and the seasonal outflow. No borrowings or leases, and nothing pledged."
+    },
+    {
+      "title": "Land worth three times its book value",
+      "text": "Land and buildings at cost Rs 171.3mn; their March 2023 valuation is Rs 505.2mn, including a separate 62-perch plot at No. 281 Galle Road valued at Rs 115.6mn. The surplus is Rs 6.21 a share, not booked."
+    },
+    {
+      "title": "Controlled from Japan, 10% float",
+      "text": "The Bansei group holds 80% and Veritas Holdings 10%; directors hold none. Thin trading: 824 trades in the six months to September 2026."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY 2022",
+      "FY 2023",
+      "FY 2024",
+      "FY 2025",
+      "FY 2026"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          0.3,
+          6.0,
+          7.6,
+          7.2,
+          5.2
+        ],
+        "notes": [
+          "On year-end equity (the year before isn't in the report)",
+          "Profit ÷ average shareholders' funds (p. 1)",
+          "",
+          "",
+          "Tax losses used up; full 30% tax"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          null,
+          36.5,
+          31.5,
+          43.3,
+          72.4
+        ],
+        "notes": [
+          "EPS Rs 0.02: not meaningful",
+          "Year-end price ÷ EPS (p. 1)",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          0.02,
+          0.31,
+          0.41,
+          0.4,
+          0.29
+        ],
+        "notes": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV with the revaluation surplus",
+      "value": 7.94,
+      "reading": "The most generous method: book NAV plus part of the 2023 valuation of the beach land and hotel."
+    },
+    {
+      "method": "DCF (whole company)",
+      "value": 2.84,
+      "reading": "Mostly the Rs 2.02 a share of net cash; the hotel's operating cash adds little after upkeep."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 0.51,
+      "reading": "With a long-run ROE of about 5.5% against 15% required, earnings justify only about 2.5x."
+    },
+    {
+      "method": "Dividend model",
+      "value": 0.82,
+      "reading": "A Rs 0.15 dividend that can't grow much without the hotel earning more."
+    }
+  ],
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method (with revaluation surplus)",
+      "bear": 5.14,
+      "base": 8.25,
+      "bull": 11.35,
+      "weighted": 7.94,
+      "comment": "Bear: book NAV Rs 5.14 (30 Sep 2026, at cost). Base: plus half the Rs 6.21 a share surplus of the March 2023 valuation of land and buildings (Rs 505.2mn vs Rs 171.3mn at cost, p. 71). Bull: plus all of it. The valuation isn't booked, is nearly four years old and is before any tax on a sale."
+    },
+    {
+      "id": "dcf",
+      "name": "DCF (whole company, at WACC)",
+      "comment": "WACC 16.5% / 15.0% / 13.5% (equal to the cost of equity: no debt), plus net cash Rs 108.7mn (Rs 2.02 a share). After-tax operating profit Rs 2mn / 3mn / 8mn (twelve months to Sep 2026 × 0.8, twelve months, 2025/26; without deposit interest and other income, taxed at 31.0%). Start cash Rs 2mn / 4mn / 19mn after upkeep of Rs 15mn / 13mn / 7mn. Growth 0/3/5% for five years, then 3/4/5%, reinvesting growth ÷ 4/5/7% return on capital. 22% / 52% / 68% of the operating value comes after year 5.",
+      "bear": 2.18,
+      "base": 2.34,
+      "bull": 5.08,
+      "weighted": 2.84
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "comment": "EPS to March 2027 Rs 0.12 / 0.20 / 0.26 × justified P/E about 2.5x / 2.5x / 3.3x (long-run ROE 4.5 / 5.5 / 7%, growth 3/4/5%, cost of equity 16.5 / 15.0 / 13.5%). Base EPS is 9.1% below the Rs 0.22 run-rate (twelve months to Sep 2026): costs are rising and the smaller cash pile earns less interest.",
+      "bear": 0.3,
+      "base": 0.5,
+      "bull": 0.87,
+      "weighted": 0.51
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "comment": "Dividend Rs 0.10 / 0.15 / 0.20 next year (Rs 0.20 paid for 2025/26), growing 0/3/5% for five years, then the stable payout 1 − growth ÷ ROE (ROE 4.5 / 5.5 / 7%). Cash after upkeep covered 2025/26's dividend payments only 0.68×: the dividend is at risk.",
+      "bear": 0.47,
+      "base": 0.82,
+      "bull": 1.35,
+      "weighted": 0.82
+    }
+  ],
+  "modelsNote": "Growth check: assumed 0% / 3% / 5% against a supported −2.1% (reinvestment rate −41.9% × return on capital 5.1%, 2025/26). The supported rate is negative because 2025/26 capex was below depreciation after a heavier 2024/25; with 30 rooms and no expansion plan, growth can only come from prices, and the DCF charges reinvestment for it, so growth adds almost nothing at a 5% return. The NAV method is written by hand; the others come from scripts/valuation.py.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity (= WACC, no debt)",
+        "bear": "16.5%",
+        "base": "15.0%",
+        "bull": "13.5%"
+      },
+      {
+        "label": "After-tax operating profit",
+        "bear": "Rs 2mn",
+        "base": "Rs 3mn",
+        "bull": "Rs 8mn"
+      },
+      {
+        "label": "DCF start cash (after upkeep)",
+        "bear": "Rs 2mn",
+        "base": "Rs 4mn",
+        "bull": "Rs 19mn"
+      },
+      {
+        "label": "Upkeep capex",
+        "bear": "Rs 15mn",
+        "base": "Rs 13mn",
+        "bull": "Rs 7mn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "0% / 3%",
+        "base": "3% / 4%",
+        "bull": "5% / 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "4%",
+        "base": "5%",
+        "bull": "7%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 0.12",
+        "base": "Rs 0.20",
+        "bull": "Rs 0.26"
+      },
+      {
+        "label": "Dividend next year",
+        "bear": "Rs 0.10",
+        "base": "Rs 0.15",
+        "bull": "Rs 0.20"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "4.5%",
+        "base": "5.5%",
+        "bull": "7%"
+      },
+      {
+        "label": "Revaluation surplus counted in NAV",
+        "bear": "None",
+        "base": "Half",
+        "bull": "All"
+      }
+    ],
+    "averages": {
+      "bear": 2.02,
+      "base": 2.98,
+      "bull": 4.66
+    },
+    "common": "Cost of equity = 8.24% + 0.66 × (4.2% + 6.08%) = 15.0%, ±1.5 points. With no debt, WACC equals the cost of equity. Net cash Rs 108.7mn, 53.728mn shares and NAV Rs 5.14 at 30 Sep 2026. Operating profit excludes deposit interest and other income and is taxed at 31.0% (2025/26 effective rate)."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Cost of equity and WACC (base)",
+    "columnLabel": "Long-run growth (base)",
+    "rows": [
+      "13.5%",
+      "15.0%",
+      "16.5%"
+    ],
+    "columns": [
+      "3%",
+      "4%",
+      "5%"
+    ],
+    "values": [
+      [
+        3.22,
+        3.12,
+        2.98
+      ],
+      [
+        3.12,
+        3.03,
+        2.91
+      ],
+      [
+        3.05,
+        2.97,
+        2.86
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth); the NAV method stays as it is. Every cell is far below the Rs 20.10 price: the fair value depends on how much of the land valuation you count, not on the discount rate. Faster long-run growth slightly lowers it, because new capital earns less than the 15% required."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 2.57
+      },
+      {
+        "shares": 150,
+        "maxPrice": 2.42
+      },
+      {
+        "shares": 150,
+        "maxPrice": 2.27
+      }
+    ],
+    "averagePrice": 2.44,
+    "totalCost": 1217.5,
+    "note": "About Rs 1,218 in total, against Rs 10,050 at Rs 20.10. Thin trading: place limit orders.",
+    "realism": "Unrealistic. Rs 2.57 is 87% below today's Rs 20.10, and the share's lowest price in five years was Rs 7.00 (2021/22 and 2022/23); it has stayed above Rs 16.60 since April 2025. Only worth watching if a new valuation, a land sale or an offer from the parent changes the picture."
+  },
+  "changeMyView": {
+    "higher": [
+      "A fresh valuation of the land and buildings well above the Rs 505mn of March 2023, booked or backed by a sale",
+      "A sale of the spare plot at No. 281 Galle Road (valued at Rs 115.6mn) with the cash paid out",
+      "An offer from the Bansei group to buy out the 10% public holding at a premium",
+      "The hotel earning 15% on its equity (about Rs 45mn a year, twice its best year)"
+    ],
+    "lower": [
+      "A weak 2026/27 winter season if the Middle East conflict keeps long-haul tourists away (the report notes arrivals slowed from March 2026)",
+      "Administrative costs continuing to rise faster than revenue (+13% vs −1% in the half to Sep 2026)",
+      "The dividend cut, or the deposits used for a project that earns less than 15%",
+      "Another valuation that comes in lower"
+    ]
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 3,
+    "outOf": 4,
+    "reason": "No debt, a profit in each of the last five years and cash backs the profit, but returns on equity have been only 4–8%.",
+    "assessed": "2026-12-18",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "4.1%",
+        "note": "Twelve months to Sep 2026. 5.2% in 2025/26, 7.2% in 2024/25, 7.6% in 2023/24, 6.0% in 2022/23, 0.3% in 2021/22. Almost half the profit before tax is deposit interest."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net cash",
+        "note": "No borrowings or leases; cash and deposits Rs 108.7mn against equity Rs 276.4mn (30 Sep 2026). No assets pledged."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": true,
+        "value": "Profit every year",
+        "note": "Profit after tax Rs 0.8mn, 16.5mn, 22.1mn, 21.4mn, 15.6mn in 2021/22–2025/26; deposit interest is recurring, not a one-off. A narrow pass: 2021/22 was near break-even and the off-season half-years make losses (Rs 11.4mn in the half to Sep 2026)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Yes",
+        "note": "Operating cash flow Rs 24.0mn against profit Rs 15.6mn in 2025/26 (Rs 29.6mn vs Rs 21.4mn in 2024/25), before Rs 10.7mn of interest received; dividends of Rs 16.1mn paid in each year."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.66,
+    "betaBasis": "Provisional. Damodaran's global Hotel/Gaming unlevered beta (cash-corrected, January 2026) 0.66, not relevered because the company has no debt. No local 5-year betas; the share trades thinly. Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "costOfDebt": 12.24,
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-18",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Hotel/Gaming beta: Damodaran global sector table, January 2026 (same stand-in as other CSE hotels)",
+      "Weights: market cap Rs 1.08bn at Rs 20.10 (18 Dec 2026), net debt −Rs 108.7mn (30 Sep 2026)"
+    ],
+    "note": "Cost of equity 8.24% + 0.66 × 10.28% = 15.0%. The company pays no interest, so the calculator shows the bond yield as the cost of debt; it has no weight."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "wacc": {
+      "bear": 16.5,
+      "base": 15.0,
+      "bull": 13.5
+    },
+    "debtWeight": 0.0,
+    "shares": 53.728,
+    "netDebt": -0.109,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.002,
+        "nopat": 0.002,
+        "growth": 0,
+        "longRun": 3,
+        "roc": 4,
+        "maintenance": 0.015
+      },
+      "base": {
+        "start": 0.004,
+        "nopat": 0.003,
+        "growth": 3,
+        "longRun": 4,
+        "roc": 5,
+        "maintenance": 0.013
+      },
+      "bull": {
+        "start": 0.019,
+        "nopat": 0.008,
+        "growth": 5,
+        "longRun": 5,
+        "roc": 7,
+        "maintenance": 0.007
+      },
+      "basis": {
+        "roc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-run growth",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 0.12,
+        "roe": 4.5,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 0.2,
+        "roe": 5.5,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 0.26,
+        "roe": 7,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: Next-year EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 0.1,
+        "eps": 0.12,
+        "growth": 0,
+        "roe": 4.5,
+        "longRun": 3
+      },
+      "base": {
+        "dividend": 0.15,
+        "eps": 0.2,
+        "growth": 3,
+        "roe": 5.5,
+        "longRun": 4
+      },
+      "bull": {
+        "dividend": 0.2,
+        "eps": 0.26,
+        "growth": 5,
+        "roe": 7,
+        "longRun": 5
+      },
+      "basis": {
+        "dividend": "valuationInputs: Next-year dividend",
+        "eps": "valuationInputs: Next-year EPS",
+        "growth": "valuationInputs: Growth check",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome - ttm.otherIncome) * (1 - annual.taxRate / 100) * 0.8",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.nopat": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome - ttm.otherIncome) * (1 - annual.taxRate / 100)",
+      "dcf.bull.nopat": {
+        "calc": "annual.operatingProfit * (1 - annual.taxRate / 100)",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bear.start": {
+        "calc": "ttm.cashBeforeInterest + ttm.workingCapitalChange - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.start": "ttm.cashBeforeInterest + ttm.workingCapitalChange - maintenance",
+      "dcf.bull.start": {
+        "calc": "annual.cashBeforeInterest + annual.workingCapitalChange - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      }
+    }
+  },
+  "management": {
+    "asOf": "2026-10-28",
+    "source": "Annual Report 2025/26: management discussion (p. 3), directors' report (pp. 12–14), notes (pp. 63–64); Interim to 30 Sep 2026",
+    "takeaway": "Management gives no targets, plans or capex budget: the hotel is run to pay a dividend from a modest profit, with the cash kept in deposits.",
+    "said": [
+      {
+        "text": "Revenue of Rs 136mn and profit before tax of Rs 22.5mn, EPS Rs 0.29 and NAV Rs 5.56 a share.",
+        "ref": "p. 3"
+      },
+      {
+        "text": "Revenue held steady on short-stay bookings and experience-led travel.",
+        "ref": "p. 3"
+      },
+      {
+        "text": "From March 2026 the Middle East conflict disrupted flights and slowed tourist arrivals to Sri Lanka.",
+        "ref": "p. 3"
+      },
+      {
+        "text": "Cyclone Ditwah in late November 2025 hurt the economy, though stabilisation continued.",
+        "ref": "p. 3"
+      }
+    ],
+    "plans": [
+      {
+        "text": "A first and final dividend of Rs 0.20 a share for 2025/26.",
+        "ref": "pp. 12, 73"
+      },
+      {
+        "text": "No expansion or new projects named; no significant capital commitments.",
+        "ref": "p. 64"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Upkeep capex on buildings, furniture, linen and equipment.",
+        "amount": "Rs 7.4mn in 2025/26",
+        "ref": "p. 56"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Pay a Rs 0.20 dividend for 2025/26",
+        "result": "Paid in the half to Sep 2026: Rs 10.7mn",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, p. 7"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, p. 2; compared with Annual Report 2025/26, p. 69.",
+    "takeaway": "The Bansei group of Japan controls 80% (Bansei Securities 39%, its fellow subsidiary Hikkaduwa Hotel Holdings 31%, Bansei Holdings 10%) and Veritas Holdings holds 10%; none of them traded. Small moves only below them; Mr S.M. Marrikkar entered the top 20 with 213,000 shares.",
+    "groups": [
+      {
+        "name": "Bansei group (Bansei Securities, Hikkaduwa Hotel Holdings, Bansei Holdings)",
+        "pct": 80.0
+      },
+      {
+        "name": "Veritas Holdings (Pvt) Ltd",
+        "pct": 10.0
+      },
+      {
+        "name": "Public",
+        "pct": 10.0
+      }
+    ],
+    "publicFloat": 10.0,
+    "publicHolders": 873,
+    "publicHoldersPrev": 839,
+    "directors": [
+      {
+        "name": "A Y M Warnakulasooriya (Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "T Murakami (Deputy Chairman)",
+        "shares": 0
+      },
+      {
+        "name": "H Ota (CEO)",
+        "shares": 0
+      },
+      {
+        "name": "R D R Perera",
+        "shares": 0
+      },
+      {
+        "name": "N Hobo",
+        "shares": 0
+      },
+      {
+        "name": "C L Godamanna",
+        "shares": 0
+      },
+      {
+        "name": "R S V Dharmapala",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Bansei Securities Company Limited",
+        "shares": 20953677,
+        "pct": 39.0,
+        "change": 0
+      },
+      {
+        "name": "Hikkaduwa Hotel Holdings (Pvt) Ltd",
+        "shares": 16655923,
+        "pct": 31.0,
+        "change": 0,
+        "note": "A fellow subsidiary in the Bansei group (related party note 23, p. 65)"
+      },
+      {
+        "name": "Veritas Holdings (Pvt) Ltd",
+        "shares": 5372800,
+        "pct": 10.0,
+        "change": 0
+      },
+      {
+        "name": "Bansei Holdings Co. Ltd",
+        "shares": 5372800,
+        "pct": 10.0,
+        "change": 0,
+        "note": "Ultimate parent"
+      },
+      {
+        "name": "Mrs. C.V. Perera",
+        "shares": 1033504,
+        "pct": 1.92,
+        "change": 23962
+      },
+      {
+        "name": "Mr. D.S.K. Karunaratne",
+        "shares": 895400,
+        "pct": 1.67,
+        "change": 0
+      },
+      {
+        "name": "Mr. J.V.W. Malawana",
+        "shares": 630142,
+        "pct": 1.17,
+        "change": 0
+      },
+      {
+        "name": "Mr. T.G.S. Wickrama",
+        "shares": 626845,
+        "pct": 1.17,
+        "change": 0
+      },
+      {
+        "name": "Mr. H.G. Jansz",
+        "shares": 262539,
+        "pct": 0.49,
+        "change": 12539
+      },
+      {
+        "name": "Mr. S.M. Marrikkar",
+        "shares": 213000,
+        "pct": 0.4,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Dr. S.M. Thenabadu",
+        "shares": 128449,
+        "pct": 0.24,
+        "change": -17690
+      },
+      {
+        "name": "LOLC Finance PLC/N M Amarawickrama",
+        "shares": 107364,
+        "pct": 0.2,
+        "change": 2940
+      },
+      {
+        "name": "Mr. G.V. Sanjaya",
+        "shares": 100507,
+        "pct": 0.19,
+        "change": 0
+      },
+      {
+        "name": "Mr. A.P.P. Ekanayaka",
+        "shares": 87947,
+        "pct": 0.16,
+        "change": 407
+      },
+      {
+        "name": "Merchant Bank of Sri Lanka & Finance PLC/Y R P De Silva",
+        "shares": 77080,
+        "pct": 0.14,
+        "change": 0,
+        "note": "Listed together with Mr Y R P De Silva (15,276 shares, 0.03%) as one holder"
+      },
+      {
+        "name": "Dr. G.S. Perera",
+        "shares": 60000,
+        "pct": 0.11,
+        "change": 0
+      },
+      {
+        "name": "Senkadagala Finance PLC/R.M.S.P.R. Bandara",
+        "shares": 53306,
+        "pct": 0.1,
+        "change": 0
+      },
+      {
+        "name": "Mr. A.P. Gamage",
+        "shares": 50181,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "Mr. S.S. Miranda",
+        "shares": 48319,
+        "pct": 0.09,
+        "change": 0
+      },
+      {
+        "name": "Mr. S.M.D.C.W. Senarathne",
+        "shares": 44970,
+        "pct": 0.08,
+        "change": 0,
+        "note": "Held 750,001 shares (1.40%) at 31 Mar 2025: sold 705,031 during 2025/26"
+      }
+    ],
+    "gone": [
+      {
+        "name": "Merchant Bank of Sri Lanka & Finance PLC 01",
+        "prevShares": 136350
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim reports to June and September 2026. The interim figures are unaudited; check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**Bansei Royal Resorts Hikkaduwa PLC (BRR.N0000): long-term valuation, 18 December 2026**\n\n**Short summary**\n\nThe company owns one hotel: Coral Rock by Bansei at No. 340 Galle Road, Hikkaduwa, with 16 sea-view deluxe rooms, 14 standard rooms, a pool and a restaurant, run with 31 staff. It also owns two smaller plots on Galle Road. The Bansei group of Japan controls it (Bansei Securities 39.00%, Hikkaduwa Hotel Holdings 31.00%, Bansei Holdings 10.00%), Veritas Holdings has 10.00%, and the public only 10%. There is no debt, and cash and deposits were Rs 108.7mn at 30 Sep 2026 (Rs 2.02 a share).\n\nThe hotel is profitable but earns little on what it owns: Rs 15.6mn after tax in 2025/26 (EPS Rs 0.29), of which deposit interest was about half before tax, and Rs 11.4mn (EPS Rs 0.22) in the twelve months to September 2026. Return on equity has been 5–8% for four years and 4.1% in the latest twelve months, against the 15% a shareholder should demand.\n\nAt Rs 20.10 (CSE close, 18 Dec 2026) the share is 3.9x book NAV (Rs 5.14) and about 91x trailing earnings. Even with the land and buildings at their 2023 valuation (NAV Rs 11.35) the price is 77% higher. The methods give a fair value of about **Rs 3.03**. **Buy price Rs 2.57; strong buy Rs 2.27.** Verdict: overpriced. Business tests 3 of 4: category 2, watch list.\n\n| | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV (book / + half / + all of the revaluation surplus) | 5.14 | 8.25 | 11.35 | 7.94 |\n| DCF (whole company, at WACC) | 2.18 | 2.34 | 5.08 | 2.84 |\n| Justified P/E | 0.30 | 0.50 | 0.87 | 0.51 |\n| Dividend model | 0.47 | 0.82 | 1.35 | 0.82 |\n| Average | 2.02 | 2.98 | 4.66 | **3.03** |\n\n**The business and the latest results**\n\n- 2025/26: revenue Rs 136.0mn (−2.5%), operating profit Rs 11.9mn (Rs 18.3mn), deposit interest Rs 10.7mn (Rs 12.2mn), profit after tax Rs 15.6mn (Rs 21.4mn), EPS Rs 0.29 (Rs 0.40). Room revenue rose 6.8% to Rs 89.2mn, restaurant revenue fell 16.7% to Rs 40.6mn. Administrative costs rose 9.7% to Rs 95.6mn. Tax losses ran out, so current tax of Rs 7.0mn was paid at 30%.\n- Six months to Sep 2026 (the off season): revenue Rs 34.3mn (−0.6%), loss Rs 11.4mn (Rs 7.3mn a year earlier), EPS −Rs 0.21. Administrative costs +13%. July–September alone: revenue Rs 14.5mn (−7%), loss Rs 6.2mn.\n- Five years of results (p. 1): revenue Rs 51.9mn, 98.6mn, 115.9mn, 139.6mn, 136.0mn; profit after tax Rs 0.8mn, 16.5mn, 22.1mn, 21.4mn, 15.6mn. Profit every year, but never more than Rs 22mn on about Rs 300mn of equity.\n- Capex Rs 7.4mn in 2025/26 (Rs 22.5mn in 2024/25) against depreciation of Rs 13.0mn (Rs 9.0mn). This is upkeep (furniture, linen, equipment, a little building work), not growth; there are no capital commitments and no expansion plan.\n- Balance sheet (30 Sep 2026): cash Rs 5.5mn and deposits Rs 103.2mn, no borrowings or leases; equity Rs 276.4mn after the Rs 10.7mn dividend and the off-season loss. Cash and deposits fell from Rs 149.3mn in March: dividend Rs 10.7mn, operating cash outflow Rs 31.2mn (seasonal, plus Rs 3.9mn of tax), capex Rs 4.2mn, interest received Rs 5.5mn.\n- Dividend: Rs 0.20 for 2025/26 (Rs 0.30 for the two years before); yield 1.0% at Rs 20.10.\n\n**Why the fair value is so far below the price**\n\n- The hotel's own profit is small. Without deposit interest and other income, it made Rs 11.9mn of operating profit in 2025/26 and about Rs 4.4mn in the twelve months to September 2026. Taxed at 31%, that is Rs 3–8mn a year on roughly Rs 150–170mn of operating capital.\n- The assets are worth more than the books show. The land and buildings are at cost (Rs 171.3mn), while the real estate note puts them at Rs 505.2mn (March 2023 valuation). That adds up to Rs 6.21 a share. But the hotel earns 2–5% on even its book value, the valuation is nearly four years old and untaxed, and with 90% held by the Bansei group and Veritas, minority holders can't make anyone sell. So the base case counts half the surplus.\n- The P/E and dividend model come out very low (Rs 0.50 and Rs 0.82 base), below the cash per share. That is how the formulas treat a business earning about 5.5% when shareholders want 15%: profit it keeps loses value. A buyer of the whole hotel would value the cash and land separately, and the NAV method covers that.\n- The price is set by a 10% float that trades thinly (824 trades and 643,608 shares in the six months to Sep 2026). It reflects the Hikkaduwa beachfront land and maybe hopes of a deal with the parent, not earnings.\n\n**Methods**\n\n- **NAV**: bear Rs 5.14 (book), base Rs 8.25 (book plus half the Rs 6.21 surplus), bull Rs 11.35 (book plus all of it).\n- **DCF (whole company)** at WACC 16.5% / 15.0% / 13.5% (equal to the cost of equity: no debt), plus net cash Rs 108.7mn (Rs 2.02 a share). After-tax operating profit Rs 2mn / 3mn / 8mn, start cash Rs 2mn / 4mn / 19mn after upkeep of Rs 15mn / 13mn / 7mn. Growth 0% / 3% / 5% for five years, then 3% / 4% / 5%, reinvesting growth ÷ 4% / 5% / 7% return on capital. The operating part is worth only Rs 0.2–3.1 a share; most of the value is the cash. 22% / 52% / 68% of the operating value comes after year 5.\n- **Justified P/E**: EPS to March 2027 Rs 0.12 / 0.20 / 0.26 × P/E 2.5x / 2.5x / 3.3x (long-run ROE 4.5% / 5.5% / 7%, growth 3% / 4% / 5%). Base EPS is 9.1% below the Rs 0.22 run-rate: the second half should be a little weaker than last year's, with costs up and less deposit interest.\n- **Dividend model**: dividend Rs 0.10 / 0.15 / 0.20, growing 0% / 3% / 5% for five years, then the payout the long-run ROE allows (1 − growth ÷ ROE).\n\nGrowth check: assumed 0% / 3% / 5% against a supported −2.1% (reinvestment rate −41.9% × return on capital 5.1%, 2025/26). The supported rate is negative because 2025/26 capex was below depreciation after a heavier 2024/25. With 30 rooms and no plan to add any, growth can only come from prices, and the DCF still charges reinvestment for it.\n\n**Required return**\n\nCost of equity = 8.24% + 0.66 × (4.2% + 6.08%) = 15.0% (bear 16.5%, bull 13.5%). The beta of 0.66 is Damodaran's global hotel beta, used for the other CSE hotels as well, and isn't relevered because the company has no debt. There are no local betas: the share trades too thinly. With no debt, WACC equals the cost of equity.\n\n**Business tests (3 of 4: good)**\n\n- Return on equity of 15% or more: **fail**. 4.1% for the twelve months to Sep 2026; 5.2%, 7.2%, 7.6% and 6.0% in 2025/26 back to 2022/23.\n- Net debt no more than equity: **pass**. No borrowings or leases; net cash Rs 108.7mn.\n- Steady profit: **pass**, just. A profit in each of the five years (Rs 0.8mn in 2021/22), but about half of it is deposit interest and the latest twelve months are the weakest since 2021/22.\n- Profit turns into cash: **pass**. Operating cash flow Rs 24.0mn against profit of Rs 15.6mn in 2025/26 (Rs 29.6mn vs Rs 21.4mn in 2024/25), and dividends are paid.\n\nHealth checks (scripts/scores.py, 2025/26): Piotroski 5 of 9, Altman Z″ 8.2 (safe), Beneish −3.21 (no sign of manipulation). None in the red zone.\n\n**Buy plan for 500 shares**\n\n| Shares | Up to |\n|---|---|\n| 200 | Rs 2.57 |\n| 150 | Rs 2.42 |\n| 150 | Rs 2.27 |\n\nAverage about Rs 2.44, Rs 1,218 in all (Rs 10,050 at today's price). Unrealistic: the share hasn't traded below Rs 7.00 in the last five years (lows of Rs 7.00 in 2021/22 and 2022/23, Rs 16.60 in 2025/26 and Rs 17.10 in 2026/27 so far).\n\n**What would change the view**\n\nHigher: a fresh valuation well above Rs 505mn, a sale of the spare plots, the parent buying out minorities at a premium, or the hotel earning 15% on its equity (about Rs 45mn a year, twice its best year).\nLower: Middle East disruption cutting the 2026/27 winter season, costs continuing to rise faster than revenue, the dividend cut, or deposits used for something that earns less.\n\n**Management and plans**\n\nThe annual report has no Chairman's or CEO's letter with targets. The management discussion reports the results and describes the world and Sri Lankan tourism. It notes that the Middle East conflict slowed arrivals from March 2026 and that Cyclone Ditwah hit the economy in November 2025. It names no plans or capex budget, and there are no capital commitments (note 21.1). The only firm commitment, the Rs 0.20 dividend, was paid.\n\n**Shareholders**\n\nThe Bansei group (Bansei Securities, Bansei Holdings and the fellow subsidiary Hikkaduwa Hotel Holdings) holds 80.00% and Veritas Holdings 10.00%; none of these moved between March and September 2026. The directors hold no shares. Among smaller holders, Mr S.M. Marrikkar entered the top 20 with 213,000 shares, and Dr S.M.D.C.W. Senarathne had sold 705,031 of his 750,001 shares during 2025/26.\n\n**Uncertain or missing**\n\n- The land and building fair values are from a valuation dated 31 Mar 2023; the report doesn't say whether No. 281 Galle Road (Rs 115.6mn) is used by the hotel.\n- Occupancy and room rates aren't disclosed.\n- The beta is a stand-in (Damodaran global hotels); refresh in January 2027.\n- R&D: not disclosed (none expected).\n"
+}
