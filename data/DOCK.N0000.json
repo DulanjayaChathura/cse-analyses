@@ -1,0 +1,955 @@
+{
+  "schemaVersion": 1,
+  "ticker": "DOCK.N0000",
+  "analysisDate": "2026-12-18",
+  "company": {
+    "name": "Colombo Dockyard PLC",
+    "sector": "Ship repair and shipbuilding (with heavy engineering)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "DOCK.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report for the fifteen months to 31 March 2026 (CSE copy, incl. ten-year summary)",
+      "Interim report to 30 June 2026 (CSE copy)",
+      "Interim report to 30 September 2026 (CSE copy)"
+    ]
+  },
+  "price": {
+    "value": 118.0,
+    "date": "2026-09-30",
+    "source": "Closing price at 30 Sep 2026, Interim to 30 Sep 2026, note 8.1 (p. 10)",
+    "note": "DOCK isn't yet in the site's CSE price file and the CSE site couldn't be reached from this run; web quotes found were undated or conflicting. July–September 2026 range Rs 116.75–131.00. Year-end close Rs 122.25 (31 Mar 2026) and Rs 65.90 (31 Dec 2024); rights issue at Rs 40 (January 2026). The site shows the daily CSE close once it has one."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Rescued by Mazagon Dock and back in profit, but the price assumes returns the dockyard hasn't earned in a decade",
+    "text": "Colombo Dockyard PLC (DOCK.N0000) is Sri Lanka's main ship repair and shipbuilding yard. After losses of Rs 11.1bn (2023), Rs 2.7bn (2024) and Rs 2.9bn (fifteen months to March 2026), India's Mazagon Dock Shipbuilders bought 51% through a Rs 12.9bn rights issue at Rs 40 a share (January 2026). Debt has halved, finance cost has fallen by half and April–September 2026 brought a small profit of Rs 244mn, with ship repair strong (gross margin 37%) but the cable-laying vessels for Orange Marine still loss-making. On today's earnings the return on equity is about 4%, far below the 16.7% a shareholder should demand. Five methods give a fair value of **Rs 11.14**, mostly from the adjusted NAV; at Rs 118 (30 Sep 2026 close) the share trades at 3.0× book and about 70× the September-quarter earnings run-rate. Buy price Rs 9.47; strong buy Rs 8.35. It passes one of the four business tests (debt), so it is category 3 (avoid for now)."
+  },
+  "valuation": {
+    "fairValue": 11.14,
+    "buyPrice": 9.47,
+    "strongBuyPrice": 8.35,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 39.4,
+    "note": "Fair value is the equal average of five methods, each weighted bear 30 / base 50 / bull 20 (scenario averages Rs 5.56 / 10.60 / 20.84). Four come from scripts/valuation.py at a 16.7% cost of equity (WACC 16.3%): whole-company DCF, justified P/E, justified P/B and residual income; the adjusted NAV is written by hand. No dividend model: no dividend has been paid since 2018. The valuation starts from April–September 2026 doubled, because the last annual report covers fifteen months before the rights issue."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for the fifteen months to March 2026",
+    "source": "Annual Report 2025/26 (15 months), directors' report (p. 114)",
+    "note": "No dividend for 2024 or the fifteen months to March 2026; accumulated losses (company) Rs 10.8bn at 30 Sep 2026."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 39.4,
+      "unit": "Rs",
+      "note": "30 Sep 2026; includes Rs 27.4 of revaluation surplus"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 3.0,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (run-rate)",
+      "value": 70.2,
+      "unit": "x",
+      "note": "Rs 118 ÷ September-quarter EPS × 4 (Rs 1.68); the twelve-month figure is a loss and covers fifteen months"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 3.3,
+      "unit": "%",
+      "display": "≈3–4% (run-rate)",
+      "note": "April–September 2026 profit annualised on average equity; company ROE −20% for the fifteen months to March 2026"
+    },
+    {
+      "id": "netDebt",
+      "label": "Net debt",
+      "value": 2.27,
+      "unit": "Rs bn",
+      "note": "30 Sep 2026 as printed (0.15× equity); Rs 7.15bn after taking out cash from customer advances; Rs 15.5bn of cash is under lien"
+    },
+    {
+      "id": "revenue",
+      "label": "Revenue (6 months)",
+      "value": 13.33,
+      "unit": "Rs bn",
+      "note": "April–September 2026, −4.7%; gross profit doubled to Rs 2.77bn"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 0,
+      "unit": "%",
+      "note": "No dividend since 2018"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity",
+      "value": 16.7,
+      "unit": "%",
+      "note": "Beta 0.82 (provisional); WACC 16.3%"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Back to a profit",
+      "text": "April–September 2026 profit Rs 244mn against a loss of Rs 1,379mn a year earlier (Interim p. 1). The September quarter made Rs 164mn (EPS Rs 0.42)."
+    },
+    {
+      "title": "Gross margin doubled",
+      "text": "Revenue fell 4.7% to Rs 13.33bn, but gross profit rose 103% to Rs 2.77bn (margin 20.8% from 9.7%). Ship repair made Rs 3.28bn of gross profit on Rs 8.85bn revenue; shipbuilding lost Rs 838mn (Rs 1,313mn a year earlier) on the loss-making cable-laying vessels (note 9.2)."
+    },
+    {
+      "title": "Interest cost halved",
+      "text": "Net finance cost Rs 483mn against Rs 1,017mn, after the Rs 12.9bn rights issue (January 2026) cut borrowings from Rs 28.7bn (Dec 2024) to Rs 14.6bn (Mar 2026)."
+    },
+    {
+      "title": "Cash is mostly customers' money",
+      "text": "Cash rose to Rs 17.3bn, but Rs 15.5bn is under lien for bank guarantees (note 7) and came with an Rs 11.3bn rise in payables, mainly advances on new vessels. Borrowings went back up to Rs 19.3bn as short-term loans were turned into long-term ones."
+    },
+    {
+      "title": "New owner, new year end",
+      "text": "Mazagon Dock Shipbuilders (Government of India) took 51% on 27 March 2026; the year end moved to March, so the last annual report covers fifteen months. The share returned to the CSE Main Board on 25 May 2026."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY2021",
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2026 (15m)",
+      "H1 FY2027"
+    ],
+    "series": [
+      {
+        "id": "revenue",
+        "label": "Revenue",
+        "unit": "Rs bn",
+        "values": [
+          14.89,
+          24.53,
+          33.07,
+          25.45,
+          36.2,
+          13.33
+        ],
+        "notes": [
+          "Company, ten-year summary",
+          "Company, ten-year summary",
+          "Company, ten-year summary",
+          "Group",
+          "Group, fifteen months",
+          "Group, six months"
+        ]
+      },
+      {
+        "id": "netProfit",
+        "label": "Profit after tax",
+        "unit": "Rs bn",
+        "values": [
+          0.17,
+          0.52,
+          -11.13,
+          -2.74,
+          -2.92,
+          0.24
+        ],
+        "notes": [
+          "Company",
+          "Company; Rs 4.4bn other operating income",
+          "Company",
+          "Group",
+          "Group, fifteen months",
+          "Group, six months"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          3.2,
+          9.1,
+          null,
+          -102,
+          -20,
+          3.3
+        ],
+        "notes": [
+          "Company, on average equity",
+          "Company, on average equity",
+          "Not meaningful: equity fell to Rs 0.5bn",
+          "Company's own figure (p. 5)",
+          "Company's own figure (p. 5)",
+          "Group, six months annualised"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          92.2
+        ],
+        "notes": [
+          "Not available",
+          "Not available",
+          "Loss",
+          "Loss",
+          "Loss",
+          "Rs 118 ÷ (H1 EPS Rs 0.64 × 2)"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "Adjusted NAV",
+      "value": 31.88,
+      "reading": "The only method near the old price range: book value is Rs 39.40, but Rs 27.36 of it is revaluation surplus on docks and land that earn about 4%."
+    },
+    {
+      "method": "Justified P/B",
+      "value": 14.4,
+      "reading": "At 9% long-run ROE against a 16.7% cost of equity the business is worth about a third of its book. The Rs 118 price needs about 40% ROE."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 6.27,
+      "reading": "EPS of Rs 1.60 next year at a justified P/E of 3.8× (ROE below the cost of equity)."
+    },
+    {
+      "method": "Residual income",
+      "value": 6.7,
+      "reading": "ROE climbing from 4% to 9% still earns less than the required return every year, so value is below book."
+    },
+    {
+      "method": "DCF (whole company)",
+      "value": -3.56,
+      "reading": "Rs 1.02bn of after-tax operating profit is not enough to cover Rs 7.1bn of net debt (counting customer advances) once growth is paid for at 8–14% returns."
+    }
+  ],
+  "models": [
+    {
+      "id": "dcf",
+      "name": "DCF (whole company, WACC, less net debt)",
+      "bear": -7.78,
+      "base": -4.62,
+      "bull": 5.44,
+      "weighted": -3.56,
+      "comment": "Start cash = April–September 2026 operating profit doubled at 30% tax (NOPAT Rs 1.02bn) + depreciation Rs 0.76bn − maintenance capex Rs 0.77 / 0.70 / 0.60bn = Rs 1.01 / 1.08 / 1.18bn. Growth 3% / 8% / 14% for five years, then 4% / 5% / 6%, reinvesting growth ÷ 8% / 11% / 14% return on capital, at WACC 17.8% / 16.3% / 14.9%: firm value Rs 4.07 / 5.32 / 9.29bn, less net debt Rs 7.15bn (printed Rs 2.27bn plus the Rs 4.87bn of customer-advance cash released in the half). 47% / 74% / 92% of the firm value comes after year 5: over 75% in the bull case. Negative in bear and base: on today's returns the operating business doesn't cover its debt."
+    },
+    {
+      "id": "pe",
+      "name": "P/E (justified, EPS to March 2027)",
+      "bear": 2.58,
+      "base": 6.08,
+      "bull": 12.29,
+      "weighted": 6.27,
+      "comment": "EPS Rs 1.10 / 1.60 / 2.10 × justified P/E 2.3× / 3.8× / 5.9× (payout 1 − g ÷ ROE with long-run ROE 6% / 9% / 13%, growth 4% / 5% / 6%, cost of equity 18.2% / 16.7% / 15.2%). Base is 5% below the Rs 1.68 run-rate (September quarter × 4); the twelve-month EPS is a loss over fifteen months and isn't used."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 5.55,
+      "base": 13.47,
+      "bull": 29.98,
+      "weighted": 14.4,
+      "comment": "Book Rs 39.40 × (ROE − g) ÷ (cost of equity − g), long-run ROE 6% / 9% / 13%, growth 4% / 5% / 6%."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 1.71,
+      "base": 5.52,
+      "bull": 17.11,
+      "weighted": 6.7,
+      "comment": "Book Rs 39.40; ROE rises from 4% (base EPS ÷ book) to 6% / 9% / 13% over ten years; no dividends; then residual income grows at 4% / 5% / 6%. ROE stays below the cost of equity throughout, so value is below book."
+    },
+    {
+      "id": "nav",
+      "name": "NAV (adjusted)",
+      "bear": 25.72,
+      "base": 32.56,
+      "bull": 39.4,
+      "weighted": 31.88,
+      "comment": "Rs 39.40 at 30 Sep 2026 less 50% / 25% / 0% of the Rs 27.36 a share of revaluation surplus (land, dry docks and machinery revalued in 2024), because those assets earn about 4% and the land can only be used as a shipyard."
+    }
+  ],
+  "modelsNote": "Growth check: supported growth from the record is −54.8% (a loss year), so every scenario's 3% / 8% / 14% is above it; the reason is recovery on contracts already signed and interest already cut, and it is paid for at 8% / 11% / 14% return on new capital, below the cost of equity in bear and base, so it adds little value. Twelve-month figures aren't used: the last annual report covers fifteen months. NOPAT is April–September 2026 operating profit doubled at 30% tax (Rs 1.02bn). The fair value is far below the price on every method; the NAV is the floor that holds it up.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "18.2%",
+        "base": "16.7%",
+        "bull": "15.2%"
+      },
+      {
+        "label": "WACC",
+        "bear": "17.8%",
+        "base": "16.3%",
+        "bull": "14.9%"
+      },
+      {
+        "label": "Growth, five years then long-run",
+        "bear": "3% then 4%",
+        "base": "8% then 5%",
+        "bull": "14% then 6%"
+      },
+      {
+        "label": "After-tax operating profit (start)",
+        "bear": "Rs 1.02bn",
+        "base": "Rs 1.02bn",
+        "bull": "Rs 1.02bn"
+      },
+      {
+        "label": "Maintenance capex",
+        "bear": "Rs 0.77bn",
+        "base": "Rs 0.70bn",
+        "bull": "Rs 0.60bn"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "8%",
+        "base": "11%",
+        "bull": "14%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "6%",
+        "base": "9%",
+        "bull": "13%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 1.10",
+        "base": "Rs 1.60",
+        "bull": "Rs 2.10"
+      },
+      {
+        "label": "Revaluation surplus kept in NAV",
+        "bear": "50%",
+        "base": "75%",
+        "bull": "100%"
+      }
+    ],
+    "averages": {
+      "bear": 5.56,
+      "base": 10.6,
+      "bull": 20.84
+    },
+    "common": "10-year rupee bond 12.24%, risk-free rate 8.24%, beta 0.82. Net debt Rs 7.15bn for the DCF (Rs 2.27bn printed at 30 Sep 2026 plus Rs 4.87bn of working capital released in the half-year, mostly customer advances). Book value Rs 39.40; no dividends (residual income payout 0%, starting ROE 4%). Tax 30% ahead."
+  },
+  "sensitivity": {
+    "title": "Justified price to book, Rs per share",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "15.2%",
+      "16.7%",
+      "18.2%"
+    ],
+    "columns": [
+      "6%",
+      "9%",
+      "13%"
+    ],
+    "values": [
+      [
+        3.86,
+        15.45,
+        30.9
+      ],
+      [
+        3.37,
+        13.47,
+        26.94
+      ],
+      [
+        2.98,
+        11.94,
+        23.88
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Growth 5%, book Rs 39.40. The Rs 118 price (3.0× book) needs a long-run ROE of about 40% at the base required return; the dockyard's best year in the last decade was about 9% (2022)."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 9.47
+      },
+      {
+        "shares": 150,
+        "maxPrice": 8.91
+      },
+      {
+        "shares": 150,
+        "maxPrice": 8.35
+      }
+    ],
+    "averagePrice": 8.97,
+    "totalCost": 4483,
+    "note": "About Rs 4,483 in total, against Rs 59,000 at Rs 118.",
+    "realism": "Rs 9.47 needs a 92% fall from Rs 118. The share hasn't traded near it: the 2024 low was Rs 41.00 (23 Sep 2024) and Mazagon Dock paid Rs 40 in the rights issue; since then it has traded at Rs 116.75–131.00 (July–September 2026). Not realistic unless the market stops valuing the Mazagon Dock link; treat DOCK as a watch on results, not a buy."
+  },
+  "changeMyView": {
+    "higher": [
+      "Shipbuilding turns profitable: new orders (more cable-laying vessels, Indian public-sector vessels) priced at a profit, and the Orange Marine loss stops growing.",
+      "Ship repair keeps a 35%+ gross margin on rising volumes, lifting return on equity towards 12–15%.",
+      "Mazagon Dock injects more capital at a premium or brings large, profitable contracts (the Dredging Corporation of India MoU becoming orders).",
+      "A dividend: it would show the losses are behind it."
+    ],
+    "lower": [
+      "More losses on the cable-laying vessels (shipbuilding lost Rs 838mn at gross profit level in April–September 2026).",
+      "Customer advances run down while borrowings stay at Rs 19bn, pushing real net debt back towards Rs 15bn+.",
+      "A bad year like 2023 (Rs 11.1bn loss on fixed-price shipbuilding contracts).",
+      "Tax: once brought-forward losses are used, profit is taxed at 30%."
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "reason": "The balance sheet was repaired by the rights issue, but the dockyard has earned a poor return for a decade, lost Rs 16.8bn in 2023–2025/26, and its cash flow comes from customer advances rather than profit.",
+    "assessed": "2026-12-18",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "≈3–4% now; −20% in 2025/26",
+        "note": "Company ROE: about 3% (2021), 9% (2022), then losses (2023, 2024, fifteen months to March 2026: −20%, p. 5). April–September 2026 profit annualised is about 3% of average equity."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Rs 2.27bn printed (0.15× equity); Rs 7.15bn adjusted (0.46×)",
+        "note": "Borrowings Rs 19.11bn + leases Rs 0.20bn − cash net of overdrafts Rs 17.04bn at 30 Sep 2026, against owners' equity Rs 15.57bn. Rs 15.46bn of the cash is under lien for guarantees and came from customer advances; without the half-year's Rs 4.87bn working-capital release, net debt is Rs 7.15bn, still under equity. Only Rs 1.8bn of cash isn't under lien."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses in 2023, 2024 and 2025/26",
+        "note": "Company: profit Rs 171mn (2021), Rs 516mn (2022, with Rs 4.4bn other operating income), losses of Rs 11,127mn (2023), Rs 2,757mn (2024) and Rs 2,631mn (fifteen months to March 2026) (ten-year summary, p. 189)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": false,
+        "value": "Operating cash follows advances, not profit",
+        "note": "Operating cash was −Rs 2.01bn in 2024 and +Rs 3.69bn in the fifteen months to March 2026 (on a loss, from Rs 5.64bn of working capital released), and +Rs 5.31bn in April–September 2026 from an Rs 11.35bn rise in payables. No dividend since 2018."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.82,
+    "betaBasis": "Provisional. Damodaran's Shipbuilding & Marine unlevered beta corrected for cash, 0.79 (stand-in from a web-search extract; his emerging-markets file can't be reached from this run), relevered at net debt Rs 2.27bn to market value Rs 46.64bn (D/E 0.05) and 30% tax: 0.82. No local 5-year betas could be reached; refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 18.2,
+      "base": 16.7,
+      "bull": 15.2
+    },
+    "costOfDebt": 12.4,
+    "wacc": {
+      "bear": 17.8,
+      "base": 16.3,
+      "bull": 14.9
+    },
+    "debtWeight": 4.6,
+    "asOf": "2026-12-18",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0% (14 Nov 2026); mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran Shipbuilding & Marine (stand-in)",
+      "Weights: market cap Rs 46.64bn at Rs 118 (30 Sep 2026 close), net debt Rs 2.27bn (30 Sep 2026)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.82 × (4.2% + 6.08%) = 16.7%; bear +1.5, bull −1.5 points. Cost of debt 12.4% (pre-tax, as the calculator prints it) = interest paid Rs 2,715mn ÷ average borrowings and leases over the fifteen months to March 2026; it overstates the yearly rate by about a quarter because the interest covers fifteen months, but with debt at 4.6% of the weights WACC barely moves."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.2,
+      "base": 16.7,
+      "bull": 15.2
+    },
+    "wacc": {
+      "bear": 17.8,
+      "base": 16.3,
+      "bull": 14.9
+    },
+    "debtWeight": 4.6,
+    "shares": 395.224,
+    "netDebt": 7.146,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 1.012,
+        "nopat": 1.021,
+        "growth": 3,
+        "longRun": 4,
+        "roc": 8,
+        "maintenance": 0.77
+      },
+      "base": {
+        "start": 1.081,
+        "nopat": 1.021,
+        "growth": 8,
+        "longRun": 5,
+        "roc": 11,
+        "maintenance": 0.7
+      },
+      "bull": {
+        "start": 1.181,
+        "nopat": 1.021,
+        "growth": 14,
+        "longRun": 6,
+        "roc": 14,
+        "maintenance": 0.6
+      },
+      "basis": {
+        "roc": "valuationInputs: Long-run ROE",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "growth": "valuationInputs: Growth check"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 1.1,
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 1.6,
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 2.1,
+        "roe": 13,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS to March 2027",
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "pb": {
+      "book": 39.4,
+      "bear": {
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 13,
+        "longRun": 6
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 39.4,
+      "payout": 0,
+      "roeStart": 4,
+      "bear": {
+        "roe": 6,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 13,
+        "longRun": 6
+      },
+      "basis": {
+        "payout": "valuationInputs: Residual income start",
+        "roeStart": "valuationInputs: Residual income start",
+        "roe": "valuationInputs: Long-run ROE"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": {
+        "calc": "latest.netDebt - latest.workingCapitalChange",
+        "basis": "valuationInputs: Net debt basis"
+      },
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "dcf.bear.nopat": {
+        "calc": "latest.operatingProfit * 2 * (1 - 30 / 100)",
+        "basis": "valuationInputs: Tax rate ahead"
+      },
+      "dcf.base.nopat": {
+        "calc": "latest.operatingProfit * 2 * (1 - 30 / 100)",
+        "basis": "valuationInputs: Tax rate ahead"
+      },
+      "dcf.bull.nopat": {
+        "calc": "latest.operatingProfit * 2 * (1 - 30 / 100)",
+        "basis": "valuationInputs: Tax rate ahead"
+      },
+      "dcf.bear.maintenance": {
+        "calc": "0.77",
+        "basis": "valuationInputs: Maintenance capex basis"
+      },
+      "dcf.base.maintenance": {
+        "calc": "0.7",
+        "basis": "valuationInputs: Maintenance capex basis"
+      },
+      "dcf.bull.maintenance": {
+        "calc": "0.6",
+        "basis": "valuationInputs: Maintenance capex basis"
+      },
+      "dcf.bear.start": {
+        "calc": "latest.operatingProfit * 2 * (1 - 30 / 100) + latest.depreciation * 2 - maintenance",
+        "basis": "valuationInputs: Start cash basis"
+      },
+      "dcf.base.start": {
+        "calc": "latest.operatingProfit * 2 * (1 - 30 / 100) + latest.depreciation * 2 - maintenance",
+        "basis": "valuationInputs: Start cash basis"
+      },
+      "dcf.bull.start": {
+        "calc": "latest.operatingProfit * 2 * (1 - 30 / 100) + latest.depreciation * 2 - maintenance",
+        "basis": "valuationInputs: Start cash basis"
+      }
+    }
+  },
+  "management": {
+    "asOf": "2026-12-18",
+    "source": "Annual Report 2025/26 (15 months): Chairman's Review (pp. 12–14), MD/CEO's Review (pp. 16–18), highlights (p. 8), note 38 (p. 187); Interim to 30 Sep 2026",
+    "takeaway": "With Mazagon Dock as owner and the debt halved, management's whole plan is execution: deliver the Orange Marine cable-laying vessels on time, grow ship repair with Indian public-sector customers, and turn better operations into margin.",
+    "said": [
+      {
+        "text": "The fifteen months turned a company on the CSE watch list into a recapitalised Mazagon Dock subsidiary; it returned to the Main Board on 25 May 2026.",
+        "ref": "p. 12, p. 13"
+      },
+      {
+        "text": "The loss came mainly from old finance costs and two new shipbuilding contracts with front-loaded negative margins.",
+        "ref": "p. 13"
+      },
+      {
+        "text": "Ship repair is the highest-margin business and had a strong period; most ship repair revenue already comes from Indian-owned vessels.",
+        "ref": "p. 17"
+      },
+      {
+        "text": "Mazagon Dock's backing lets the yard get guarantees from international banks, which made the Orange Marine order possible.",
+        "ref": "p. 16"
+      },
+      {
+        "text": "The order book is a record, with commitments into 2029.",
+        "ref": "p. 18"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Build the two Orange Marine cable-laying vessels to schedule (first keel laid 2 April 2026); more cable-laying contracts are under discussion.",
+        "ref": "p. 14, p. 17"
+      },
+      {
+        "text": "Win back Indian public-sector tonnage (Shipping Corporation, Dredging Corporation, oil companies); MoU with the Dredging Corporation of India signed 7 April 2026.",
+        "ref": "p. 14"
+      },
+      {
+        "text": "Grow at Hambantota and study a floating-dock ship-repair base at Trincomalee with Mazagon Dock; evaluate a shipyard in the Maldives.",
+        "ref": "p. 14"
+      },
+      {
+        "text": "Turn short-term bank loans into longer-term facilities (up to USD 40mn agreed).",
+        "ref": "p. 13, p. 188"
+      },
+      {
+        "text": "Keep all 3,000 jobs and grow the workforce as the order book grows.",
+        "ref": "p. 18"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Capital expenditure on yard productivity and infrastructure in the fifteen months.",
+        "amount": "Rs 668mn (company, 15 months)",
+        "ref": "p. 8"
+      },
+      {
+        "text": "Operational Excellence programme from January 2026: digital planning, automated welding, fabrication capacity.",
+        "amount": null,
+        "ref": "p. 18"
+      },
+      {
+        "text": "Mazagon Dock's investment for 51% (rights issue, mandatory offer and market purchases).",
+        "amount": "About USD 27mn",
+        "ref": "p. 13"
+      },
+      {
+        "text": "Trincomalee floating dock and Maldives shipyard: feasibility only.",
+        "amount": null,
+        "ref": "p. 14"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Finance costs to fall significantly after the rights issue",
+        "result": "Net finance cost Rs 483mn in April–September 2026 against Rs 1,017mn a year earlier (−53%)",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      },
+      {
+        "promise": "Restructure short-term loans into longer-term facilities",
+        "result": "Non-current borrowings Rs 13.26bn and current Rs 5.85bn at 30 Sep 2026, from Rs 2.39bn and Rs 12.23bn at 31 Mar 2026; total borrowings rose by Rs 4.6bn",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Deepen ship repair revenue",
+        "result": "Ship repair revenue Rs 8.85bn (+32%) and gross profit Rs 3.28bn (+75%) in April–September 2026",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, note 9"
+      },
+      {
+        "promise": "Execute the cable-laying vessels with attention to margins",
+        "result": "Shipbuilding gross loss Rs 838mn in the half (Rs 1,313mn a year earlier); revenue Rs 2.81bn",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, note 9.2"
+      },
+      {
+        "promise": "Deliver two underwater restaurant structures for the Maldives in 2026",
+        "result": "Heavy engineering revenue Rs 1.34bn (−16%) and gross profit Rs 185mn (−73%) in the half",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, note 9"
+      },
+      {
+        "promise": "Turn operational excellence into better margins",
+        "result": "Group gross margin 20.8% in April–September 2026 against 9.7% a year earlier",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026, notes 8.2–8.6 (p. 10); comparison with the top 20 at 31 Mar 2026 (Annual Report, p. 116)",
+    "takeaway": "Mazagon Dock Shipbuilders controls 51% and Senthilverl Holdings (through Sampath Bank) holds 10%. Since March the Sri Lanka Insurance funds have been split across new accounts, and Mr S.P. Perera's accounts sold about 3.7mn shares.",
+    "groups": [
+      {
+        "name": "Mazagon Dock Shipbuilders",
+        "pct": 51.0
+      },
+      {
+        "name": "Senthilverl Holdings (via Sampath Bank)",
+        "pct": 10.0
+      },
+      {
+        "name": "Public",
+        "pct": 38.99
+      }
+    ],
+    "publicFloat": 38.99,
+    "publicHolders": 13938,
+    "publicHoldersPrev": 12679,
+    "directors": [
+      {
+        "name": "Mr. C.C Wickramatileka",
+        "shares": 5500
+      },
+      {
+        "name": "Mr S S Nandhanan",
+        "shares": 5000
+      }
+    ],
+    "top": [
+      {
+        "name": "MAZAGON DOCK SHIPBUILDERS LIMITED",
+        "shares": 201565500,
+        "pct": 51.0,
+        "change": 0
+      },
+      {
+        "name": "SAMPATH BANK PLC/SENTHILVERL HOLDINGS (PVT) LTD",
+        "shares": 39530823,
+        "pct": 10.0,
+        "change": -20000
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LIFE LTD PARTICIPATING PORTFOLIO A/C 01",
+        "shares": 16646867,
+        "pct": 4.21,
+        "change": null,
+        "new": true,
+        "note": "New account name; the March list had 'Sri Lanka Insurance Corporation Ltd-Life Fund' with 19,801,014 shares, not clearly the same holder"
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LTD-GENERAL FUND",
+        "shares": 16435479,
+        "pct": 4.16,
+        "change": -3326010
+      },
+      {
+        "name": "SEYLAN BANK PLC/A.C.SENANKA",
+        "shares": 8875626,
+        "pct": 2.25,
+        "change": -66474
+      },
+      {
+        "name": "MR. O. SENANAYAKE & MR. D.R.PEIRIS,MR. S.P.PERERA",
+        "shares": 8659710,
+        "pct": 2.19,
+        "change": 0
+      },
+      {
+        "name": "MR. G.B.D. THILAKARATNE",
+        "shares": 6000000,
+        "pct": 1.52,
+        "change": 1512860
+      },
+      {
+        "name": "RANAVAV HOLDINGS (PVT) LTD",
+        "shares": 5528198,
+        "pct": 1.4,
+        "change": -370000
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION GENERAL LIMITED",
+        "shares": 2767875,
+        "pct": 0.7,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "MR. S.P. PERERA",
+        "shares": 2694408,
+        "pct": 0.68,
+        "change": -1739255
+      },
+      {
+        "name": "EMPLOYEES TRUST FUND BOARD",
+        "shares": 2505869,
+        "pct": 0.63,
+        "change": 0
+      },
+      {
+        "name": "SEYLAN BANK PLC/O.SENANAYAKE",
+        "shares": 2470483,
+        "pct": 0.63,
+        "change": 539000
+      },
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LIFE LTD OTHER LIABILITY PORTFOLIO A/C 04",
+        "shares": 2356629,
+        "pct": 0.6,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "LOLC FINANCE PLC/R.MAGDON ISMAIL",
+        "shares": 2266937,
+        "pct": 0.57,
+        "change": -62505
+      },
+      {
+        "name": "PEOPLE S LEASING AND FINANCE PLC/S.P.PERERA",
+        "shares": 2231176,
+        "pct": 0.57,
+        "change": -948029
+      },
+      {
+        "name": "SRI LANKA PORTS AUTHORITY",
+        "shares": 2186191,
+        "pct": 0.55,
+        "change": 0
+      },
+      {
+        "name": "PEOPLE S LEASING AND FINANCE PLC/O.SENANAYAKE&D.R.PIERIS&S.P.PERERA",
+        "shares": 2045778,
+        "pct": 0.52,
+        "change": -999995
+      },
+      {
+        "name": "NUWARA ELIYA PROPERTY DEVELOPERS (PVT) LTD",
+        "shares": 1617441,
+        "pct": 0.41,
+        "change": -3862
+      },
+      {
+        "name": "MR. A.D. GUNEWARDENE",
+        "shares": 1600000,
+        "pct": 0.41,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "SEYLAN BANK PLC/JAVA CAPITAL (PRIVATE) LIMITED",
+        "shares": 1550000,
+        "pct": 0.39,
+        "change": 50000
+      }
+    ],
+    "gone": [
+      {
+        "name": "SRI LANKA INSURANCE CORPORATION LTD-LIFE FUND",
+        "prevShares": 19801014
+      },
+      {
+        "name": "MR. A.P.L. FERNANDO",
+        "prevShares": 1045000
+      },
+      {
+        "name": "MR. D.R. PIERIS",
+        "prevShares": 1044122
+      },
+      {
+        "name": "MR. A.S.A. FERNANDO",
+        "prevShares": 1000000
+      }
+    ]
+  },
+  "notes": {
+    "disclaimer": "This is an analysis of published figures, not personal financial advice. Check the latest reports and your own situation before buying or selling."
+  },
+  "fullText": "**Colombo Dockyard PLC (DOCK.N0000): first analysis, 18 December 2026**\n\n**Short summary**\n\nColombo Dockyard is Sri Lanka's main ship repair and shipbuilding yard (about 3,000 staff, docks in the Port of Colombo, with work at Galle, Hambantota and Trincomalee). After a decade of weak results and three years of heavy losses (Rs 11.1bn in 2023, Rs 2.7bn in 2024, Rs 2.9bn in the fifteen months to March 2026), it was rescued: Mazagon Dock Shipbuilders, a listed Indian state shipbuilder, bought 51% through a Rs 12.9bn rights issue at Rs 40 a share. Debt has halved, finance cost has halved, and April–September 2026 brought a small profit of Rs 244mn.\n\nThe business has turned, but not by enough to justify the price. On the September-quarter run-rate the company earns about Rs 1.68 a share, a return on equity of about 4%, against a 16.7% required return. Five methods give a fair value of **Rs 11.14** (buy price Rs 9.47, strong buy Rs 8.35). At Rs 118 the share trades at 3.0× book value and about 70× run-rate earnings; the market is pricing a future the reports don't yet show. The business passes one of four tests (debt), so it is category 3: avoid for now.\n\n| | Rs a share |\n|---|---|\n| Fair value | 11.14 |\n| Buy price (−15%) | 9.47 |\n| Strong buy (−25%) | 8.35 |\n| Price (30 Sep 2026 close) | 118.00 |\n| NAV (30 Sep 2026) | 39.40 |\n\n**Important: a fifteen-month year**\n\nThe year end moved from December to March to match Mazagon Dock, so the last annual report covers fifteen months (1 January 2025 to 31 March 2026) against twelve months of 2024. Twelve-month figures built from it would cover fifteen months, so this analysis starts from April–September 2026, the first half-year on the new balance sheet, doubled.\n\n**Results**\n\n| Group, Rs mn | 2024 (12m) | Jan 2025–Mar 2026 (15m) | Apr–Sep 2025 | Apr–Sep 2026 |\n|---|---|---|---|---|\n| Revenue | 25,447 | 36,196 | 13,984 | 13,329 |\n| Gross profit | 603 | 4,246 | 1,361 | 2,769 |\n| Gross margin | 2.4% | 11.7% | 9.7% | 20.8% |\n| Finance cost (net in interims) | 2,475 | 2,768 | 1,017 | 483 |\n| Profit after tax | −2,743 | −2,921 | −1,379 | 244 |\n| EPS (Rs) | −11.89 | −11.34 | −5.95 | 0.64 |\n\nBy segment (April–September 2026, gross profit): ship repair Rs 3,284mn on revenue of Rs 8,845mn (+32%); shipbuilding a loss of Rs 838mn on Rs 2,806mn (the Orange Marine cable-laying vessels, contracted with front-loaded negative margins); heavy engineering Rs 185mn (Rs 681mn a year earlier); materials and other Rs 138mn.\n\n**Balance sheet**\n\nThe rights issue (323.4mn new shares at Rs 40, January 2026) raised equity from Rs 5.3bn to Rs 15.3bn and cut borrowings from Rs 28.7bn to Rs 14.6bn by March 2026. At 30 September 2026 borrowings were back at Rs 19.3bn (mostly now long-term) and cash at Rs 17.3bn, but Rs 15.5bn of that cash is under lien for bank guarantees and arrived with an Rs 11.3bn rise in payables, mostly customer advances on new vessels. Printed net debt is Rs 2.27bn; for the valuation it is Rs 7.15bn, adding back the Rs 4.87bn of working capital released in the half, because that cash will be spent building the vessels. NAV is Rs 39.40 a share, of which Rs 27.36 is revaluation surplus on land, dry docks and machinery (revalued in 2024). Accumulated losses: Rs 9.0bn (group).\n\n**Business tests (1 of 4: weak)**\n\n| Test | Result |\n|---|---|\n| Return on equity 15%+ | Fail: about 3–4% now; 3% (2021), 9% (2022), then losses |\n| Net debt ≤ equity | Pass: Rs 2.27bn printed, Rs 7.15bn adjusted, against equity Rs 15.57bn |\n| Steady profit | Fail: losses in 2023, 2024 and 2025/26 |\n| Profit turns into cash | Fail: operating cash follows customer advances, not profit; no dividend since 2018 |\n\n**Required return**\n\nBeta 0.82 (provisional): Damodaran's Shipbuilding & Marine unlevered beta 0.79 (a stand-in; his emerging-markets file and local betas couldn't be reached), relevered at a debt-to-market-value of 0.05. Cost of equity = 8.24% + 0.82 × (4.2% + 6.08%) = **16.7%** (bear 18.2%, bull 15.2%). WACC 16.3% (debt is only 4.6% of the weights).\n\n**Assumptions**\n\n| | Bear | Base | Bull |\n|---|---|---|---|\n| EPS to March 2027 | Rs 1.10 | Rs 1.60 | Rs 2.10 |\n| Long-run ROE | 6% | 9% | 13% |\n| Growth (5 years, then long-run) | 3% then 4% | 8% then 5% | 14% then 6% |\n| Return on new capital | 8% | 11% | 14% |\n| Maintenance capex | Rs 0.77bn | Rs 0.70bn | Rs 0.60bn |\n| Revaluation surplus kept in NAV | 50% | 75% | 100% |\n\n- **EPS:** base Rs 1.60 is 5% below the run-rate of Rs 1.68 (September quarter × 4); it repeats the September quarter without its Rs 76mn other operating expense.\n- **Long-run ROE:** base 9% equals the best year of the last decade (2022) and assumes the shipbuilding loss ends when the current contracts finish; bull 13% needs new shipbuilding orders at a profit.\n- **Growth check:** the record's supported growth is −54.8% (a loss year), so every scenario is above it. The reason is recovery that's already contracted or done (interest already cut, the order book runs into 2029), and it is paid for at returns on new capital below the cost of equity in bear and base, so it adds little value.\n- **Tax:** 30% ahead, though brought-forward losses may shelter profit for a while (the half-year paid Rs 3mn).\n- **Maintenance capex:** depreciation is about Rs 0.71–0.76bn a year and capex booked was Rs 0.69bn a year over the fifteen months; the capex was mainly upkeep of the yard, not new capacity (no capital commitments at March 2026).\n\n**Methods (Rs a share)**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| DCF (WACC, less net debt) | −7.78 | −4.62 | 5.44 | −3.56 |\n| Justified P/E | 2.58 | 6.08 | 12.29 | 6.27 |\n| Justified P/B | 5.55 | 13.47 | 29.98 | 14.40 |\n| Residual income | 1.71 | 5.52 | 17.11 | 6.70 |\n| Adjusted NAV | 25.72 | 32.56 | 39.40 | 31.88 |\n| **Average** | 5.56 | 10.60 | 20.84 | **11.14** |\n\n- The **DCF** is negative in bear and base: after-tax operating profit of about Rs 1.0bn, less the reinvestment growth needs, is worth Rs 4–5bn at a 16–18% WACC, less than the Rs 7.15bn of net debt. 92% of the bull value comes after year 5.\n- **P/E, P/B and residual income** are all below book because return on equity stays below the cost of equity. At the base 16.7% required return the Rs 118 price needs a long-run ROE of about 40%.\n- **No dividend model:** no dividend since 2018, and the company still has Rs 10.8bn of accumulated losses.\n- **NAV** is what keeps the fair value above zero; the bull case gives full credit to the revalued docks and land.\n\n**Buy plan for 500 shares**\n\n| Shares | Up to |\n|---|---|\n| 200 | Rs 9.47 |\n| 150 | Rs 8.91 |\n| 150 | Rs 8.35 |\n\nAverage Rs 8.97, about Rs 4,483 in total (Rs 59,000 at Rs 118). This needs a 92% fall. The 2024 low was Rs 41 and Mazagon Dock paid Rs 40, so the buy price is not realistic; treat DOCK as a company to watch, not to buy.\n\n**Management and plans**\n\nThe Chairman and MD/CEO say the job now is execution: build the two Orange Marine cable-laying vessels on schedule (first keel laid 2 April 2026), win back Indian public-sector ship repair (an MoU with the Dredging Corporation of India was signed on 7 April 2026), grow at Hambantota, study a floating dock at Trincomalee and a shipyard in the Maldives, and turn the Operational Excellence programme into margin. So far: finance cost is down 53% and short-term loans have been moved to long-term (done); ship repair revenue is up 32% (on track); shipbuilding still lost Rs 838mn at gross profit level in the half (too early to judge).\n\n**Shareholders**\n\nMazagon Dock Shipbuilders holds 51.00% and Senthilverl Holdings (through Sampath Bank) 10.00%; the public holds 38.99% (13,938 holders). Since March the Sri Lanka Insurance holdings moved to new accounts after the split into life and general companies, Mr S.P. Perera's accounts sold about 3.7mn shares, and Mr G.B.D. Thilakaratne bought 1.5mn.\n\n**What would change the view**\n\nHigher: shipbuilding orders at a profit, ship repair margins holding above 35% on more volume, more capital or big contracts from Mazagon Dock, a dividend. Lower: more losses on the cable-laying vessels, customer advances running down while borrowings stay at Rs 19bn, another fixed-price contract loss like 2023.\n\n**What's uncertain**\n\n- The price is the 30 September 2026 close (Rs 118); DOCK isn't yet in the site's CSE price file and the CSE couldn't be reached from this run.\n- The beta is a stand-in (no local 5-year betas, no emerging-markets file).\n- The size and life of the tax losses weren't found in the pages read.\n- The ten-year summary is for the company only, so years before 2024 are company figures.\n"
+}
