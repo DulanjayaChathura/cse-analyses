@@ -106,3 +106,19 @@ test("remember: saves or forgets the passphrase, and survives storage being off"
   assert.equal(PE.remember(() => { throw new Error("private mode"); }, true, "secret"), false);
   assert.equal(PE.remember(() => ({ setItem() { throw new Error("full"); } }), true, "secret"), false);
 });
+
+test("priceFor: the site's price, else the market close, else the price paid", () => {
+  const market = { symbols: { "XYZ.N0000": { close: 12.4, previousClose: 12, priceDate: "2026-12-18" },
+    "NOPREV.N0000": { close: 5, previousClose: null, priceDate: "2026-12-18" } } };
+  const site = { value: 46, change: 2.5, changePct: 5.75, date: "2026-12-18" };
+  assert.deepEqual(PE.priceFor("DIAL.N0000", site, market, 40), { ...site, kind: "site" });
+  const m = PE.priceFor("XYZ.N0000", null, market, 10);
+  assert.equal(m.kind, "market");
+  assert.equal(m.value, 12.4);
+  assert.equal(m.date, "2026-12-18");
+  assert.ok(Math.abs(m.change - 0.4) < 1e-9 && Math.abs(m.changePct - 10 / 3) < 1e-9);
+  assert.deepEqual(PE.priceFor("NOPREV.N0000", null, market, 1), { value: 5, change: null, changePct: null, date: "2026-12-18", kind: "market" });
+  assert.deepEqual(PE.priceFor("NEW.N0000", null, market, 33.5), { value: 33.5, change: null, changePct: null, date: null, kind: "bought" });
+  assert.equal(PE.priceFor("NEW.N0000", { value: null }, {}, 7).kind, "bought");   // a site price without a value
+  assert.equal(PE.priceFor("NEW.N0000", null, null, 7).kind, "bought");            // no market file yet
+});

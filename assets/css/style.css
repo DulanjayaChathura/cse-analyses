@@ -1791,3 +1791,9 @@ img.logo.sm.wide { max-width: 84px; } img.logo.xs.wide { max-width: 64px; }
 .pfe-dlg-btns button { flex: 1; font: inherit; font-weight: 600; padding: 0.6rem; border-radius: 10px; cursor: pointer; }
 .pfe-dlg-no { border: 1px solid var(--rule); background: var(--bg); color: var(--ink); }
 .pfe-dlg-yes { border: 0; background: #c0392b; color: #fff; }
+
+/* Portfolio: a holding the site has no analysis for (priced from data/market.json or at the price paid) */
+.pf-noan { cursor: default; }
+.pf-noan-tag { background: rgba(127,127,127,.14); font-weight: 600; }
+.pf-noan code { font-size: 0.78em; }
+.pf-asbought { font-style: normal; font-size: 0.78rem; padding: 0.05rem 0.4rem; border-radius: 6px; background: rgba(214,137,16,.15); color: #a86a00; }

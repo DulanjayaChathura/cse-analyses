@@ -7,6 +7,10 @@
 
 If the CSE can't be reached, the previous prices are kept and a warning is
 recorded; the site then shows how old the price is.
+
+The same trade summary also gives every listed share's price: they're saved in
+generated/market.json, so the Portfolio page can value a holding in a company the site
+has no analysis for. It's the whole market, so it says nothing about what's held.
 """
 import sys
 
@@ -44,6 +48,28 @@ def is_stale(symbols_store, wanted):
     return False
 
 
+def save_market(summary, session):
+    """Every share in the trade summary: {symbol: {name, close, previousClose, priceDate}}."""
+    rows = {}
+    for sym, row in sorted(summary.items()):
+        price = num(row.get("price"))
+        if not price:
+            continue
+        trade_date = next((cse.date_from_cse(row.get(k)) for k in ("lastTradedTime", "tradeDate") if cse.date_from_cse(row.get(k))), None)
+        rows[sym] = {"name": cse.nice_name(row.get("name")) if row.get("name") else None, "close": price,
+                     "previousClose": num(row.get("previousClose")), "priceDate": trade_date or session}
+    if not rows:
+        return 0
+    write_json(GENERATED / "market.json", {"source": "cse.lk trade summary (unofficial data feed)",
+                                           "updatedAt": cse.now_utc(), "symbols": rows})
+    return len(rows)
+
+
+def market_stale():
+    """True if generated/market.json is missing or older than the latest close."""
+    return is_stale({"x": {"fetchedAt": read_json(GENERATED / "market.json", {}).get("updatedAt")}}, ["x"])
+
+
 def main(missing_only=False, if_stale=False):
     path = GENERATED / "prices.json"
     store = read_json(path, {})
@@ -54,7 +80,8 @@ def main(missing_only=False, if_stale=False):
         missing_only = True
     if missing_only:
         wanted = [s for s in wanted if s not in symbols_store]
-    if not wanted:
+    need_market = market_stale()
+    if not wanted and not need_market:
         print("No prices to fetch.")
         return 0
 
@@ -64,6 +91,8 @@ def main(missing_only=False, if_stale=False):
     except Exception as e:
         summary = {}
         note_problem(f"CSE trade summary unavailable ({e}); trying each share separately.")
+    if summary:
+        print(f"Saved {save_market(summary, session)} market prices.")
     market_traded = any(traded(r) for r in summary.values())
 
     ok = 0

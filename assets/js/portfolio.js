@@ -24,10 +24,10 @@
     ["SAMP.N0000", 10.3, "2027-03-20", "2027-04-02", true], ["COMB.N0000", 6.5, "2027-03-27", "2027-04-10", true],
   ].map(([code, dps, xd, pay, est]) => ({ code, dps, xd, pay, est: !!est }));
 
-  let index, prices, aspi, bond, sealed, yearEnd;
+  let index, prices, aspi, bond, sealed, yearEnd, market;
   try {
-    [index, prices, aspi, bond, sealed, yearEnd] = await Promise.all([App.load("data/index.json"), App.loadOptional("data/prices.json", {}),
-      App.loadOptional("data/aspi.json", {}), App.loadOptional("data/bond.json", {}), App.loadOptional(window.PortfolioEdit ? window.PortfolioEdit.fresh("data/portfolio.enc.json") : "data/portfolio.enc.json", null), App.loadOptional("data/year-end.json", {})]);
+    [index, prices, aspi, bond, sealed, yearEnd, market] = await Promise.all([App.load("data/index.json"), App.loadOptional("data/prices.json", {}),
+      App.loadOptional("data/aspi.json", {}), App.loadOptional("data/bond.json", {}), App.loadOptional(window.PortfolioEdit ? window.PortfolioEdit.fresh("data/portfolio.enc.json") : "data/portfolio.enc.json", null), App.loadOptional("data/year-end.json", {}), App.loadOptional("data/market.json", {})]);
   } catch (e) { root.innerHTML = `<p class="error">The data couldn't be loaded.</p>`; return; }
   const byCode = new Map(index.companies.map((c) => [c.ticker, c]));
 
@@ -170,10 +170,15 @@
   DIVS.forEach((v) => { const h = pos.get(v.code); if (h) h.divs += v.shares * v.dps * (1 - DIV_TAX); });
   const HELD = [...pos.values()].filter((h) => h.shares > 0).map((h) => ({ ...h, avg: h.costTotal / h.shares }));
 
+  // A company the site has no analysis for still shows: its name and price come from every share's
+  // latest close (data/market.json), or the price paid until the first close (portfolio-edit.js priceFor).
   const rows = HELD.map((h) => {
-    const c = byCode.get(h.code); if (!c) return null;
-    const pr = App.resolvePrice(h.code, c.price, prices); if (!pr || !App.isNum(pr.value)) return null;
-    const v = c.valuation || {}, cat = App.category(c.quality, v, [pr]);
+    const m = (market.symbols || {})[h.code];
+    const c = byCode.get(h.code) || { ticker: h.code, name: (m && m.name) || h.code.replace(/\.N0000$/, ""), sector: "", notAnalysed: true };
+    const site = c.notAnalysed ? null : App.resolvePrice(h.code, c.price, prices);
+    const pr = window.PortfolioEdit ? window.PortfolioEdit.priceFor(h.code, site, market, h.avg) : site;
+    if (!pr || !App.isNum(pr.value)) return null;
+    const v = c.valuation || {}, cat = c.notAnalysed ? null : App.category(c.quality, v, [pr]);
     const value = h.shares * pr.value, cost = h.costTotal;
     const prev = App.isNum(pr.change) ? pr.value - pr.change : null;
     // dividends a year: everything the company paid per share over the last 12 months (by XD date),
@@ -280,22 +285,25 @@
   const card = (r) => {
     const w = r.value / T.value * 100;
     const more = r.h.shares < 500 ? `${N(500 - r.h.shares, 0)} more to reach 500` : "500-share plan complete";
-    return `<a class="pf-card" style="--fc:${r.total >= 0 ? "var(--good)" : "var(--bad)"}" href="company.html?t=${encodeURIComponent(r.c.ticker)}">
+    const tag = r.c.ticker.replace(/\.N0000$/, "");
+    const open = r.c.notAnalysed ? `<div class="pf-card pf-noan" style="--fc:${r.total >= 0 ? "var(--good)" : "var(--bad)"}">`
+      : `<a class="pf-card" style="--fc:${r.total >= 0 ? "var(--good)" : "var(--bad)"}" href="company.html?t=${encodeURIComponent(r.c.ticker)}">`;
+    return `${open}
       ${r.c.logo ? `<img class="card-wm" src="${App.esc(r.c.logo)}" alt="" aria-hidden="true">` : ""}
       <div class="pf-c-top">${App.logo(r.c, "sm")}<div class="pf-c-name"><b>${App.esc(r.c.name.replace(/\s+PLC$/, ""))}</b><small>${App.esc(r.c.ticker)} · ${r.sector[1]} ${App.esc(r.sector[0])}</small></div>
 </div>
       <div class="pf-c-nums">
         <div><small>Holding</small><b>${N(r.h.shares, 0)} × ${rs(r.h.avg, 2)}</b><em>average incl. fees</em></div>
-        <div><small>Value today</small><b>${big(r.value)}</b><em>${rs(r.pr.value, 2)}${App.isNum(r.pr.changePct) && r.pr.changePct ? ` <span class="${r.pr.changePct > 0 ? "up" : "down"}">${sgn(r.pr.changePct, 2)}%</span>` : ""}</em></div>
+        <div><small>Value today</small><b>${big(r.value)}</b><em>${r.pr.kind === "bought" ? `<span class="pf-asbought" title="No closing price yet: valued at what you paid until the next daily price update">price as bought</span>` : `${rs(r.pr.value, 2)}${App.isNum(r.pr.changePct) && r.pr.changePct ? ` <span class="${r.pr.changePct > 0 ? "up" : "down"}">${sgn(r.pr.changePct, 2)}%</span>` : ""}`}</em></div>
         <div class="pf-pl ${r.total >= 0 ? "up" : "down"}"><small>Total return</small><b>${r.total >= 0 ? "▲" : "▼"} ${big(Math.abs(r.total))}</b><em>${sgn(r.totalPct)}%</em></div>
       </div>
       <div class="pf-c-foot">
         ${r.got ? `<span class="pf-chip">💰 ${big(r.got)} received</span>` : ""}
         ${r.realised ? `<span class="pf-chip">🔁 ${r.realised >= 0 ? "+" : "−"}${big(Math.abs(r.realised))} taken on sales</span>` : ""}
         ${r.div ? `<span class="pf-chip">📅 ${big(r.div)} a year after tax</span>` : ""}
-        <span class="pf-chip">🛒 ${more}</span>
+        ${r.c.notAnalysed ? `<span class="pf-chip pf-noan-tag" title="The site has no analysis for this company yet">Not analysed</span><span class="pf-chip" title="Post this in your Telegram channel to add an analysis">＋ Add analysis: <code>/add ${App.esc(tag)}</code></span>` : `<span class="pf-chip">🛒 ${more}</span>`}
         <span class="pf-w" title="Share of the portfolio"><i style="width:${w.toFixed(1)}%"></i><em>${N(w, 0)}% of portfolio</em></span>
-      </div></a>`;
+      </div>${r.c.notAnalysed ? "</div>" : "</a>"}`;
   };
 
   root.innerHTML = `

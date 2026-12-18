@@ -318,6 +318,7 @@ def main():
 
     write_json(SITE / "data" / "index.json", {"companies": manifest})
     write_json(SITE / "data" / "prices.json", read_json(GENERATED / "prices.json", {}))
+    write_json(SITE / "data" / "market.json", read_json(GENERATED / "market.json", {}))   # every share: holdings without an analysis
     write_json(SITE / "data" / "share-names.json", read_json(GENERATED / "share-names.json", {}))
     write_json(SITE / "data" / "aspi.json", read_json(GENERATED / "aspi.json", {}))
     write_json(SITE / "data" / "year-end.json", read_json(GENERATED / "year-end.json", {}))

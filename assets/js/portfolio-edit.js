@@ -110,6 +110,20 @@
     } catch (e) { return false; }
   }
 
+  /* A holding's price: the site's own price for a company it analyses; else the latest close of every listed
+     share (data/market.json, saved by the daily price update); else, until the first close after buying,
+     the average price paid ("price as bought", so it isn't taken for a market price). */
+  function priceFor(code, site, market, avg) {
+    if (site && Number.isFinite(site.value)) return { ...site, kind: "site" };
+    const m = market && market.symbols && market.symbols[code];
+    if (m && Number.isFinite(m.close)) {
+      const prev = Number.isFinite(m.previousClose) && m.previousClose ? m.previousClose : null;
+      return { value: m.close, change: prev ? m.close - prev : null, changePct: prev ? (m.close / prev - 1) * 100 : null,
+        date: m.priceDate || null, kind: "market" };
+    }
+    return { value: avg, change: null, changePct: null, date: null, kind: "bought" };
+  }
+
   /* ---- the form ---- */
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -187,5 +201,5 @@
     return fp;
   }
 
-  root.PortfolioEdit = { fresh, remember, command, shortCode, writeToken, fingerprint, save, waitForChange, form, send, setup, esc };
+  root.PortfolioEdit = { fresh, remember, priceFor, command, shortCode, writeToken, fingerprint, save, waitForChange, form, send, setup, esc };
 })(typeof window !== "undefined" ? window : globalThis);

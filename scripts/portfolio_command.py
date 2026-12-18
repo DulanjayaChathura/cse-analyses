@@ -19,9 +19,17 @@ Short codes (COCR) mean the voting share; give the full code for others (HNB.X00
 Prints `changed=true` to $GITHUB_OUTPUT when the portfolio was changed.
 
     python scripts/portfolio_command.py "<command text>" [message_id]
+
+Saving safely (portfolio-command.yml): with PORTFOLIO_REPLY_FILE set, a change's reply (the ✅) is
+kept in that file instead of being sent, and the script exits with 3; the workflow sends it only
+once the portfolio is saved, or tells the channel it wasn't:
+    python scripts/portfolio_command.py --send-held <file>
+    python scripts/portfolio_command.py --not-saved <file>
+Replies that change nothing (/holdings, a refused command) are sent straight away as before.
 """
 import datetime
 import html
+import json
 import os
 import re
 import sys
@@ -318,8 +326,38 @@ def unseal(text):
     return AESGCM(key).decrypt(base64.b64decode(iv), base64.b64decode(ct), None).decode("utf-8")
 
 
-def main():
+HELD = 3   # exit code: changed, reply kept for after the save
+
+NOT_SAVED = ("⚠️ Not saved: another change was being saved at the same moment and this one couldn't be "
+             "added after 5 tries. Nothing changed in your portfolio, so send it again.")
+
+
+def send(reply, message_id):
     import telegram
+    if os.environ.get("TELEGRAM_BOT_TOKEN"):
+        params = {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": reply, "parse_mode": "HTML", "disable_web_page_preview": "true"}
+        if message_id:
+            params.update(reply_to_message_id=message_id, allow_sending_without_reply="true")
+        telegram.call("sendMessage", params)
+
+
+def held(path, saved):
+    """After the save: send the kept ✅ reply, or say it wasn't saved."""
+    try:
+        kept = json.loads(open(path, encoding="utf-8").read())
+    except (OSError, ValueError):
+        kept = {"reply": None, "message_id": ""}
+    if saved and kept.get("reply"):
+        send(kept["reply"], kept.get("message_id") or "")
+    elif not saved:
+        send(NOT_SAVED, kept.get("message_id") or "")
+    print("Reply sent to the channel." if saved else "Told the channel it wasn't saved.")
+    return 0
+
+
+def main():
+    if len(sys.argv) == 3 and sys.argv[1] in ("--send-held", "--not-saved"):
+        return held(sys.argv[2], sys.argv[1] == "--send-held")
     text = sys.argv[1] if len(sys.argv) > 1 else ""
     try:
         text = unseal(text)
@@ -334,12 +372,14 @@ def main():
             ps.save(data)
     except ps.LockedError as e:
         reply = f"🔒 {esc(e)}"
+    keep = os.environ.get("PORTFOLIO_REPLY_FILE")
+    if changed and keep:
+        with open(keep, "w", encoding="utf-8") as f:    # outside the repository: it names the trade
+            json.dump({"reply": reply, "message_id": message_id}, f)
+        print("Changed; the reply waits for the save.")
+        return HELD
     print(re.sub(r"<[^>]+>", "", reply) if not os.environ.get("GITHUB_ACTIONS") else "Reply sent to the channel.")
-    if os.environ.get("TELEGRAM_BOT_TOKEN"):
-        params = {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": reply, "parse_mode": "HTML", "disable_web_page_preview": "true"}
-        if message_id:
-            params.update(reply_to_message_id=message_id, allow_sending_without_reply="true")
-        telegram.call("sendMessage", params)
+    send(reply, message_id)
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as f:
