@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-18",
+  "source": "HNB Stockbrokers",
+  "posts": 6,
+  "messageIds": [
+    848,
+    888,
+    908,
+    909,
+    910,
+    911
+  ],
+  "commands": [
+    912
+  ],
+  "callsPriceDate": null,
+  "note": "Summary of the posts sent before /summary on 18 Dec: news highlights (two posts), Bloomberg world indices at 08:17 Sri Lanka time and the Weekly Market Update for the week to 18 Dec. Two earlier posts in the channel ('redo CALH.N0000 full', 'add RIL') are the owner's own research requests, not broker content, and are left out. No recommendation table, dividend card or company research note was posted, so there are no broker calls or targets to set against this site's fair values; the comparisons in the highlights are with names in the news and foreign flows. Site fair values and CSE closes are as of 18 Dec. Three news links couldn't be downloaded (Emirates SkyCargo and FRED: HTTP 403; rice prices: HTTP 520), so the post's own text is used for those stories; the FRED headline is cut off at 'exceeds 70' with no unit, so no curtailment figure is given. Charts without figures in the Weekly Market Update (unlabelled foreign-flow bars, sector turnover, insider deals, moving averages, RSI) are read against gridlines and marked ≈. Checks on the weekly report: (1) the doughnut shows outflow Rs 8.15bn and inflow Rs 0.13bn, while the text gives foreign sales Rs 8.17bn and purchases Rs 156.7mn (both net −Rs 8.01bn); (2) the daily chart shows almost no foreign turnover on Thursday, although the Rs 7.4bn Dialog block sold by Bharti Airtel went through that day; (3) the text gives the daily average turnover change as +1.6% (Rs 2.87bn vs Rs 2.83bn, +1.4% on the rounded figures; the weekly totals give +1.56%); (4) the momentum chart is titled 'Top 15' but shows 10 shares.",
+  "highlights": [
+    {
+      "icon": "📞",
+      "tone": "warn",
+      "title": "Airtel sells Dialog stake to EPF",
+      "figure": "Rs 7.4bn",
+      "text": "Bharti Airtel sold about 171mn Dialog shares (near 2%) to the EPF on 17 Dec, lifting that day's turnover to Rs 8.2bn and the week's foreign selling to Rs 8.17bn. Dialog (DIAL.N0000) closed 18 Dec at Rs 46.00 (+5.75%), far above this site's fair value of Rs 29.14."
+    },
+    {
+      "icon": "🌍",
+      "tone": "down",
+      "title": "One deal drives a big foreign outflow",
+      "figure": "−Rs 8.01bn",
+      "text": "Foreigners were net sellers of Rs 8.01bn for the week (purchases Rs 156.7mn, sales Rs 8.17bn) against a net inflow of Rs 226mn the week before. DIAL alone was −Rs 7.4bn; Commercial Bank (COMB.N0000) ≈−Rs 0.5bn (Rs 208.75 vs fair value Rs 214.03)."
+    },
+    {
+      "icon": "📊",
+      "tone": "warn",
+      "title": "ASPI slips, telecom dominates turnover",
+      "figure": "ASPI −0.65%",
+      "text": "The ASPI fell 135 points (−0.65%) to 20,831.94 while the S&P SL20 rose 0.19% to 6,042.22. Turnover was Rs 14.36bn (+1.6%), with telecom 54.84% of it (Rs 7.88bn). Market cap Rs 7,539bn (−0.5%). RSI ≈28, still near oversold; the index sits at its 50-day average (≈20,900) and under its 200-day (≈21,500)."
+    },
+    {
+      "icon": "🏦",
+      "tone": "info",
+      "title": "NTB rights 11% oversubscribed",
+      "figure": "Rs 15.42bn",
+      "text": "Nations Trust Bank's rights issue at Rs 305 drew Rs 15.42bn of applications for Rs 13.87bn on offer, lifting Tier 1 to a projected 14.98% from 12.63%. NTB.N0000 closed at Rs 305.00, below this site's buy price (Rs 322.97; fair value Rs 379.96)."
+    },
+    {
+      "icon": "⚖️",
+      "tone": "warn",
+      "title": "HRB wins US case; IMF calls risk contained",
+      "figure": "$370mn",
+      "text": "A New York court ruled for Hamilton Reserve Bank on 15 Dec; HRB puts its claim at about $370mn, about 1.3% of the $28bn restructured external debt. The IMF's Article IV report saw the risk as contained and expects the remaining restructuring to close in 1Q 2027."
+    }
+  ],
+  "research": [
+    {
+      "code": null,
+      "company": "Market",
+      "report": "Weekly Market Update, 18 Dec 2026 (HNB Stockbrokers)",
+      "date": "2026-12-18",
+      "rating": null,
+      "prevRating": null,
+      "target": null,
+      "price": null,
+      "priceDate": null,
+      "post": 911,
+      "keyPoints": [
+        "ASPI −0.65% (−135 points) to 20,831.94; S&P SL20 +0.19% (+12 points) to 6,042.22; market cap Rs 7,539bn (−0.5% from Rs 7,581bn).",
+        "Turnover Rs 14.36bn vs Rs 14.14bn (+1.59%); daily average Rs 2.87bn vs Rs 2.83bn. Daily: Mon Rs 1.3bn, Tue Rs 1.6bn, Wed Rs 2.1bn, Thu Rs 8.2bn, Fri Rs 1.1bn.",
+        "Telecom took 54.84% of turnover (Rs 7.88bn), ahead of capital goods (≈Rs 2bn) and banks (≈Rs 1.7bn).",
+        "Foreigners net sold Rs 8.01bn (purchases Rs 156.7mn, −69.9%; sales Rs 8.17bn vs Rs 294.5mn); DIAL −Rs 7.4bn, COMB ≈−Rs 0.5bn, JAT ≈+Rs 0.1bn.",
+        "Momentum (10 days): MULL +31.7%, MDL +17.6%, TESS +11.8%, SEMB +11.1%, CRL +9.4%."
+      ],
+      "forecasts": [],
+      "risks": [],
+      "catalysts": []
+    }
+  ],
+  "market": {
+    "aspi": 20831.94,
+    "aspiChangePct": -0.65,
+    "aspiPoints": -135,
+    "sp20": 6042.22,
+    "sp20ChangePct": 0.19,
+    "turnoverBn": 14.36,
+    "marketCapTn": 7.539,
+    "foreignBuyMn": 156.7,
+    "foreignSellMn": 8170,
+    "foreignNetMn": -8010,
+    "foreignFlows": [
+      {
+        "code": "JAT.N0000",
+        "mn": 100,
+        "approx": true
+      },
+      {
+        "code": "HAYL.N0000",
+        "mn": 20,
+        "approx": true
+      },
+      {
+        "code": "AEL.N0000",
+        "mn": 15,
+        "approx": true
+      },
+      {
+        "code": "CCS.N0000",
+        "mn": 10,
+        "approx": true
+      },
+      {
+        "code": "HHL.N0000",
+        "mn": 10,
+        "approx": true
+      },
+      {
+        "code": "SPEN.N0000",
+        "mn": -200,
+        "approx": true
+      },
+      {
+        "code": "COMB.N0000",
+        "mn": -500,
+        "approx": true
+      },
+      {
+        "code": "DIAL.N0000",
+        "mn": -7400
+      }
+    ],
+    "momentum": [
+      {
+        "code": "MULL.N0000",
+        "pct": 31.7
+      },
+      {
+        "code": "MDL.N0000",
+        "pct": 17.6
+      },
+      {
+        "code": "TESS.N0000",
+        "pct": 11.8
+      },
+      {
+        "code": "SEMB.N0000",
+        "pct": 11.1
+      },
+      {
+        "code": "CRL.N0000",
+        "pct": 9.4
+      },
+      {
+        "code": "YORK.N0000",
+        "pct": 8.6
+      },
+      {
+        "code": "SHOT.X0000",
+        "pct": 7.5
+      },
+      {
+        "code": "SCAP.N0000",
+        "pct": 7.1
+      },
+      {
+        "code": "TESS.X0000",
+        "pct": 7.1
+      },
+      {
+        "code": "RHL.X0000",
+        "pct": 7.1
+      }
+    ],
+    "world": [
+      {
+        "name": "Dow Jones",
+        "pct": 2.21,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "S&P 500",
+        "pct": 3.19,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "S&P/TSX Composite",
+        "pct": 0.84,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Ibovespa",
+        "pct": 0.87,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "pct": 1.72,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "FTSE 100",
+        "pct": 0.95,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "CAC 40",
+        "pct": 0.77,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "DAX",
+        "pct": 1.42,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Nikkei",
+        "pct": 0.98,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Hang Seng",
+        "pct": 1.1,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "CSI 300",
+        "pct": 0.31,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "S&P/ASX 200",
+        "pct": 0.52,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "KOSPI",
+        "pct": 0.25,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Nifty",
+        "pct": -0.03,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "TAIEX",
+        "pct": 0.66,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Jakarta Composite",
+        "pct": 1.83,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "FTSE Bursa Malaysia KLCI",
+        "pct": -0.04,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "FTSE Straits Times",
+        "pct": 0.63,
+        "asOf": "18 Dec 08:17 SL"
+      },
+      {
+        "name": "Bloomberg World",
+        "pct": 0.18,
+        "asOf": "18 Dec 08:17 SL"
+      }
+    ],
+    "other": [
+      {
+        "label": "Week: ASPI / S&P SL20 (last week)",
+        "value": "20,967.19 / 6,030.66",
+        "unit": "points"
+      },
+      {
+        "label": "Week: turnover (last week)",
+        "value": "14.36 (14.14, +1.59%)",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Week: daily average turnover (last week)",
+        "value": "2.87 (2.83, +1.6%)",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Daily turnover Mon / Tue / Wed / Thu / Fri",
+        "value": "1.3 / 1.6 / 2.1 / 8.2 / 1.1",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Week: market cap (last week)",
+        "value": "7,539 (7,581, −0.5%)",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Week: foreign purchases (last week)",
+        "value": "156.7, −69.9% (520.6)",
+        "unit": "Rs mn"
+      },
+      {
+        "label": "Week: foreign sales (last week)",
+        "value": "8,170 (294.5)",
+        "unit": "Rs mn"
+      },
+      {
+        "label": "Last week's net foreign flow",
+        "value": "+226",
+        "unit": "Rs mn"
+      },
+      {
+        "label": "Net foreign flow doughnut: outflow / inflow / tile",
+        "value": "8.15 (98.4%) / 0.13 (1.6%) / −8.01",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Sector turnover: telecom (share of market)",
+        "value": "7.88 (54.84%)",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Sector turnover ≈ capital goods / banks / diversified financials / consumer services / materials / food & beverage (chart)",
+        "value": "≈2.0 / ≈1.7 / ≈0.6 / ≈0.45 / ≈0.45 / ≈0.45",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Insider net deals, trailing 90 days ≈ NHL / RHTL / SHL / DIMO / WATA (buys) (chart)",
+        "value": "≈+1.0 / ≈+0.7 / ≈+0.35 / ≈+0.2 / ≈+0.1",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "Insider net deals, trailing 90 days ≈ CHOT / HNB / AMSL / SIRA / CARG (sales) (chart)",
+        "value": "≈−0.55 / ≈−0.65 / ≈−1.0 / ≈−1.2 / ≈−4.7",
+        "unit": "Rs bn"
+      },
+      {
+        "label": "ASPI 200-day / 50-day moving average (chart, 18 Dec)",
+        "value": "≈21,500 / ≈20,900",
+        "unit": "points"
+      },
+      {
+        "label": "ASPI 14-day RSI (chart): 15 Dec / 18 Dec",
+        "value": "≈32 / ≈28",
+        "unit": ""
+      },
+      {
+        "label": "Overnight liquidity (latest label)",
+        "value": "0.17",
+        "unit": "Rs tn"
+      },
+      {
+        "label": "Reserve money growth, latest label",
+        "value": "12.19",
+        "unit": "% y/y"
+      },
+      {
+        "label": "CCPI headline y/y / core y/y (inflation chart, latest labels)",
+        "value": "9.40 / 3.99",
+        "unit": "%"
+      },
+      {
+        "label": "CBSL foreign reserves as % of currency and deposit liabilities (latest label)",
+        "value": "78.30",
+        "unit": "%"
+      },
+      {
+        "label": "Treasury bills: 12-month / 3-month (latest labels)",
+        "value": "9.95 / 9.35",
+        "unit": "% p.a."
+      },
+      {
+        "label": "Real interest rate: 12-month T-bill less core CCPI (9.95 − 6.10)",
+        "value": "3.85",
+        "unit": "% p.a."
+      },
+      {
+        "label": "ASPI / S&P SL20 on 17 Dec (Daily FT)",
+        "value": "20,815.51 (−0.77%) / 6,028.17 (−0.52%)",
+        "unit": "points"
+      },
+      {
+        "label": "Brent / WTI, 17 Dec 08:52 UAE time",
+        "value": "88.02 (+2.1%) / 79.90 (+2%)",
+        "unit": "$/barrel"
+      }
+    ]
+  },
+  "calls": [],
+  "dividends": [],
+  "news": [
+    {
+      "title": "IMF saw HRB litigation risk as contained",
+      "text": "The IMF's 2026 Article IV report judged Hamilton Reserve Bank's lawsuit a contained risk: its $250mn of bonds are under 0.9% of the $28bn restructured external debt, and all holdouts about 1% (about $0.3bn). On 15 Dec a New York court ruled the Government breached its payment obligation; HRB puts its claim at about $370mn (≈1.3%) and must propose a judgment by 21 Dec. Eight official creditors, including the US and Russia, have yet to sign bilateral deals; the IMF expects the rest of the restructuring to close in 1Q 2027. Public debt is projected at 80.4% of GDP by end-2032 (95% target), though debt-distress risk stays high.",
+      "topic": "Economy",
+      "figure": "$370mn"
+    },
+    {
+      "title": "Emirates SkyCargo adds weekly Colombo freighter",
+      "text": "Emirates SkyCargo starts a once-weekly freighter service to Colombo from 19 December, flown with converted Boeing 777-300ER freighters, as part of a wider Asian expansion.",
+      "topic": "Logistics"
+    },
+    {
+      "title": "Rice prices fall below control levels",
+      "text": "Two strong paddy seasons lifted output to 5.3mn tonnes (3.1mn Maha 2025/26, 2.2mn Yala 2026), about 3.8mn tonnes of rice, pushing prices below controlled levels and squeezing millers holding costly stock, officials told parliament's finance committee.",
+      "topic": "Agriculture",
+      "figure": "5.3mn tonnes"
+    },
+    {
+      "title": "Renewable developers ask for curtailment compensation",
+      "text": "The Federation of Renewable Energy Developers urged the system operator to start paying the approved compensation for curtailed solar and wind output, saying the scale of curtailment threatens projects' finances.",
+      "topic": "Energy"
+    },
+    {
+      "title": "EPF buys near 2% of Dialog from Airtel",
+      "text": "Bharti Airtel, Dialog's second-largest holder with 10.36%, sold about 171mn shares to the EPF (already third-largest at 3.08%) in a Rs 7.4bn deal on 17 Dec. Turnover passed Rs 8bn; Dialog fell Rs 3 to Rs 43.50 that day and the ASPI 0.77% to 20,815.51.",
+      "topic": "Telecom",
+      "figure": "Rs 7.4bn"
+    },
+    {
+      "title": "NTB rights issue 11% oversubscribed",
+      "text": "Nations Trust Bank got applications for 50.56mn shares (Rs 15.42bn) against 45.47mn non-voting convertible shares offered at Rs 305 (Rs 13.87bn, 3 for 22). Stated capital rises to Rs 27.86bn and Tier 1 to a projected 14.98% from 12.63%; the money funds loan growth after buying HSBC's retail book. JKH is the top holder (19.72%).",
+      "topic": "Banking",
+      "figure": "Rs 15.42bn"
+    },
+    {
+      "title": "ECB hikes to 2.75%; Bank of England holds",
+      "text": "The ECB raised its deposit rate 25bp to 2.75%, its third hike of 2026, forecasting 3.1% inflation in 2026 and 2027 and a return to 2% only in 2029. The Bank of England unexpectedly held at 4%.",
+      "topic": "Global markets",
+      "figure": "2.75%"
+    },
+    {
+      "title": "Oil rises as Gulf tanker attacks spread",
+      "text": "Brent rose 2.1% to $88.02 (≈5.5% in two sessions) and WTI 2% to $79.90 as attacks on tankers spread from the northern Gulf to the Gulf of Aden and Iran's IRGC said four tankers were burning in Hormuz. Brent is still below April's $118.03 high.",
+      "topic": "Energy",
+      "figure": "$88.02"
+    }
+  ],
+  "coverage": [
+    {
+      "post": 848,
+      "kind": "text",
+      "title": "Owner's message 'redo CALH.N0000 full'",
+      "items": [
+        {
+          "item": "Research request text",
+          "status": "left-out",
+          "reason": "the owner's own research request, not broker content"
+        }
+      ]
+    },
+    {
+      "post": 888,
+      "kind": "text",
+      "title": "Owner's message 'add RIL'",
+      "items": [
+        {
+          "item": "Research request text",
+          "status": "left-out",
+          "reason": "the owner's own research request, not broker content"
+        }
+      ]
+    },
+    {
+      "post": 908,
+      "kind": "text",
+      "title": "News highlights, 18 Dec 2026 (part 1)",
+      "items": [
+        {
+          "item": "IMF on HRB litigation (with linked article: claim size, court ruling, unsigned bilateral deals, debt projections)",
+          "status": "included",
+          "source": "https://tinyurl.com/bcd4mjk5"
+        },
+        {
+          "item": "Linked IMF/HRB page: site menus and links",
+          "status": "left-out",
+          "reason": "page navigation, not part of the story",
+          "source": "https://tinyurl.com/bcd4mjk5"
+        },
+        {
+          "item": "Emirates SkyCargo Colombo freighter",
+          "status": "included"
+        },
+        {
+          "item": "Link for the Emirates item (tinyurl.com/r2yc7jwp)",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 403: Forbidden; the post's text is used",
+          "source": "https://tinyurl.com/r2yc7jwp"
+        },
+        {
+          "item": "Rice prices and paddy output",
+          "status": "included"
+        },
+        {
+          "item": "Link for the rice item (tinyurl.com/4ysmupwj)",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 520: <none>; the post's text is used",
+          "source": "https://tinyurl.com/4ysmupwj"
+        },
+        {
+          "item": "FRED on renewable curtailment compensation",
+          "status": "included"
+        },
+        {
+          "item": "FRED headline figure ('exceeds 70')",
+          "status": "left-out",
+          "reason": "headline cut off with no unit; can't tell what the 70 refers to"
+        },
+        {
+          "item": "Link for the FRED item (tinyurl.com/568uwz4n)",
+          "status": "left-out",
+          "reason": "download failed: HTTP Error 403: Forbidden; the post's text is used",
+          "source": "https://tinyurl.com/568uwz4n"
+        },
+        {
+          "item": "EPF buys Dialog stake (with linked article: Dialog close, ASPI and S&P SL20 on 17 Dec)",
+          "status": "included",
+          "source": "https://tinyurl.com/yhahk6c8"
+        },
+        {
+          "item": "NTB rights issue (start of story; continued in the next post)",
+          "status": "included"
+        }
+      ]
+    },
+    {
+      "post": 909,
+      "kind": "text",
+      "title": "News highlights, 18 Dec 2026 (part 2)",
+      "items": [
+        {
+          "item": "NTB rights issue (with linked article: stated capital, Tier 1, use of funds, top holders)",
+          "status": "included",
+          "source": "https://tinyurl.com/yyu4juv9"
+        },
+        {
+          "item": "ECB hike and Bank of England hold (with linked article)",
+          "status": "included",
+          "source": "https://tinyurl.com/3wy4u4mj"
+        },
+        {
+          "item": "Linked ECB article: euro-zone energy price detail and site menus",
+          "status": "left-out",
+          "reason": "background detail and page navigation not needed for a market summary",
+          "source": "https://tinyurl.com/3wy4u4mj"
+        },
+        {
+          "item": "Oil prices and Gulf tanker attacks (with linked article: IRGC claim, year's high)",
+          "status": "included",
+          "source": "https://tinyurl.com/5n7xxp78"
+        }
+      ]
+    },
+    {
+      "post": 910,
+      "kind": "image",
+      "title": "Bloomberg world equity indices (08:17, 18 Dec)",
+      "items": [
+        {
+          "item": "Daily % change of 19 indices",
+          "status": "included"
+        },
+        {
+          "item": "Futures, % mispricing, index levels, net change, ΔAVAT, P/E, estimated P/E, dividend yield and year-to-date columns",
+          "status": "left-out",
+          "reason": "the summary keeps the daily move only; foreign index valuations aren't used on this site"
+        }
+      ]
+    },
+    {
+      "post": 911,
+      "kind": "pdf",
+      "title": "Weekly Market Update, 18 Dec 2026",
+      "items": [
+        {
+          "item": "Index table (ASPI, S&P SL20, week on week)",
+          "status": "included"
+        },
+        {
+          "item": "Weekly turnover tiles",
+          "status": "included"
+        },
+        {
+          "item": "Daily turnover chart (total and foreign)",
+          "status": "approx",
+          "reason": "total bars are labelled; foreign bars are too small to read and are left out"
+        },
+        {
+          "item": "ASPI and S&P 20 by date chart",
+          "status": "approx",
+          "reason": "line chart without figures; only the week's start and end, given in the table, are used"
+        },
+        {
+          "item": "Top foreign buying/selling by share",
+          "status": "approx",
+          "reason": "only some bars carry labels, rounded to Rs 0.1bn; the rest read against gridlines; small labelled 0.0bn sellers (PARA, UAL, RIL, ACL, ABL, LIOC) left out"
+        },
+        {
+          "item": "Net foreign flow doughnut and tile",
+          "status": "included"
+        },
+        {
+          "item": "Weekly sector turnover",
+          "status": "approx",
+          "reason": "bar labels rounded to whole Rs bn; read against gridlines, telecom from the text"
+        },
+        {
+          "item": "Insider purchases/sales, trailing 90 days",
+          "status": "approx",
+          "reason": "bars without figures, read against gridlines"
+        },
+        {
+          "item": "Top momentum stocks (10 days)",
+          "status": "included"
+        },
+        {
+          "item": "ASPI technical chart with moving averages",
+          "status": "approx",
+          "reason": "moving averages read against gridlines"
+        },
+        {
+          "item": "ASPI 14-day RSI",
+          "status": "approx",
+          "reason": "line read against gridlines"
+        },
+        {
+          "item": "Overnight liquidity chart",
+          "status": "approx",
+          "reason": "only the latest label is used"
+        },
+        {
+          "item": "Reserve money and money supply trend",
+          "status": "included"
+        },
+        {
+          "item": "Inflation chart",
+          "status": "included"
+        },
+        {
+          "item": "CBSL foreign reserves vs liabilities",
+          "status": "included"
+        },
+        {
+          "item": "Treasury bill rates",
+          "status": "included"
+        },
+        {
+          "item": "Real interest rates",
+          "status": "included"
+        },
+        {
+          "item": "Market highlights text (turnover, market cap, sectors, net foreign position)",
+          "status": "included"
+        },
+        {
+          "item": "Checks: doughnut vs text foreign figures, Thursday foreign turnover vs Dialog block, daily average change, 'Top 15' with 10 bars",
+          "status": "included"
+        }
+      ]
+    }
+  ]
+}
