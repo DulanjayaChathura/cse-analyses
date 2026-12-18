@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "ticker": "VONE.N0000",
  "localFolder": null,
- "updated": "2026-11-20",
+ "updated": "2026-12-18",
  "reportsRead": [
   {
    "file": "reports/VONE.N0000/2026-06-11_annual_Annual-Report-as-at-31st-March-2026-Amended-Version.pdf",
@@ -11,8 +11,8 @@
    "periodEnd": "2026-03-31",
    "type": "annual",
    "audited": true,
-   "readOn": "2026-11-20",
-   "note": "417 PDF pages; printed page = PDF page - 3. Used: financial highlights (p. 34-35), group structure, statements (pp. 267-275), notes 4.2, 10, 11, 27 (pp. 288-301, 338-339), 37, ten-year summary (p. 382). FY 2025 figures from the comparatives. Re-read 20 Nov 2026 for /redo full (first read 16 Nov). Added: Chairman (pp. 20-21) and Managing Director (pp. 22-25), sector reviews (pp. 129, 137-140, 160), manufactured capital (p. 174), PPE note 15.2 (p. 312-313)."
+   "readOn": "2026-12-18",
+   "note": "417 PDF pages; printed page = PDF page - 3. Used: financial highlights (p. 34-35), group structure, statements (pp. 267-275), notes 4.2, 10, 11, 27 (pp. 288-301, 338-339), 37, ten-year summary (p. 382). FY 2025 figures from the comparatives. Re-read 20 Nov 2026 for /redo full (first read 16 Nov). Added: Chairman (pp. 20-21) and Managing Director (pp. 22-25), sector reviews (pp. 129, 137-140, 160), manufactured capital (p. 174), PPE note 15.2 (p. 312-313). Re-read 18 Dec 2026 for a second /redo full: printed lines only, comparative columns stored as their own periods."
   },
   {
    "file": "reports/VONE.N0000/2026-08-14_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -21,8 +21,8 @@
    "periodEnd": "2026-06-30",
    "type": "interim",
    "audited": false,
-   "readOn": "2026-11-20",
-   "note": "Re-read 20 Nov 2026 for /redo full (first read 16 Nov). Top 20 shareholders at 30 Jun 2026 (p. 13)."
+   "readOn": "2026-12-18",
+   "note": "Re-read 20 Nov 2026 for /redo full (first read 16 Nov). Top 20 shareholders at 30 Jun 2026 (p. 13). Re-read 18 Dec 2026 for a second /redo full: printed lines only, comparative columns stored as their own periods."
   },
   {
    "file": "reports/VONE.N0000/2026-11-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -31,8 +31,8 @@
    "periodEnd": "2026-09-30",
    "type": "interim",
    "audited": false,
-   "readOn": "2026-11-20",
-   "note": "Quarter and year-to-date figures; page numbers are PDF pages Re-read 20 Nov 2026 for /redo full (first read 16 Nov). Added: segment note (pp. 12-13), share information and top 20 (p. 11)."
+   "readOn": "2026-12-18",
+   "note": "Quarter and year-to-date figures; page numbers are PDF pages Re-read 20 Nov 2026 for /redo full (first read 16 Nov). Added: segment note (pp. 12-13), share information and top 20 (p. 11). Re-read 18 Dec 2026 for a second /redo full: printed lines only, comparative columns stored as their own periods."
   }
  ],
  "periods": [
@@ -52,7 +52,7 @@
     "grossProfit": {
      "value": 53.49,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 269",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
      "note": null
     },
     "grossMarginPct": {
@@ -64,31 +64,61 @@
     "operatingProfit": {
      "value": 30.818,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 269",
-     "note": "Result from operating activities, before finance cost and the tax on financial services"
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": "Result from operating activities"
+    },
+    "financeCosts": {
+     "value": 2.397,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": null
+    },
+    "taxOnFinancialServices": {
+     "value": 4.183,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": null
+    },
+    "profitBeforeTax": {
+     "value": 24.696,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": "After the tax on financial services"
+    },
+    "incomeTax": {
+     "value": 8.323,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": null
     },
     "profitAfterTaxTotal": {
      "value": 16.023,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 269",
-     "note": "Including minorities"
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": "Profit for the year, including minorities"
     },
     "netProfit": {
      "value": 11.761,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 269",
-     "note": "Owners of the parent"
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": "Equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 11.761,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
+     "note": "Equity holders of the parent"
     },
     "eps": {
      "value": 10.34,
      "unit": "Rs",
-     "source": "Annual Report 2025/26, p. 269",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
      "note": null
     },
     "dividendPerShare": {
      "value": 3.0,
      "unit": "Rs",
-     "source": "Annual Report 2025/26, p. 269",
+     "source": "Annual Report 2025/26, p. 269 (comparative)",
      "note": null
     },
     "navPerShare": {
@@ -112,63 +142,368 @@
     "operatingCashFlow": {
      "value": -1.575,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 275",
-     "note": "Group; includes LB Finance's loan growth, so not a measure of the operating businesses. The ten-year summary shows -1.760."
+     "source": "Annual Report 2025/26, p. 275 (comparative)",
+     "note": "Group; includes LB Finance's loan growth, so not a measure of the operating businesses"
     },
-    "capexPaid": {
-     "value": 6.138,
+    "purchasePPE": {
+     "value": 5.937,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 275",
-     "note": "PPE 5.937 + intangibles 0.200"
+     "source": "Annual Report 2025/26, p. 275 (comparative)",
+     "note": null
+    },
+    "purchaseIntangibles": {
+     "value": 0.2,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 275 (comparative)",
+     "note": null
+    },
+    "capexBooked": {
+     "value": 5.9,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 174",
+     "note": "\"Capital addition LKR 5.9 Bn in 2024/25\" (manufactured capital page)"
     },
     "depreciation": {
-     "value": 3.325,
+     "value": 3.215,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 274",
-     "note": "PPE 3.215 + intangibles amortisation 0.110 (right-of-use depreciation 0.722 excluded). The non-financial highlights (p. 35) show 3.970."
+     "source": "Annual Report 2025/26, p. 274 (comparative)",
+     "note": "Depreciation on property, plant and equipment; amortisation of intangibles and right-of-use depreciation are separate lines"
     },
-    "totalEquity": {
-     "value": 108.945,
+    "amortisationIntangibles": {
+     "value": 0.11,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 268",
-     "note": "Owners"
+     "source": "Annual Report 2025/26, p. 274 (comparative)",
+     "note": null
     },
-    "minorityInterest": {
-     "value": 49.325,
+    "depreciationRightOfUse": {
+     "value": 0.722,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 268",
+     "source": "Annual Report 2025/26, p. 274 (comparative)",
      "note": null
     },
     "interestPaid": {
      "value": 2.388,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 275",
-     "note": null,
+     "source": "Annual Report 2025/26, p. 275 (comparative)",
+     "note": "Finance cost paid",
      "section": "operating"
     },
     "borrowings": {
      "value": 36.64,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 267",
-     "note": "Interest-bearing loans and borrowings, group (most are LB Finance's); due to banks 40.954 and due to customers 138.824 not included"
+     "source": "Annual Report 2025/26, p. 267 (comparative)",
+     "note": "Interest bearing loans and borrowings, group (most are LB Finance's); includes lease liabilities. Due to banks 40.954 and due to customers 138.824 not included"
+    },
+    "leaseLiabilitiesInBorrowings": {
+     "value": 3.462,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 328 (note 20, comparative)",
+     "note": "Group lease liability, inside borrowings above"
+    },
+    "cash": {
+     "value": 15.325,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 267 (comparative)",
+     "note": "Cash and cash equivalents, group"
+    },
+    "totalAssets": {
+     "value": 406.769,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 267 (comparative)",
+     "note": null
+    },
+    "totalEquity": {
+     "value": 108.945,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 268 (comparative)",
+     "note": "Owners"
+    },
+    "minorityInterest": {
+     "value": 49.325,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 268 (comparative)",
+     "note": null
+    },
+    "dividendsPaid": {
+     "value": 3.412,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 275 (comparative)",
+     "note": "Company cash flow statement, dividend paid"
+    },
+    "sharesOutstanding": {
+     "value": 1138.916,
+     "unit": "",
+     "source": "Annual Report 2025/26, p. 353",
+     "note": "Millions of shares (1,138,915,644)"
+    }
+   }
+  },
+  {
+   "period": "Q1 FY2026",
+   "periodEnd": "2025-06-30",
+   "months": 3,
+   "type": "interim",
+   "audited": false,
+   "figures": {
+    "revenue": {
+     "value": 31.056,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "grossProfit": {
+     "value": 13.865,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "operatingProfit": {
+     "value": 7.324,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "profitBeforeTax": {
+     "value": 5.605,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "incomeTax": {
+     "value": 2.347,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "netProfit": {
+     "value": 1.943,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column; equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 1.943,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column; equity holders of the parent"
+    },
+    "eps": {
+     "value": 1.71,
+     "unit": "Rs",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "totalEquity": {
+     "value": 108.181,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 6",
+     "note": "Comparative column; owners, statement of changes in equity at 30 Jun 2025"
+    },
+    "operatingCashFlow": {
+     "value": -11.924,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "purchasePPE": {
+     "value": 1.345,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "purchaseIntangibles": {
+     "value": 0.146,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "depreciation": {
+     "value": 1.004,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "amortisationIntangibles": {
+     "value": 0.03,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "interestPaid": {
+     "value": 0.691,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": "Comparative column",
+     "section": "operating"
+    }
+   }
+  },
+  {
+   "period": "Q2 FY2026",
+   "periodEnd": "2025-09-30",
+   "months": 3,
+   "type": "interim",
+   "audited": false,
+   "figures": {
+    "revenue": {
+     "value": 34.981,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; quarter"
+    },
+    "netProfit": {
+     "value": 2.651,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; quarter, equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 2.651,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; quarter, equity holders of the parent"
+    },
+    "eps": {
+     "value": 2.33,
+     "unit": "Rs",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; quarter"
+    }
+   }
+  },
+  {
+   "period": "H1 FY2026",
+   "periodEnd": "2025-09-30",
+   "months": 6,
+   "type": "interim",
+   "audited": false,
+   "figures": {
+    "revenue": {
+     "value": 66.037,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "grossProfit": {
+     "value": 29.753,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "operatingProfit": {
+     "value": 16.128,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "financeCosts": {
+     "value": 1.413,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "taxOnFinancialServices": {
+     "value": 2.448,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "profitBeforeTax": {
+     "value": 12.465,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "incomeTax": {
+     "value": 4.786,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "netProfit": {
+     "value": 4.594,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 4.594,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; equity holders of the parent"
+    },
+    "eps": {
+     "value": 4.03,
+     "unit": "Rs",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column"
+    },
+    "totalEquity": {
+     "value": 114.145,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 6",
+     "note": "Comparative column; owners, statement of changes in equity at 30 Sep 2025"
+    },
+    "minorityInterest": {
+     "value": 51.355,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 6",
+     "note": "Comparative column"
+    },
+    "operatingCashFlow": {
+     "value": -32.571,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "purchasePPE": {
+     "value": 2.706,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "purchaseIntangibles": {
+     "value": 0.047,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "depreciation": {
+     "value": 2.037,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "amortisationIntangibles": {
+     "value": 0.059,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "depreciationRightOfUse": {
+     "value": 0.234,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column"
+    },
+    "interestPaid": {
+     "value": 1.401,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Comparative column; finance cost paid",
+     "section": "operating"
+    },
+    "companyDividendIncome": {
+     "value": 1.499,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Comparative column; holding company"
     },
     "dividendsPaid": {
      "value": 3.417,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 271",
-     "note": "Company"
-    },
-    "sharesOutstanding": {
-     "value": 1138.916,
-     "unit": "mn",
-     "source": "Annual Report 2025/26, p. 353",
-     "note": null
-    },
-    "capexBooked": {
-     "value": 5.825,
-     "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 313 (note 15.2, comparative)",
-     "note": "PPE additions/transfers 12.874 less capital work in progress transferred out 7.049; p. 174 says Rs 5.9bn."
+     "source": "Interim Q2 2026/27, p. 5",
+     "note": "Comparative column; company statement of changes in equity"
     }
    }
   },
@@ -183,7 +518,19 @@
      "value": 149.346,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 269",
-     "note": "Contracts with customers 94.989 + LB Finance interest income 54.357"
+     "note": "Revenue from contracts with customers 94.989 + interest income 54.357 (LB Finance)"
+    },
+    "revenueFromContracts": {
+     "value": 94.989,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": null
+    },
+    "interestIncome": {
+     "value": 54.357,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": null
     },
     "grossProfit": {
      "value": 67.707,
@@ -209,6 +556,30 @@
      "source": "Annual Report 2025/26, p. 34",
      "note": null
     },
+    "financeCosts": {
+     "value": 2.919,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": null
+    },
+    "taxOnFinancialServices": {
+     "value": 5.184,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": null
+    },
+    "profitBeforeTax": {
+     "value": 30.581,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": "After the tax on financial services"
+    },
+    "incomeTax": {
+     "value": 9.531,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": null
+    },
     "profitAfterTaxTotal": {
      "value": 20.872,
      "unit": "Rs bn",
@@ -219,7 +590,13 @@
      "value": 13.165,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 269",
-     "note": "Owners of the parent"
+     "note": "Equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 13.165,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 269",
+     "note": "Equity holders of the parent"
     },
     "eps": {
      "value": 11.57,
@@ -237,13 +614,13 @@
      "value": 108.84,
      "unit": "Rs",
      "source": "Annual Report 2025/26, p. 34",
-     "note": "Owners' equity 123.855 / 1,138.9mn shares = 108.75 (the Sep 2026 interim shows 108.75 for March)"
+     "note": "The Sep 2026 interim (p. 2) prints 108.75 for 31 March 2026"
     },
     "roe": {
      "value": 11.54,
      "unit": "%",
      "source": "Annual Report 2025/26, p. 34",
-     "note": "As reported (11.5% in the ten-year summary, p. 382); on average owners' equity 11.3%"
+     "note": "As reported (11.5% in the ten-year summary, p. 382)"
     },
     "peYearEnd": {
      "value": 7.94,
@@ -257,23 +634,41 @@
      "source": "Annual Report 2025/26, p. 275",
      "note": "Group; LB Finance's loans grew 136.6bn (Associated Motor Finance acquired), so not a measure of the operating businesses"
     },
-    "capexPaid": {
-     "value": 5.87,
+    "purchasePPE": {
+     "value": 5.756,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 275",
-     "note": "PPE 5.756 + intangibles 0.114"
+     "note": null
+    },
+    "purchaseIntangibles": {
+     "value": 0.114,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 275",
+     "note": null
     },
     "capexBooked": {
-     "value": 5.792,
+     "value": 5.8,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 312 (note 15.2) and p. 174",
-     "note": "Group PPE additions/transfers 17.234 less capital work in progress transferred out 11.442 (net new PPE); the report's 'capital addition' is Rs 5.8bn (p. 174). Intangible additions not included."
+     "source": "Annual Report 2025/26, p. 174",
+     "note": "\"Capital addition LKR 5.8 BN\" (manufactured capital page). Note 15.2 (p. 312) prints PPE additions/transfers 17.234, of which capital work in progress 9.640 added and 11.442 transferred out. Intangible additions not included."
     },
     "depreciation": {
-     "value": 3.959,
+     "value": 3.837,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 274",
-     "note": "PPE 3.837 + intangibles 0.122; matches p. 35. Right-of-use depreciation 0.856 excluded"
+     "note": "Depreciation on property, plant and equipment; amortisation and right-of-use depreciation are separate lines"
+    },
+    "amortisationIntangibles": {
+     "value": 0.122,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 274",
+     "note": null
+    },
+    "depreciationRightOfUse": {
+     "value": 0.856,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 274",
+     "note": null
     },
     "workingCapitalChange": {
      "value": null,
@@ -287,11 +682,36 @@
      "source": "Annual Report 2025/26, p. 275",
      "note": "Acquisition of subsidiary (Associated Motor Finance, by LB Finance), net of cash"
     },
-    "taxRate": {
-     "value": 31.2,
-     "unit": "%",
-     "source": "Annual Report 2025/26, p. 269",
-     "note": "Income tax 9.531 / profit before tax 30.581; including the tax on financial services 5.184, 41.1% of profit before both taxes"
+    "interestPaid": {
+     "value": 2.43,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 275",
+     "note": "Finance cost paid",
+     "section": "operating"
+    },
+    "borrowings": {
+     "value": 75.441,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 267",
+     "note": "Interest bearing loans and borrowings, group (mostly LB Finance's); includes lease liabilities. Due to banks 105.054 and due to customers 188.978 not included"
+    },
+    "leaseLiabilitiesInBorrowings": {
+     "value": 4.128,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 328 (note 20)",
+     "note": "Group lease liability, inside borrowings above"
+    },
+    "cash": {
+     "value": 30.217,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 267",
+     "note": "Cash and cash equivalents, group"
+    },
+    "totalAssets": {
+     "value": 591.516,
+     "unit": "Rs bn",
+     "source": "Annual Report 2025/26, p. 267",
+     "note": null
     },
     "totalEquity": {
      "value": 123.855,
@@ -305,30 +725,17 @@
      "source": "Annual Report 2025/26, p. 268",
      "note": null
     },
-    "interestPaid": {
-     "value": 2.43,
-     "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 275",
-     "note": null,
-     "section": "operating"
-    },
-    "borrowings": {
-     "value": 75.441,
-     "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 267",
-     "note": "Interest-bearing loans and borrowings, group (mostly LB Finance's); due to banks 105.054 and due to customers 188.978 not included. Total debt 180.5bn (p. 34)"
-    },
     "debtToEquity": {
      "value": 99.77,
      "unit": "%",
      "source": "Annual Report 2025/26, p. 34",
-     "note": "Group total debt / total equity; driven by LB Finance"
+     "note": "As printed by the company (group total debt / total equity); driven by LB Finance"
     },
     "interestCover": {
      "value": 15.16,
      "unit": "x",
      "source": "Annual Report 2025/26, p. 34",
-     "note": null
+     "note": "As printed by the company"
     },
     "rdExpensed": {
      "value": 0.079,
@@ -337,16 +744,16 @@
      "note": "Investment in research and development 79.06mn (0.05% of revenue): not material"
     },
     "dividendsPaid": {
-     "value": 3.417,
+     "value": 3.415,
      "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 271",
-     "note": "Company"
+     "source": "Annual Report 2025/26, p. 275",
+     "note": "Company cash flow statement, dividend paid"
     },
     "sharesOutstanding": {
      "value": 1138.916,
-     "unit": "mn",
+     "unit": "",
      "source": "Annual Report 2025/26, p. 353",
-     "note": null
+     "note": "Millions of shares (1,138,915,644)"
     },
     "companyDividendIncome": {
      "value": 4.138,
@@ -364,19 +771,13 @@
      "value": 55.737,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 268",
-     "note": "Holding company: subsidiaries at cost 25.870, Sampath Bank at market 25.470"
+     "note": "Holding company total equity"
     },
     "lbFinanceProfit": {
      "value": 14.043,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 339",
      "note": "LB Finance PLC, profit for the year (100%)"
-    },
-    "lbFinanceEquity": {
-     "value": 63.348,
-     "unit": "Rs bn",
-     "source": "Annual Report 2025/26, p. 339",
-     "note": "Current + non-current assets less liabilities (259.429 + 156.554 - 199.875 - 152.759)"
     },
     "royalCeramicsProfitOwners": {
      "value": 4.631,
@@ -388,7 +789,7 @@
      "value": 1.004,
      "unit": "Rs bn",
      "source": "Annual Report 2025/26, p. 339",
-     "note": "Vallibel One's 68.75% share"
+     "note": "Delmege, profit attributable to owners"
     }
    }
   },
@@ -405,23 +806,96 @@
      "source": "Interim Q1 2026/27, p. 3",
      "note": null
     },
+    "grossProfit": {
+     "value": 18.463,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": null
+    },
+    "operatingProfit": {
+     "value": 10.337,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": null
+    },
+    "profitBeforeTax": {
+     "value": 8.07,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": null
+    },
+    "incomeTax": {
+     "value": 3.331,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": null
+    },
     "netProfit": {
      "value": 2.757,
      "unit": "Rs bn",
      "source": "Interim Q1 2026/27, p. 3",
-     "note": "Owners; 1.943 a year earlier"
+     "note": "Equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 2.757,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 3",
+     "note": "Equity holders of the parent"
     },
     "eps": {
      "value": 2.42,
      "unit": "Rs",
      "source": "Interim Q1 2026/27, p. 3",
-     "note": "1.71 a year earlier"
+     "note": null
     },
     "navPerShare": {
      "value": 109.55,
      "unit": "Rs",
      "source": "Interim Q1 2026/27, p. 2",
      "note": null
+    },
+    "totalEquity": {
+     "value": 124.763,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 6",
+     "note": "Owners"
+    },
+    "operatingCashFlow": {
+     "value": -21.2,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": null
+    },
+    "purchasePPE": {
+     "value": 1.273,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": null
+    },
+    "purchaseIntangibles": {
+     "value": 0.022,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": null
+    },
+    "depreciation": {
+     "value": 1.14,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": null
+    },
+    "amortisationIntangibles": {
+     "value": 0.034,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": null
+    },
+    "interestPaid": {
+     "value": 0.695,
+     "unit": "Rs bn",
+     "source": "Interim Q1 2026/27, p. 7",
+     "note": null,
+     "section": "operating"
     }
    }
   },
@@ -436,19 +910,37 @@
      "value": 44.374,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "Quarter; 34.981 a year earlier"
+     "note": "Quarter"
+    },
+    "grossProfit": {
+     "value": 19.878,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Quarter"
+    },
+    "operatingProfit": {
+     "value": 9.69,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Quarter"
     },
     "netProfit": {
      "value": 2.856,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "Quarter, owners; 2.651 a year earlier"
+     "note": "Quarter, equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 2.856,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Quarter, equity holders of the parent"
     },
     "eps": {
      "value": 2.51,
      "unit": "Rs",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "Quarter; 2.33 a year earlier"
+     "note": "Quarter"
     }
    }
   },
@@ -463,7 +955,7 @@
      "value": 85.047,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "Year-to-date; +29%"
+     "note": "Year to date"
     },
     "grossProfit": {
      "value": 38.341,
@@ -475,19 +967,49 @@
      "value": 20.027,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 3",
+     "note": "Result from operating activities"
+    },
+    "financeCosts": {
+     "value": 1.871,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": null
+    },
+    "taxOnFinancialServices": {
+     "value": 3.108,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": null
+    },
+    "profitBeforeTax": {
+     "value": 15.409,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": null
+    },
+    "incomeTax": {
+     "value": 6.041,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
      "note": null
     },
     "netProfit": {
      "value": 5.614,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "Owners; 4.594 a year earlier"
+     "note": "Equity holders of the parent"
+    },
+    "netProfitOwners": {
+     "value": 5.614,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 3",
+     "note": "Equity holders of the parent"
     },
     "eps": {
      "value": 4.93,
      "unit": "Rs",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "4.03 a year earlier"
+     "note": null
     },
     "navPerShare": {
      "value": 110.29,
@@ -507,36 +1029,72 @@
      "source": "Interim Q2 2026/27, p. 2",
      "note": null
     },
-    "operatingCashFlow": {
-     "value": -23.76,
+    "totalAssets": {
+     "value": 629.937,
      "unit": "Rs bn",
-     "source": "Interim Q2 2026/27, p. 7",
-     "note": "Group, incl. LB Finance loan growth 45.7bn"
+     "source": "Interim Q2 2026/27, p. 2",
+     "note": null
     },
-    "capexPaid": {
-     "value": 2.874,
+    "cash": {
+     "value": 13.33,
      "unit": "Rs bn",
-     "source": "Interim Q2 2026/27, p. 7",
-     "note": "PPE 2.701 + intangibles 0.172"
-    },
-    "depreciation": {
-     "value": 2.604,
-     "unit": "Rs bn",
-     "source": "Interim Q2 2026/27, p. 7",
-     "note": "PPE 2.317 + intangibles 0.287"
-    },
-    "interestPaid": {
-     "value": 1.797,
-     "unit": "Rs bn",
-     "source": "Interim Q2 2026/27, p. 7",
-     "note": null,
-     "section": "operating"
+     "source": "Interim Q2 2026/27, p. 2",
+     "note": "Cash and cash equivalents, group"
     },
     "borrowings": {
      "value": 98.055,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 2",
-     "note": "Loans and borrowings, group; due to banks 105.785"
+     "note": "Loans and borrowings, group (includes leases); due to banks 105.785, due to customers 212.941"
+    },
+    "operatingCashFlow": {
+     "value": -23.76,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Group, including LB Finance loan growth 45.692"
+    },
+    "purchasePPE": {
+     "value": 2.701,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": null
+    },
+    "purchaseIntangibles": {
+     "value": 0.172,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": null
+    },
+    "depreciation": {
+     "value": 2.317,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": null
+    },
+    "amortisationIntangibles": {
+     "value": 0.287,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": null
+    },
+    "depreciationRightOfUse": {
+     "value": 0.028,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": null
+    },
+    "interestPaid": {
+     "value": 1.797,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Finance cost paid",
+     "section": "operating"
+    },
+    "impairmentReceivables": {
+     "value": 1.909,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 7",
+     "note": "Impairment provision of trade and other debtors, deposits and prepayments (0.021 a year earlier)"
     },
     "dividendsPaid": {
      "value": 1.708,
@@ -546,6 +1104,12 @@
     },
     "companyCash": {
      "value": 1.336,
+     "unit": "Rs bn",
+     "source": "Interim Q2 2026/27, p. 2",
+     "note": "Holding company"
+    },
+    "companyFVTPL": {
+     "value": 0.029,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 2",
      "note": "Holding company"
@@ -566,13 +1130,13 @@
      "value": 2.218,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 3",
-     "note": "Holding company; 1.499 a year earlier"
+     "note": "Holding company"
     },
     "sampathStakeValue": {
      "value": 24.549,
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 2",
-     "note": "Holding company FVOCI: 175.35mn Sampath Bank shares (Rs 140.00 each)"
+     "note": "Holding company financial assets at FVOCI (the Sampath Bank stake)"
     },
     "segmentProfitFinance": {
      "value": 7.426,
@@ -585,12 +1149,6 @@
      "unit": "Rs bn",
      "source": "Interim Q2 2026/27, p. 12",
      "note": "Tiles and bathware; 1.104 a year earlier"
-    },
-    "sharesOutstanding": {
-     "value": 1138.916,
-     "unit": "mn",
-     "source": "Interim Q2 2026/27, p. 8",
-     "note": null
     },
     "segmentProfitPackaging": {
      "value": 0.165,
@@ -616,6 +1174,12 @@
      "source": "Interim Q2 2026/27, p. 12",
      "note": "21.532 a year earlier (+13%); gross margin 39.9% vs 36.8%"
     },
+    "sharesOutstanding": {
+     "value": 1138.916,
+     "unit": "",
+     "source": "Interim Q2 2026/27, p. 8",
+     "note": "Millions of shares (1,138,915,644)"
+    },
     "publicHolding": {
      "value": 19.5024,
      "unit": "%",
@@ -623,47 +1187,26 @@
      "note": "15,766 shareholders (15,587 at 30 Jun 2026)"
     }
    }
-  },
-  {
-   "period": "12 months to Sep 2026",
-   "periodEnd": "2026-09-30",
-   "months": 12,
-   "type": "interim",
-   "audited": false,
-   "figures": {
-    "eps": {
-     "value": 12.47,
-     "unit": "Rs",
-     "source": "Calculated: 11.57 + 4.93 - 4.03",
-     "note": "12 months to Sep 2026"
-    },
-    "netProfit": {
-     "value": 14.185,
-     "unit": "Rs bn",
-     "source": "Calculated: 13.165 + 5.614 - 4.594",
-     "note": "12 months to Sep 2026, owners"
-    }
-   }
   }
  ],
  "valuationInputs": [
   {
    "name": "Beta",
-   "value": "0.98 (provisional)",
-   "reason": "8 steps, 16 Nov 2026. (1) Business: a holding company whose value sits in four places, weighted by their market value in mid-November 2026 (holding-company cash left out): LB Finance direct stake 286.73mn shares × Rs 159 = Rs 45.6bn (41%); Royal Ceramics 620.03mn × Rs 47.00 = Rs 29.1bn (26%); Sampath Bank 175.35mn × Rs 151.75 = Rs 26.6bn (24%); unlisted businesses (Delmege, Greener Water, Swisstek Aluminium) and The Fortress Resorts about Rs 11.0bn at cost or market (10%). (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened from this run; the same stand-ins as the site's Royal Ceramics and Sampath analyses: Financial Svcs. (Non-bank & Insurance) levered 0.97; Bank (Money Center) levered 0.70; Building Materials unlevered 0.90. (3) Finance and bank stakes use the sectors' levered betas without relevering (as the brief says for finance companies and banks). The Royal Ceramics stake uses the site's Royal Ceramics beta, 1.12 (relevered, and including its own LB Finance stake). The unlisted operating businesses use Royal Ceramics' relevered building-materials figure, 1.28, as a stand-in (their own debt isn't disclosed separately). Weighted: 0.41 × 0.97 + 0.26 × 1.12 + 0.24 × 0.70 + 0.10 × 1.28 = 0.98. (4) Local 5-year betas: only one found, StockAnalysis 0.87 (5Y, undated web-search extract; page not opened). TradingView's 1.10 is a 1-year beta and is ignored. Fewer than the 3 sources the rule asks for. (5) Higher of 0.98 and 0.87 = 0.98. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's file and three verified local 5-year betas. Rechecked 20 Nov 2026 at that day's prices (RCL Rs 45.10, SAMP Rs 148.25): weights 41/25/24/10, still 0.98.",
-   "since": "2026-11-16"
+   "value": "0.97 (provisional)",
+   "reason": "8 steps, rechecked 18 Dec 2026 for /redo full (first worked 16 Nov 2026, 0.98). (1) Business: a holding company whose value sits in four places, weighted by market value on 18 Dec 2026 (CSE closes; holding-company cash left out): LB Finance direct stake 286.73mn shares × Rs 153.00 = Rs 43.9bn (41%); Royal Ceramics 620.03mn × Rs 42.80 = Rs 26.5bn (25%); Sampath Bank 175.35mn × Rs 149.75 = Rs 26.3bn (24%); unlisted businesses (Delmege, Greener Water, Swisstek Aluminium) and The Fortress Resorts about Rs 11.0bn at cost or March market value (10%). (2) Damodaran's emerging-markets dataset (betaEmerg) could NOT be opened; the same stand-ins as this site's LB Finance, Royal Ceramics and Sampath analyses: Financial Svcs. (Non-bank & Insurance) levered 0.97; Bank (Money Center) levered 0.70; Building Materials unlevered 0.90. (3) Finance and bank stakes use the sectors' levered betas without relevering (the brief's rule for finance companies and banks); this is also the site's LB Finance beta (0.97) and Sampath beta (0.70). The Royal Ceramics stake uses the site's Royal Ceramics beta, 1.12 (11 Dec 2026). The unlisted operating businesses use Royal Ceramics' relevered building-materials figure, now 1.30 (was 1.28), as a stand-in (their own debt isn't disclosed separately). Weighted: 0.41 × 0.97 + 0.25 × 1.12 + 0.24 × 0.70 + 0.10 × 1.30 = 0.975, rounded 0.97. (4) Local 5-year betas: only one found, StockAnalysis 0.87 (16 Nov 2026, web-search extract). Fewer than the 3 sources the rule asks for. (5) Higher of 0.97 and 0.87 = 0.97. (6) Within 0.3-2. (7) Into the formula by scripts/reinvestment.py. Provisional: refresh in January 2027 with Damodaran's file and three verified local 5-year betas.",
+   "since": "2026-12-18"
   },
   {
    "name": "Cost of equity",
-   "value": "Bear 19.8% / Base 18.3% / Bull 16.8%",
-   "reason": "From scripts/reinvestment.py (16 Nov 2026): 8.24% + 0.98 × (4.2% + 6.08%) = 18.3%, ±1.5 points. No WACC: treated as a financial holding (holding company debt-free; group borrowings are LB Finance's funding).",
-   "since": "2026-11-16"
+   "value": "Bear 19.7% / Base 18.2% / Bull 16.7%",
+   "reason": "From scripts/reinvestment.py (18 Dec 2026): 8.24% + 0.97 × (4.2% + 6.08%) = 18.2%, ±1.5 points. No WACC: treated as a financial holding (holding company debt-free; group borrowings are LB Finance's funding).",
+   "since": "2026-12-18"
   },
   {
    "name": "Growth check",
    "value": "Assumed 4% / 5% / 6%; supported 8.5% (share of profit kept 74.1% × ROE 11.5%, FY 2026). All within 2 pts.",
-   "reason": "From scripts/reinvestment.py. Long-run growth used in the P/E, P/B and residual income methods; below the 12.24% bond yield.",
-   "since": "2026-11-16"
+   "reason": "From scripts/reinvestment.py (18 Dec 2026). Long-run growth used in the P/E, P/B and residual income methods; below the 12.24% bond yield.",
+   "since": "2026-12-18"
   },
   {
    "name": "Methods used",
@@ -672,21 +1215,15 @@
    "since": "2026-11-16"
   },
   {
-   "name": "LB Finance stake",
-   "value": "286.73mn shares (51.75%); 0.82x / 1.15x book / market Rs 159",
-   "reason": "Book Rs 63.35bn × 51.75% = Rs 32.78bn (March 2026, AR p. 339). Justified P/B with ROE 17 / 20%, growth 5 / 6%, cost of equity 19.7 / 18.2% (beta 0.97). Bull at Rs 159 (HNB Stockbrokers table, 9 Nov 2026). Total shares about 554.1mn, worked out from the 51.75% stake.",
-   "since": "2026-11-16"
-  },
-  {
-   "name": "Royal Ceramics and Sampath stakes",
-   "value": "RCL Rs 21.87 / 27.15 / 35.48; SAMP Rs 125.6 / 184.6 / 278.4 per share",
-   "reason": "This site's own scenario averages (RCL analysis 16 Nov 2026, SAMP 14 Nov 2026), so views stay consistent. Update when those analyses change.",
-   "since": "2026-11-16"
+   "name": "Listed stakes (site values)",
+   "value": "LB Finance Rs 104.48 / 148.43 / 216.79; RCL Rs 20.43 / 26.04 / 33.34; SAMP Rs 127.6 / 184.1 / 274.2 per share",
+   "reason": "This site's own scenario averages (LB Finance analysis 4 Dec 2026, RCL 11 Dec 2026, SAMP 12 Dec 2026), so views stay consistent. Stakes: LB Finance 286.73mn shares (51.75%), RCL 620.03mn (55.98%), SAMP 175.35mn (14.95%). LB Finance was valued until 18 Dec 2026 at a justified P/B on its March book (0.82x / 1.15x / market Rs 159) because the site had no LB Finance analysis; now it has one. Update when those analyses change.",
+   "since": "2026-12-18"
   },
   {
    "name": "Unlisted holdings",
    "value": "Bear Rs 8.73bn / Base Rs 13.30bn / Bull Rs 14.30bn",
-   "reason": "Delmege at cost 2.65 / 5x its 1.00bn profit share / 6x; Greener Water at cost 7.35 (−30% in bear: hotel unfinished); Swisstek Aluminium cost 0.49 + Fortress Resorts 0.45 (March market value).",
+   "reason": "Delmege at cost 2.65 / 5x its 1.00bn profit share / 6x; Greener Water at cost 7.35 (−30% in bear: hotel unfinished); Swisstek Aluminium cost 0.49 + Fortress Resorts 0.45 (March market value). The October 2026 Fortress purchase (35.6mn shares, to 50.74%) isn't included: its cost isn't in the reports read.",
    "since": "2026-11-16"
   },
   {
@@ -733,20 +1270,19 @@
   },
   {
    "name": "Residual income path",
-   "value": "ROE from 11.8% (last 12 months) to 10.5% / 12% / 13.5% in a straight line over 10 years; payout 26% throughout",
-   "reason": "Now calculated by scripts/valuation.py from modelInputs (the 16 Nov figure was hand-worked with the payout rising after year five). Result Rs 34.2 / 45.5 / 63.2 instead of 37.3 / 49.8 / 69.0.",
-   "since": "2026-11-20"
+   "value": "ROE from the last 12 months (ttm.roe, 11.8%, worked out by scripts/derived.py) to 10.5% / 12% / 13.5% in a straight line over 10 years; payout 26% throughout",
+   "reason": "Starting ROE now filled by code from the record (modelInputs.derive), on average owners' equity: profit to owners 13.165 + 5.614 − 4.594 over equity 114.145 (Sep 2025) and 125.616 (Sep 2026).",
+   "since": "2026-12-18"
   }
  ],
  "openQuestions": [
   "Q3 results (to December 2026, due by mid-February 2027): is LB Finance's credit cost settling after the Rs 1.9bn receivables impairment, and does quarterly EPS get back above Rs 2.5?",
-  "What did the October 2026 Fortress Resorts purchase (35.6mn shares) cost, and how will Fortress be consolidated?",
+  "Q3 interim: total cash paid for the Fortress Resorts control stake, and the holding company's cash after it (the sum of the parts still uses Rs 3.90bn at September).",
   "Lanka Walltiles Rs 5bn rights issue: how much flows up from Royal Ceramics, and does Vallibel One put in cash?",
   "Greener Water hotel: new completion date, total cost, or any impairment of the Rs 7.35bn investment (completion 'further extended' in September; track marked missed).",
   "Packaging: does profit recover from the 53% fall in the first half?",
   "LB Finance's Philippines entry: any capital committed or licence obtained?",
   "Which year is the Rs 1.50 dividend paid in the June 2026 quarter for, and is a further dividend declared?",
-  "LB Finance's total share count, current book value and a CSE price newer than the 9 Nov broker table.",
   "Delmege's book value: the subsidiary summary and the minority-interest balance in the annual report don't agree.",
   "Refresh the beta in January 2027 (Damodaran's emerging-markets file, three local 5-year betas)."
  ],
@@ -770,6 +1306,16 @@
    "strongBuyPrice": 44.56,
    "priceAtTime": 91.3,
    "archive": "research/VONE.N0000/history/2026-11-16.json"
+  },
+  {
+   "date": "2026-12-18",
+   "basedOn": "Annual Report 2025/26 (amended) and interims to 30 Jun and 30 Sep 2026 (CSE downloads, re-read)",
+   "summary": "Requested from Telegram (/redo VONE.N0000 full). Research record rebuilt from the same three reports to 'report figures only': comparative columns stored as their own periods (Q1, Q2 and H1 FY2026), printed lines replace typed totals and ratios (capexPaid → purchasePPE + purchaseIntangibles; depreciation split from intangible amortisation and right-of-use depreciation; taxRate → incomeTax and profitBeforeTax; cash, financeCosts, netProfitOwners, owners' equity at each date added; capexBooked now the report's printed 'capital addition' Rs 5.8bn / 5.9bn instead of a subtraction of note 15.2 lines; worked-out '12 months to Sep 2026' period and LB Finance equity removed). No reported figure changed. Valuation: LB Finance now at this site's own LFIN values (Rs 104.48 / 148.43 / 216.79) instead of justified P/B with a broker-table bull; RCL and SAMP at their December site values; beta rechecked at 18 Dec prices 0.97 (was 0.98), cost of equity 18.2%; RI starting ROE 11.83% filled by code (ttm.roe). Price Rs 84.00 (CSE close 18 Dec 2026). Methods: sum of the parts 85.7, P/E 53.6, P/B 58.4, RI 46.2. Business tests 2 of 4: category 3, avoid for now (unchanged). Not found: Fortress purchase cost; lease repayments not printed in the group cash flow. Fair value Rs 59.41 → 60.96, buy Rs 51.82, strong buy Rs 45.72.",
+   "fairValue": 60.96,
+   "buyPrice": 51.82,
+   "strongBuyPrice": 45.72,
+   "priceAtTime": 84.0,
+   "archive": "research/VONE.N0000/history/2026-11-20.json"
   }
  ]
 }
