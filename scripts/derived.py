@@ -14,7 +14,13 @@ Definitions (amounts in Rs bn unless the figure is per share or %):
   taxRate            = incomeTax ÷ profitBeforeTax × 100
   operatingProfit    = profitBeforeDepreciation − depreciationAmortisation, only when the income
                        statement prints no operating profit line but a "profit from operations before
-                       depreciation" line and then depreciation (e.g. Jetwing hotels); a printed line wins
+                       depreciation" line and then depreciation (e.g. Jetwing hotels); or
+                     = profitBeforeTaxBeforeJV + financeCosts, when an interim prints profit before tax
+                       before the share of joint ventures, after finance cost, and no operating profit
+                       line (e.g. Bairaha Farms); a printed line wins
+  borrowings         = bankLoans + bankOverdrafts (a borrowings note's printed lines), else
+                       longTermBorrowings + currentBorrowings (the statement's non-current and current
+                       borrowing lines); a printed borrowings figure wins
   ebitda             = operatingProfit + depreciationAmortisation (else + depreciation)
   freeCashFlow       = operatingCashFlow − capexPaid − leasePrincipal
   cashBeforeInterest = operatingCashFlow + interestPaid × (1 − tax rate of the latest annual period;
@@ -112,7 +118,17 @@ class Record:
         if key == "operatingProfit":
             # some statements print profit from operations before depreciation, then depreciation
             pbd, da = self.raw(p, "profitBeforeDepreciation"), self.get(p, "depreciationAmortisation")
-            return pbd - da if None not in (pbd, da) else None
+            if None not in (pbd, da):
+                return pbd - da
+            # profit before tax and before the share of joint ventures is struck after finance cost
+            pbt, fc = self.raw(p, "profitBeforeTaxBeforeJV"), self.raw(p, "financeCosts")
+            return pbt + fc if None not in (pbt, fc) else None
+        if key == "borrowings":
+            for a, b in (("bankLoans", "bankOverdrafts"), ("longTermBorrowings", "currentBorrowings")):
+                x, y = self.raw(p, a), self.raw(p, b)
+                if None not in (x, y):
+                    return x + y
+            return None
         if key == "capexPaid":
             a, b = self.raw(p, "purchasePPE"), self.raw(p, "purchaseIntangibles")
             c = self.raw(p, "purchaseBiological") or 0.0   # plantations: field development (bearer plants)
@@ -127,7 +143,7 @@ class Record:
             parts = [self.raw(p, k) for k in ("nonCurrentAssets", "currentAssets")]
             return sum(parts) if None not in parts else None
         if key == "netDebt":
-            b, l, c = self.raw(p, "borrowings"), self.raw(p, "leaseLiabilities"), self.raw(p, "cash")
+            b, l, c = self.get(p, "borrowings"), self.raw(p, "leaseLiabilities"), self.raw(p, "cash")
             return b + l - c if None not in (b, l, c) else None
         if key == "taxRate":
             t, pbt = self.raw(p, "incomeTax"), self.raw(p, "profitBeforeTax")
@@ -301,8 +317,14 @@ def augment(record):
         if "operatingProfit" not in figs:
             v = rec.get(p, "operatingProfit")
             if v is not None:
+                how = ("profit before depreciation less depreciation" if rec.raw(p, "profitBeforeDepreciation") is not None
+                       else "profit before tax and joint ventures plus finance cost")
                 figs["operatingProfit"] = {"value": round(v, 6), "unit": "Rs bn",
-                                           "source": "derived.py (operatingProfit: profit before depreciation less depreciation)"}
+                                           "source": f"derived.py (operatingProfit: {how})"}
+        if "borrowings" not in figs:
+            v = rec.get(p, "borrowings")
+            if v is not None:
+                figs["borrowings"] = {"value": round(v, 6), "unit": "Rs bn", "source": "derived.py (borrowings: printed lines)"}
         for key in WORKED_OUT[:-1]:
             if key in figs and key not in ("capexPaid",):
                 continue

@@ -130,3 +130,73 @@ class DollarFigures(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class InterimOperatingProfit(unittest.TestCase):
+    """Interims that print profit before tax before the share of joint ventures (struck after
+    finance cost) and no operating profit line (Bairaha Farms): operating profit is the two added."""
+
+    def rec(self):
+        return {"schemaVersion": 1, "ticker": "TEST.N0000", "periods": [
+            period("FY 2026", "2026-03-31", 12, "annual", operatingProfit=1.082),
+            period("H1 FY2026", "2025-09-30", 6, "interim", profitBeforeTaxBeforeJV=0.4597, financeCosts=0.0856),
+            period("H1 FY2027", "2026-09-30", 6, "interim", profitBeforeTaxBeforeJV=0.7405, financeCosts=0.1103)]}
+
+    def test_worked_out_from_the_two_printed_lines(self):
+        rec = derived.Record(self.rec())
+        self.assertAlmostEqual(rec.get(rec.periods[2], "operatingProfit"), 0.8508)
+
+    def test_trailing_twelve_months(self):
+        rec = derived.Record(self.rec())
+        self.assertAlmostEqual(rec.ttm("operatingProfit"), 1.082 + 0.8508 - 0.5453)
+
+    def test_printed_line_wins(self):
+        r = self.rec()
+        r["periods"][2]["figures"]["operatingProfit"] = fig(0.9)
+        rec = derived.Record(r)
+        self.assertAlmostEqual(rec.get(rec.periods[2], "operatingProfit"), 0.9)
+
+    def test_missing_finance_cost_gives_none(self):
+        r = self.rec()
+        del r["periods"][2]["figures"]["financeCosts"]
+        rec = derived.Record(r)
+        self.assertIsNone(rec.get(rec.periods[2], "operatingProfit"))
+
+    def test_augment_names_the_method(self):
+        out = derived.augment(self.rec())
+        h1 = next(x for x in out["periods"] if x["period"] == "H1 FY2027")["figures"]
+        self.assertAlmostEqual(h1["operatingProfit"]["value"], 0.8508)
+        self.assertIn("finance cost", h1["operatingProfit"]["source"])
+
+
+class BorrowingsFromPrintedLines(unittest.TestCase):
+    def test_bank_loans_plus_overdrafts(self):
+        rec = derived.Record({"periods": [period("FY 2026", "2026-03-31", 12, "annual", bankLoans=2.6, bankOverdrafts=0.19,
+                                                 leaseLiabilities=0.017, cash=0.515)]})
+        p = rec.annual()
+        self.assertAlmostEqual(rec.get(p, "borrowings"), 2.79)
+        self.assertAlmostEqual(rec.get(p, "netDebt"), 2.79 + 0.017 - 0.515)
+
+    def test_non_current_plus_current_lines(self):
+        rec = derived.Record({"periods": [period("H1", "2026-09-30", 6, "interim", longTermBorrowings=0.984,
+                                                 currentBorrowings=1.877, leaseLiabilities=0, cash=0.601)]})
+        p = rec.periods[0]
+        self.assertAlmostEqual(rec.get(p, "borrowings"), 2.861)
+        self.assertAlmostEqual(rec.get(p, "netDebt"), 2.26)
+
+    def test_long_term_line_alone_is_not_enough(self):
+        rec = derived.Record({"periods": [period("FY", "2026-03-31", 12, "annual", longTermBorrowings=0.9, cash=0.5,
+                                                 leaseLiabilities=0)]})
+        self.assertIsNone(rec.get(rec.annual(), "borrowings"))
+        self.assertIsNone(rec.get(rec.annual(), "netDebt"))
+
+    def test_printed_borrowings_win(self):
+        rec = derived.Record({"periods": [period("FY", "2026-03-31", 12, "annual", borrowings=3.0, bankLoans=2.6,
+                                                 bankOverdrafts=0.19)]})
+        self.assertAlmostEqual(rec.get(rec.annual(), "borrowings"), 3.0)
+
+    def test_augment_adds_borrowings_for_reinvestment(self):
+        out = derived.augment({"periods": [period("FY", "2026-03-31", 12, "annual", bankLoans=2.6, bankOverdrafts=0.19)]})
+        f = out["periods"][0]["figures"]
+        self.assertAlmostEqual(f["borrowings"]["value"], 2.79)
+        self.assertTrue(f["borrowings"]["source"].startswith("derived.py"))

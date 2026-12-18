@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "BFL.N0000",
   "localFolder": null,
-  "updated": "2026-12-04",
+  "updated": "2026-12-18",
   "reportsRead": [
     {
       "file": "reports/BFL.N0000/2026-06-05_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-22",
-      "note": "CSE copy. Printed page = PDF page − 2. Read: Chairman's message, MD's and CFO's reviews, share information, directors' report, statements, notes 3–4, 7–9, 12, 15, 17, 27–28, ten-year summary. Text layer readable. FY2021–FY2024 come from the ten-year summary only (per-share figures other than EPS are before the 1:5 split)."
+      "readOn": "2026-12-18",
+      "note": "CSE copy. Printed page = PDF page − 2. Read: Chairman's message, MD's and CFO's reviews, share information, directors' report, statements, notes 3–4, 7–9, 12, 15, 17, 27–28, ten-year summary. Text layer readable. FY2021–FY2024 come from the ten-year summary only (per-share figures other than EPS are before the 1:5 split). Re-read for /redo BFL.N0000 full on 18 Dec 2026 (first read 22 Nov 2026)."
     },
     {
       "file": "reports/BFL.N0000/2026-07-31_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-22",
-      "note": "Unaudited; top 30 shareholders and directors' holdings at 30 June 2026."
+      "readOn": "2026-12-18",
+      "note": "Unaudited; top 30 shareholders and directors' holdings at 30 June 2026. Re-read for /redo BFL.N0000 full on 18 Dec 2026 (first read 22 Nov 2026)."
     },
     {
       "file": "reports/BFL.N0000/2026-10-29_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -31,8 +31,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-22",
-      "note": "Unaudited; MD's comment p. 2; top 30 shareholders p. 9."
+      "readOn": "2026-12-18",
+      "note": "Unaudited; MD's comment p. 2; top 30 shareholders p. 9. Re-read for /redo BFL.N0000 full on 18 Dec 2026 (first read 22 Nov 2026)."
     }
   ],
   "periods": [
@@ -505,11 +505,17 @@
           "source": "Annual Report 2025/26, statement of financial position (pp. 170–171)",
           "note": "Owners' equity"
         },
-        "borrowings": {
-          "value": 2234.006,
+        "bankLoans": {
+          "value": 1996.648,
           "unit": "Rs mn",
           "source": "Annual Report 2025/26, note 17.1 (p. 211)",
-          "note": "Bank loans 1,996.648 + bank overdrafts 237.358 (Islamic financing)"
+          "note": "Islamic financing, total column (comparative)"
+        },
+        "bankOverdrafts": {
+          "value": 237.358,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, note 17.1 (p. 211)",
+          "note": "Comparative column"
         },
         "leaseLiabilities": {
           "value": 24.151,
@@ -785,17 +791,28 @@
           "source": "Annual Report 2025/26, statement of financial position (pp. 170–171)",
           "note": "Equity-accounted, 50% each: Fortune Agro 1,462.0, Fortune G-P Farms 717.2, three land companies 131.2 (note 9, p. 204)"
         },
-        "bearerBiologicalAssets": {
-          "value": 1496.099,
+        "bearerBiologicalAssetsNonCurrent": {
+          "value": 109.374,
           "unit": "Rs mn",
-          "source": "Annual Report 2025/26, note 12 (p. 207)",
-          "note": "Breeder birds, current 1,386.7 + non-current 109.4"
+          "source": "Annual Report 2025/26, statement of financial position (p. 170)",
+          "note": "Breeder birds, non-current"
         },
-        "borrowings": {
-          "value": 2791.11,
+        "bearerBiologicalAssetsCurrent": {
+          "value": 1386.726,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, statement of financial position (p. 170)",
+          "note": "Breeder birds, current"
+        },
+        "bankLoans": {
+          "value": 2600.88,
           "unit": "Rs mn",
           "source": "Annual Report 2025/26, note 17.1 (p. 211)",
-          "note": "Bank loans 2,600.880 + bank overdrafts 190.231 (Islamic financing)"
+          "note": "Islamic financing, total column"
+        },
+        "bankOverdrafts": {
+          "value": 190.231,
+          "unit": "Rs mn",
+          "source": "Annual Report 2025/26, note 17.1 (p. 211)"
         },
         "leaseLiabilities": {
           "value": 17.33,
@@ -1014,12 +1031,6 @@
           "source": "Interim to 30 Jun 2026, p. 3",
           "note": "The interim prints profit before tax before the share of joint ventures"
         },
-        "operatingProfit": {
-          "value": 74.909,
-          "unit": "Rs mn",
-          "source": "Interim to 30 Jun 2026, p. 3",
-          "note": "Profit before tax (before joint ventures) 23.226 + finance cost 51.683, to match the annual 'operating profit'"
-        },
         "shareOfJointVentures": {
           "value": -44.871,
           "unit": "Rs mn",
@@ -1114,12 +1125,6 @@
           "source": "Interim to 30 Jun 2026, p. 3",
           "note": "The interim prints profit before tax before the share of joint ventures"
         },
-        "operatingProfit": {
-          "value": 375.321,
-          "unit": "Rs mn",
-          "source": "Interim to 30 Jun 2026, p. 3",
-          "note": "Profit before tax (before joint ventures) 323.475 + finance cost 51.846, to match the annual 'operating profit'"
-        },
         "shareOfJointVentures": {
           "value": 15.948,
           "unit": "Rs mn",
@@ -1166,11 +1171,17 @@
           "unit": "Rs mn",
           "source": "Interim to 30 Jun 2026, p. 2"
         },
-        "borrowings": {
-          "value": 2833.05,
+        "longTermBorrowings": {
+          "value": 875.133,
           "unit": "Rs mn",
           "source": "Interim to 30 Jun 2026, p. 2",
-          "note": "Financing & lease (Ijara) payable: non-current 875.133 + current 1,957.917 (includes overdraft and leases)"
+          "note": "Non-current 'Financing & Lease (Ijara) Payable' line; includes the overdraft and leases (not shown separately in the interim)"
+        },
+        "currentBorrowings": {
+          "value": 1957.917,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Jun 2026, p. 2",
+          "note": "Current 'Financing & Lease (Ijara) Payable' line; includes the overdraft and leases (not shown separately in the interim)"
         },
         "leaseLiabilities": {
           "value": 0,
@@ -1277,12 +1288,6 @@
           "source": "Interim to 30 Sep 2026, p. 4",
           "note": "The interim prints profit before tax before the share of joint ventures"
         },
-        "operatingProfit": {
-          "value": 470.412,
-          "unit": "Rs mn",
-          "source": "Interim to 30 Sep 2026, p. 4",
-          "note": "Profit before tax (before joint ventures) 436.469 + finance cost 33.943, to match the annual 'operating profit'"
-        },
         "shareOfJointVentures": {
           "value": 32.865,
           "unit": "Rs mn",
@@ -1337,12 +1342,6 @@
           "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 4",
           "note": "The interim prints profit before tax before the share of joint ventures"
-        },
-        "operatingProfit": {
-          "value": 475.532,
-          "unit": "Rs mn",
-          "source": "Interim to 30 Sep 2026, p. 4",
-          "note": "Profit before tax (before joint ventures) 417.043 + finance cost 58.489, to match the annual 'operating profit'"
         },
         "shareOfJointVentures": {
           "value": -75.316,
@@ -1400,12 +1399,6 @@
           "source": "Interim to 30 Sep 2026, p. 4",
           "note": "The interim prints profit before tax before the share of joint ventures"
         },
-        "operatingProfit": {
-          "value": 545.32,
-          "unit": "Rs mn",
-          "source": "Interim to 30 Sep 2026, p. 4",
-          "note": "Profit before tax (before joint ventures) 459.694 + finance cost 85.626, to match the annual 'operating profit'"
-        },
         "shareOfJointVentures": {
           "value": -12.006,
           "unit": "Rs mn",
@@ -1457,11 +1450,17 @@
           "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3"
         },
-        "borrowings": {
-          "value": 2159.172,
+        "longTermBorrowings": {
+          "value": 422.514,
           "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Financing & lease (Ijara) payable: non-current 422.514 + current 1,736.658 (includes overdraft and leases)"
+          "note": "Non-current 'Financing & Lease (Ijara) Payable' line; includes the overdraft and leases (not shown separately in the interim). Comparative column"
+        },
+        "currentBorrowings": {
+          "value": 1736.658,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Current 'Financing & Lease (Ijara) Payable' line; includes the overdraft and leases (not shown separately in the interim). Comparative column"
         },
         "leaseLiabilities": {
           "value": 0,
@@ -1548,12 +1547,6 @@
           "source": "Interim to 30 Sep 2026, p. 4",
           "note": "The interim prints profit before tax before the share of joint ventures"
         },
-        "operatingProfit": {
-          "value": 850.854,
-          "unit": "Rs mn",
-          "source": "Interim to 30 Sep 2026, p. 4",
-          "note": "Profit before tax (before joint ventures) 740.519 + finance cost 110.335, to match the annual 'operating profit'"
-        },
         "shareOfJointVentures": {
           "value": -59.369,
           "unit": "Rs mn",
@@ -1610,17 +1603,29 @@
           "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3"
         },
-        "bearerBiologicalAssets": {
-          "value": 1501.931,
+        "bearerBiologicalAssetsNonCurrent": {
+          "value": 121.484,
           "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Non-current 121.484 + current 1,380.447"
+          "note": "Breeder birds, non-current"
         },
-        "borrowings": {
-          "value": 2860.798,
+        "bearerBiologicalAssetsCurrent": {
+          "value": 1380.447,
           "unit": "Rs mn",
           "source": "Interim to 30 Sep 2026, p. 3",
-          "note": "Financing & lease (Ijara) payable: non-current 983.837 + current 1,876.961 (includes overdraft 193.090 and leases)"
+          "note": "Breeder birds, current"
+        },
+        "longTermBorrowings": {
+          "value": 983.837,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Non-current 'Financing & Lease (Ijara) Payable' line; includes the overdraft and leases (not shown separately in the interim)"
+        },
+        "currentBorrowings": {
+          "value": 1876.961,
+          "unit": "Rs mn",
+          "source": "Interim to 30 Sep 2026, p. 3",
+          "note": "Current 'Financing & Lease (Ijara) Payable' line; includes the overdraft and leases (not shown separately in the interim); the overdraft inside it was 193.090 (cash flow statement, p. 6)"
         },
         "leaseLiabilities": {
           "value": 0,
@@ -1709,15 +1714,15 @@
   "valuationInputs": [
     {
       "name": "Beta",
-      "value": "0.63 (provisional)",
-      "reason": "8 steps, 22 Nov 2026. (1) Business: one integrated poultry business (breeder farms, hatcheries, broiler farming, processing and value-added chicken products), with 50% joint ventures in feed milling and grandparent birds that are valued separately. Weighted half farming, half food processing. (2) Damodaran's emerging-markets dataset (betaEmerg) can't be reached from this run; the same stand-ins as Chemical Industries (CIC): his global unlevered, cash-corrected Farming/Agriculture 0.49 and Food Processing 0.56 (web-search extracts) → 0.525. (3) Relevered with net debt Rs 2.26bn at 30 Sep 2026 (financing and lease payables 2.861 − cash 0.601, Interim to 30 Sep 2026, p. 3) ÷ market value Rs 7.65bn (88mn shares × Rs 86.90, 30 Sep 2026 close) = 0.30, and the 30% tax rate: 0.525 × (1 + 0.7 × 0.30) = 0.63. (4) Local 5-year betas: none could be opened (CSE, StockAnalysis and similar sites are blocked from this run); fewer than 3 sources, so step 4 can't be completed. (5) Higher of steps 3 and 4: 0.63. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Refresh in January 2027 with the emerging-markets file and three local 5-year betas.",
-      "since": "2026-11-22"
+      "value": "0.64 (provisional)",
+      "reason": "8 steps, redone 18 Dec 2026. (1) Business: one integrated poultry business (breeder farms, hatcheries, broiler farming, processing and value-added chicken products), with 50% joint ventures in feed milling and grandparent birds that are valued separately. Weighted half farming, half food processing. (2) Damodaran's emerging-markets dataset (betaEmerg) still can't be reached from this run (the network policy blocks pages.stern.nyu.edu); the same stand-ins as on 22 Nov 2026 and for Chemical Industries (CIC): his global unlevered, cash-corrected Farming/Agriculture 0.49 and Food Processing 0.56 → 0.525. (3) Relevered with net debt Rs 2.26bn at 30 Sep 2026 (financing and lease payables 0.984 + 1.877 − cash 0.601, Interim to 30 Sep 2026, p. 3) ÷ market value Rs 7.27bn (88mn shares × Rs 82.60, CSE close 18 Dec 2026) = 0.31, and the 30% tax rate: 0.525 × (1 + 0.7 × 0.31) = 0.64. (4) Local 5-year betas: none could be reached from this run; fewer than 3 sources, so step 4 can't be completed. (5) Higher of steps 3 and 4: 0.64. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Refresh in January 2027 with the emerging-markets file and three local 5-year betas.",
+      "since": "2026-12-18"
     },
     {
       "name": "Share price used",
-      "value": "Rs 86.90 (closing price, 30 Sep 2026)",
-      "reason": "BFL.N0000 isn't yet in the site's CSE price file, and the CSE and price sites can't be reached from this run. Rs 86.90 is the 30 September 2026 close printed in the Interim to 30 Sep 2026 (note 3, p. 8); the quarter's range was Rs 84.00–94.00. The daily CSE close replaces it on the site.",
-      "since": "2026-11-22"
+      "value": "Rs 82.60 (CSE close, 18 Dec 2026)",
+      "reason": "Latest CSE close in generated/prices.json (18 Dec 2026; previous close Rs 83.00). The 22 Nov 2026 analysis used Rs 86.90, the 30 Sep 2026 close printed in the Interim (note 3, p. 8), because BFL wasn't yet in the price file.",
+      "since": "2026-12-18"
     },
     {
       "name": "Tax rate ahead",
@@ -1776,14 +1781,14 @@
     {
       "name": "Growth check",
       "value": "Assumed 3% / 7% / 10%; supported 11.9%",
-      "reason": "scripts/reinvestment.py, 22 Nov 2026: reinvestment rate 103.8% (2025/26: capex booked 1.238 − depreciation 0.373 + working capital 0.053, ÷ NOPAT) × return on capital 11.5% (opening) = 11.9%. All scenarios within 2 points. The 2025/26 rate reflects one heavy build year (Kurunegala farm, hatchery, cold store); the bull case's 10% needs that capacity filled. Breeder-bird purchases are treated as a running cost, not reinvestment.",
+      "reason": "scripts/reinvestment.py, 22 Nov 2026 and again 18 Dec 2026 (unchanged): reinvestment rate 103.8% (2025/26: capex booked 1.238 − depreciation 0.373 + working capital 0.053, ÷ NOPAT) × return on capital 11.5% (opening) = 11.9%. All scenarios within 2 points. The 2025/26 rate reflects one heavy build year (Kurunegala farm, hatchery, cold store); the bull case's 10% needs that capacity filled. Breeder-bird purchases are treated as a running cost, not reinvestment.",
       "since": "2026-11-22"
     },
     {
       "name": "Cost of equity",
-      "value": "16.2% / 14.7% / 13.2%; WACC 14.0% / 12.9% / 11.7%",
-      "reason": "scripts/reinvestment.py, 22 Nov 2026: 8.24% + 0.63 × (4.2% + 6.08%); bear +1.5, bull −1.5 points. WACC with debt weight 22.8% (net debt Rs 2.26bn, market value Rs 7.65bn at Rs 86.90) and cost of debt 8.23% (interest paid ÷ average borrowings and leases, 2025/26) after 18.3% tax.",
-      "since": "2026-11-22"
+      "value": "16.3% / 14.8% / 13.3%; WACC 14.0% / 12.9% / 11.7%",
+      "reason": "scripts/reinvestment.py, 18 Dec 2026: 8.24% + 0.64 × (4.2% + 6.08%); bear +1.5, bull −1.5 points. WACC with debt weight 23.7% (net debt Rs 2.26bn, market value Rs 7.27bn at Rs 82.60, CSE close 18 Dec 2026) and cost of debt 8.23% (interest paid ÷ average borrowings and leases, 2025/26) after 18.3% tax. Cost of debt is just over 4 points below the 12.24% bond yield: the Islamic financing is short-term and priced off AWPLR, which fell during 2025/26 (CFO's review, p. 24).",
+      "since": "2026-12-18"
     }
   ],
   "openQuestions": [
@@ -1803,6 +1808,16 @@
       "strongBuyPrice": 47.58,
       "priceAtTime": 86.9,
       "archive": null
+    },
+    {
+      "date": "2026-12-18",
+      "basedOn": "H1 FY2027 (to Sep 2026)",
+      "summary": "Requested from Telegram (/redo BFL.N0000 full). Rebuilt from the same three CSE reports as the first analysis (annual report 2025/26, interims to June and September 2026); no newer report is out. Key statement figures, shareholder lists and management points re-checked against the reports: no restatements or corrections. Brought the record up to 'Report figures only': interim operating profit (previously stored as profit before tax and joint ventures + finance cost, worked out by hand) removed and now worked out by scripts/derived.py from the printed lines; interim borrowings stored as the printed non-current and current 'Financing & Lease (Ijara) Payable' lines, annual borrowings as note 17.1's bank loans and bank overdrafts (derived.py adds them); breeder-bird balances stored as their current and non-current lines. derived.py output unchanged. Price Rs 82.60 (CSE close 18 Dec 2026) instead of the 30 Sep 2026 close of Rs 86.90; beta relevered at the new market value 0.63 → 0.64 (still provisional: Damodaran's emerging-markets file and local 5-year betas can't be reached from this run), cost of equity 14.7% → 14.8%, WACC unchanged at 12.9%. Other assumptions unchanged. Business tests 2/4 (debt, cash pass): category 3, unchanged. Health checks green (Piotroski 8, Altman Z″ 4.22, Beneish −2.95).",
+      "fairValue": 62.88,
+      "buyPrice": 53.45,
+      "strongBuyPrice": 47.16,
+      "priceAtTime": 82.6,
+      "archive": "research/BFL.N0000/history/2026-11-22.json"
     }
   ]
 }
