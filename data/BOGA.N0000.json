@@ -1,0 +1,892 @@
+{
+ "schemaVersion": 1,
+ "ticker": "BOGA.N0000",
+ "analysisDate": "2026-12-19",
+ "company": {
+  "name": "Bogala Graphite Lanka PLC",
+  "sector": "Graphite mining and processing (export)",
+  "fiscalYearEnd": "12-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "BOGA.N0000",
+   "label": "Voting"
+  }
+ ],
+ "resultsCovered": {
+  "label": "Nine months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025 (year to 31 Dec 2025, CSE copy, incl. ten-year summary)",
+   "Interim report to 31 March 2026",
+   "Interim report to 30 June 2026",
+   "Interim report to 30 September 2026"
+  ]
+ },
+ "price": {
+  "value": 115.0,
+  "date": "2026-12-18",
+  "source": "CSE close, 18 Dec 2026 (generated/market.json)",
+  "note": "July–September 2026 range Rs 122.00–149.00; April–June Rs 115.25–159.75 (Interims, note 12.3); 2025 range Rs 50.00–197.00, year-end Rs 158.50 (Annual Report 2025, p. 105)."
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "A debt-free, high-return graphite miner, but the price is about five times what its profits justify",
+  "text": "Bogala Graphite Lanka mines and purifies Sri Lankan vein graphite and exports almost all of it; 86.46% is owned by Graphit Kropfmühl, whose owner changed in July 2026 (AMG sold it to a Mill Rock Capital company that also owns Asbury). It has no debt, Rs 611mn of cash, and earned 26% on equity over the last twelve months. Profit is strong but uneven: Rs 664mn in 2022, Rs 155–161mn in 2023–2024, Rs 276mn in 2025, and Rs 279mn in January–September 2026 (up 60%).\n\nAt Rs 115 the share trades at 28.5× twelve-month earnings and 6.6× book value. At a 19.9% required return, every method gives Rs 11–38 a share: fair value **Rs 21.89**, buy below **Rs 18.61**, strong buy below **Rs 16.42**. The business passes all four business tests, so it goes on the **watch list**, but the price would have to fall by more than 80% to reach the buy price."
+ },
+ "quality": {
+  "rating": "good",
+  "passed": 4,
+  "outOf": 4,
+  "reason": "No debt, no loss in ten years, cash backs the profit, and return on equity averaged about 22% over 2021–2025, though it swings with graphite prices and the rupee.",
+  "assessed": "2026-12-19",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": true,
+    "value": "≈22% (2021–2025 average); 26.2% twelve months",
+    "note": "Company ROE 27.8% (2021), 43.8% (2022), 9.2% (2023), 8.7% (2024), 20.3% (2025) (Annual Report 2025, pp. 4, 103). Three of five years above 15%; the twelve-month figure is lifted by equity shrinking after the 2025 dividend."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity",
+    "pass": true,
+    "value": "Net cash Rs 611mn",
+    "note": "No borrowings or leases; cash Rs 611mn against equity Rs 1,650mn at 30 Sep 2026 (Interim Q3 2026, p. 2)."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit",
+    "pass": true,
+    "value": "No loss in ten years",
+    "note": "Profit after tax ranged from Rs 47mn (2020) to Rs 664mn (2022) (ten-year summary, p. 103), so it is volatile, but never a loss. 2025 included a Rs 57mn exchange gain and a Rs 21mn gain on sale of PPE; without them it was still well up on 2024."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash",
+    "pass": true,
+    "value": "Operating cash ≈ 1.1× profit",
+    "note": "Operating cash flow Rs 294mn vs profit Rs 276mn (2025), Rs 188mn vs Rs 161mn (2024), Rs 310mn vs Rs 279mn (9M 2026) (cash flow statements). Paid Rs 8.00 a share (Rs 757mn) in August 2025."
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 1.13,
+  "betaBasis": "Provisional. Damodaran's global Metals & Mining unlevered beta corrected for cash, 1.13 (January 2026; a stand-in from a web-search extract, because his emerging-markets file can't be reached from this run). No debt, so relevering leaves it at 1.13. No local 5-year betas could be reached; the share is thinly held by the public (13.54%). Refresh in January 2027.",
+  "riskFree": 8.24,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 21.4,
+   "base": 19.9,
+   "bull": 18.4
+  },
+  "costOfDebt": null,
+  "wacc": {
+   "bear": 21.4,
+   "base": 19.9,
+   "bull": 18.4
+  },
+  "debtWeight": 0,
+  "asOf": "2026-12-19",
+  "sources": [
+   "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+   "Default spread 4.0% (14 Nov 2026), mature-market premium 4.2% and volatility factor 1.52 (Damodaran, July 2026): research/market-inputs.json",
+   "Beta: Damodaran global industry betas, January 2026 (Metals & Mining)"
+  ],
+  "note": "No borrowings, so WACC equals the cost of equity and no cost of debt is used. The cost of equity is near the top of the usual 12–22% range for CSE shares because mining is a high-beta sector."
+ },
+ "valuation": {
+  "fairValue": 21.89,
+  "buyPrice": 18.61,
+  "strongBuyPrice": 16.42,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
+  },
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": 17.43,
+  "note": "Fair value is the equal average of four methods, each weighted bear 30 / base 50 / bull 20 (scenario averages Rs 13.77 / 22.76 / 31.94), all from scripts/valuation.py at a 19.9% cost of equity (WACC the same, no debt): whole-company DCF, justified P/E, justified P/B and residual income. No dividend model, because dividends are lumpy (nil for 2024, Rs 8.00 for 2025 from built-up cash). NAV Rs 17.43 is shown as a floor, not averaged in."
+ },
+ "dividend": {
+  "perShare": 8.0,
+  "label": "interim for 2025 (paid August 2025)",
+  "source": "Annual Report 2025, note 19 (p. 88)",
+  "note": "Rs 757mn, 274% of 2025 profit, paid from cash built up earlier. No dividend for 2024, and none paid January–September 2026 (Interim Q3 2026, p. 4)."
+ },
+ "keyMetrics": [
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": 17.43,
+   "unit": "Rs",
+   "note": "30 Sep 2026"
+  },
+  {
+   "id": "pnav",
+   "label": "Price to NAV",
+   "value": 6.6,
+   "unit": "x"
+  },
+  {
+   "id": "pe",
+   "label": "P/E (twelve months)",
+   "value": 28.5,
+   "unit": "x",
+   "note": "Rs 115 ÷ EPS Rs 4.03 (Oct 2025–Sep 2026); 23.0× on the September quarter × 4 (Rs 5.00)"
+  },
+  {
+   "id": "roe",
+   "label": "Return on equity",
+   "value": 26.2,
+   "unit": "%",
+   "note": "Twelve months to Sep 2026; 2021–2025 average about 22%"
+  },
+  {
+   "id": "netDebt",
+   "label": "Net debt",
+   "value": -0.61,
+   "unit": "Rs bn",
+   "note": "Net cash: no borrowings, cash Rs 611mn (30 Sep 2026)"
+  },
+  {
+   "id": "revenue",
+   "label": "Revenue (twelve months)",
+   "value": 1.98,
+   "unit": "Rs bn",
+   "note": "Oct 2025–Sep 2026; 9M 2026 +27.2%"
+  },
+  {
+   "id": "dps",
+   "label": "Dividend per share",
+   "value": 8.0,
+   "unit": "Rs",
+   "note": "Interim for 2025; nil for 2024"
+  },
+  {
+   "id": "coe",
+   "label": "Cost of equity",
+   "value": 19.9,
+   "unit": "%",
+   "note": "Beta 1.13 (provisional)"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Profit up 60%",
+   "text": "January–September 2026 profit Rs 279mn against Rs 175mn a year earlier; EPS Rs 2.95 (Rs 1.84) (Interim Q3 2026, p. 1)."
+  },
+  {
+   "title": "Strong September quarter",
+   "text": "Revenue Rs 578mn, up 55%, and profit Rs 118mn against Rs 33mn (EPS Rs 1.25 vs 0.35). Gross margin 51% (46% a year earlier). Other income of Rs 17.2mn in the quarter includes most of the Rs 16.6mn gain on sale of PPE booked in the nine months."
+  },
+  {
+   "title": "Margins wider, rupee help smaller",
+   "text": "Nine-month gross margin 48.7% (42.1%); operating profit Rs 424mn, up 68.5%, even though the exchange gain fell to Rs 5mn from Rs 49mn."
+  },
+  {
+   "title": "Cash building again",
+   "text": "Operating cash flow Rs 310mn (Rs 213mn); capex Rs 66mn; cash Rs 611mn at 30 Sep 2026, up from Rs 343mn after the Rs 757mn dividend in 2025. No dividend paid yet in 2026."
+  },
+  {
+   "title": "New owner at the top",
+   "text": "On 28 July 2026 AMG Critical Materials sold Graphit Kropfmühl (86.46% holder) to a Mill Rock Capital subsidiary, parent of the Asbury Advanced Materials group: an indirect change of control (Interim Q2 2026, note 11). A deputy chairperson resigned and a new director joined on 30 July 2026."
+  }
+ ],
+ "history": {
+  "periods": [
+   "FY2021",
+   "FY2022",
+   "FY2023",
+   "FY2024",
+   "FY2025",
+   "12m to Sep 2026"
+  ],
+  "series": [
+   {
+    "id": "revenue",
+    "label": "Revenue",
+    "unit": "Rs bn",
+    "values": [
+     1.13,
+     1.7,
+     1.62,
+     1.77,
+     1.65,
+     1.98
+    ],
+    "notes": [
+     "Ten-year summary",
+     "Ten-year summary",
+     "Ten-year summary",
+     "Income statement",
+     "Income statement",
+     "Twelve months"
+    ]
+   },
+   {
+    "id": "netProfit",
+    "label": "Profit after tax",
+    "unit": "Rs bn",
+    "values": [
+     0.24,
+     0.66,
+     0.16,
+     0.16,
+     0.28,
+     0.38
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Twelve months"
+    ]
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
+    "values": [
+     27.8,
+     43.8,
+     9.2,
+     8.7,
+     20.3,
+     26.2
+    ],
+    "notes": [
+     "Company figure",
+     "Company figure",
+     "Company figure",
+     "Company figure",
+     "Company figure",
+     "derived.py, twelve months"
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E",
+    "unit": "x",
+    "values": [
+     40.2,
+     6.5,
+     30.5,
+     36.5,
+     54.3,
+     28.5
+    ],
+    "notes": [
+     "Year-end price Rs 101.75 ÷ EPS 2.53",
+     "Rs 45.80 ÷ 7.02",
+     "Rs 50.00 ÷ 1.64",
+     "Rs 62.00 ÷ 1.70",
+     "Rs 158.50 ÷ 2.92",
+     "Rs 115.00 ÷ 4.03"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "DCF (whole company)",
+   "value": 26.63,
+   "reading": "Rs 0.24–0.39bn of yearly cash before growth spending, discounted at 18–21%, is worth Rs 0.7–3.0bn plus Rs 0.6bn of cash: about a quarter of the Rs 10.9bn market value."
+  },
+  {
+   "method": "Justified P/E",
+   "value": 22.62,
+   "reading": "A high-return business with no debt deserves about 5× earnings at a 19.9% required return; the market pays 23–28×."
+  },
+  {
+   "method": "Justified P/B",
+   "value": 17.42,
+   "reading": "At 20% long-run ROE the business is worth about book value (Rs 17.43). The price is 6.6× book."
+  },
+  {
+   "method": "Residual income",
+   "value": 20.91,
+   "reading": "The current 26% ROE beats the required return only modestly, so value is a little above book."
+  },
+  {
+   "method": "NAV (floor, not averaged)",
+   "value": 17.43,
+   "reading": "Book value is mostly the mine, plant, stock, receivables and Rs 611mn of cash (Rs 6.46 a share)."
+  }
+ ],
+ "models": [
+  {
+   "id": "dcf",
+   "name": "DCF (whole company, WACC, plus net cash)",
+   "bear": 14.18,
+   "base": 29.51,
+   "bull": 38.11,
+   "weighted": 26.63,
+   "comment": "Start cash = after-tax operating profit + depreciation Rs 63.5mn − maintenance capex: Rs 0.19bn (bear, FY2025 profit, maintenance Rs 137mn) / Rs 0.39bn (base and bull, twelve months to Sep 2026, maintenance Rs 52mn). Growth 3% / 8% / 13% for five years, then 4% / 5% / 6%, reinvesting growth ÷ 15% / 22% / 28% return on capital, at WACC 21.4% / 19.9% / 18.4% (no debt). Firm value Rs 0.74 / 2.18 / 3.00bn plus net cash Rs 0.61bn. 42% / 58% / 69% of firm value comes after year 5."
+  },
+  {
+   "id": "pe",
+   "name": "Justified P/E",
+   "bear": 14.75,
+   "base": 23.15,
+   "bull": 33.1,
+   "weighted": 22.62,
+   "comment": "EPS for 2027 Rs 3.50 / 4.60 / 5.40 × justified P/E 4.2× / 5.0× / 6.1× (payout 1 − g ÷ ROE at long-run ROE 15% / 20% / 25%, cost of equity 21.4% / 19.9% / 18.4%). Base EPS is 8% below the Rs 5.00 run-rate (September quarter × 4), because that quarter included most of the Rs 16.6mn gain on sale of PPE."
+  },
+  {
+   "id": "pb",
+   "name": "Justified P/B",
+   "bear": 11.02,
+   "base": 17.55,
+   "bull": 26.71,
+   "weighted": 17.42,
+   "comment": "Book Rs 17.43 (30 Sep 2026) × (ROE − g) ÷ (cost of equity − g): 0.63× / 1.01× / 1.53×. The Rs 115 price is 6.6× book, which at the base required return needs a long-run ROE near 100%."
+  },
+  {
+   "id": "ri",
+   "name": "Residual income",
+   "bear": 15.11,
+   "base": 20.83,
+   "bull": 29.82,
+   "weighted": 20.91,
+   "comment": "Book Rs 17.43 plus ten years of excess return: ROE fades from 26.2% (twelve months) to 15% / 20% / 25%, 60% paid out, then the excess grows at 4% / 5% / 6%."
+  }
+ ],
+ "modelsNote": "Growth check: supported growth is 15.0% (reinvestment rate 53.3% × return on capital 28.2%, FY2025), so the 3% / 8% / 13% scenarios are all within it. All four methods are from scripts/valuation.py at the CAPM cost of equity 21.4% / 19.9% / 18.4% (beta 1.13, provisional). The methods agree closely (Rs 17–27 weighted); none comes near the Rs 115 price. Dividend warning from the calculator: the 2025 dividend (Rs 757mn) was more than cash after maintenance capex (Rs 0.24bn), because it paid out cash saved in earlier years; it isn't repeatable at that size. The calculator's 'net debt rose' warning reflects that dividend, not borrowing: there are no loans.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Cost of equity (= WACC)",
+    "bear": "21.4%",
+    "base": "19.9%",
+    "bull": "18.4%"
+   },
+   {
+    "label": "Growth, five years then long-run",
+    "bear": "3% then 4%",
+    "base": "8% then 5%",
+    "bull": "13% then 6%"
+   },
+   {
+    "label": "After-tax operating profit (start)",
+    "bear": "Rs 0.26bn (2025)",
+    "base": "Rs 0.37bn (12m)",
+    "bull": "Rs 0.37bn (12m)"
+   },
+   {
+    "label": "Maintenance capex",
+    "bear": "Rs 137mn",
+    "base": "Rs 52mn",
+    "bull": "Rs 52mn"
+   },
+   {
+    "label": "Return on new capital",
+    "bear": "15%",
+    "base": "22%",
+    "bull": "28%"
+   },
+   {
+    "label": "Long-run ROE",
+    "bear": "15%",
+    "base": "20%",
+    "bull": "25%"
+   },
+   {
+    "label": "EPS for 2027",
+    "bear": "Rs 3.50",
+    "base": "Rs 4.60",
+    "bull": "Rs 5.40"
+   }
+  ],
+  "averages": {
+   "bear": 13.77,
+   "base": 22.76,
+   "bull": 31.94
+  },
+  "common": "Shares 94.63mn; net cash Rs 611mn and book Rs 17.43 a share at 30 Sep 2026; tax about 34%; no debt."
+ },
+ "sensitivity": {
+  "title": "Justified price to book, Rs per share",
+  "rowLabel": "Cost of equity",
+  "columnLabel": "Long-run ROE",
+  "rows": [
+   "18.4%",
+   "19.9%",
+   "21.4%"
+  ],
+  "columns": [
+   "15%",
+   "20%",
+   "25%"
+  ],
+  "values": [
+   [
+    13.01,
+    19.51,
+    26.01
+   ],
+   [
+    11.7,
+    17.55,
+    23.4
+   ],
+   [
+    10.63,
+    15.94,
+    21.26
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 1
+  },
+  "note": "Growth 5%, book Rs 17.43. Even at 25% ROE and an 18.4% required return the value is about Rs 26, under a quarter of the Rs 115 price."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 200,
+    "maxPrice": 18.61
+   },
+   {
+    "shares": 150,
+    "maxPrice": 17.51
+   },
+   {
+    "shares": 150,
+    "maxPrice": 16.42
+   }
+  ],
+  "averagePrice": 17.62,
+  "totalCost": 8812,
+  "note": "About Rs 8,812 in total, against Rs 57,500 at Rs 115.",
+  "realism": "Rs 18.61 needs an 84% fall from Rs 115. The lowest prices in the reports are Rs 50.00 (2025) and Rs 115.25 (June 2026); the share hasn't traded near the buy price since about 2020 (year-end Rs 27.40). Not realistic unless graphite sentiment collapses; treat BOGA as a watch on results and on any offer from the new owner."
+ },
+ "changeMyView": {
+  "higher": [
+   "The September 2026 quarter (EPS Rs 1.25) becomes the normal level: Rs 5+ EPS a year with 25%+ ROE would lift fair value towards Rs 30–35.",
+   "A regular dividend of most of the profit, showing the cash is for shareholders.",
+   "Named, profitable growth: new veins, purified or value-added grades, or graphene products with real revenue.",
+   "An offer for minority shares from the new owner (the reports don't say one is planned)."
+  ],
+  "lower": [
+   "Graphite prices or the rupee turn as in 2023–2024, when profit fell to Rs 155–161mn and ROE to about 9%.",
+   "Higher fees or less favourable pricing on sales to the new parent group (21.7% of 9M 2026 revenue; 5% technical service fee).",
+   "Mine problems or higher royalty (9% of export sales to the GSMB).",
+   "Cash piling up without dividends or a use."
+  ]
+ },
+ "management": {
+  "asOf": "2026-12-19",
+  "source": "Annual Report 2025: MD&A (pp. 5–7), Chairperson's Review (pp. 8–9), CEO's Review (p. 10); Interims to 30 Jun and 30 Sep 2026",
+  "takeaway": "Management's plan is steady, order-driven mining with better grades and tight costs, and keeping a cash-rich balance sheet; there is no named expansion project, and the parent group changed hands in July 2026.",
+  "said": [
+   {
+    "text": "2025 profit rose 71% to Rs 276mn on a 6.6% lower revenue, helped by a better product mix, yields, energy savings and a rupee gain.",
+    "ref": "pp. 5–6, p. 10"
+   },
+   {
+    "text": "Mining is order-driven: veins are chosen to match customers' carbon grades, and the mix keeps moving to purified grades and dispersions.",
+    "ref": "p. 5"
+   },
+   {
+    "text": "Low-margin business was turned away to protect quality and pricing.",
+    "ref": "p. 6"
+   },
+   {
+    "text": "The Rs 8.00 interim dividend (Rs 757mn) was paid on 27 August 2025 after the solvency test, with cash then above Rs 1.0bn.",
+    "ref": "p. 10"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Keep production stable, improve efficiency and look at product diversification and value addition in 2026.",
+    "ref": "p. 7"
+   },
+   {
+    "text": "Deepen sales in core industrial uses (friction materials, foundry and refractory, lubricants, dispersions).",
+    "ref": "p. 7, p. 10"
+   },
+   {
+    "text": "Progress R&D collaborations on graphene-based materials.",
+    "ref": "p. 7, p. 10"
+   },
+   {
+    "text": "Keep a strong liquidity position to fund disciplined growth and strategic opportunities.",
+    "ref": "p. 7, p. 10"
+   }
+  ],
+  "investing": [
+   {
+    "text": "Capex mainly maintenance and upgrading of mining and processing, productivity and safety; no growth project named and no material capital commitments.",
+    "amount": null,
+    "ref": "p. 6; note 30, p. 102"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Stable production and steady demand in 2026",
+    "result": "9M 2026 revenue Rs 1,548mn, up 27.2%",
+    "status": "on-track",
+    "ref": "Interim Q3 2026, p. 1"
+   },
+   {
+    "promise": "Strengthen cash flow generation",
+    "result": "9M 2026 operating cash Rs 310mn vs Rs 213mn",
+    "status": "on-track",
+    "ref": "Interim Q3 2026, p. 4"
+   },
+   {
+    "promise": "Preserve a strong liquidity position",
+    "result": "Cash Rs 611mn at 30 Sep 2026 (Rs 343mn at Dec 2025), no borrowings",
+    "status": "on-track",
+    "ref": "Interim Q3 2026, p. 2"
+   },
+   {
+    "promise": "Progress graphene R&D collaborations",
+    "result": "No amounts or results reported in the interims",
+    "status": "too-early",
+    "ref": "Interims Q1–Q3 2026"
+   },
+   {
+    "promise": "Product diversification and value addition",
+    "result": "Gross margin up to 48.7% from 42.1% (9M); no new products named",
+    "status": "too-early",
+    "ref": "Interim Q3 2026, p. 1"
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-06-30",
+  "source": "Interim to 30 Sep 2026, notes 12.1, 12.4, 12.5 (pp. 8–10); comparison with the top 20 at 30 Jun 2026 (Interim to 30 Jun 2026, p. 10)",
+  "takeaway": "Graphit Kropfmühl controls 86.46%, now owned indirectly by Mill Rock Capital (Asbury) since July 2026; the public holds 13.54% spread over about 11,900 holders. Small moves only: Mr M.R.M. Simsan bought about 34,000 shares and one Anuja Chamila Jayasinghe account sold about 30,000.",
+  "groups": [
+   {
+    "name": "Graphit Kropfmühl GmbH",
+    "pct": 86.46
+   },
+   {
+    "name": "Public",
+    "pct": 13.54
+   }
+  ],
+  "publicFloat": 13.54,
+  "publicHolders": 11884,
+  "publicHoldersPrev": 11851,
+  "directors": [
+   {
+    "name": "Ms. M. C. Pietersz (Chairperson)",
+    "shares": 0
+   },
+   {
+    "name": "Mr. N. A. Nichelson (appointed 30 Jul 2026)",
+    "shares": 0
+   },
+   {
+    "name": "Mr. A. P. Jayasinghe (CEO/Managing Director)",
+    "shares": 0
+   },
+   {
+    "name": "Ms. U. Neunzert",
+    "shares": 0
+   },
+   {
+    "name": "Mr. A. S. R. Amarasinghe (CFO/Finance Director)",
+    "shares": 0
+   },
+   {
+    "name": "Ms. A. A. Ludowyke",
+    "shares": 0
+   },
+   {
+    "name": "Mr. M. S. J. D. Coorey",
+    "shares": 0
+   }
+  ],
+  "top": [
+   {
+    "name": "GRAPHIT KROPFMUHL GMBH",
+    "shares": 81820805,
+    "pct": 86.46,
+    "change": 0
+   },
+   {
+    "name": "SECRETARY TO THE TREASURY",
+    "shares": 509000,
+    "pct": 0.54,
+    "change": 0
+   },
+   {
+    "name": "ASSETLINE FINANCE PLC/C.DISSANAYAKE",
+    "shares": 182000,
+    "pct": 0.19,
+    "change": 0
+   },
+   {
+    "name": "SEYLAN BANK PLC/ANUJA CHAMILA JAYASINGHE",
+    "shares": 168500,
+    "pct": 0.18,
+    "change": -1810
+   },
+   {
+    "name": "MR. M.R.M. SIMSAN",
+    "shares": 156056,
+    "pct": 0.16,
+    "change": 34273,
+    "note": "Listed in June as Mr. Mohamed Riyal Mohamed Simsan"
+   },
+   {
+    "name": "MR. T. UEDA",
+    "shares": 120000,
+    "pct": 0.13,
+    "change": 0,
+    "note": "Listed in June as Mr. Toshiya Ueda"
+   },
+   {
+    "name": "DR. A.M.A.D.S. ABEYSINGHE",
+    "shares": 107814,
+    "pct": 0.11,
+    "change": 0
+   },
+   {
+    "name": "HATTON NATIONAL BANK PLC/RAMARAJ KUHAN",
+    "shares": 105063,
+    "pct": 0.11,
+    "change": 0
+   },
+   {
+    "name": "DIALOG FINANCE PLC/S.A.DE SILVA AND D.R.DE SILVA",
+    "shares": 102856,
+    "pct": 0.11,
+    "change": 0
+   },
+   {
+    "name": "MR. M.A.R. COORAY",
+    "shares": 99402,
+    "pct": 0.11,
+    "change": 0
+   },
+   {
+    "name": "MRS. R.J. DE SILVA",
+    "shares": 90900,
+    "pct": 0.1,
+    "change": 0
+   },
+   {
+    "name": "ASSETLINE FINANCE PLC/C.DISSANAYAKE",
+    "shares": 86189,
+    "pct": 0.09,
+    "change": null,
+    "new": true,
+    "note": "A second margin account; Mr. Chumila Dissanayake's direct holding of 71,000 dropped out of the top 20"
+   },
+   {
+    "name": "SENKADAGALA FINANCE PLC/R.M.S.P.R.BANDARA",
+    "shares": 85000,
+    "pct": 0.09,
+    "change": 0
+   },
+   {
+    "name": "SAMPATH BANK PLC/MR. LLEWELLYN ALPHONSUS JOSEPH FIEDELIS MORAIS",
+    "shares": 79000,
+    "pct": 0.08,
+    "change": 3789
+   },
+   {
+    "name": "MR. A.J.M. JINADASA",
+    "shares": 70000,
+    "pct": 0.07,
+    "change": 0
+   },
+   {
+    "name": "MRS. N. MULJIE",
+    "shares": 69902,
+    "pct": 0.07,
+    "change": 0
+   },
+   {
+    "name": "COMMERCIAL BANK OF CEYLON PLC/ P. GAJENDRA",
+    "shares": 63625,
+    "pct": 0.07,
+    "change": -115
+   },
+   {
+    "name": "MR. A.L.P.A. UDANA",
+    "shares": 57501,
+    "pct": 0.06,
+    "change": 515
+   },
+   {
+    "name": "HATTON NATIONAL BANK PLC/ANUJA CHAMILA JAYASINGHE",
+    "shares": 56661,
+    "pct": 0.06,
+    "change": -30317
+   },
+   {
+    "name": "MS. U.S BADUGE",
+    "shares": 55400,
+    "pct": 0.06,
+    "change": null,
+    "new": true
+   }
+  ],
+  "gone": [
+   {
+    "name": "MR. CHUMILA DISSANAYAKE",
+    "prevShares": 71000
+   },
+   {
+    "name": "PEOPLE S LEASING AND FINANCE PLC/VERITE RESEARCH (PVT) LTD",
+    "prevShares": 56527
+   }
+  ]
+ },
+ "notes": {
+  "disclaimer": "This is an analysis of published figures, not personal financial advice. Check the latest reports and your own situation before buying or selling."
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 21.4,
+   "base": 19.9,
+   "bull": 18.4
+  },
+  "wacc": {
+   "bear": 21.4,
+   "base": 19.9,
+   "bull": 18.4
+  },
+  "debtWeight": 0,
+  "shares": 94.633,
+  "netDebt": -0.611,
+  "dcf": {
+   "years": 5,
+   "bear": {
+    "start": 0.187,
+    "nopat": 0.261,
+    "growth": 3,
+    "longRun": 4,
+    "roc": 15,
+    "maintenance": 0.137
+   },
+   "base": {
+    "start": 0.386,
+    "nopat": 0.374,
+    "growth": 8,
+    "longRun": 5,
+    "roc": 22,
+    "maintenance": 0.052
+   },
+   "bull": {
+    "start": 0.386,
+    "nopat": 0.374,
+    "growth": 13,
+    "longRun": 6,
+    "roc": 28,
+    "maintenance": 0.052
+   },
+   "basis": {
+    "roc": "valuationInputs: Return on new capital",
+    "maintenance": "valuationInputs: Maintenance capex basis",
+    "growth": "valuationInputs: Growth check",
+    "longRun": "valuationInputs: Long-run growth"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": 3.5,
+    "roe": 15,
+    "longRun": 4
+   },
+   "base": {
+    "eps": 4.6,
+    "roe": 20,
+    "longRun": 5
+   },
+   "bull": {
+    "eps": 5.4,
+    "roe": 25,
+    "longRun": 6
+   },
+   "basis": {
+    "eps": "valuationInputs: EPS for 2027",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-run growth"
+   }
+  },
+  "pb": {
+   "book": 17.43,
+   "bear": {
+    "roe": 15,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 20,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 25,
+    "longRun": 6
+   },
+   "basis": {
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-run growth"
+   }
+  },
+  "ri": {
+   "years": 10,
+   "book": 17.43,
+   "payout": 60,
+   "roeStart": 26.166,
+   "bear": {
+    "roe": 15,
+    "longRun": 4
+   },
+   "base": {
+    "roe": 20,
+    "longRun": 5
+   },
+   "bull": {
+    "roe": 25,
+    "longRun": 6
+   },
+   "basis": {
+    "payout": "valuationInputs: Residual income payout",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-run growth"
+   }
+  },
+  "derive": {
+   "shares": "latest.sharesOutstanding",
+   "netDebt": "latest.netDebt",
+   "pb.book": "latest.navPerShare",
+   "ri.book": "latest.navPerShare",
+   "ri.roeStart": "ttm.roe",
+   "dcf.bear.maintenance": "maintenance.bear",
+   "dcf.base.maintenance": "maintenance.base",
+   "dcf.bull.maintenance": "maintenance.bull",
+   "dcf.bear.nopat": {
+    "calc": "annual.operatingProfit * (1 - annual.taxRate / 100)",
+    "basis": "valuationInputs: After-tax operating profit (start)"
+   },
+   "dcf.base.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+   "dcf.bull.nopat": "ttm.operatingProfit * (1 - annual.taxRate / 100)",
+   "dcf.bear.start": {
+    "calc": "annual.operatingProfit * (1 - annual.taxRate / 100) + ttm.depreciationAmortisation - maintenance",
+    "basis": "valuationInputs: After-tax operating profit (start)"
+   },
+   "dcf.base.start": "ttm.operatingProfit * (1 - annual.taxRate / 100) + ttm.depreciationAmortisation - maintenance",
+   "dcf.bull.start": "ttm.operatingProfit * (1 - annual.taxRate / 100) + ttm.depreciationAmortisation - maintenance"
+  }
+ },
+ "fullText": "**Bogala Graphite Lanka PLC (BOGA.N0000): first analysis, 19 December 2026**\n\n**Short summary**\n\nBogala Graphite mines natural vein graphite underground at Bogala and Kahatagaha, purifies it to as much as 99.2% carbon and exports almost all of it (export sales Rs 1,637mn of Rs 1,649mn revenue in 2025) for friction materials, foundry and refractory uses, lubricants and dispersions. Graphit Kropfmühl GmbH owns 86.46%. In July 2026 its owner, AMG Critical Materials, sold it to a subsidiary of Mill Rock Capital (parent of the Asbury Advanced Materials group), an indirect change of control.\n\nThe business is good: no debt, Rs 611mn of cash, no loss in ten years, cash that matches profit, and return on equity of about 22% on average over 2021–2025 (26% over the last twelve months). But profit swings with graphite prices and the rupee: Rs 664mn in 2022, Rs 155–161mn in 2023–2024, Rs 276mn in 2025 and Rs 279mn in January–September 2026.\n\nAt Rs 115 the share is priced at 28.5× twelve-month earnings and 6.6× book. At a 19.9% required return (beta 1.13, provisional), the four methods give Rs 11–38 a share. **Fair value Rs 21.89; buy below Rs 18.61; strong buy below Rs 16.42.** All four business tests pass, so BOGA is on the **watch list**, but the buy price is 84% below today's price.\n\n**Latest results (nine months to 30 September 2026)**\n\n| | 9M 2026 | 9M 2025 | Change |\n|---|---|---|---|\n| Revenue | Rs 1,548mn | Rs 1,217mn | +27.2% |\n| Gross margin | 48.7% | 42.1% | +6.6 pts |\n| Operating profit | Rs 424mn | Rs 252mn | +68.5% |\n| Profit after tax | Rs 279mn | Rs 175mn | +60.0% |\n| EPS | Rs 2.95 | Rs 1.84 | |\n| Operating cash flow | Rs 310mn | Rs 213mn | |\n| Cash at 30 Sep | Rs 611mn | Rs 280mn | |\n\nThe September quarter was the strongest: revenue up 55% to Rs 578mn and EPS Rs 1.25 against Rs 0.35. Its other income of Rs 17.2mn includes most of the Rs 16.6mn gain on sale of PPE in the nine months. The exchange gain fell to Rs 5mn from Rs 49mn, so the improvement came from prices, volume and mix.\n\n**Valuation**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| DCF (whole company, plus net cash) | 14.18 | 29.51 | 38.11 | 26.63 |\n| Justified P/E | 14.75 | 23.15 | 33.10 | 22.62 |\n| Justified P/B | 11.02 | 17.55 | 26.71 | 17.42 |\n| Residual income | 15.11 | 20.83 | 29.82 | 20.91 |\n| **Average** | 13.77 | 22.76 | 31.94 | **21.89** |\n\nWeights bear 30 / base 50 / bull 20. NAV (Rs 17.43, of which Rs 6.46 is cash) is the floor, not averaged in. There's no dividend model, because dividends are lumpy: nil for 2024 and Rs 8.00 for 2025 (274% of profit, paid from cash saved earlier).\n\n**Assumptions**\n\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Cost of equity (= WACC, no debt) | 21.4% | 19.9% | 18.4% |\n| Growth, five years then long-run | 3% then 4% | 8% then 5% | 13% then 6% |\n| After-tax operating profit (start) | Rs 0.26bn (2025) | Rs 0.37bn (12m) | Rs 0.37bn (12m) |\n| Maintenance capex | Rs 137mn | Rs 52mn | Rs 52mn |\n| Return on new capital | 15% | 22% | 28% |\n| Long-run ROE | 15% | 20% | 25% |\n| EPS for 2027 | Rs 3.50 | Rs 4.60 | Rs 5.40 |\n\n- **Required return.** 8.24% risk-free + beta 1.13 × (4.2% + 6.08%) = 19.9%. The beta is Damodaran's global Metals & Mining figure (his emerging-markets file can't be reached from this run); with no debt it isn't relevered. This is near the top of the usual range for CSE shares, because mining is a high-beta sector.\n- **Growth check.** Supported growth is 15.0% (reinvestment rate 53.3% × return on capital 28.2%, FY2025), so 3% / 8% / 13% are all within it.\n- **Earnings run-rate.** Twelve-month EPS is Rs 4.03; the September quarter × 4 is Rs 5.00. Base Rs 4.60 is 8% below the higher figure, because that quarter carried most of the PPE gain.\n- **Capex.** 2025 capex booked Rs 156mn against depreciation Rs 52mn. The MD&A says it was mainly maintenance and upgrading of mining and processing, with no growth project named. The bear case uses the two-year average capex (Rs 137mn) as maintenance, 2.2× depreciation, because an underground mine may need more than book depreciation.\n- **Dividend.** The 2025 dividend (Rs 757mn) was more than cash after maintenance capex (about Rs 0.24bn). It was a one-off return of saved cash; ongoing capacity is about Rs 2.5–4 a share a year.\n\n**What the price implies**\n\nAt 6.6× book and a 19.9% required return, the price needs a long-run ROE of roughly 100%. The best year in the last decade was 43.8% (2022). The market is pricing something the reports don't show: a re-rating of graphite as a battery material, or an offer from the new parent for the 13.54% public holding. Neither is in the figures, and neither is assumed here.\n\n**Business tests (4 of 4: good)**\n\n- Return on equity: pass. About 22% average for 2021–2025 (27.8%, 43.8%, 9.2%, 8.7%, 20.3%) and 26.2% over the last twelve months.\n- Debt: pass. No borrowings; net cash Rs 611mn.\n- Steady profit: pass. No loss in ten years, but very volatile.\n- Cash: pass. Operating cash about 1.1× profit.\n\nHealth checks (FY2025 vs FY2024): Piotroski 6/9 (amber: debt, liquidity and asset turnover weaker after the cash dividend), Altman Z″ 11.2 (safe), Beneish −2.72 (no sign).\n\n**Buy plan for 500 shares**\n\n| Shares | Pay at most |\n|---|---|\n| 200 | Rs 18.61 |\n| 150 | Rs 17.51 |\n| 150 | Rs 16.42 |\n\nAverage Rs 17.62, about Rs 8,812 in total, against Rs 57,500 at Rs 115. This is not realistic on today's trading: April–September 2026 traded at Rs 115.25–159.75, the close on 18 December was Rs 115, and the 2025 low was Rs 50.\n\n**Management and ownership**\n\nManagement promises stable, order-driven production, better grades, graphene R&D collaborations and a strong cash position. Nothing has been missed so far in 2026: revenue is up 27%, operating cash up 45%, and cash has nearly doubled since December. The new owner of the parent (Mill Rock Capital / Asbury) is the main unknown. It could change the 5% technical service fee, the pricing of the 21.7% of sales made to the group, or lead to an offer for minorities.\n\n**What would change the view**\n\nHigher: Rs 5+ EPS sustained with 25%+ ROE; a regular dividend of most of the profit; named, profitable growth (new veins, value-added grades, graphene revenue); an offer for minority shares.\nLower: graphite prices or the rupee turning as in 2023–2024; less favourable terms with the new parent group; mine or royalty problems; cash piling up unused.\n\nFigures: Annual Report 2025 (audited) and the unaudited interims to March, June and September 2026. Price: CSE close Rs 115.00, 18 December 2026."
+}
