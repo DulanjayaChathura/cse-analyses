@@ -341,15 +341,19 @@
       const reports = (research.reportsRead || []).map((r) => `<li>${App.esc(r.title || r.file)}${r.audited === false ? " (unaudited)" : ""}, read ${App.date(r.readOn)}</li>`).join("");
       return `<h2>What changed</h2>
         <p class="section-lead">Each update builds on the saved research record, reading only new reports.</p>
-        ${log.length >= 2 ? `<div class="chart"><h3>Fair value over time</h3><div id="timeline"></div>
-          <div class="legend"><span><i style="background:var(--accent)"></i>Share price at the update</span><span><i style="background:var(--ink)"></i>Fair value</span><span><i style="background:var(--good)"></i>Buy price</span><span><i style="background:color-mix(in srgb,var(--bad) 25%,transparent)"></i>Price above fair value</span></div></div>`
-          : `<p class="section-lead">A fair-value history chart appears after the next update.</p>`}
+        <div class="chart"><h3 id="flow-title">Where the money went</h3><div id="flow"></div>
+          <div class="legend"><span><i style="background:var(--ink)"></i>Revenue</span><span><i style="background:#0F9E78"></i>Profit at each step</span><span><i style="background:var(--flow-cost)"></i>Costs and tax</span><span><i style="background:#97C459"></i>Other income</span><span>* worked out by subtraction; hover for each figure's report and page</span></div></div>
         ${(research.openQuestions || []).length ? `<details class="more"><summary>To check in the next report (${research.openQuestions.length})</summary><ul>${research.openQuestions.map((q) => `<li>${App.esc(q)}</li>`).join("")}</ul></details>` : ""}
         <details class="more"><summary>Saved figures by period</summary>${figTable}</details>
         ${inputs ? `<details class="more"><summary>Valuation inputs and reasons</summary><div class="table-wrap"><table><thead><tr><th>Input</th><th>Value</th><th>Reason</th><th>Since</th></tr></thead><tbody>${inputs}</tbody></table></div></details>` : ""}
         ${reports ? `<details class="more"><summary>Reports read</summary><ul>${reports}</ul></details>` : ""}`;
     }, after: () => {
-      const el = document.getElementById("timeline"); if (el) Charts.timeline(el, research.changeLog || []);
+      const fl = document.getElementById("flow");
+      if (fl && window.IncomeFlow) {
+        const f = IncomeFlow.draw(fl, research);
+        const t = document.getElementById("flow-title");
+        if (f && t) t.textContent = `Where the money went, ${f.period} (${f.unit})`;
+      }
       const box = document.getElementById("figgrid");
       if (box && figGrid) figGridMount(box, figGrid);
     } },
