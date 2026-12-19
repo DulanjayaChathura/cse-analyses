@@ -1797,3 +1797,9 @@ img.logo.sm.wide { max-width: 84px; } img.logo.xs.wide { max-width: 64px; }
 .pf-noan-tag { background: rgba(127,127,127,.14); font-weight: 600; }
 .pf-noan code { font-size: 0.78em; }
 .pf-asbought { font-style: normal; font-size: 0.78rem; padding: 0.05rem 0.4rem; border-radius: 6px; background: rgba(214,137,16,.15); color: #a86a00; }
+
+/* Company page: "Where the money went" (assets/js/flow.js) */
+:root { --flow-cost: #B3B3B3; }
+[data-theme="dark"] { --flow-cost: #6b6b6b; }
+.flow-band:hover { opacity: 0.75; }
+.flow-tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 6px 10px; font-size: 13px; color: var(--ink-soft); white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.08); z-index: 2; }
