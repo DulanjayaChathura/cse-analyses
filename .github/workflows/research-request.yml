@@ -88,7 +88,7 @@ jobs:
                 -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
                 -H "anthropic-version: 2023-06-01" \
                 -H "Content-Type: application/json" \
-                -d "{\"text\": \"Research request ${{ steps.check.outputs.request }}\"}")
+                -d "{\"text\": \"Research requests: ${{ steps.check.outputs.request }}. Run: python scripts/research_request.py list --ids ${{ steps.check.outputs.request }}\"}")
               if [ "$code" = "200" ]; then echo "Claude started."; exit 0; fi
               echo "Start attempt answered HTTP $code."
               case "$code" in 429|5*|000) ;; *) break ;; esac

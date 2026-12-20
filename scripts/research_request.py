@@ -31,6 +31,12 @@ every queued request (see CLAUDE.md), so a multi-code command costs one run, not
         (done and failed also remove that company's downloaded PDFs; see remove_reports)
   python scripts/research_request.py cleanup         remove every downloaded PDF no queued request needs
   python scripts/research_request.py failed <id> "<reason>"
+  python scripts/research_request.py list [--ids <id> ...]
+        the requests this Claude run was started for (or, without --ids, the pending ones started
+        in the last STALE_HOURS): a run that failed is never picked up by a later one
+  python scripts/research_request.py stale
+        requests started more than STALE_HOURS ago and still pending: the Claude run didn't
+        finish (usually the usage limit), so mark them failed and tell the channel; one try only
   python scripts/research_request.py merge-queue <theirs.json> <ours.json>
         the queue as saved on main (theirs: a research run may have finished requests since) plus
         this run's new requests (ours), written to research/requests.json; for a save that clashed
@@ -286,9 +292,11 @@ def handle_code(verb, code, annuals, redo_full, note, text, message_id):
 
     reqs = load_requests()
     dup = open_request(reqs, ticker)
-    if dup and dup["status"] == "pending" and now() - datetime.datetime.fromisoformat(dup["requestedAt"]) > datetime.timedelta(minutes=RETRY_AFTER_MINUTES):
-        # Saved earlier, but Claude never picked it up (e.g. the start failed): start it again.
-        say(f"⏳ {label} was already queued but hasn't started yet, so I'm starting it again.", message_id)
+    if dup and dup["status"] == "pending" and now() - started_at(dup) > datetime.timedelta(minutes=RETRY_AFTER_MINUTES):
+        # Saved earlier, but Claude never finished it: the owner asked again, so it gets one more try.
+        dup["startedAt"] = now().isoformat()
+        write_json(REQUESTS, reqs)
+        say(f"⏳ {label} was already queued but hasn't finished, so I'm starting it again.", message_id)
         return True, dup["id"]
     if dup:
         say(f"⏳ {label} is already queued ({dup['mode']}, requested {dup['requestedAt'][11:16]} UTC). Nothing new was started.", message_id)
@@ -320,7 +328,7 @@ def handle_code(verb, code, annuals, redo_full, note, text, message_id):
         "id": f"{now().strftime('%Y%m%d%H%M%S')}-{ticker.split('.')[0]}",
         "ticker": ticker, "name": name, "mode": mode, "command": text.strip(), "note": note,
         "files": files, "problems": problems, "messageId": message_id,
-        "requestedAt": now().isoformat(), "status": "pending",
+        "requestedAt": now().isoformat(), "startedAt": now().isoformat(), "status": "pending",
     }
     reqs["requests"].append(req)
     write_json(REQUESTS, reqs)
@@ -366,19 +374,43 @@ def check(text, message_id=None):
     if not as_is and (verb == "update" or (verb == "redo" and not redo_full)):
         codes = hold_old(verb, codes, note, message_id)
 
-    started_any, first_id = False, None
+    mark_stale()   # earlier requests whose Claude run never finished: failed, not tried again
+    ids = []
     for code in codes:
         started, req_id = handle_code(verb, code, annuals, redo_full, note, text, message_id)
-        started_any = started_any or started
-        first_id = first_id or req_id
+        if started and req_id:
+            ids.append(req_id)
 
-    output(start="true", request=first_id) if started_any else output(start="false")
+    # The Claude run is told exactly these ids, and works on them only.
+    output(start="true", request=" ".join(ids)) if ids else output(start="false")
     return 0
 
 
-def list_pending():
+STALE_HOURS = 6   # a research run takes under an hour; one still pending after this didn't finish
+
+
+def started_at(r):
+    return datetime.datetime.fromisoformat(r.get("startedAt") or r["requestedAt"])
+
+
+def mark_stale():
+    """Pending requests whose Claude run started more than STALE_HOURS ago and never finished (it
+    failed, usually on the usage limit): failed, and the owner is told how to retry. One try only."""
+    reqs, gone = load_requests(), []
+    for r in reqs["requests"]:
+        if r["status"] in ("pending", "in-progress") and now() - started_at(r) > datetime.timedelta(hours=STALE_HOURS):
+            gone.append(r)
+    for r in gone:
+        what = {"update": "update", "add": "first analysis", "redo": "redo", "redo-full": "full redo"}.get(r["mode"], r["mode"])
+        finish(r["id"], "failed", f"The {what} didn't finish (the Claude run stopped, usually because the usage "
+               f"limit was reached), so it won't be tried again. Send {r.get('command') or '/' + r['mode']} to try again.")
+    return [r["id"] for r in gone]
+
+
+def list_pending(ids=None):
     reqs = load_requests()
-    pending = [r for r in reqs["requests"] if r["status"] in ("pending", "in-progress")]
+    pending = [r for r in reqs["requests"] if r["status"] in ("pending", "in-progress")
+               and (r["id"] in ids if ids else now() - started_at(r) <= datetime.timedelta(hours=STALE_HOURS))]
     if not pending:
         print("No pending research requests.")
     for r in pending:
@@ -476,6 +508,11 @@ def main():
         return 1
     if args[0] == "check":
         return check(args[1], args[2] if len(args) > 2 and args[2] else None)
+    if args[0] == "stale":
+        print(f"Marked {len(mark_stale())} unfinished request(s) as failed.")
+        return 0
+    if args[0] == "list" and "--ids" in args:
+        return list_pending(args[args.index("--ids") + 1:])
     if args[0] == "list":
         return list_pending()
     if args[0] == "cleanup":
