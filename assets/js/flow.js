@@ -188,6 +188,14 @@
   }
 
   // inwestout's colours: revenue, extra inflows, a loss, profit at each step, costs
+  /* What the pointer is on: a band or a bar, or a label, which stands for its bar (labels sit on top of
+     the bands, and for a thin bar the label is all there is to point at). Null for empty space. */
+  function hoverTarget(el, barFor) {
+    const t = el && el.closest ? el.closest(".flow-band, .flow-node, .flow-label") : null;
+    if (!t) return null;
+    return t.classList.contains("flow-label") ? barFor(t.dataset.id) || null : t;
+  }
+
   const COLOR = { start: "var(--flow-rev, #131722)", in: "#ffd699", loss: "#f23645", mid: "#089981", pool: "#089981", end: "#089981", cost: "var(--flow-cost, #b2b5be)" };
 
   function draw(el, research) {
@@ -238,10 +246,13 @@
       if (t.dataset.id) wrap.querySelectorAll(".flow-band.on").forEach((b) => { on.add(b.dataset.from); on.add(b.dataset.to); });
       wrap.querySelectorAll(".flow-node, .flow-label").forEach((x) => x.classList.toggle("on", on.has(x.dataset.id)));
     };
-    const clear = () => { wrap.classList.remove("flow-hl"); tip.hidden = true; };
+    // Clearing waits 0.1 s (inwestout's hideDelay), so crossing the gap between two bands doesn't flicker.
+    let timer = null;
+    const clear = () => { clearTimeout(timer); timer = null; wrap.classList.remove("flow-hl"); tip.hidden = true; };
     const show = (e) => {
-      const t = e.target.closest(".flow-band, .flow-node");
-      if (!t) { clear(); return; }
+      const t = hoverTarget(e.target, (id) => wrap.querySelector(`.flow-node[data-id="${id}"]`));
+      if (!t) { if (!timer) timer = setTimeout(clear, 100); return; }
+      clearTimeout(timer); timer = null;
       focus(t);
       tip.innerHTML = `${esc(t.dataset.tip)}${t.dataset.sub ? `<small>${esc(t.dataset.sub)}</small>` : ""}`;
       tip.style.borderColor = t.dataset.color || "";
@@ -256,5 +267,5 @@
     return flow;
   }
 
-  root.IncomeFlow = { pick, build, layout, band, fmt, amount, money, notes, draw };
+  root.IncomeFlow = { pick, build, layout, band, fmt, amount, money, notes, hoverTarget, draw };
 })(typeof window !== "undefined" ? window : globalThis);
