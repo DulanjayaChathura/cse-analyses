@@ -342,7 +342,7 @@
       return `<h2>What changed</h2>
         <p class="section-lead">Each update builds on the saved research record, reading only new reports.</p>
         <div class="chart"><h3 id="flow-title">Where the money went</h3><div id="flow"></div>
-          <div class="legend"><span><i style="background:var(--ink)"></i>Revenue</span><span><i style="background:#0F9E78"></i>Profit at each step</span><span><i style="background:var(--flow-cost)"></i>Costs and tax</span><span><i style="background:#97C459"></i>Other income</span><span>* worked out by subtraction; hover for each figure's report and page</span></div></div>
+          <p class="section-lead" style="margin-top:.4rem;font-size:.8rem">* worked out from the printed lines. Hover or tap any bar or band for its figure and report page.</p></div>
         ${(research.openQuestions || []).length ? `<details class="more"><summary>To check in the next report (${research.openQuestions.length})</summary><ul>${research.openQuestions.map((q) => `<li>${App.esc(q)}</li>`).join("")}</ul></details>` : ""}
         <details class="more"><summary>Saved figures by period</summary>${figTable}</details>
         ${inputs ? `<details class="more"><summary>Valuation inputs and reasons</summary><div class="table-wrap"><table><thead><tr><th>Input</th><th>Value</th><th>Reason</th><th>Since</th></tr></thead><tbody>${inputs}</tbody></table></div></details>` : ""}
@@ -352,7 +352,7 @@
       if (fl && window.IncomeFlow) {
         const f = IncomeFlow.draw(fl, research);
         const t = document.getElementById("flow-title");
-        if (f && t) t.textContent = `Where the money went, ${f.period} (${f.unit})`;
+        if (f && t) t.textContent = `Where the money went, ${f.period}, ${f.unit}`;
       }
       const box = document.getElementById("figgrid");
       if (box && figGrid) figGridMount(box, figGrid);
