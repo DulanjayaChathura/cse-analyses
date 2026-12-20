@@ -1,15 +1,22 @@
-/* "Where the money went": a company's latest annual income statement as a Sankey flow, from revenue
-   through each profit step to net profit, with every cost leaving to a column on the right.
-   Built from the research record's printed lines only (docs/research-format.md); a band between two
-   printed lines is worked out by subtraction and marked so. Drawn without any library, like charts.js.
-   The arithmetic (pick, build, layout) is plain functions, tested in tests/flow.test.mjs. */
+/* "Where the money went": a company's latest annual income statement as a Sankey flow, laid out like
+   inwestout.com's hotel charts (research/sri-lanka-hotels, section 8):
+     left column   revenue and everything else that adds to profit (finance income, other gains, a loss
+                   for the year, a tax credit), biggest first;
+     middle        EBITDA, then the pre-tax pool (EBITDA plus the other inflows), floating between the columns;
+     right column  operating costs, depreciation and amortisation, finance costs, tax, other items and
+                   profit after tax, biggest first.
+   Built from the research record's printed lines only (docs/research-format.md). EBITDA follows
+   scripts/derived.py: operating profit + depreciation and amortisation (else + depreciation), or the
+   printed "profit before depreciation" line. Anything worked out by subtraction is marked so.
+   Drawn without any library, like charts.js. The arithmetic (pick, build, layout, notes) is plain
+   functions, tested in tests/flow.test.mjs. */
 (function (root) {
   "use strict";
   const TO_RS = { "Rs bn": 1e9, "Rs mn": 1e6, "Rs '000": 1e3, "Rs": 1 };
 
-  // The printed lines a flow can use, in statement order.
-  const LINES = ["revenue", "costOfSales", "grossProfit", "otherIncome", "distributionCosts", "administrativeCosts",
-    "operatingProfit", "financeIncome", "financeCosts", "profitBeforeTax", "incomeTax", "netProfit"];
+  // The printed lines a flow can use.
+  const LINES = ["revenue", "operatingProfit", "profitBeforeDepreciation", "depreciationAmortisation", "depreciation",
+    "financeIncome", "financeCosts", "profitBeforeTax", "incomeTax", "netProfit"];
   const NEEDED = ["revenue", "profitBeforeTax", "incomeTax", "netProfit"];
 
   const val = (f) => (f && typeof f === "object" && Number.isFinite(f.value) ? f : null);
@@ -28,10 +35,9 @@
       for (const k of LINES) {
         const x = val(f[k]);
         if (!x) continue;
-        if (x.unit === unit || !(x.unit in TO_RS) || !(unit in TO_RS)) {
-          if (x.unit !== unit) continue;
-          lines[k] = x.value;
-        } else lines[k] = (x.value * TO_RS[x.unit]) / TO_RS[unit];
+        if (x.unit === unit) lines[k] = x.value;
+        else if (x.unit in TO_RS && unit in TO_RS) lines[k] = (x.value * TO_RS[x.unit]) / TO_RS[unit];
+        else continue;
         sources[k] = x.source || "";
       }
       if (!NEEDED.every((k) => k in lines)) continue;
@@ -40,92 +46,109 @@
     return null;
   }
 
-  /* Nodes and links. Profit steps form the middle (revenue → gross profit → operating profit → profit
-     before tax → net profit, skipping any step not printed). Each step's printed costs leave to the right,
-     printed income joins from below, and what's left over between two printed steps becomes one
-     "worked out" band: a cost if positive, an income if negative. */
+  /* Nodes and links. Node kinds: start (revenue), in (other inflows: income, gains, a tax credit),
+     loss (a loss for the year), mid (EBITDA or operating profit), pool, cost, end (profit after tax).
+     Returns null when the figures can't be drawn this way (no revenue, or nothing left after costs). */
   function build(flow) {
-    const L = flow.lines, nodes = [], links = [];
-    const add = (id, name, value, kind, src, worked) => { nodes.push({ id, name, value, kind, source: src || "", worked: !!worked }); return id; };
-    const link = (from, to, value, worked) => { if (value > 0) links.push({ from, to, value, worked: !!worked }); };
-    const steps = [
-      ["revenue", "Revenue"], ["grossProfit", "Gross profit"], ["operatingProfit", "Operating profit"],
-      ["profitBeforeTax", "Profit before tax"], ["netProfit", "Net profit"],
-    ].filter(([k]) => k in L && (k === "revenue" || L[k] > 0));
-    add("revenue", "Revenue", L.revenue, "start", flow.sources.revenue);
-    const out = { grossProfit: [["costOfSales", "Cost of sales"]], operatingProfit: [["distributionCosts", "Distribution costs"], ["administrativeCosts", "Administrative costs"]],
-      profitBeforeTax: [["financeCosts", "Finance costs"]], netProfit: [["incomeTax", "Income tax"]] };
-    const inc = { operatingProfit: [["otherIncome", "Other income"]], profitBeforeTax: [["financeIncome", "Finance income"]] };
-    // Each step's own lines; a step that isn't printed hands its lines on to the next one printed.
-    const ORDER = ["grossProfit", "operatingProfit", "profitBeforeTax", "netProfit"];
-    for (let i = 1; i < steps.length; i++) {
-      const [from] = steps[i - 1], [to, toName] = steps[i];
-      const keys = ORDER.slice(from === "revenue" ? 0 : ORDER.indexOf(from) + 1, ORDER.indexOf(to) + 1);
-      let left = L[from];
-      const end = L[to];
-      for (const k of keys) {
-        for (const [line, name] of out[k]) if (L[line] > 0) {
-          add(line, name, L[line], "cost", flow.sources[line]); link(from, line, L[line]); left -= L[line];
-        }
-        for (const [line, name] of inc[k] || []) if (L[line] > 0) {
-          add(line, name, L[line], "income", flow.sources[line]); link(line, to, L[line]); left += L[line];
-        }
+    const L = flow.lines, S = flow.sources, rev = L.revenue;
+    if (!(rev > 0)) return null;
+    const noise = 0.0005 * rev;   // a difference under 0.05% of revenue is rounding, not a line of its own
+    const nodes = [], links = [];
+    const add = (id, name, value, kind, src, how) => { nodes.push({ id, name, value, kind, source: src || "", worked: !!how, how: how || "" }); };
+    const link = (from, to, value) => { if (value > 0) links.push({ from, to, value }); };
+    const da = "depreciationAmortisation" in L ? "depreciationAmortisation" : "depreciation" in L ? "depreciation" : null;
+
+    // The middle step: EBITDA when it can be worked out, else operating profit, else none (a bank).
+    let mid = null;
+    if (!("operatingProfit" in L) && "profitBeforeDepreciation" in L)
+      mid = { id: "ebitda", name: "EBITDA", value: L.profitBeforeDepreciation, src: S.profitBeforeDepreciation, how: "" };
+    else if ("operatingProfit" in L && da)
+      mid = { id: "ebitda", name: "EBITDA", value: L.operatingProfit + L[da], src: "", how: "operating profit + depreciation and amortisation" };
+    else if ("operatingProfit" in L)
+      mid = { id: "operatingProfit", name: "Operating profit", value: L.operatingProfit, src: S.operatingProfit, how: "" };
+    // Without a middle step, revenue feeds the pool with profit before tax and finance costs, net of finance income.
+    const first = mid ? mid.value : L.profitBeforeTax + (L.financeCosts || 0) - (L.financeIncome || 0);
+    if (!(first > 0)) return null;
+    const target = mid ? mid.id : "pool";
+
+    add("revenue", "Revenue", rev, "start", S.revenue);
+    if (first > rev + noise) {   // more than revenue reaches the next step: other operating income makes up the rest
+      add("otherIncome", "Other income (net)", first - rev, "in", "", "worked out by subtraction");
+      link("otherIncome", target, first - rev);
+      link("revenue", target, rev);
+    } else {
+      if (rev - first > noise) {
+        add("costs", mid ? "Operating costs" : "Costs and other items", rev - first, "cost", "",
+          `revenue − ${mid ? mid.name : "profit before tax and finance costs"}, worked out by subtraction`);
+        link("revenue", "costs", rev - first);
       }
-      // A difference under 0.05% of revenue is rounding in the printed figures, not a line of its own.
-      const gap = left - end, tag = to, noise = 0.0005 * L.revenue;
-      if (gap > noise) {
-        const name = to === "grossProfit" ? "Cost of sales" : to === "operatingProfit" ? (from === "revenue" ? "Operating costs (net)" : "Other costs (net)")
-          : to === "profitBeforeTax" ? (from === "revenue" ? "Costs and other items (net)" : "Finance and other (net)") : "Other (net)";
-        add("gap-" + tag, name, gap, "cost", "", true); link(from, "gap-" + tag, gap, true);
-      } else if (gap < -noise) {
-        add("gain-" + tag, to === "operatingProfit" ? "Other income (net)" : "Other gains (net)", -gap, "income", "", true);
-        link("gain-" + tag, to, -gap, true);
-      }
-      add(to, toName, end, to === "netProfit" ? "end" : "step", flow.sources[to]);
-      const fromIncome = links.filter((l) => l.to === to).reduce((s, l) => s + l.value, 0);
-      if (end - fromIncome < 0) return null;   // figures that don't fit together: draw nothing
-      link(from, to, end - fromIncome);
+      link("revenue", target, Math.min(first, rev));
     }
-    return { nodes, links };
+    if (mid) { add(mid.id, mid.name, mid.value, "mid", mid.src, mid.how); link(mid.id, "pool", mid.value); }
+
+    // Into the pool besides the middle step; out of it, everything below EBITDA.
+    if (L.financeIncome > 0) { add("financeIncome", "Finance income", L.financeIncome, "in", S.financeIncome); link("financeIncome", "pool", L.financeIncome); }
+    if (L.netProfit < 0) { add("loss", "Loss for the year", -L.netProfit, "loss", S.netProfit); link("loss", "pool", -L.netProfit); }
+    if (L.incomeTax < 0) { add("taxCredit", "Tax credit", -L.incomeTax, "in", S.incomeTax); link("taxCredit", "pool", -L.incomeTax); }
+    const outs = [];
+    if (mid && mid.id === "ebitda" && L[da] > 0) outs.push(["da", "Depreciation & amort.", L[da], "cost", S[da]]);
+    if (L.financeCosts > 0) outs.push(["financeCosts", "Finance costs", L.financeCosts, "cost", S.financeCosts]);
+    if (L.incomeTax > 0) outs.push(["incomeTax", "Tax", L.incomeTax, "cost", S.incomeTax]);
+    if (L.netProfit > 0) outs.push(["netProfit", "Profit after tax", L.netProfit, "end", S.netProfit]);
+    const inSum = links.filter((l) => l.to === "pool").reduce((s, l) => s + l.value, 0);
+    const outSum = outs.reduce((s, o) => s + o[2], 0);
+    // What's left over is the statement's other lines together (share of associates, fair value gains,
+    // impairments): an outflow if the pool has more than it pays out, an inflow if less.
+    const gap = inSum - outSum;
+    if (gap > noise) outs.push(["otherOut", "Other items (net)", gap, "cost", "", "worked out by subtraction"]);
+    else if (gap < -noise) { add("otherIn", "Other items (net)", -gap, "in", "", "worked out by subtraction"); link("otherIn", "pool", -gap); }
+    add("pool", "Pre-tax pool", Math.max(inSum + Math.max(0, -gap), outSum), "pool", "",
+      "what's available before depreciation, interest and tax");
+    for (const [id, name, v, kind, src, how] of outs) { add(id, name, v, kind, src, how); link("pool", id, v); }
+    return { nodes, links, mid: mid ? mid.id : null };
   }
 
-  /* Positions: revenue on the left; profit steps across the middle, bottom-aligned; every cost and net
-     profit stacked in the right-hand column; income joining from below. One unit of value = k pixels. */
+  /* Positions. Side columns are stacked biggest first; the middle step and the pool float between them,
+     each settling where its bands come from and go to. One unit of value = k pixels. */
   function layout(graph, W, H) {
     const byId = Object.fromEntries(graph.nodes.map((n) => [n.id, n]));
-    const steps = graph.nodes.filter((n) => n.kind === "start" || n.kind === "step");
-    const right = graph.nodes.filter((n) => n.kind === "cost" || n.kind === "end");
-    const incomes = graph.nodes.filter((n) => n.kind === "income");
-    const nw = 14, pad = 10, top = 4, labelW = Math.min(230, W * 0.32);
-    const inTotal = incomes.reduce((s, n) => s + n.value, 0), rev = byId.revenue.value;
-    const k = Math.min((H - top - pad * (right.length - 1) - 4) / (rev + inTotal), (H - top - 4 - (incomes.length ? pad * 2 + 6 : 0)) / (rev + inTotal));
-    const cols = steps.length;   // the right column comes after the last middle step
-    const x = (i) => (i / cols) * (W - labelW - nw);
-    const base = top + rev * k;   // bottom of the revenue bar: profit steps sit on it
-    steps.forEach((n, i) => { n.x0 = x(i); n.y0 = n.kind === "start" ? top : base - n.value * k; n.y1 = n.y0 + n.value * k; });
-    let y = top;
-    right.forEach((n) => { n.x0 = x(cols); n.y0 = y; n.y1 = y + n.value * k; y = n.y1 + pad; });
-    let iy = base + pad * 2;
-    incomes.forEach((n) => {
-      const to = graph.links.find((l) => l.from === n.id).to, col = steps.indexOf(byId[to]);
-      n.x0 = x(Math.max(0, col - 1)) + (col - 1 > 0 ? 0 : nw + 20); n.y0 = iy; n.y1 = iy + n.value * k; iy = n.y1 + pad;
-    });
-    graph.nodes.forEach((n) => { n.x1 = n.x0 + nw; n.y1 = Math.max(n.y1, n.y0 + 1.5); });
-    // Each node hands out its outgoing bands top-down (costs first, the next step last) and takes its
-    // incoming bands top-down (the previous step first, income after).
-    const outY = {}, inY = {};
-    graph.nodes.forEach((n) => { outY[n.id] = n.y0; inY[n.id] = n.y0; });
-    const order = (l) => (byId[l.to].kind === "step" || byId[l.to].kind === "end" ? 1 : 0);
-    [...graph.links].sort((a, b) => order(a) - order(b)).forEach((l) => {
-      const h = l.value * k;
-      l.sy0 = outY[l.from]; l.sy1 = l.sy0 + h; outY[l.from] = l.sy1;
-    });
-    const inOrder = (l) => (byId[l.from].kind === "income" ? 1 : 0);
-    [...graph.links].sort((a, b) => inOrder(a) - inOrder(b)).forEach((l) => {
-      const h = l.value * k;
-      l.ty0 = inY[l.to]; l.ty1 = l.ty0 + h; inY[l.to] = l.ty1;
-    });
-    return { ...graph, byId, k, height: Math.max(base, y - pad, iy - pad) + 4, labelW };
+    // inwestout's chart: 14 px bars, 12 px gaps, 170 px for the labels on the right (more for a long label)
+    const longest = Math.max(0, ...graph.nodes.filter((n) => n.kind === "cost" || n.kind === "end").map((n) => (n.label || n.name).length + 9));
+    const narrow = W < 560, cw = narrow ? 5.6 : 6.8;   // a phone: smaller labels (10 px instead of 12)
+    const nw = narrow ? 10 : 14, gap = narrow ? 8 : 12, top = 10, labelW = Math.min(Math.max(narrow ? 0 : 170, longest * cw + 10), W * (narrow ? 0.46 : 0.4));
+    const left = graph.nodes.filter((n) => ["start", "in", "loss"].includes(n.kind)).sort((a, b) => b.value - a.value);
+    const right = graph.nodes.filter((n) => n.kind === "cost" || n.kind === "end").sort((a, b) => b.value - a.value);
+    const total = (ns) => ns.reduce((s, n) => s + n.value, 0);
+    const k = Math.min((H - 2 * top - gap * (left.length - 1)) / total(left), (H - 2 * top - gap * (right.length - 1)) / total(right));
+    const span = W - labelW - nw, xs = graph.mid ? { mid: span / 3, pool: (2 * span) / 3 } : { pool: span / 2 };
+    const stack = (ns, x) => { let y = top; ns.forEach((n) => { n.x0 = x; n.y0 = y; n.y1 = y + Math.max(n.value * k, 1.5); y = n.y1 + gap; }); return y - gap; };
+    const height = Math.max(stack(left, 0), stack(right, span)) + top;
+    const movers = graph.nodes.filter((n) => n.kind === "mid" || n.kind === "pool");
+    movers.forEach((n) => { n.x0 = xs[n.kind]; const h = Math.max(n.value * k, 1.5); n.y0 = (height - h) / 2; n.y1 = n.y0 + h; });
+    graph.nodes.forEach((n) => { n.x1 = n.x0 + nw; });
+    const mid = (n) => (n.y0 + n.y1) / 2;
+    // Each bar hands out its bands in the order of where they go, and takes them in the order they come from.
+    const slots = () => {
+      const outY = {}, inY = {};
+      graph.nodes.forEach((n) => { outY[n.id] = n.y0; inY[n.id] = n.y0; });
+      [...graph.links].sort((a, b) => mid(byId[a.to]) - mid(byId[b.to])).forEach((l) => { l.sy0 = outY[l.from]; l.sy1 = l.sy0 + l.value * k; outY[l.from] = l.sy1; });
+      [...graph.links].sort((a, b) => mid(byId[a.from]) - mid(byId[b.from])).forEach((l) => { l.ty0 = inY[l.to]; l.ty1 = l.ty0 + l.value * k; inY[l.to] = l.ty1; });
+    };
+    // As ECharts' Sankey (which inwestout uses): each middle bar moves towards the value-weighted centre
+    // of the bars it's joined to, 32 rounds, so it floats mid-height with bands crossing the big cost band.
+    for (let i = 0; i < 32; i++) {
+      for (const n of movers) {
+        let w = 0, s = 0;
+        for (const l of graph.links) {
+          if (l.to === n.id) { w += l.value; s += l.value * mid(byId[l.from]); }
+          if (l.from === n.id) { w += l.value; s += l.value * mid(byId[l.to]); }
+        }
+        const h = n.y1 - n.y0, y = Math.min(Math.max(s / w - h / 2, top), height - top - h);
+        n.y0 = y; n.y1 = y + h;
+      }
+    }
+    slots();
+    return { ...graph, byId, k, height, labelW, narrow };
   }
 
   // A filled band between two vertical segments, with smooth curves.
@@ -138,6 +161,35 @@
     : unit === "Rs bn" ? v.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })
       : v.toLocaleString("en-US", { maximumFractionDigits: 1 }));
 
+  // An amount in the chart's unit, as the tooltips show it: "Rs 14,824 mn", "Rs 1.5 bn".
+  const amount = (v, unit) => (/^Rs (mn|bn)$/.test(unit) ? `Rs ${fmt(v, unit)} ${unit.slice(3)}` : `${fmt(v, unit)} ${unit}`);
+
+  // An amount in words: "Rs 4.9 bn", "Rs 602 mn".
+  function money(v, unit) {
+    if (!(unit in TO_RS)) return `${fmt(v, unit)} ${unit}`;
+    const rs = v * TO_RS[unit];
+    return Math.abs(rs) >= 1e9 ? `Rs ${(rs / 1e9).toFixed(1)} bn` : `Rs ${Math.round(rs / 1e6).toLocaleString("en-US")} mn`;
+  }
+
+  /* Two or three short sentences under the chart, from the figures alone. */
+  function notes(flow, graph) {
+    const L = flow.lines, u = flow.unit, pct = (x) => `${Math.round(x * 100)}%`, out = [];
+    const ebitda = graph.nodes.find((n) => n.id === "ebitda");
+    if (L.netProfit < 0) out.push(`The year ended in a loss of ${money(-L.netProfit, u)}, shown as an inflow: it's the gap the balance sheet had to fund.`);
+    else out.push(`${ebitda ? `EBITDA is ${pct(ebitda.value / L.revenue)} of revenue, and ` : ""}${pct(L.netProfit / L.revenue)} of revenue is left as profit after tax.`);
+    if (ebitda && L.financeCosts > 0) {
+      const r = L.financeCosts / ebitda.value;
+      out.push(`Finance costs of ${money(L.financeCosts, u)} ${r >= 1 ? `are ${r.toFixed(1)}× EBITDA` : `take ${pct(r)} of EBITDA`}.`);
+    }
+    if (L.incomeTax > 0 && L.profitBeforeTax > 0) out.push(`Tax takes ${pct(L.incomeTax / L.profitBeforeTax)} of profit before tax.`);
+    const other = graph.nodes.find((n) => n.id === "otherIn");
+    if (other && other.value > 0.2 * Math.max(L.profitBeforeTax, 0)) out.push(`Other items add ${money(other.value, u)}: profit isn't all from the business itself.`);
+    return out;
+  }
+
+  // inwestout's colours: revenue, extra inflows, a loss, profit at each step, costs
+  const COLOR = { start: "var(--flow-rev, #131722)", in: "#ffd699", loss: "#f23645", mid: "#089981", pool: "#089981", end: "#089981", cost: "var(--flow-cost, #b2b5be)" };
+
   function draw(el, research) {
     const flow = pick(research), graph = flow && build(flow);
     if (!graph) {
@@ -145,37 +197,64 @@
       return false;
     }
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    const W = Math.max(340, Math.round(el.clientWidth || 700)), H = Math.max(300, Math.min(460, W * 0.55));
-    const g = layout(graph, W, H), C = { start: "var(--ink)", step: "#0F9E78", end: "#0F9E78", cost: "var(--flow-cost, #B3B3B3)", income: "#97C459" };
-    const col = (n) => C[n.kind];
+    const W = Math.max(340, Math.round(el.clientWidth || 700)), H = Math.max(300, Math.min(440, W * 0.5));
+    const g = layout(graph, W, H), u = flow.unit, col = (n) => COLOR[n.kind];
+    const nv = (n) => `${n.name} ${fmt(n.value, u)}`;
     const grads = g.links.map((l, i) => `<linearGradient id="fg${i}" gradientUnits="userSpaceOnUse" x1="${g.byId[l.from].x1}" x2="${g.byId[l.to].x0}">
       <stop offset="0" stop-color="${col(g.byId[l.from])}"/><stop offset="1" stop-color="${col(g.byId[l.to])}"/></linearGradient>`).join("");
     const bands = g.links.map((l, i) => {
       const a = g.byId[l.from], b = g.byId[l.to];
-      const tip = `${a.name} → ${b.name}: ${flow.unit} ${fmt(l.value, flow.unit)}${l.worked ? " (worked out by subtraction)" : ""}`;
-      return `<path class="flow-band" d="${band(a.x1, l.sy0, l.sy1, b.x0, l.ty0, l.ty1)}" fill="url(#fg${i})" data-tip="${esc(tip)}"><title>${esc(tip)}</title></path>`;
+      return `<path class="flow-band" data-from="${a.id}" data-to="${b.id}" d="${band(a.x1, l.sy0, l.sy1, b.x0, l.ty0, l.ty1)}" fill="url(#fg${i})"
+        data-tip="${esc(`${nv(a)} → ${nv(b)}: ${amount(l.value, u)}`)}"><title>${esc(`${nv(a)} → ${nv(b)}`)}</title></path>`;
     }).join("");
-    const bars = g.nodes.map((n) => {
-      const tip = `${n.name}: ${flow.unit} ${fmt(n.value, flow.unit)} · ${n.worked ? "worked out by subtraction" : n.source || "printed"}`;
-      return `<rect x="${n.x0}" y="${n.y0}" width="${n.x1 - n.x0}" height="${n.y1 - n.y0}" fill="${col(n)}" data-tip="${esc(tip)}"><title>${esc(tip)}</title></rect>`;
-    }).join("");
-    const lx = (n) => (n.kind === "step" ? n.x0 : n.x1 + 6), ly = (n) => (n.kind === "step" ? n.y0 - 7 : (n.y0 + n.y1) / 2);
-    const labels = g.nodes.map((n) => `<text x="${lx(n)}" y="${ly(n)}" dy="${n.kind === "step" ? 0 : "0.35em"}" font-weight="${n.kind === "step" || n.kind === "end" ? 600 : 400}" font-size="12.5" fill="var(--ink)" stroke="var(--surface)" stroke-width="3" paint-order="stroke" stroke-linejoin="round">${esc(n.name)} ${fmt(n.value, flow.unit)}${n.worked ? "*" : ""}</text>`).join("");
-    el.innerHTML = `<div class="flow-wrap" style="position:relative">
-      <svg viewBox="0 0 ${W} ${g.height}" width="100%" role="img" aria-label="Where the money went: ${esc(flow.period)} revenue ${fmt(flow.lines.revenue, flow.unit)} to net profit ${fmt(flow.lines.netProfit, flow.unit)}, ${esc(flow.unit)}">
-      <defs>${grads}</defs><g opacity="0.45">${bands}</g>${bars}${labels}</svg><div class="flow-tip" hidden></div></div>`;
-    const wrap = el.querySelector(".flow-wrap"), tipEl = el.querySelector(".flow-tip");
-    wrap.addEventListener("mousemove", (e) => {
-      const t = e.target.closest("[data-tip]");
-      if (!t) { tipEl.hidden = true; return; }
+    const bars = g.nodes.map((n) => `<rect class="flow-node" data-id="${n.id}" x="${n.x0}" y="${n.y0}" width="${n.x1 - n.x0}" height="${n.y1 - n.y0}" fill="${col(n)}"
+      data-tip="${esc(nv(n))}" data-sub="${esc(n.worked ? n.how : n.source || "printed")}" data-color="${col(n)}"><title>${esc(nv(n))}</title></rect>`).join("");
+    // Labels sit to the right of their bar; in a column, a label too close to the one above moves down.
+    const ly = {};
+    for (const x of new Set(g.nodes.map((n) => n.x0))) {
+      let last = -Infinity;
+      g.nodes.filter((n) => n.x0 === x).sort((a, b) => a.y0 - b.y0).forEach((n) => { ly[n.id] = Math.max((n.y0 + n.y1) / 2, last + (g.narrow ? 11 : 13)); last = ly[n.id]; });
+    }
+    // On a phone the pool's label goes to the left of its bar, clear of the right-hand labels.
+    const left = (n) => g.narrow && n.kind === "pool";
+    const labels = g.nodes.map((n) => `<text class="flow-label" data-id="${n.id}" x="${left(n) ? n.x0 - 4 : n.x1 + 6}" y="${ly[n.id]}" dy="0.35em"
+      text-anchor="${left(n) ? "end" : "start"}" font-size="${g.narrow ? 10 : 12}" fill="var(--ink)"
+      stroke="var(--surface)" stroke-width="3" paint-order="stroke" stroke-linejoin="round">${esc(nv(n))}${n.worked ? "*" : ""}</text>`).join("");
+    const h = Math.max(g.height, ...Object.values(ly).map((y) => y + 10));
+    el.innerHTML = `<div class="flow-wrap">
+      <svg class="flow-svg flow-pre" viewBox="0 0 ${W} ${h}" width="100%" role="img" aria-label="Where the money went: ${esc(flow.period)} revenue ${fmt(flow.lines.revenue, u)} to profit after tax ${fmt(flow.lines.netProfit, u)}, ${esc(u)}">
+      <defs>${grads}</defs>${bands}${bars}${labels}</svg><div class="flow-tip" hidden></div></div>
+      <p class="flow-note">${notes(flow, graph).map(esc).join(" ")}</p>`;
+    const wrap = el.querySelector(".flow-wrap"), tip = el.querySelector(".flow-tip"), svg = wrap.querySelector("svg");
+    requestAnimationFrame(() => requestAnimationFrame(() => svg.classList.remove("flow-pre")));   // draws in from the left
+
+    // Hover (or tap): the band or bar and everything joined to it stay strong, the rest fades.
+    const focus = (t) => {
+      const on = new Set();
+      if (t.classList.contains("flow-band")) { on.add(t.dataset.from); on.add(t.dataset.to); }
+      else on.add(t.dataset.id);
+      wrap.classList.add("flow-hl");
+      wrap.querySelectorAll(".flow-band").forEach((b) => b.classList.toggle("on", b === t || (!!t.dataset.id && (b.dataset.from === t.dataset.id || b.dataset.to === t.dataset.id))));
+      if (t.dataset.id) wrap.querySelectorAll(".flow-band.on").forEach((b) => { on.add(b.dataset.from); on.add(b.dataset.to); });
+      wrap.querySelectorAll(".flow-node, .flow-label").forEach((x) => x.classList.toggle("on", on.has(x.dataset.id)));
+    };
+    const clear = () => { wrap.classList.remove("flow-hl"); tip.hidden = true; };
+    const show = (e) => {
+      const t = e.target.closest(".flow-band, .flow-node");
+      if (!t) { clear(); return; }
+      focus(t);
+      tip.innerHTML = `${esc(t.dataset.tip)}${t.dataset.sub ? `<small>${esc(t.dataset.sub)}</small>` : ""}`;
+      tip.style.borderColor = t.dataset.color || "";
+      tip.hidden = false;
       const r = wrap.getBoundingClientRect();
-      tipEl.textContent = t.dataset.tip; tipEl.hidden = false;
-      tipEl.style.left = Math.min(e.clientX - r.left + 12, r.width - tipEl.offsetWidth - 4) + "px";
-      tipEl.style.top = (e.clientY - r.top - 44) + "px";
-    });
-    wrap.addEventListener("mouseleave", () => { tipEl.hidden = true; });
+      tip.style.left = Math.max(4, Math.min(e.clientX - r.left + 12, r.width - tip.offsetWidth - 4)) + "px";
+      tip.style.top = Math.max(0, e.clientY - r.top - tip.offsetHeight - 12) + "px";
+    };
+    wrap.addEventListener("mousemove", show);
+    wrap.addEventListener("click", show);   // a tap on a phone does the same; a tap on empty space clears
+    wrap.addEventListener("mouseleave", clear);
     return flow;
   }
 
-  root.IncomeFlow = { pick, build, layout, band, fmt, draw };
+  root.IncomeFlow = { pick, build, layout, band, fmt, amount, money, notes, draw };
 })(typeof window !== "undefined" ? window : globalThis);

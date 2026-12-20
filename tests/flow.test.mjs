@@ -1,6 +1,8 @@
-// Tests for assets/js/flow.js: "Where the money went" on the company page. The figures are fixed
-// copies of printed lines from three research records (LLUB FY 2025, RCL FY 2026, DIAL FY 2025),
-// so the tests don't change when a record is updated.
+// Tests for assets/js/flow.js: "Where the money went" on the company page, laid out like inwestout.com's
+// hotel Sankeys (revenue → operating costs + EBITDA → pre-tax pool → D&A, finance costs, tax, profit).
+// The figures are fixed copies of printed lines from research records (LLUB FY 2025, RCL FY 2026,
+// VONE FY 2026, BRWN FY 2026, COMB FY 2025), so the tests don't change when a record is updated, plus
+// inwestout's own hotel figures to check the chart comes out like theirs.
 //
 // Run:  node --test tests/
 
@@ -11,58 +13,136 @@ import "../assets/js/flow.js";
 const F = globalThis.IncomeFlow;
 const fig = (value, unit = "Rs mn", source = "AR, p. 1") => ({ value, unit, source });
 const rec = (figures, extra = {}) => ({ periods: [{ period: "FY 2025", type: "annual", end: "2025-03-31", figures }], ...extra });
+const bn = (v) => fig(v, "Rs bn");
 
 const LLUB = rec({ revenue: fig(24387.781), grossProfit: fig(8542.222), otherIncome: fig(2.23), distributionCosts: fig(1460.847),
   administrativeCosts: fig(1462.149), operatingProfit: fig(5621.456), financeIncome: fig(237.438), financeCosts: fig(76.813),
   profitBeforeTax: fig(5782.081), incomeTax: fig(1734.988), netProfit: fig(4047.093) });
-const RCL = rec({ revenue: fig(68.096, "Rs bn"), grossProfit: fig(22.924, "Rs bn"), distributionCosts: fig(9.988, "Rs bn"),
-  administrativeCosts: fig(4.866, "Rs bn"), operatingProfit: fig(12.749, "Rs bn"), financeIncome: fig(0.195, "Rs bn"),
-  financeCosts: fig(2.643, "Rs bn"), profitBeforeTax: fig(10.302, "Rs bn"), incomeTax: fig(1.849, "Rs bn"), netProfit: fig(8.274, "Rs bn") });
-const DIAL = rec({ revenue: fig(179.641, "Rs bn"), grossProfit: fig(95.878, "Rs bn"), distributionCosts: fig(20.199, "Rs bn"),
-  administrativeCosts: fig(34.585, "Rs bn"), operatingProfit: fig(38.608, "Rs bn"), profitBeforeTax: fig(26.67, "Rs bn"),
-  incomeTax: fig(5.91, "Rs bn"), netProfit: fig(20.76, "Rs bn") });
+const RCL = rec({ revenue: bn(68.096), grossProfit: bn(22.924), distributionCosts: bn(9.988), administrativeCosts: bn(4.866),
+  operatingProfit: bn(12.749), financeIncome: bn(0.195), financeCosts: bn(2.643), profitBeforeTax: bn(10.302), incomeTax: bn(1.849),
+  netProfit: bn(8.274), depreciation: bn(2.513) });
+const VONE = rec({ revenue: bn(149.346), operatingProfit: bn(38.255), depreciation: bn(3.837), financeCosts: bn(2.919),
+  profitBeforeTax: bn(30.581), incomeTax: bn(9.531), netProfit: bn(13.165) });
+const BRWN = rec({ revenue: bn(154.386612), operatingProfit: bn(19.252282), depreciation: bn(8.92555), financeCosts: bn(46.18791),
+  profitBeforeTax: bn(-26.935628), incomeTax: bn(0.068706), netProfit: bn(-27.804709) });
+const BANK = rec({ revenue: bn(365.181), profitBeforeTax: bn(92.787), incomeTax: bn(31.85), netProfit: bn(60.938) });   // COMB FY 2025
 
 const near = (a, b, msg) => assert.ok(Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(b)), `${msg}: ${a} vs ${b}`);
+const node = (g, id) => g.nodes.find((n) => n.id === id);
 
-// Every middle step passes on what flows into it, give or take the rounding allowance (0.05% of revenue).
+// Revenue and the middle bars pass on all they take in, give or take the rounding allowance (0.05% of revenue).
 function balanced(g) {
-  const rev = g.nodes.find((n) => n.id === "revenue").value, ok = (a, b, msg) => assert.ok(Math.abs(a - b) <= 0.0005 * rev + 1e-9, `${msg}: ${a} vs ${b}`);
-  const near = ok;
+  const rev = node(g, "revenue").value, ok = (a, b, msg) => assert.ok(Math.abs(a - b) <= 0.0005 * rev + 1e-9, `${msg}: ${a} vs ${b}`);
   for (const n of g.nodes) {
     const inn = g.links.filter((l) => l.to === n.id).reduce((s, l) => s + l.value, 0);
     const out = g.links.filter((l) => l.from === n.id).reduce((s, l) => s + l.value, 0);
-    if (n.kind === "step") { near(inn, n.value, `${n.id} in`); near(out, n.value, `${n.id} out`); }
-    if (n.kind === "start" || n.kind === "income") near(out, n.value, `${n.id} out`);
-    if (n.kind === "cost" || n.kind === "end") near(inn, n.value, `${n.id} in`);
+    if (n.kind === "mid" || n.kind === "pool") { ok(inn, out, `${n.id} in = out`); ok(out, n.value, `${n.id} value`); }
+    if (["start", "in", "loss"].includes(n.kind)) ok(out, n.value, `${n.id} out`);
+    if (n.kind === "cost" || n.kind === "end") ok(inn, n.value, `${n.id} in`);
   }
 }
 
-test("a fully printed statement: every band printed except cost of sales", () => {
+test("EBITDA = operating profit + depreciation and amortisation (as scripts/derived.py), then the pool", () => {
+  const g = F.build(F.pick(VONE));
+  balanced(g);
+  assert.equal(g.mid, "ebitda");
+  near(node(g, "ebitda").value, 38.255 + 3.837, "EBITDA");
+  near(node(g, "costs").value, 149.346 - 38.255 - 3.837, "operating costs");
+  assert.equal(node(g, "ebitda").worked, true);
+  assert.equal(node(g, "costs").worked, true);
+  assert.deepEqual(g.links.filter((l) => l.from === "pool").map((l) => l.to), ["da", "financeCosts", "incomeTax", "netProfit", "otherOut"]);
+  near(node(g, "otherOut").value, 38.255 + 3.837 - 3.837 - 2.919 - 9.531 - 13.165, "other items (net) out");
+  near(node(g, "pool").value, 38.255 + 3.837, "pool");
+});
+
+test("a printed depreciationAmortisation wins over depreciation, and profit before depreciation is EBITDA", () => {
+  const g = F.build(F.pick(rec({ revenue: fig(100), operatingProfit: fig(20), depreciationAmortisation: fig(8), depreciation: fig(5),
+    profitBeforeTax: fig(28), incomeTax: fig(8), netProfit: fig(20) })));
+  near(node(g, "ebitda").value, 28, "EBITDA from depreciationAmortisation");
+  const j = F.build(F.pick(rec({ revenue: fig(100), profitBeforeDepreciation: fig(37), depreciationAmortisation: fig(7),
+    profitBeforeTax: fig(30), incomeTax: fig(9), netProfit: fig(21) })));   // Jetwing-style statement
+  assert.equal(node(j, "ebitda").worked, false);
+  near(node(j, "ebitda").value, 37, "printed EBITDA");
+  balanced(j);
+});
+
+test("a loss comes in from the left, red, and there's no profit after tax bar", () => {
+  const g = F.build(F.pick(BRWN));
+  balanced(g);
+  assert.equal(node(g, "loss").kind, "loss");
+  near(node(g, "loss").value, 27.804709, "loss");
+  assert.equal(node(g, "netProfit"), undefined);
+  near(node(g, "financeCosts").value, 46.18791, "finance costs");
+  const notes = F.notes(F.pick(BRWN), g);
+  assert.match(notes[0], /loss of Rs 27\.8 bn/);
+  assert.match(notes[1], /are 1\.6× EBITDA/);
+});
+
+// inwestout.com's own figures (research/sri-lanka-hotels, section 8, FY2025/26, Rs mn), entered as the printed
+// lines they come from (operating profit = their EBITDA − their D&A): the chart must come out the same.
+const TRANS_ASIA = rec({ revenue: fig(4912), operatingProfit: fig(782 - 309), depreciation: fig(309), financeIncome: fig(3),
+  financeCosts: fig(63), profitBeforeTax: fig(632), incomeTax: fig(140), netProfit: fig(492) });
+const AITKEN = rec({ revenue: fig(52349), operatingProfit: fig(14824 - 5533), depreciation: fig(5533), financeIncome: fig(522),
+  financeCosts: fig(3193), profitBeforeTax: fig(6576), incomeTax: fig(1547), netProfit: fig(5029) });
+const RENUKA = rec({ revenue: fig(599), operatingProfit: fig(559 - 31), depreciation: fig(31), financeIncome: fig(1345),
+  profitBeforeTax: fig(1873), incomeTax: fig(45), netProfit: fig(1828) });
+
+test("inwestout's own figures give inwestout's charts", () => {
+  const t = F.build(F.pick(TRANS_ASIA));   // more paid out than came in: other items come in from the left
+  balanced(t);
+  assert.equal(node(t, "otherIn").value, 219);
+  assert.equal(node(t, "otherIn").kind, "in");
+  assert.equal(node(t, "pool").value, 1004);
+  assert.equal(node(t, "costs").value, 4130);
+  const a = F.build(F.pick(AITKEN));       // more came in than paid out: other items go out on the right
+  balanced(a);
+  assert.equal(node(a, "otherOut").value, 44);
+  assert.equal(node(a, "pool").value, 15346);
+  assert.equal(node(a, "costs").value, 37525);
+  const r = F.build(F.pick(RENUKA));       // finance income bigger than revenue sits above it
+  balanced(r);
+  assert.equal(node(r, "pool").value, 1904);
+  assert.equal(r.nodes.some((n) => n.id === "otherIn" || n.id === "otherOut"), false);
+  const g = F.layout(r, 760, 400);
+  assert.ok(g.byId.financeIncome.y0 < g.byId.revenue.y0);
+});
+
+test("no depreciation recorded: operating profit is the middle bar, and depreciation stays inside costs", () => {
   const g = F.build(F.pick(LLUB));
   balanced(g);
-  assert.deepEqual(g.nodes.filter((n) => n.worked).map((n) => n.name), ["Cost of sales"]);
-  near(g.nodes.find((n) => n.name === "Cost of sales").value, 24387.781 - 8542.222, "cost of sales");
-  assert.deepEqual(g.nodes.filter((n) => n.kind === "income").map((n) => n.id), ["otherIncome", "financeIncome"]);
+  assert.equal(g.mid, "operatingProfit");
+  assert.equal(node(g, "da"), undefined);
+  assert.equal(node(g, "operatingProfit").worked, false);
 });
 
-test("a gap between printed steps becomes one worked-out band, cost or income", () => {
-  const r = F.build(F.pick(RCL));
-  balanced(r);
-  const gain = r.nodes.find((n) => n.name === "Other income (net)");   // GP − costs < operating profit
-  near(gain.value, 12.749 - (22.924 - 9.988 - 4.866), "other income");
-  assert.equal(gain.worked, true);
-  near(r.nodes.find((n) => n.id === "gap-netProfit").value, 10.302 - 1.849 - 8.274, "other after tax");
-  const d = F.build(F.pick(DIAL));
-  balanced(d);
-  near(d.nodes.find((n) => n.name === "Other costs (net)").value, 95.878 - 20.199 - 34.585 - 38.608, "other costs");
-  near(d.nodes.find((n) => n.name === "Finance and other (net)").value, 38.608 - 26.67, "finance and other");
-});
-
-test("missing middle steps hand their lines to the next printed step", () => {
-  const g = F.build(F.pick(rec({ revenue: fig(100), distributionCosts: fig(10), profitBeforeTax: fig(30), incomeTax: fig(8), netProfit: fig(22) })));
+test("a bank (no operating profit): revenue feeds the pool directly", () => {
+  const g = F.build(F.pick(BANK));
   balanced(g);
-  assert.deepEqual(g.nodes.filter((n) => n.kind === "step").map((n) => n.id), ["profitBeforeTax"]);
-  near(g.nodes.find((n) => n.name === "Costs and other items (net)").value, 60, "rest");   // a bank-like statement: no "finance" label
+  assert.equal(g.mid, null);
+  assert.equal(node(g, "costs").name, "Costs and other items");
+  near(node(g, "costs").value, 365.181 - 92.787, "costs");
+});
+
+test("more reaches EBITDA than revenue: other operating income makes up the rest", () => {
+  const g = F.build(F.pick(rec({ revenue: fig(100), operatingProfit: fig(110), depreciation: fig(10), profitBeforeTax: fig(120),
+    incomeTax: fig(30), netProfit: fig(90) })));
+  balanced(g);
+  near(node(g, "otherIncome").value, 20, "other income");
+  assert.equal(node(g, "costs"), undefined);
+});
+
+test("a tax credit is an inflow; rounding isn't drawn", () => {
+  const g = F.build(F.pick(rec({ revenue: fig(1000), operatingProfit: fig(300), depreciation: fig(50), profitBeforeTax: fig(300),
+    incomeTax: fig(-20), netProfit: fig(320.1) })));
+  balanced(g);
+  near(node(g, "taxCredit").value, 20, "tax credit");
+  assert.equal(g.nodes.some((n) => n.id === "otherIn" || n.id === "otherOut"), false);   // 0.1 < 0.05% of 1,000
+});
+
+test("figures that can't be drawn this way draw nothing", () => {
+  assert.equal(F.build(F.pick(rec({ revenue: fig(100), financeIncome: fig(500), profitBeforeTax: fig(30), incomeTax: fig(8), netProfit: fig(22) }))), null);
+  assert.equal(F.build(F.pick(rec({ revenue: fig(0), profitBeforeTax: fig(3), incomeTax: fig(1), netProfit: fig(2) }))), null);
+  assert.equal(F.build(F.pick(rec({ revenue: fig(10), operatingProfit: fig(-8), depreciation: fig(1), profitBeforeTax: fig(-9), incomeTax: fig(0), netProfit: fig(-9) }))), null);
 });
 
 test("pick: the newest annual year with the needed lines, in one unit", () => {
@@ -70,48 +150,55 @@ test("pick: the newest annual year with the needed lines, in one unit", () => {
     { period: "FY 2026", type: "annual", end: "2026-03-31", figures: { revenue: fig(1) } },                    // not enough lines
     { period: "Q2 2026", type: "quarterly", end: "2026-09-30", figures: LLUB.periods[0].figures },
     { period: "FY 2025", type: "annual", end: "2025-03-31", figures: { revenue: fig(2, "Rs bn"), profitBeforeTax: fig(500, "Rs mn"),
-      incomeTax: fig(100000, "Rs '000"), netProfit: fig(0.4, "Rs bn"), grossProfit: fig(9, "USD mn") } }] };
+      incomeTax: fig(100000, "Rs '000"), netProfit: fig(0.4, "Rs bn"), operatingProfit: fig(9, "USD mn") } }] };
   const p = F.pick(r);
   assert.equal(p.period, "FY 2025");
   assert.equal(p.unit, "Rs bn");
   near(p.lines.profitBeforeTax, 0.5, "mn to bn");
   near(p.lines.incomeTax, 0.1, "'000 to bn");
-  assert.equal("grossProfit" in p.lines, false);              // another currency is left out
+  assert.equal("operatingProfit" in p.lines, false);              // another currency is left out
   assert.equal(F.pick({ periods: [] }), null);
   assert.equal(F.pick(null), null);
   assert.equal(F.pick(rec({ revenue: fig(5, "Rs '000"), profitBeforeTax: fig(3, "Rs '000"), incomeTax: fig(1, "Rs '000"), netProfit: fig(2, "Rs '000") })).unit, "Rs mn");
 });
 
-test("a rounding difference isn't drawn as a band", () => {
-  const g = F.build(F.pick(rec({ revenue: fig(1000), profitBeforeTax: fig(300), incomeTax: fig(80), netProfit: fig(219.9) })));
-  assert.equal(g.nodes.some((n) => n.id === "gap-netProfit" || n.id === "gain-netProfit"), false);   // 0.1 < 0.05% of 1,000
-});
-
-test("figures that don't fit together draw nothing", () => {
-  assert.equal(F.build(F.pick(rec({ revenue: fig(100), financeIncome: fig(500), profitBeforeTax: fig(30), incomeTax: fig(8), netProfit: fig(22) }))), null);
-});
-
-test("layout: bars stay inside the drawing and bands match their bars", () => {
-  const g = F.layout(F.build(F.pick(LLUB)), 700, 400);
-  for (const n of g.nodes) {
-    assert.ok(n.x0 >= 0 && n.x1 <= 700 - g.labelW + 20, `${n.id} x`);
-    assert.ok(n.y0 >= 0 && n.y1 <= g.height, `${n.id} y`);
+test("layout: side columns biggest first, middle bars between them, bands match their bars", () => {
+  for (const R of [VONE, BRWN, RCL, BANK, TRANS_ASIA, AITKEN, RENUKA]) {
+    const g = F.layout(F.build(F.pick(R)), 760, 400);
+    for (const n of g.nodes) assert.ok(n.y0 >= 0 && n.y1 <= g.height + 1e-6 && n.x1 <= 760 - g.labelW, `${n.id} inside`);
+    for (const l of g.links) {
+      const a = g.byId[l.from], b = g.byId[l.to];
+      assert.ok(l.sy0 >= a.y0 - 1e-6 && l.sy1 <= a.y1 + 1e-6, `${l.from} → ${l.to} leaves its bar`);
+      assert.ok(l.ty0 >= b.y0 - 1e-6 && l.ty1 <= b.y1 + 1e-6, `${l.from} → ${l.to} reaches its bar`);
+    }
+    for (const kinds of [["start", "in", "loss"], ["cost", "end"]]) {
+      const col = g.nodes.filter((n) => kinds.includes(n.kind)).sort((a, b) => a.y0 - b.y0);
+      assert.equal(new Set(col.map((n) => n.x0)).size, 1, "one column");
+      col.slice(1).forEach((n, i) => assert.ok(col[i].value >= n.value, `${col[i].id} above ${n.id}`));
+    }
+    const x = (id) => g.byId[id].x0, left = x("revenue"), right = Math.max(...g.nodes.map((n) => n.x0));
+    assert.ok(left < x("pool") && x("pool") < right, "pool in the middle");
+    if (g.mid) assert.ok(left < x(g.mid) && x(g.mid) < x("pool"), "EBITDA before the pool");
   }
-  for (const l of g.links) {
-    const a = g.byId[l.from], b = g.byId[l.to];
-    assert.ok(l.sy0 >= a.y0 - 1e-6 && l.sy1 <= a.y1 + 1e-6, `${l.from} → ${l.to} leaves its bar`);
-    assert.ok(l.ty0 >= b.y0 - 1e-6 && l.ty1 <= b.y1 + 1e-6, `${l.from} → ${l.to} reaches its bar`);
-  }
-  const right = g.nodes.filter((n) => n.kind === "cost" || n.kind === "end");
-  assert.equal(new Set(right.map((n) => n.x0)).size, 1);        // one column on the right
-  assert.equal(right.at(-1).id, "netProfit");                    // net profit at the bottom of it
 });
 
-test("band, fmt and draw without figures", () => {
+test("band, fmt, amount, money, notes and draw without figures", () => {
   assert.equal(F.band(0, 0, 10, 100, 50, 60), "M0,0C50,0 50,50 100,50L100,60C50,60 50,10 0,10Z");
   assert.equal(F.fmt(24387.781, "Rs mn"), "24,388");
   assert.equal(F.fmt(179.641, "Rs bn"), "179.6");
   assert.equal(F.fmt(12.25, "USD mn"), "12.3");
+  assert.equal(F.amount(14824, "Rs mn"), "Rs 14,824 mn");
+  assert.equal(F.amount(1.547, "Rs bn"), "Rs 1.5 bn");
+  assert.equal(F.amount(3, "USD mn"), "3 USD mn");
+  assert.equal(F.money(4927, "Rs mn"), "Rs 4.9 bn");
+  assert.equal(F.money(0.602, "Rs bn"), "Rs 602 mn");
+  assert.equal(F.money(2, "USD mn"), "2 USD mn");
+  const v = F.pick(VONE), n = F.notes(v, F.build(v));
+  assert.equal(n[0], "EBITDA is 28% of revenue, and 9% of revenue is left as profit after tax.");
+  assert.equal(n[1], "Finance costs of Rs 2.9 bn take 7% of EBITDA.");
+  assert.equal(n[2], "Tax takes 31% of profit before tax.");
+  const t = F.pick(TRANS_ASIA);
+  assert.equal(F.notes(t, F.build(t)).at(-1), "Other items add Rs 219 mn: profit isn't all from the business itself.");
   const el = { innerHTML: "", clientWidth: 600 };
   assert.equal(F.draw(el, { periods: [] }), false);
   assert.match(el.innerHTML, /after the next update or redo/);
