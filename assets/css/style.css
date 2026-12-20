@@ -1805,7 +1805,7 @@ img.logo.sm.wide { max-width: 84px; } img.logo.xs.wide { max-width: 64px; }
 .flow-wrap { position: relative; }
 .flow-band { opacity: 0.35; transition: opacity 0.2s; cursor: pointer; }
 .flow-node, .flow-label { transition: opacity 0.2s; }
-.flow-node { cursor: pointer; }
+.flow-node, .flow-label { cursor: pointer; }
 .flow-wrap.flow-hl .flow-band { opacity: 0.04; }
 .flow-wrap.flow-hl .flow-band.on { opacity: 0.5; }
 .flow-wrap.flow-hl .flow-node:not(.on), .flow-wrap.flow-hl .flow-label:not(.on) { opacity: 0.12; }

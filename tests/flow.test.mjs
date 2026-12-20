@@ -203,3 +203,23 @@ test("band, fmt, amount, money, notes and draw without figures", () => {
   assert.equal(F.draw(el, { periods: [] }), false);
   assert.match(el.innerHTML, /after the next update or redo/);
 });
+
+// Stand-ins for SVG elements: a class list, data attributes and closest(), enough for hoverTarget.
+const elem = (cls, data = {}, parent = null) => ({
+  classList: { contains: (c) => cls.split(" ").includes(c) }, dataset: data,
+  closest(sel) { const want = sel.split(",").map((x) => x.trim().slice(1)); for (let e = this; e; e = e.parent) if (want.some((w) => e.classList.contains(w))) return e; return null; },
+  parent,
+});
+
+test("hover: a label stands for its bar, so pointing at 'Tax 9.5' highlights the tax bar", () => {
+  const svg = elem("flow-svg"), bars = { incomeTax: elem("flow-node", { id: "incomeTax" }, svg) };
+  const label = elem("flow-label", { id: "incomeTax" }, svg), tspan = elem("", {}, label);
+  assert.equal(F.hoverTarget(label, (id) => bars[id]), bars.incomeTax);   // before the fix: null, and everything cleared
+  assert.equal(F.hoverTarget(tspan, (id) => bars[id]), bars.incomeTax);   // something inside a label
+  const bandEl = elem("flow-band", { from: "pool", to: "incomeTax" }, svg);
+  assert.equal(F.hoverTarget(bandEl, () => null), bandEl);                // a band is itself
+  assert.equal(F.hoverTarget(bars.incomeTax, () => null), bars.incomeTax);
+  assert.equal(F.hoverTarget(svg, (id) => bars[id]), null);               // empty space
+  assert.equal(F.hoverTarget(elem("flow-label", { id: "gone" }), () => undefined), null);
+  assert.equal(F.hoverTarget(null, () => null), null);
+});
