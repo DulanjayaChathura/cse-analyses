@@ -31,13 +31,16 @@ on:
 permissions:
   contents: write   # save the messages into inbox/
 
-concurrency:
-  group: broker-collect
-  cancel-in-progress: false
-
+# One collection or gate at a time. The lock is on the jobs, not the whole run, so the
+# 5-minute wait below doesn't hold it: the owner's tap or "yes" in that time starts at once.
 jobs:
   collect:
     runs-on: ubuntu-latest
+    concurrency:
+      group: broker-collect
+      cancel-in-progress: false
+    outputs:
+      asked: ${{ steps.gate.outputs.asked }}   # 1 when the gate asked about files that failed to download
     steps:
       - uses: actions/checkout@v5
 
@@ -79,6 +82,7 @@ jobs:
           BROKER_ROUTINE_URL: ${{ secrets.BROKER_ROUTINE_URL }}
           BROKER_ROUTINE_TOKEN: ${{ secrets.BROKER_ROUTINE_TOKEN }}
           LISTENER_BOT_TOKEN: ${{ secrets.LISTENER_BOT_TOKEN }}   # posts the "Build summary without them" button
+          TELEGRAM_CHECK_CHAT_ID: ${{ secrets.TELEGRAM_CHECK_CHAT_ID }}   # private channel for the deleted-command check
           ACTION: ${{ inputs.action || 'summary' }}
           REPLY_TO: ${{ inputs.summary }}
         run: |
@@ -102,3 +106,46 @@ jobs:
           curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=${msg}" \
             --data-urlencode "disable_notification=true"
+
+  # The gate asked about files that failed to download. With no tap or "yes" in 5 minutes,
+  # build the summary without them. This wait holds no lock.
+  wait:
+    needs: collect
+    if: ${{ needs.collect.outputs.asked == '1' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 300
+
+  autostart:
+    needs: wait
+    runs-on: ubuntu-latest
+    concurrency:
+      group: broker-collect
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # the newest state: the owner's answer may have started it meanwhile
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Start the summary without what failed (silent if already started)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHECK_CHAT_ID: ${{ secrets.TELEGRAM_CHECK_CHAT_ID }}
+          BROKER_ROUTINE_URL: ${{ secrets.BROKER_ROUTINE_URL }}
+          BROKER_ROUTINE_TOKEN: ${{ secrets.BROKER_ROUTINE_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rc=0
+          python scripts/broker_gate.py --action auto || rc=$?
+          git add inbox
+          if ! git diff --cached --quiet; then
+            git commit -m "Broker summary gate [skip ci]"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
+          exit $rc
