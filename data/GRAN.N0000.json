@@ -1,0 +1,1013 @@
+{
+  "schemaVersion": 1,
+  "ticker": "GRAN.N0000",
+  "analysisDate": "2026-12-22",
+  "company": {
+    "name": "Ceylon Grain Elevators PLC",
+    "sector": "Food, Beverage & Tobacco (animal feed and poultry)",
+    "fiscalYearEnd": "12-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "GRAN.N0000",
+      "label": "Voting"
+    }
+  ],
+  "price": {
+    "value": 440.0,
+    "date": "2026-12-21",
+    "source": "CSE close, 21 Dec 2026 (generated/market.json)",
+    "note": "Previous close Rs 442.50. Traded Rs 382.00–504.50 in April–June 2026 and Rs 450.00–499.50 in July–September 2026 (interims, p. 9); Rs 175.75–443.00 in 2025, year-end Rs 400.00 (Annual Report 2025, pp. 23, 386)."
+  },
+  "valuation": {
+    "fairValue": 522.4,
+    "buyPrice": 444.04,
+    "strongBuyPrice": 391.8,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 275.39,
+    "note": "Fair value weights the bear/base/bull averages (Rs 310.29 / 508.63 / 875.00) of five code-computed methods: whole-group DCF plus net cash less the minority's share of Three Acre Farms at market value, P/E, justified P/B, residual income and the dividend model. NAV Rs 275.39 (30 Sep 2026) is shown, not averaged. The DCF counts the Rs 9.87bn net cash at face value; the other four credit it only with the interest it earns, which is why they are lower."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 15.3,
+      "base": 13.8,
+      "bull": 12.3
+    },
+    "wacc": {
+      "bear": 15.3,
+      "base": 13.8,
+      "bull": 12.3
+    },
+    "debtWeight": 0.0,
+    "shares": 60.0,
+    "netDebt": -9.871,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 2.739,
+        "nopat": 2.652,
+        "growth": 2,
+        "longRun": 4,
+        "roc": 20,
+        "maintenance": 0.359
+      },
+      "base": {
+        "start": 3.56,
+        "nopat": 3.468,
+        "growth": 5,
+        "longRun": 5,
+        "roc": 30,
+        "maintenance": 0.354
+      },
+      "bull": {
+        "start": 4.244,
+        "nopat": 4.08,
+        "growth": 7,
+        "longRun": 6,
+        "roc": 40,
+        "maintenance": 0.282
+      },
+      "addOn": {
+        "bear": -103.65,
+        "base": -103.65,
+        "bull": -103.65
+      },
+      "addOnNote": "Less the minority's 42.79% of Three Acre Farms PLC (10.075mn shares at the CSE close of Rs 630.50 on 21 Dec 2026 = Rs 6,352.3mn), plus the 33% associate Prima Management Services at book (Rs 133.5mn, 30 Sep 2026): −Rs 103.65 a share in every case.",
+      "basis": {
+        "nopat": "valuationInputs: After-tax operating profit (start)",
+        "growth": "valuationInputs: Growth",
+        "longRun": "valuationInputs: Long-term growth",
+        "roc": "valuationInputs: Return on new capital",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Minority interests and associate (SOTP add-on)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 48,
+        "roe": 15,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 56,
+        "roe": 19,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 64,
+        "roe": 23,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: EPS for 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pb": {
+      "book": 275.39,
+      "bear": {
+        "roe": 15,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 19,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 23,
+        "longRun": 6
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 10,
+      "book": 275.39,
+      "payout": 40,
+      "roeStart": 24.311,
+      "bear": {
+        "roe": 15,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 19,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 23,
+        "longRun": 6
+      },
+      "basis": {
+        "payout": "valuationInputs: Payout",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ddm": {
+      "years": 5,
+      "bear": {
+        "dividend": 15,
+        "eps": 48,
+        "growth": 2,
+        "roe": 15,
+        "longRun": 4
+      },
+      "base": {
+        "dividend": 20,
+        "eps": 56,
+        "growth": 4,
+        "roe": 19,
+        "longRun": 5
+      },
+      "bull": {
+        "dividend": 25,
+        "eps": 64,
+        "growth": 5,
+        "roe": 23,
+        "longRun": 6
+      },
+      "basis": {
+        "dividend": "valuationInputs: Dividend next year",
+        "growth": "valuationInputs: Dividend growth",
+        "eps": "valuationInputs: EPS for 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.bear.nopat": {
+        "calc": "(ttm.operatingProfit - annual.biologicalFairValueGain) * (1 - 0.30) * 0.65",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bear.start": {
+        "calc": "(ttm.operatingProfit - annual.biologicalFairValueGain) * (1 - 0.30) * 0.65 + ttm.depreciationAmortisation - maintenance.bear",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.base.nopat": {
+        "calc": "(ttm.operatingProfit - annual.biologicalFairValueGain) * (1 - 0.30) * 0.85",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.base.start": {
+        "calc": "(ttm.operatingProfit - annual.biologicalFairValueGain) * (1 - 0.30) * 0.85 + ttm.depreciationAmortisation - maintenance.base",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bull.nopat": {
+        "calc": "(ttm.operatingProfit - annual.biologicalFairValueGain) * (1 - 0.30)",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      },
+      "dcf.bull.start": {
+        "calc": "(ttm.operatingProfit - annual.biologicalFairValueGain) * (1 - 0.30) + ttm.depreciationAmortisation - maintenance.bull",
+        "basis": "valuationInputs: After-tax operating profit (start)"
+      }
+    }
+  },
+  "models": [
+    {
+      "id": "sotp",
+      "name": "Whole-company DCF less minorities",
+      "bear": 389.3,
+      "base": 653.88,
+      "bull": 1115.71,
+      "weighted": 666.87,
+      "comment": "Whole-group DCF at WACC 15.3% / 13.8% / 12.3% (no debt, so WACC = cost of equity): after-tax operating profit Rs 2.652 / 3.468 / 4.080bn (twelve-month operating profit to Sep 2026 Rs 6.083bn less the Rs 0.254bn flock revaluation, taxed at 30%, then 65% / 85% / 100% because the September quarter showed feed margins under pressure), start cash Rs 2.739 / 3.560 / 4.244bn after twelve-month depreciation Rs 0.446bn and maintenance capex Rs 0.359 / 0.354 / 0.282bn, growth 2% / 5% / 7% for five years then 4% / 5% / 6%, return on new capital 20% / 30% / 40%; plus net cash Rs 9.871bn (30 Sep 2026); less the minority's 42.79% of Three Acre Farms at its Rs 630.50 close (Rs 6.352bn) plus the associate at book (Rs 0.133bn): −Rs 103.65 a share. About 56%, 67% and 76% of the bear, base and bull business values come after year 5, so the bull leans heavily on the long run. The flock is replaced through operating profit (birds used up are a cost), so it isn't taken off again as capex."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method",
+      "bear": 311.5,
+      "base": 468.9,
+      "bull": 750.86,
+      "weighted": 478.07,
+      "comment": "EPS for 2027 Rs 48 / 56 / 64 × justified forward P/E 6.5 / 8.4 / 11.7 (payout 1 − growth ÷ ROE at long-run ROE 15% / 19% / 23%, growth 4% / 5% / 6%, cost of equity 15.3% / 13.8% / 12.3%). The base is 8.7% below the Rs 61.36 twelve-month EPS (and above the Rs 53.88 September quarter × 4): the maize levy doubled to Rs 50 a kilo in the September quarter, company operating profit fell 36% in that quarter, and 2025–26 enjoyed strong chicken prices."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 268.08,
+      "base": 438.12,
+      "bull": 743.12,
+      "weighted": 448.11,
+      "comment": "NAV Rs 275.39 (30 Sep 2026) × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 15% / 19% / 23%, growth 4% / 5% / 6%. Justified P/B 0.97 / 1.59 / 2.70×; today's 1.60× matches the base."
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 358.8,
+      "base": 606.46,
+      "bull": 1125.91,
+      "weighted": 636.05,
+      "comment": "Residual income from NAV Rs 275.39: ROE starts at the 24.3% twelve-month figure and moves to 15% / 19% / 23% over ten years, 40% of profit paid out, then excess returns grow at 4% / 5% / 6%; cost of equity 15.3% / 13.8% / 12.3%."
+    },
+    {
+      "id": "ddm",
+      "name": "Dividend model",
+      "bear": 223.76,
+      "base": 375.77,
+      "bull": 639.41,
+      "weighted": 382.89,
+      "comment": "Dividend for 2026 Rs 15 / 20 / 25 (Rs 15 for 2025), growing 2% / 4% / 5% for five years; then the payout moves to 1 − growth ÷ ROE on EPS of Rs 48 / 56 / 64 grown at the same rates, long-run growth 4% / 5% / 6%; cost of equity 15.3% / 13.8% / 12.3%. Lowest of the five because the company pays out only about a quarter to a third of profit."
+    }
+  ],
+  "resultsCovered": {
+    "label": "Nine months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025 (audited, CSE copy, 5 May 2026)",
+      "Interim report to 30 Jun 2026 (CSE copy)",
+      "Interim report to 30 Sep 2026 (CSE copy)"
+    ]
+  },
+  "summary": {
+    "verdict": "buy",
+    "headline": "Sri Lanka's big feed miller and chicken processor, debt-free with Rs 9.9bn of group cash, a touch below the buy price",
+    "text": "Ceylon Grain Elevators (CGE) makes poultry and cattle feed, processes chicken at Seeduwa, and owns 57.21% of the listed chick breeder Three Acre Farms (TAFL). Prima Limited, Singapore, holds 45.45%, and Prima group companies sell it most of its imported raw materials (Rs 14.2bn of purchases in 2025).\n\nProfit has grown strongly: owners' profit Rs 3.46bn in 2025 (EPS Rs 57.68, up 43%) and Rs 2.62bn in January–September 2026 (EPS Rs 43.72, up 9%). But the September quarter fell (EPS Rs 13.47 against Rs 15.60) as the special levy on maize doubled to Rs 50 a kilo, import permits were late and farmers kept switching to self-mixed feed. The group has no borrowings and Rs 10.68bn of cash; its TAFL shares alone are worth about Rs 141 a CGE share at TAFL's price.\n\nUsing all five code-computed methods, fair value is about **Rs 522.40** (buy below **Rs 444.05**, strong buy below **Rs 391.80**). At Rs 440.00 the share is just under the buy price, at 7.2× trailing earnings and 1.6× NAV. All four business tests pass, so it is category 1, buy now — but only just: the margin to the buy price is 1%, and the maize squeeze could carry on into 2027. A Rs 3.0bn expansion of the processing plant is the main growth bet."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 4,
+    "outOf": 4,
+    "reason": "High returns with a large cash pile, no borrowings, profit every year and solid cash generation over two years; but profit swings with maize costs, the rupee and chicken prices.",
+    "assessed": "2026-12-22",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": true,
+        "value": "21–30% since 2023",
+        "note": "Owners' profit on average owners' equity: 8.9% (2022, the currency-crisis exchange loss), 30.4% (2023), 21.1% (2024), 26.0% (2025) (Annual Report 2025, pp. 328–330, 386), 24.3% over the twelve months to Sep 2026. Achieved with about a third of group equity in cash."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "Net cash Rs 9.87bn",
+        "note": "No borrowings at 30 Sep 2026; cash Rs 10.68bn against lease liabilities Rs 0.81bn and owners' equity Rs 16.52bn (Interim to 30 Sep 2026, p. 4)."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": true,
+        "value": "Profit every year 2021–2025",
+        "note": "Owners' profit Rs 1.30bn, 0.74bn, 2.98bn, 2.42bn and 3.46bn (p. 386). A pass, but 2022 was hit by a Rs 5.3bn net finance cost (mostly exchange losses), and 2025 included a Rs 254mn non-cash flock revaluation (6% of profit before tax)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Operating cash Rs 10.2bn vs profit Rs 7.3bn (2024–2025)",
+        "note": "Over 2024–2025, after PPE (Rs 0.70bn) and breeder birds (Rs 1.93bn), about Rs 7.6bn was left against Rs 2.82bn of dividends paid by the group (p. 331). 2025 alone was weaker (Rs 3.11bn on Rs 4.12bn profit) because Rs 1.79bn went to paying down what was owed to the Prima group importers, and January–September 2026 was weak (Rs 0.58bn) as Rs 3.39bn went into maize and other stock and tax paid rose to Rs 1.81bn (Interim p. 6)."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.54,
+    "betaBasis": "Provisional. Damodaran's global unlevered, cash-corrected betas (January 2026; his emerging-markets file couldn't be opened from this run): Food Processing 0.56 for two-thirds (feed and processing) and Farming/Agriculture 0.49 for one-third (breeding), not relevered because net debt is negative. No local 5-year beta (thinly traded; data sites blocked).",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 15.3,
+      "base": 13.8,
+      "bull": 12.3
+    },
+    "costOfDebt": null,
+    "wacc": {
+      "bear": 15.3,
+      "base": 13.8,
+      "bull": 12.3
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-22",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran global sector betas, January 2026 (as used for TAFL and BFL)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.54 × (4.2% + 6.08%) = 13.8%; bear +1.5, bull −1.5 points. No borrowings, and the Rs 0.81bn of leases are far below the cash, so the debt weight is 0% and WACC equals the cost of equity (market value Rs 26.4bn at Rs 440.00, CSE close 21 Dec 2026)."
+  },
+  "dividend": {
+    "perShare": 15.0,
+    "label": "final for 2025 (paid 26 Feb 2026)",
+    "source": "Annual Report 2025, p. 385 (notes 34, 38); Interim to 30 Sep 2026, p. 5",
+    "note": "Rs 23 for 2024 (Rs 15 interim and Rs 8 final), Rs 18 for 2023, none for 2022 (p. 386). No interim declared for 2026 so far."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price",
+      "value": 440.0,
+      "unit": "Rs",
+      "note": "CSE close 21 Dec 2026"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 275.39,
+      "unit": "Rs",
+      "note": "30 Sep 2026 (Rs 246.67 at Dec 2025)"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 1.6,
+      "unit": "x"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 7.2,
+      "unit": "x",
+      "note": "Twelve-month EPS Rs 61.36 to Sep 2026"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 24.3,
+      "unit": "%",
+      "note": "Twelve months to Sep 2026 on average owners' equity; 26.0% in 2025"
+    },
+    {
+      "id": "netCash",
+      "label": "Group net cash",
+      "value": 9.87,
+      "unit": "Rs bn",
+      "note": "Cash Rs 10.68bn less leases Rs 0.81bn, no borrowings (Rs 164.5 a share, but about Rs 3.4bn of it sits in TAFL's 42.79% minority share)"
+    },
+    {
+      "id": "taflStake",
+      "label": "TAFL stake at market",
+      "value": 141.55,
+      "unit": "Rs",
+      "note": "13.47mn Three Acre Farms shares × Rs 630.50, per CGE share"
+    },
+    {
+      "id": "evEbit",
+      "label": "EV / operating profit",
+      "value": 3.7,
+      "unit": "x",
+      "note": "Market value Rs 26.4bn less net cash Rs 9.87bn plus the TAFL minority at market Rs 6.35bn, on twelve-month operating profit Rs 6.08bn"
+    },
+    {
+      "id": "yield",
+      "label": "Dividend yield",
+      "value": 3.4,
+      "unit": "%",
+      "note": "Rs 15 for 2025"
+    },
+    {
+      "id": "gm",
+      "label": "Gross margin",
+      "value": 20.1,
+      "unit": "%",
+      "note": "January–September 2026 (19.6% a year earlier); 18.7% in the September quarter (24.1%)"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity",
+      "value": 13.8,
+      "unit": "%",
+      "note": "Beta 0.54; no debt, so WACC is the same"
+    },
+    {
+      "id": "mcap",
+      "label": "Market value",
+      "value": 26.4,
+      "unit": "Rs bn",
+      "note": "60mn shares"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Three months to 30 September 2026 (unaudited)",
+      "text": "Revenue Rs 8.51bn (up 16%) on strong chicken and broiler chick demand, but gross profit Rs 1.59bn (down 10%) and operating profit Rs 1.25bn (down 15%): maize import permits were late and the special levy on maize doubled from Rs 25 to Rs 50 a kilo, and feed price rises didn't cover it. Owners' profit Rs 808mn (Rs 936mn), EPS Rs 13.47 (Rs 15.60). The minority's share rose as Three Acre Farms did well."
+    },
+    {
+      "title": "Nine months to 30 September 2026 (unaudited)",
+      "text": "Revenue Rs 24.43bn (up 11%), gross margin 20.1% (19.6%), operating profit Rs 3.99bn (up 15%), interest income Rs 821mn (up 28%). Profit Rs 3.27bn (up 17%); owners' share Rs 2.62bn (up 9%), EPS Rs 43.72 (Rs 40.04). Tax rate 30.7%."
+    },
+    {
+      "title": "Cash went into maize stock",
+      "text": "Operating cash only Rs 0.58bn: inventories rose by Rs 3.39bn to Rs 9.62bn and tax paid was Rs 1.81bn (Rs 0.96bn). Breeder birds (Rs 0.90bn), PPE and software (Rs 0.40bn) and dividends (Rs 1.30bn incl. TAFL's minority) took more, and a Rs 1.19bn deposit was drawn, so cash fell to Rs 10.68bn from Rs 11.60bn (deposits included, Rs 12.79bn in December)."
+    },
+    {
+      "title": "2025 in brief (audited)",
+      "text": "Revenue Rs 29.77bn (up 24%) on higher volumes of feed, processed chicken and broiler chicks; gross margin 21.6% (17.3%); operating profit Rs 5.57bn (up 64%) incl. a Rs 254mn non-cash flock revaluation. Tax Rs 2.23bn incl. Rs 290mn dividend tax inside the group. Owners' profit Rs 3.46bn, EPS Rs 57.68, dividend Rs 15."
+    },
+    {
+      "title": "Rs 3.0bn processing expansion and new grandparent farm",
+      "text": "In January 2026 the board approved a Rs 3.0bn expansion of the Seeduwa chicken processing plant (automation, more value-added products), and a new grandparent farm (Rs 550–600mn) is planned to supply it. There were no contracted capital commitments at December 2025, and January–September 2026 PPE spending was only Rs 0.37bn, so most of the money is still to be spent — from cash, not debt."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "TTM Sep 2026"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          21.63,
+          12.25,
+          49.61,
+          40.28,
+          57.68,
+          61.36
+        ],
+        "notes": [
+          "Owners' profit ÷ 60mn shares (the five-year summary prints company EPS only)",
+          "Owners' profit ÷ shares; Rs 5.3bn net finance cost (exchange losses)",
+          "Owners' profit ÷ shares",
+          "Reported",
+          "Reported",
+          "Latest annual + nine months − nine months a year earlier"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          null,
+          8.9,
+          30.4,
+          21.1,
+          26.0,
+          24.3
+        ],
+        "notes": [
+          "2020 equity not in the reports read",
+          "On average owners' equity",
+          "On average owners' equity",
+          "On average owners' equity",
+          "On average owners' equity",
+          "Twelve months to Sep 2026, on average owners' equity"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          5.63,
+          6.57,
+          3.2,
+          4.7,
+          6.93,
+          7.17
+        ],
+        "notes": [
+          "At Rs 121.75",
+          "At Rs 80.50",
+          "At Rs 158.50",
+          "At Rs 189.50",
+          "At Rs 400.00",
+          "At Rs 440.00"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          6.0,
+          0,
+          18.0,
+          23.0,
+          15.0,
+          null
+        ],
+        "notes": [
+          null,
+          "None paid",
+          null,
+          "Rs 15 interim + Rs 8 final",
+          "Final, paid Feb 2026",
+          "None declared yet for 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 275.39",
+      "reading": "Price is 1.6× NAV. Land, buildings and the TAFL farms are at old cost (land Rs 407mn for about 330 acres, note 11c), and the TAFL stake is in NAV at its share of book (TAFL trades at 1.46× its book), so NAV understates what the assets are worth."
+    },
+    {
+      "method": "Return on equity",
+      "value": "24.3% (twelve months)",
+      "reading": "Well above the 13.8% cost of equity even with about a third of equity in cash; the operating business alone earns over 30% after tax on its capital."
+    },
+    {
+      "method": "P/E",
+      "value": "7.2×",
+      "reading": "On twelve-month EPS Rs 61.36, near a high; about a seventh of owners' profit is after-tax interest on cash. Justified forward P/E is 8.4× in the base case on a lower Rs 56 EPS."
+    },
+    {
+      "method": "Dividends",
+      "value": "3.4% yield",
+      "reading": "Rs 15 for 2025, only 26% of EPS; the record is patchy (none for 2022, Rs 23 for 2024). The dividend model is the lowest method because so little is paid out."
+    },
+    {
+      "method": "DCF",
+      "value": "Rs 653.88 base",
+      "reading": "Whole group worth about Rs 35.5bn at 13.8% on a normalised Rs 3.47bn after-tax operating profit, plus Rs 9.87bn net cash, less Rs 6.35bn for TAFL's minority at market. 67% of the base business value comes after year 5."
+    },
+    {
+      "method": "Sum of the parts check",
+      "value": "TAFL stake Rs 141.55 a share",
+      "reading": "At TAFL's own price, the 57.21% stake is worth Rs 8.49bn, about a third of CGE's market value, so the market values the feed mill, processing plant and the company's own Rs 2.4bn cash at about Rs 17.9bn."
+    }
+  ],
+  "modelsNote": "Five methods are averaged in each scenario. The DCF values the whole group (feed milling, processing and 100% of Three Acre Farms), adds the Rs 9.87bn net cash at face value and takes off the minority's 42.79% of TAFL at its market price; P/E, justified P/B, residual income and the dividend model work from owners' profits that include about Rs 0.5bn a year of after-tax interest on the cash, so they value the cash only by what it earns. Growth check: 2% / 5% / 7% against 30.9% supported (reinvestment rate 91.4% × return on capital 33.8%, FY 2025); all well within it, but the supported figure is inflated by a Rs 1.79bn working-capital swing (paying the Prima group importers), and on capex alone it would be only 1–2%: the base and bull growth rest on the named Rs 3.0bn processing expansion and the grandparent farm. Maintenance capex: no company split; Rs 0.359 / 0.354 / 0.282bn for buildings and equipment. 2025 capex of Rs 0.497bn was partly growth (four EC houses, Rs 215mn; solar Rs 42mn); 2024's Rs 0.200bn was below depreciation. The breeder flock (Rs 0.96bn bought, Rs 0.93bn used up in 2025) is a running cost inside operating profit. Ratio notes: the beta (0.54) is a provisional global stand-in, low in the house range; the cost of equity (13.8%) is within 12–22%; the calculator's cost-of-debt warning has no effect (0% debt weight). No R&D disclosed. Dividends are well covered (cash after maintenance covered 2025 dividends 5.75×). Health checks: Altman Z″ 9.39 (safe); Beneish −1.81 (amber: 2025 profit ran ahead of operating cash because of the importer pay-down); Piotroski not scored (2023 total assets not printed in the reports read).",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity = WACC (beta 0.54)",
+        "bear": "15.3%",
+        "base": "13.8%",
+        "bull": "12.3%"
+      },
+      {
+        "label": "After-tax operating profit, start",
+        "bear": "Rs 2.65bn (65%)",
+        "base": "Rs 3.47bn (85%)",
+        "bull": "Rs 4.08bn (100%)"
+      },
+      {
+        "label": "Maintenance capex (buildings, equipment)",
+        "bear": "Rs 0.359bn",
+        "base": "Rs 0.354bn",
+        "bull": "Rs 0.282bn"
+      },
+      {
+        "label": "Growth: five years, then long-term",
+        "bear": "2%, then 4%",
+        "base": "5%, then 5%",
+        "bull": "7%, then 6%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "20%",
+        "base": "30%",
+        "bull": "40%"
+      },
+      {
+        "label": "TAFL minority (market) less associate",
+        "bear": "−Rs 103.65",
+        "base": "−Rs 103.65",
+        "bull": "−Rs 103.65"
+      },
+      {
+        "label": "EPS for 2027",
+        "bear": "Rs 48",
+        "base": "Rs 56",
+        "bull": "Rs 64"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "15%",
+        "base": "19%",
+        "bull": "23%"
+      },
+      {
+        "label": "Dividend for 2026, growth",
+        "bear": "Rs 15, 2%",
+        "base": "Rs 20, 4%",
+        "bull": "Rs 25, 5%"
+      }
+    ],
+    "averages": {
+      "bear": 310.29,
+      "base": 508.63,
+      "bull": 875.0
+    },
+    "common": "Required return from CAPM with a country premium: risk-free 8.24% (12.24% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 0.54. No borrowings, so WACC equals the cost of equity. Tax 30% (the 100% case is twelve-month operating profit to Sep 2026 less the 2025 flock revaluation). Net cash Rs 9.871bn and NAV Rs 275.39 at 30 Sep 2026; 60mn shares. Residual income starts at the 24.3% twelve-month ROE with 40% paid out. Weights bear 30 / base 50 / bull 20."
+  },
+  "sensitivity": {
+    "title": "Whole-group DCF less minorities, base case, Rs per share",
+    "rowLabel": "WACC",
+    "columnLabel": "After-tax operating profit (start)",
+    "rows": [
+      "12.3%",
+      "13.8%",
+      "15.3%"
+    ],
+    "columns": [
+      "Rs 2.65bn",
+      "Rs 3.47bn",
+      "Rs 4.08bn"
+    ],
+    "values": [
+      [
+        612.74,
+        775.75,
+        898.01
+      ],
+      [
+        518.67,
+        653.88,
+        755.32
+      ],
+      [
+        452.0,
+        567.53,
+        654.18
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Base growth (5%, then 5%) and return on new capital (30%) in every cell; net cash Rs 9.87bn added and the TAFL minority (Rs 6.35bn) taken off throughout. Every cell is above today's Rs 440.00; the fair value is lower than the DCF because the four equity methods value the cash only by its interest and the dividend model reflects the low payout."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 444.04
+      },
+      {
+        "shares": 150,
+        "maxPrice": 418.0
+      },
+      {
+        "shares": 150,
+        "maxPrice": 391.8
+      }
+    ],
+    "averagePrice": 420.56,
+    "totalCost": 210278,
+    "note": "About Rs 210,280 in total, against Rs 220,000 for 500 shares at Rs 440.00. The first tier can be bought now (the price is 1% under the buy price); the second sits halfway to the strong-buy price. Use limit orders: trading is thin (9.2mn shares in 2025).",
+    "realism": "Realistic. Rs 440.00 is already just below the Rs 444.04 buy price, and the share traded Rs 450.00–499.50 in July–September 2026. The strong-buy price Rs 391.80 is above the April–June 2026 low of Rs 382.00, so it was reachable this year; another weak feed quarter (the maize levy) could bring it back. In 2025 the range was Rs 175.75–443.00."
+  },
+  "changeMyView": {
+    "higher": [
+      "Maize supply and the levy easing, so feed margins recover to 2025 levels (company operating profit back near Rs 0.8bn a quarter).",
+      "The Rs 3.0bn processing expansion starting on time and lifting processed-chicken sales at today's margins.",
+      "A higher payout or a special dividend from the company's own Rs 2.4bn of cash and the TAFL dividends.",
+      "Damodaran's emerging-markets beta or three local betas confirming a beta near 0.55."
+    ],
+    "lower": [
+      "More farmers switching to self-mixed feed (named in both 2026 interims), shrinking feed volumes.",
+      "A higher maize levy, late permits or a weaker rupee raising raw material costs that can't be passed on.",
+      "Chicken or chick prices falling back from the 2025–26 highs, which would hit both CGE's processing and TAFL.",
+      "The processing expansion costing more or earning less than planned; it would use most of the company's own cash.",
+      "A higher required return: a beta nearer 0.7 (cost of equity 15.4%) would put fair value near Rs 430, below today's price."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025 annual report and the interim reports to June and September 2026 (unaudited), with the CSE close of 21 December 2026. This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-22",
+    "source": "Annual Report 2025: Chairman's message (pp. 22–24), CEO's review (pp. 25–27), business strategy (p. 48), notes 34 (p. 385); progress from the interims to June and September 2026",
+    "takeaway": "Management is putting Rs 3.0bn into a bigger, automated chicken processing plant to move up the value chain while its feed business fights maize costs and farmers mixing their own feed.",
+    "said": [
+      {
+        "text": "2025 revenue rose 24% on higher volumes of feed, processed chicken and broiler chicks; profit after tax rose 31%.",
+        "ref": "pp. 22, 25–26"
+      },
+      {
+        "text": "Using its storage to buy raw materials whenever they were available kept the mills running and limited cost swings.",
+        "ref": "p. 26"
+      },
+      {
+        "text": "Farmers switching to self-mixed feed and a shortage of local maize are the main pressures on feed; layer chick demand stayed weak on volatile egg prices.",
+        "ref": "pp. 23, 25"
+      },
+      {
+        "text": "2026 is expected to be more volatile, with higher energy, freight and packing costs, and prices can be raised only a little because customers can't afford more.",
+        "ref": "p. 27"
+      },
+      {
+        "text": "It is lobbying the government for timely maize import permits and fair pricing.",
+        "ref": "pp. 24, 27"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Expand the chicken processing plant to add value-added products, automate and raise yields while cutting overheads.",
+        "ref": "pp. 24, 27"
+      },
+      {
+        "text": "Build a modern grandparent farm to raise parent-stock chick output and feed the bigger plant.",
+        "ref": "p. 27"
+      },
+      {
+        "text": "Short term: automation, digital systems and cost control; medium term: more capacity and tighter integration across the chain.",
+        "ref": "p. 48"
+      },
+      {
+        "text": "Use energy savings, bulk buying and storage as purchasing advantages.",
+        "ref": "p. 27"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Expansion of the Seeduwa chicken processing plant, approved 9 January 2026.",
+        "amount": "Rs 3.0bn",
+        "ref": "pp. 27, 48, 385"
+      },
+      {
+        "text": "New grandparent farm.",
+        "amount": "Rs 550mn (p. 27); about Rs 600mn (pp. 48, 81)",
+        "ref": "pp. 27, 48"
+      },
+      {
+        "text": "Four environmentally controlled broiler houses, completed in 2025.",
+        "amount": "Rs 215mn (2025)",
+        "ref": "pp. 26, 48"
+      },
+      {
+        "text": "Solar power at the Bulathsinhala farm, an IT upgrade and new vehicles.",
+        "amount": "Rs 42mn, Rs 47mn and Rs 76mn (2025)",
+        "ref": "p. 48"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Expand the processing plant (Rs 3.0bn)",
+        "result": "January–September 2026 PPE purchases were Rs 368mn for the whole group (Rs 112mn in the company), so most of the spending is still ahead.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 6"
+      },
+      {
+        "promise": "New grandparent farm",
+        "result": "Breeder-bird purchases rose to Rs 896mn in January–September 2026 (Rs 508mn a year earlier); no separate figure for the farm.",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 6"
+      },
+      {
+        "promise": "Secure maize supply through talks with the government",
+        "result": "Missed so far: in the September quarter maize permits were delayed and the special levy doubled to Rs 50 a kilo; company operating profit fell to Rs 521mn from Rs 815mn.",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, pp. 1–2"
+      },
+      {
+        "promise": "Offset cost pressure through efficiency and pricing",
+        "result": "Group operating profit for January–September 2026 rose 15% to Rs 3.99bn, but fell 15% in the September quarter.",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 2–3"
+      },
+      {
+        "promise": "Keep paying a dividend while investing",
+        "result": "The Rs 15 final dividend for 2025 (Rs 900mn) was paid in February 2026.",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, p. 5"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 9–10; Interim to 30 Jun 2026, p. 9",
+    "takeaway": "Prima Limited of Singapore controls the company with 45.45%; the EPF (8.92%) and Supra Limited of Hong Kong (8.63%) are the next largest. In the September quarter the JB Vantage fund added 164,108 shares and Jafferjee Brothers entered the top 20; no large holder sold heavily.",
+    "groups": [
+      {
+        "name": "Prima Limited, Singapore (parent)",
+        "pct": 45.45
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "pct": 8.92
+      },
+      {
+        "name": "Supra Limited, Hong Kong",
+        "pct": 8.63
+      },
+      {
+        "name": "Other shareholders",
+        "pct": 37.0
+      }
+    ],
+    "publicFloat": 54.54,
+    "publicHolders": 5155,
+    "publicHoldersPrev": 5178,
+    "directors": [
+      {
+        "name": "Mr. Wickrema Senaka Weerasooria",
+        "shares": 2800
+      },
+      {
+        "name": "Mr. Cheng Chih Kwong",
+        "shares": 397
+      },
+      {
+        "name": "Mr. Bernard Cheng Koh Chuen",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Cheng Eng Loong",
+        "shares": 0
+      },
+      {
+        "name": "Mr. I. A. Wickramasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Mr. T. A. B. Speldewinde",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Prima Limited, Singapore",
+        "shares": 27270800,
+        "pct": 45.45,
+        "change": 0
+      },
+      {
+        "name": "Employee's Provident Fund",
+        "shares": 5350549,
+        "pct": 8.92,
+        "change": 0
+      },
+      {
+        "name": "Supra Limited, Hong Kong",
+        "shares": 5179797,
+        "pct": 8.63,
+        "change": 0
+      },
+      {
+        "name": "Eka Limited",
+        "shares": 2265253,
+        "pct": 3.78,
+        "change": 0
+      },
+      {
+        "name": "Hatton National Bank PLC-Senfin Growth Fund",
+        "shares": 1218831,
+        "pct": 2.03,
+        "change": 0
+      },
+      {
+        "name": "E. W. Balasuriya & Co. (Pvt) Ltd A/C No. 01",
+        "shares": 775003,
+        "pct": 1.29,
+        "change": 0
+      },
+      {
+        "name": "Deutsche Bank AG As Trustee for JB Vantage Value Equity Fund",
+        "shares": 655529,
+        "pct": 1.09,
+        "change": 164108
+      },
+      {
+        "name": "Senkadagala Finance PLC",
+        "shares": 601630,
+        "pct": 1.0,
+        "change": 0
+      },
+      {
+        "name": "Deutsche Bank AG - National Equity Fund",
+        "shares": 566218,
+        "pct": 0.95,
+        "change": 0
+      },
+      {
+        "name": "Hallsville Frontire Equities Ltd",
+        "shares": 481817,
+        "pct": 0.8,
+        "change": 0
+      },
+      {
+        "name": "Miss. M. P. Radhakrishnan",
+        "shares": 310545,
+        "pct": 0.52,
+        "change": 0
+      },
+      {
+        "name": "Jafferjee Brothers Exports (Private) Limited",
+        "shares": 308190,
+        "pct": 0.51,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Mr. J. D. Bandaranayake, Dr. V. Bandaranayake & Miss. I. Bandaranayake",
+        "shares": 251446,
+        "pct": 0.42,
+        "change": 0
+      },
+      {
+        "name": "Mr. D. A. Cabraal",
+        "shares": 250000,
+        "pct": 0.42,
+        "change": 0
+      },
+      {
+        "name": "Mr. J. D. Bandaranayake, Miss. N. Bandaranayake & Dr. V. Bandaranayake",
+        "shares": 249500,
+        "pct": 0.42,
+        "change": 0
+      },
+      {
+        "name": "Mr. N. R. Gajendran & Miss. N. Gajendran",
+        "shares": 229325,
+        "pct": 0.38,
+        "change": -25000
+      },
+      {
+        "name": "Employees Trust Fund Board",
+        "shares": 229191,
+        "pct": 0.38,
+        "change": -20000
+      },
+      {
+        "name": "Mr. G. D. M. Ranasinghe & Mrs. O. R. K. Ranasinghe",
+        "shares": 215000,
+        "pct": 0.36,
+        "change": -20000
+      },
+      {
+        "name": "Peoples Leasing & Finance PLC / Mr. J. M. S. Brito & Mrs. B. S. Brito",
+        "shares": 212500,
+        "pct": 0.35,
+        "change": 0
+      },
+      {
+        "name": "Peoples Leasing & Finance PLC / M. E. Amarasinghe",
+        "shares": 198452,
+        "pct": 0.33,
+        "change": 0
+      }
+    ],
+    "gone": [
+      {
+        "name": "Miss A. Radhakrishnan",
+        "prevShares": 194642
+      }
+    ]
+  },
+  "fullText": "Summary: Ceylon Grain Elevators (CGE, GRAN.N0000) is one of Sri Lanka's largest animal-feed millers. It also processes chicken at Seeduwa, sells poultry drugs and equipment, rents warehouses, and owns 57.21% of the listed chick breeder Three Acre Farms (TAFL). Prima Limited, Singapore, owns 45.45%. This first analysis (requested from Telegram as /add GRAN.N0000) uses the 2025 annual report and the June and September 2026 interims. The group has no borrowings and Rs 10.68bn of cash, return on equity has been 21–30% since 2023, and the TAFL stake alone is worth about Rs 141 a share at TAFL's price. With the site's standard required return (13.8%, from a 0.54 beta) fair value is about Rs 522.40; I'd buy at up to Rs 444.05 and treat under Rs 391.80 as a strong buy. At Rs 440.00 (CSE close, 21 December 2026) the share is just under the buy price. All four business tests pass: category 1, buy now, with almost no room to spare.\n\nKey figures\n| | 2024 | 2025 | 9M 2025 | 9M 2026 |\n|---|---|---|---|---|\n| Revenue (Rs bn) | 23.99 | 29.77 | 21.98 | 24.43 |\n| Gross margin | 17.3% | 21.6% | 19.6% | 20.1% |\n| Operating profit (Rs bn) | 3.39 | 5.57 | 3.47 | 3.99 |\n| Owners' profit (Rs bn) | 2.42 | 3.46 | 2.40 | 2.62 |\n| EPS (Rs) | 40.28 | 57.68 | 40.04 | 43.72 |\n| Dividend per share (Rs) | 23.00 | 15.00 | – | – |\n| NAV per share (Rs) | 197.31 | 246.67 | – | 275.39 |\n| Cash (Rs bn, excl. deposits) | 1.95 | 11.60 | 7.02 | 10.68 |\nSources: Annual Report 2025, pp. 328–331, 385–386; Interims to 30 Jun and 30 Sep 2026, pp. 2–6. At end-2024 a further Rs 10.08bn sat in deposits and treasury bills (note 22), so total cash and deposits were Rs 12.02bn (2024) and Rs 12.79bn (2025).\n\nThe business\n- Milling and farming (the company itself): poultry, cattle and aqua feed, chicken processing, drugs and vaccines. 2025 revenue Rs 27.78bn, operating income Rs 3.98bn including Rs 0.73bn of dividends from TAFL (note 4, p. 347).\n- Poultry breeding and commercial (Three Acre Farms, 57.21%): grandparent and parent flocks, hatcheries, broiler and layer day-old chicks, contract broiler farming. Operating income Rs 1.86bn. TAFL is analysed separately on this site.\n- Others: warehousing and trading, operating income Rs 0.47bn.\n- Prima group companies supply most imported raw materials (purchases of Rs 9.41bn from Hapiways Management Services and Rs 4.80bn from Prima Ceylon in 2025, note 33.2). The money owed to them swings by billions (Rs 3.06bn at end-2024, Rs 1.28bn at end-2025), which makes yearly cash flow lumpy.\n\nLatest results (January–September 2026, unaudited)\nRevenue rose 11% to Rs 24.43bn, driven by processed chicken and broiler chicks; feed volumes were held back by farmers mixing their own feed. Operating profit rose 15% to Rs 3.99bn and owners' profit 9% to Rs 2.62bn (EPS Rs 43.72). The September quarter was weaker: gross margin 18.7% (24.1%), operating profit Rs 1.25bn (Rs 1.47bn), owners' profit Rs 808mn (Rs 936mn), because maize import permits were delayed and the special commodity levy on maize doubled from Rs 25 to Rs 50 a kilo, and feed price rises didn't cover it. The minority's share of profit grew because TAFL did well. Operating cash was only Rs 0.58bn: inventories rose Rs 3.39bn to Rs 9.62bn and tax paid was Rs 1.81bn.\n\nManagement and plans\nIn January 2026 the board approved a Rs 3.0bn expansion of the Seeduwa processing plant (note 34), and a new grandparent farm (Rs 550mn on p. 27, about Rs 600mn on pp. 48 and 81) will supply chicks for it. Management expects 2026 to be more volatile (energy, freight and packing costs) and says it can raise prices only a little. The promise to secure maize supply through talks with the government has not worked so far (the September quarter). The dividend of Rs 15 for 2025 was paid.\n\nRequired return\nCost of equity = risk-free 8.24% (12.24% ten-year bond less the 4.0% default spread) + beta 0.54 × (4.2% mature premium + 6.08% country premium) = 13.8%; bear 15.3%, bull 12.3%. The beta is a provisional blend of Damodaran's global food-processing (0.56) and farming (0.49) betas, weighted two-thirds to one-third by 2025 operating income; his emerging-markets file and local betas couldn't be reached from this run. No borrowings, so WACC equals the cost of equity.\n\nValuation (Rs per share)\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Whole-group DCF less minorities | 389.30 | 653.88 | 1,115.71 | 666.87 |\n| P/E | 311.50 | 468.90 | 750.86 | 478.07 |\n| Justified P/B | 268.08 | 438.12 | 743.12 | 448.11 |\n| Residual income | 358.80 | 606.46 | 1,125.91 | 636.05 |\n| Dividend model | 223.76 | 375.77 | 639.41 | 382.89 |\n| Average | 310.29 | 508.63 | 875.00 | 522.40 |\nWeights bear 30 / base 50 / bull 20. Fair value Rs 522.40; buy price (15% below) Rs 444.04; strong buy (25% below) Rs 391.80. NAV Rs 275.39 is shown but not averaged.\n\nHow each method works\n- DCF: the whole group's after-tax operating profit (Rs 2.65 / 3.47 / 4.08bn: 65% / 85% / 100% of the twelve-month Rs 6.08bn less the Rs 0.25bn flock revaluation, taxed at 30%), growing 2% / 5% / 7% for five years then 4% / 5% / 6%, with growth paid for at a 20% / 30% / 40% return on new capital; plus Rs 9.87bn net cash; less the minority's 42.79% of TAFL at its Rs 630.50 market price (Rs 6.35bn) plus the associate at book. 67% of the base business value comes after year 5 (76% in the bull, above the 75% house mark).\n- P/E: EPS for 2027 of Rs 48 / 56 / 64 at justified P/Es of 6.5 / 8.4 / 11.7. The base is 8.7% below the Rs 61.36 run-rate because of the maize squeeze seen in the September quarter.\n- Justified P/B and residual income: long-run ROE fading to 15% / 19% / 23% from 24.3% today, 40% payout.\n- Dividend model: Rs 15 / 20 / 25 for 2026; low because the payout is low.\nThe DCF is the highest because it counts the cash at face value and the full value of TAFL's growth; the equity methods credit the cash only with its interest.\n\nReinvestment and growth check\nSupported growth from the calculator is 30.9% (reinvestment rate 91.4% × return on capital 33.8%, 2025), but Rs 1.79bn of 2025's working-capital increase was paying down the Prima group importers after a Rs 2.83bn rise in 2024, a timing swing. On capex alone (Rs 0.50bn booked against Rs 0.36bn depreciation) supported growth would be only 1–2%, so the base 5% and bull 7% rest on the named projects: the Rs 3.0bn processing expansion and the grandparent farm, which the DCF pays for through its growth reinvestment. Maintenance capex is taken as Rs 0.36 / 0.35 / 0.28bn (depreciation, the two-year average of capex booked, and 2025 capex less the EC houses). The breeder flock (about Rs 0.9–1.0bn of birds a year) is a running cost already inside operating profit.\n\nBusiness tests (4 of 4 pass)\n- Returns: owners' ROE 30.4% (2023), 21.1% (2024), 26.0% (2025), 24.3% (twelve months).\n- Debt: no borrowings; net cash Rs 9.87bn.\n- Steady profit: profit every year 2021–2025 (Rs 1.30bn, 0.74bn, 2.98bn, 2.42bn, 3.46bn to owners), though 2022 was hit by currency losses.\n- Cash: Rs 10.2bn of operating cash against Rs 7.3bn of profit over 2024–2025, though 2025 alone and 2026 so far were weaker.\nHealth checks (warnings only): Altman Z″ 9.39, safe. Beneish M −1.81, amber: 2025 profit ran ahead of operating cash because of the importer pay-down. Piotroski not scored: the reports read don't print 2023 total assets.\n\nShareholders\nPrima Limited, Singapore, 45.45%; Employees' Provident Fund 8.92%; Supra Limited, Hong Kong, 8.63%; Eka Limited 3.78%. Public holding 54.54% (5,155 holders). In the September quarter the JB Vantage fund bought 164,108 shares and Jafferjee Brothers Exports entered the top 20; directors hold 3,197 shares in total.\n\nBuy plan for 500 shares\n- 200 shares at up to Rs 444.04 (available now);\n- 150 shares at up to Rs 418.00;\n- 150 shares at up to Rs 391.80.\nAverage Rs 420.56, about Rs 210,280 in total. The share traded as low as Rs 382.00 in April–June 2026 and Rs 450.00–499.50 in July–September, so all three tiers are realistic. Use limit orders: only 9.2mn shares traded in 2025.\n\nRisks and what would change the view\nHigher: maize costs easing and feed margins recovering; the processing expansion delivering on time; a higher payout. Lower: more farmers mixing their own feed; a higher maize levy or weaker rupee; chicken and chick prices falling back from 2025–26 highs; the expansion overrunning; a higher required return (beta 0.7 would put fair value near Rs 430). The head office lease at Rock House Lane expired in 2012 and is being renewed for 30 years (note 12).\n\nUncertain or missing\n- Beta is provisional (global stand-ins; no local betas).\n- 2023 total assets aren't printed in the reports read, so the Piotroski score can't be worked out.\n- The interims don't print the flock revaluation, so the 2025 figure is used for the twelve months.\n- The grandparent farm cost is given as Rs 550mn on p. 27 and about Rs 600mn on pp. 48 and 81.\n"
+}
