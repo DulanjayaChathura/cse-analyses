@@ -3,8 +3,6 @@
 Needs two GitHub Secrets, passed in as environment variables:
   TELEGRAM_BOT_TOKEN  the token from @BotFather
   TELEGRAM_CHAT_ID    the channel, e.g. @mychannel or -1001234567890
-and, for message_exists, a third:
-  TELEGRAM_CHECK_CHAT_ID  a private channel of the owner's where the bot is an admin (copies land there)
 """
 import json
 import os
@@ -48,29 +46,19 @@ def call(method, params=None, retries=2):
 
 def message_exists(message_id):
     """Is this channel message still there? Telegram never tells a bot that a channel message
-    was deleted, and has no "does it exist" call, so the bot tries to copy it, silently, into a
-    private channel of the owner's that only holds these copies (TELEGRAM_CHECK_CHAT_ID; the bot
-    must be an admin there), and deletes the copy at once. "Message to copy not found" means the
-    message was deleted. True, False, or None when it can't tell (no check channel set up,
-    Telegram unreachable, no rights): callers then keep the message."""
-    check = os.environ.get("TELEGRAM_CHECK_CHAT_ID", "")
-    if not check:
-        print(f"Couldn't check message {message_id}: TELEGRAM_CHECK_CHAT_ID isn't set up.")
-        return None
+    was deleted, so ask: clearing the bot's (absent) reaction on a message changes nothing you
+    can see, and fails with "not found" when the message is gone. True, False, or None when it
+    can't tell (Telegram unreachable, no rights): callers then keep the message."""
     try:
-        copy = call("copyMessage", {"chat_id": check, "from_chat_id": os.environ["TELEGRAM_CHAT_ID"],
-                                    "message_id": message_id, "disable_notification": "true"}, retries=1)
+        call("setMessageReaction", {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "message_id": message_id,
+                                    "reaction": "[]"}, retries=1)
+        return True
     except Exception as e:
         text = str(e).lower()
-        if "message to copy not found" in text or "message_id_invalid" in text:   # not "chat not found"
+        if "message to react not found" in text or "message_id_invalid" in text:   # not "chat not found"
             return False
         print(f"Couldn't check message {message_id}: {e}")
         return None
-    try:   # the copy has done its job; a copy left behind only clutters the check channel
-        call("deleteMessage", {"chat_id": check, "message_id": (copy or {}).get("message_id")}, retries=1)
-    except Exception as e:
-        print(f"Checked message {message_id}, but couldn't delete its copy: {e}")
-    return True
 
 
 def send(text):
