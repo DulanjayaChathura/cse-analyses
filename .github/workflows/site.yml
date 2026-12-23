@@ -80,11 +80,18 @@ jobs:
           pip install --quiet cryptography || exit 0
           python scripts/portfolio_dividends.py
 
+      # Research requests whose Claude run never finished (usually the usage limit): failed and the
+      # channel told, so no later run tries them again (research_request.py stale; one try only).
+      - name: Research requests that didn't finish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/research_request.py stale
       - name: Save fetched prices and logos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add generated
+          git add generated research/requests.json reports
           [ -f portfolio.enc.json ] && git add portfolio.enc.json
           if ! git diff --cached --quiet; then
             git commit -m "Update CSE prices and company details"

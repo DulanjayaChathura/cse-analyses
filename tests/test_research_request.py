@@ -12,6 +12,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -90,3 +91,88 @@ class QueueTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OneTryTest(unittest.TestCase):
+    """Each Claude research run gets one try (owner's request, 20 Dec 2026): seven first analyses
+    stayed pending after their runs hit the usage limit, and every later run tried them again."""
+
+    NOW = rr.datetime.datetime(2026, 12, 20, 12, 0, tzinfo=rr.datetime.timezone.utc)
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.said, self.removed = [], []
+        patches = [mock.patch.object(rr, "REQUESTS", Path(self.tmp.name) / "requests.json"),
+                   mock.patch.object(rr, "say", lambda text, reply_to=None: self.said.append((text, reply_to))),
+                   mock.patch.object(rr, "now", lambda: self.NOW),
+                   mock.patch.object(rr, "remove_reports", lambda ticker=None: self.removed.append(ticker))]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+
+    def queue(self, *reqs):
+        rr.REQUESTS.write_text(json.dumps({"requests": list(reqs)}))
+
+    def req(self, rid, hours_ago, status="pending", started=True, **kw):
+        t = (self.NOW - rr.datetime.timedelta(hours=hours_ago)).isoformat()
+        r = {"id": rid, "ticker": f"{rid}.N0000", "name": rid, "mode": "add", "status": status,
+             "command": f"/add {rid}", "requestedAt": t, "messageId": "5", **kw}
+        if started:
+            r["startedAt"] = t
+        return r
+
+    def statuses(self):
+        return {r["id"]: r["status"] for r in json.loads(rr.REQUESTS.read_text())["requests"]}
+
+    def test_a_run_that_never_finished_is_failed_once_with_a_message(self):
+        self.queue(self.req("CABO", 7), self.req("NHL", 2), self.req("DIAL", 30, status="done"),
+                   self.req("OLD", 8, started=False))                       # queued before startedAt existed
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(sorted(rr.mark_stale()), ["CABO", "OLD"])
+        self.assertEqual(self.statuses(), {"CABO": "failed", "NHL": "pending", "DIAL": "done", "OLD": "failed"})
+        text, reply_to = self.said[0]
+        text = rr.html.unescape(text)                                          # as Telegram shows it
+        self.assertIn("first analysis didn't finish", text)
+        self.assertIn("usage limit", text)
+        self.assertIn("Send /add CABO to try again", text)
+        self.assertEqual(reply_to, "5")
+        self.assertEqual(self.removed, ["CABO.N0000", "OLD.N0000"])          # their PDFs go too
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(rr.mark_stale(), [])                             # nothing to do twice
+
+    def test_list_shows_only_this_runs_requests(self):
+        self.queue(self.req("CABO", 7), self.req("NHL", 2), self.req("KPHL", 0.1))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            rr.list_pending(["KPHL"])
+        self.assertIn("KPHL.N0000", out.getvalue())
+        self.assertNotIn("NHL.N0000", out.getvalue())
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            rr.list_pending()                                                 # no ids: the last 6 hours only
+        self.assertIn("NHL.N0000", out.getvalue())
+        self.assertNotIn("CABO.N0000", out.getvalue())
+
+    def test_command_line(self):
+        self.queue(self.req("CABO", 7), self.req("KPHL", 0.1))
+        for argv, expect in ((["list", "--ids", "KPHL"], "KPHL.N0000"), (["stale"], "Marked 1 unfinished")):
+            out = io.StringIO()
+            with mock.patch.object(sys, "argv", ["research_request.py", *argv]), contextlib.redirect_stdout(out):
+                self.assertEqual(rr.main(), 0)
+            self.assertIn(expect, out.getvalue())
+        self.assertEqual(self.statuses()["CABO"], "failed")
+
+    def test_check_fails_stale_requests_and_passes_only_its_own_ids(self):
+        self.queue(self.req("CABO", 7))
+        outputs = {}
+        with mock.patch.object(rr, "resolve", lambda code: (code + ".N0000", code)), \
+                mock.patch.object(rr, "handle_code", lambda verb, code, *a: (True, f"new-{code}") if code != "BAD" else (False, None)), \
+                mock.patch.object(rr, "output", lambda **kw: outputs.update(kw)), contextlib.redirect_stdout(io.StringIO()):
+            rr.check("/add NAMU BAD KPHL")
+        self.assertEqual(outputs, {"start": "true", "request": "new-NAMU new-KPHL"})
+        self.assertEqual(self.statuses()["CABO"], "failed")
+        with mock.patch.object(rr, "handle_code", lambda *a: (False, None)), \
+                mock.patch.object(rr, "output", lambda **kw: outputs.update(kw)), contextlib.redirect_stdout(io.StringIO()):
+            rr.check("/add BAD")
+        self.assertEqual(outputs["start"], "false")
