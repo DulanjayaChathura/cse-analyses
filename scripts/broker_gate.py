@@ -5,6 +5,7 @@ the collection worked. It only acts when the owner asked: the daily collection j
 
   python scripts/broker_gate.py --action summary [--reply-to ID]   after a /summary command
   python scripts/broker_gate.py --action go      [--reply-to ID]   after the owner's "yes"
+  python scripts/broker_gate.py --action auto                       5 minutes after asking, no answer
   python scripts/broker_gate.py                                    (daily run) does nothing
 
 For each /summary command not yet handled (broker_pending.py):
@@ -18,6 +19,8 @@ For each /summary command not yet handled (broker_pending.py):
     button, so the tap reaches listener/worker.js at once; it comes back as --action go,
     which starts Claude anyway and says what was left out. Without LISTENER_BOT_TOKEN the
     main bot posts it and asks for a "yes" reply instead (the worker understands both).
+    With no answer in 5 minutes, broker.yml runs --action auto: the same as go, and silent
+    if the owner's answer already started it. Asking writes asked=1 to $GITHUB_OUTPUT.
 Things the summary can never read (videos, voice notes, social media links) don't hold it up:
 they're listed in the "started" reply. A started command is noted in inbox/summary_started.json.
 
@@ -218,12 +221,15 @@ def drop_deleted():
 def main():
     action = option("--action")
     reply_to = option("--reply-to")
-    if action not in ("summary", "go"):
+    if action not in ("summary", "go", "auto"):
         print("No /summary or yes reply: the daily collection only collects, no summary is started.")
         return 0
 
     drop_deleted()
     pending = broker_pending.pending()
+    if action == "auto":   # the owner's tap or "yes" may have started it already (Claude is still writing it)
+        started = read_json(STARTED, {})
+        pending = [c for c in pending if c["commandId"] and str(c["commandId"]) not in started]
     if not pending:
         print("No pending /summary commands.")
         if action == "go":
@@ -258,12 +264,15 @@ def main():
     failed = [x for x in missed if x["failed"]]
     never = [x for x in missed if not x["failed"]]
     last = reply_to or [c for c in pending if c["commandId"]][-1]["commandId"]
-    if failed and action != "go":
+    if failed and action == "summary":
         lines = [f"{ASK_HEADING} ({', '.join(day_label(c['date']) for c in todo)}, "
                  f"{sum(len(c['messageIds']) for c in todo)} posts):"] + [item(x) for x in failed]
         msg = "\n".join(lines)
         print(msg)
         print(f"Asked with a {ask(msg, last)}.")
+        if os.environ.get("GITHUB_OUTPUT"):   # broker.yml waits 5 minutes, then runs --action auto
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write("asked=1\n")
         return 0
 
     covers = "; ".join(f"{day_label(c['date'])}"
@@ -292,7 +301,8 @@ def main():
         if c["commandId"]:
             started[str(c["commandId"])] = stamp
     write_json(STARTED, started)
-    msg = f"⏳ Summary started. {covers}."
+    msg = ("⏳ No answer in 5 minutes, so the summary started without what failed. " if action == "auto"
+           else "⏳ Summary started. ") + f"{covers}."
     if failed:
         msg += f" Left out: {len(failed)} that failed to download."
     if never:

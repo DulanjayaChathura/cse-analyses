@@ -274,6 +274,45 @@ class GateTest(unittest.TestCase):
         self.assertEqual(FakeClaude.requests, [])
         self.assertIn("Nothing is waiting", self.texts()[0])
 
+    # ---- no answer in 5 minutes: broker.yml runs --action auto ----
+    def test_asking_tells_the_workflow_to_wait(self):
+        self.with_failed_download()
+        out = self.root / "github_output"
+        os.environ["GITHUB_OUTPUT"] = str(out)
+        self.gate("--action", "summary", "--reply-to", "110")
+        self.assertEqual(out.read_text(), "asked=1\n")             # broker.yml's wait job needs it
+        out.unlink()
+        self.three_posts_and_summary()                              # nothing failed: nothing to wait for
+        self.gate("--action", "summary")
+        self.assertFalse(out.exists())
+
+    def test_no_answer_in_5_minutes_starts_without_what_failed(self):
+        self.with_failed_download(also_video=True)
+        self.gate("--action", "summary")
+        self.sent.clear()
+        self.assertEqual(self.gate("--action", "auto"), 0)
+        self.assertEqual(len(FakeClaude.requests), 1)
+        [text] = self.texts()
+        self.assertTrue(text.startswith("⏳ No answer in 5 minutes, so the summary started without what failed. 4 Dec"))
+        self.assertIn("Left out: 1 that failed to download.", text)
+        self.assertEqual(list(self.started()), ["110"])
+
+    def test_answered_in_time_the_auto_run_stays_silent(self):
+        self.with_failed_download()
+        self.gate("--action", "summary")
+        self.gate("--action", "go", "--reply-to", "120")            # the owner tapped the button
+        self.sent.clear()
+        self.assertEqual(self.gate("--action", "auto"), 0)          # 5 minutes later: already started
+        self.assertEqual(len(FakeClaude.requests), 1)               # not a second time
+        self.assertEqual(self.sent, [])                             # and nothing said
+
+    def test_auto_with_nothing_waiting_is_silent(self):
+        self.inbox([post(100, "Market update"), command(110)])
+        (self.root / "inbox" / "summary_commands.json").write_text(
+            json.dumps({"done": {"110": {"date": "2026-12-04", "posts": 1}}}))
+        self.assertEqual(self.gate("--action", "auto"), 0)
+        self.assertEqual((FakeClaude.requests, self.sent), ([], []))
+
     # ---- starting Claude ----
     def test_busy_then_started(self):
         self.three_posts_and_summary()
