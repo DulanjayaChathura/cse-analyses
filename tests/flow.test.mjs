@@ -223,3 +223,19 @@ test("hover: a label stands for its bar, so pointing at 'Tax 9.5' highlights the
   assert.equal(F.hoverTarget(elem("flow-label", { id: "gone" }), () => undefined), null);
   assert.equal(F.hoverTarget(null, () => null), null);
 });
+
+test("profit saved as profitAfterTax (BFL's record) still draws; netProfit wins when both are there", () => {
+  // BFL FY2026 as its record saves it (Annual Report 2025/26, statement of profit or loss), Rs mn.
+  const BFL = rec({ revenue: fig(15291.341), operatingProfit: fig(1082), depreciation: fig(373.207), financeCosts: fig(208.613),
+    profitBeforeTax: fig(1224.461), incomeTax: fig(223.535), profitAfterTax: fig(1000.926), netProfitOwners: fig(1030.583) });
+  const p = F.pick(BFL);
+  assert.ok(p, "before the fix: no year with netProfit, so no chart");
+  assert.equal(p.lines.netProfit, 1000.926);                     // the profit for the year, not the owners' share
+  assert.equal("profitAfterTax" in p.lines, false);
+  const g = F.build(p);
+  balanced(g);
+  near(node(g, "netProfit").value, 1000.926, "profit after tax");
+  near(node(g, "otherIn").value, 1000.926 + 223.535 + 208.613 + 373.207 - 1082 - 373.207, "other items in (share of joint ventures)");
+  const both = F.pick(rec({ revenue: fig(100), profitBeforeTax: fig(30), incomeTax: fig(8), netProfit: fig(22), profitAfterTax: fig(21) }));
+  assert.equal(both.lines.netProfit, 22);
+});
