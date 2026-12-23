@@ -16,7 +16,7 @@
 
   // The printed lines a flow can use.
   const LINES = ["revenue", "operatingProfit", "profitBeforeDepreciation", "depreciationAmortisation", "depreciation",
-    "financeIncome", "financeCosts", "profitBeforeTax", "incomeTax", "netProfit"];
+    "financeIncome", "financeCosts", "profitBeforeTax", "incomeTax", "netProfit", "profitAfterTax"];
   const NEEDED = ["revenue", "profitBeforeTax", "incomeTax", "netProfit"];
 
   const val = (f) => (f && typeof f === "object" && Number.isFinite(f.value) ? f : null);
@@ -29,7 +29,9 @@
     const order = periods.map((p, i) => [p, i]).sort((a, b) => String(b[0].end || "").localeCompare(String(a[0].end || "")) || b[1] - a[1]);
     for (const [p] of order) {
       const f = p.figures;
-      if (!NEEDED.every((k) => val(f[k]))) continue;
+      // The profit for the year is saved as netProfit or, in some records, profitAfterTax: the same printed line.
+      const has = (k) => val(f[k]) || (k === "netProfit" && val(f.profitAfterTax));
+      if (!NEEDED.every(has)) continue;
       const unit = f.revenue.unit in TO_RS ? (f.revenue.unit === "Rs '000" ? "Rs mn" : f.revenue.unit) : f.revenue.unit;
       const lines = {}, sources = {};
       for (const k of LINES) {
@@ -40,6 +42,8 @@
         else continue;
         sources[k] = x.source || "";
       }
+      if (!("netProfit" in lines) && "profitAfterTax" in lines) { lines.netProfit = lines.profitAfterTax; sources.netProfit = sources.profitAfterTax; }
+      delete lines.profitAfterTax; delete sources.profitAfterTax;
       if (!NEEDED.every((k) => k in lines)) continue;
       return { period: p.period, unit, lines, sources };
     }
