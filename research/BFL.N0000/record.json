@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "BFL.N0000",
   "localFolder": null,
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "reportsRead": [
     {
       "file": "reports/BFL.N0000/2026-06-05_annual_Annual-Report-as-at-31st-March-2026.pdf",
@@ -11,8 +11,8 @@
       "periodEnd": "2026-03-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-12-18",
-      "note": "CSE copy. Printed page = PDF page − 2. Read: Chairman's message, MD's and CFO's reviews, share information, directors' report, statements, notes 3–4, 7–9, 12, 15, 17, 27–28, ten-year summary. Text layer readable. FY2021–FY2024 come from the ten-year summary only (per-share figures other than EPS are before the 1:5 split). Re-read for /redo BFL.N0000 full on 18 Dec 2026 (first read 22 Nov 2026)."
+      "readOn": "2026-12-23",
+      "note": "CSE copy. Printed page = PDF page − 2. Read: Chairman's message, MD's and CFO's reviews, share information, directors' report, statements, notes 3–4, 7–9, 12, 15, 17, 27–28, ten-year summary. Text layer readable. FY2021–FY2024 come from the ten-year summary only (per-share figures other than EPS are before the 1:5 split). Re-read for /redo BFL.N0000 full on 18 and 23 Dec 2026 (first read 22 Nov 2026)."
     },
     {
       "file": "reports/BFL.N0000/2026-07-31_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-June.pdf",
@@ -21,8 +21,8 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-12-18",
-      "note": "Unaudited; top 30 shareholders and directors' holdings at 30 June 2026. Re-read for /redo BFL.N0000 full on 18 Dec 2026 (first read 22 Nov 2026)."
+      "readOn": "2026-12-23",
+      "note": "Unaudited; top 30 shareholders and directors' holdings at 30 June 2026. Re-read for /redo BFL.N0000 full on 18 and 23 Dec 2026 (first read 22 Nov 2026)."
     },
     {
       "file": "reports/BFL.N0000/2026-10-29_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-30th-Sept.pdf",
@@ -31,8 +31,8 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-12-18",
-      "note": "Unaudited; MD's comment p. 2; top 30 shareholders p. 9. Re-read for /redo BFL.N0000 full on 18 Dec 2026 (first read 22 Nov 2026)."
+      "readOn": "2026-12-23",
+      "note": "Unaudited; MD's comment p. 2; top 30 shareholders p. 9. Re-read for /redo BFL.N0000 full on 18 and 23 Dec 2026 (first read 22 Nov 2026)."
     }
   ],
   "periods": [
@@ -1715,14 +1715,14 @@
     {
       "name": "Beta",
       "value": "0.64 (provisional)",
-      "reason": "8 steps, redone 18 Dec 2026. (1) Business: one integrated poultry business (breeder farms, hatcheries, broiler farming, processing and value-added chicken products), with 50% joint ventures in feed milling and grandparent birds that are valued separately. Weighted half farming, half food processing. (2) Damodaran's emerging-markets dataset (betaEmerg) still can't be reached from this run (the network policy blocks pages.stern.nyu.edu); the same stand-ins as on 22 Nov 2026 and for Chemical Industries (CIC): his global unlevered, cash-corrected Farming/Agriculture 0.49 and Food Processing 0.56 → 0.525. (3) Relevered with net debt Rs 2.26bn at 30 Sep 2026 (financing and lease payables 0.984 + 1.877 − cash 0.601, Interim to 30 Sep 2026, p. 3) ÷ market value Rs 7.27bn (88mn shares × Rs 82.60, CSE close 18 Dec 2026) = 0.31, and the 30% tax rate: 0.525 × (1 + 0.7 × 0.31) = 0.64. (4) Local 5-year betas: none could be reached from this run; fewer than 3 sources, so step 4 can't be completed. (5) Higher of steps 3 and 4: 0.64. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Refresh in January 2027 with the emerging-markets file and three local 5-year betas.",
-      "since": "2026-12-18"
+      "reason": "8 steps, redone 23 Dec 2026 (result unchanged from 18 Dec). (1) Business: one integrated poultry business (breeder farms, hatcheries, broiler farming, processing and value-added chicken products), with 50% joint ventures in feed milling and grandparent birds that are valued separately. Weighted half farming, half food processing. (2) Damodaran's emerging-markets dataset (betaEmerg) still can't be reached from this run (the network policy blocks pages.stern.nyu.edu); the same stand-ins as on 22 Nov 2026 and for Chemical Industries (CIC): his global unlevered, cash-corrected Farming/Agriculture 0.49 and Food Processing 0.56 → 0.525. (3) Relevered with net debt Rs 2.26bn at 30 Sep 2026 (financing and lease payables 0.984 + 1.877 − cash 0.601, Interim to 30 Sep 2026, p. 3) ÷ market value Rs 7.26bn (88mn shares × Rs 82.50, CSE close 22 Dec 2026) = 0.31, and the 30% tax rate: 0.525 × (1 + 0.7 × 0.31) = 0.64. (4) Local 5-year betas: none could be reached from this run; fewer than 3 sources, so step 4 can't be completed. (5) Higher of steps 3 and 4: 0.64. (6) Within 0.3–2. (7) Into the formula by scripts/reinvestment.py. (8) Shown as the Required return tile. Refresh in January 2027 with the emerging-markets file and three local 5-year betas.",
+      "since": "2026-12-23"
     },
     {
       "name": "Share price used",
-      "value": "Rs 82.60 (CSE close, 18 Dec 2026)",
-      "reason": "Latest CSE close in generated/prices.json (18 Dec 2026; previous close Rs 83.00). The 22 Nov 2026 analysis used Rs 86.90, the 30 Sep 2026 close printed in the Interim (note 3, p. 8), because BFL wasn't yet in the price file.",
-      "since": "2026-12-18"
+      "value": "Rs 82.50 (CSE close, 22 Dec 2026)",
+      "reason": "Latest CSE close in generated/prices.json (22 Dec 2026; previous close Rs 82.70). The 18 Dec 2026 analysis used Rs 82.60; the 22 Nov 2026 analysis used Rs 86.90, the 30 Sep 2026 close printed in the Interim (note 3, p. 8), because BFL wasn't yet in the price file.",
+      "since": "2026-12-23"
     },
     {
       "name": "Tax rate ahead",
@@ -1781,14 +1781,14 @@
     {
       "name": "Growth check",
       "value": "Assumed 3% / 7% / 10%; supported 11.9%",
-      "reason": "scripts/reinvestment.py, 22 Nov 2026 and again 18 Dec 2026 (unchanged): reinvestment rate 103.8% (2025/26: capex booked 1.238 − depreciation 0.373 + working capital 0.053, ÷ NOPAT) × return on capital 11.5% (opening) = 11.9%. All scenarios within 2 points. The 2025/26 rate reflects one heavy build year (Kurunegala farm, hatchery, cold store); the bull case's 10% needs that capacity filled. Breeder-bird purchases are treated as a running cost, not reinvestment.",
+      "reason": "scripts/reinvestment.py, 22 Nov 2026 and again 18 and 23 Dec 2026 (unchanged): reinvestment rate 103.8% (2025/26: capex booked 1.238 − depreciation 0.373 + working capital 0.053, ÷ NOPAT) × return on capital 11.5% (opening) = 11.9%. All scenarios within 2 points. The 2025/26 rate reflects one heavy build year (Kurunegala farm, hatchery, cold store); the bull case's 10% needs that capacity filled. Breeder-bird purchases are treated as a running cost, not reinvestment.",
       "since": "2026-11-22"
     },
     {
       "name": "Cost of equity",
       "value": "16.3% / 14.8% / 13.3%; WACC 14.0% / 12.9% / 11.7%",
-      "reason": "scripts/reinvestment.py, 18 Dec 2026: 8.24% + 0.64 × (4.2% + 6.08%); bear +1.5, bull −1.5 points. WACC with debt weight 23.7% (net debt Rs 2.26bn, market value Rs 7.27bn at Rs 82.60, CSE close 18 Dec 2026) and cost of debt 8.23% (interest paid ÷ average borrowings and leases, 2025/26) after 18.3% tax. Cost of debt is just over 4 points below the 12.24% bond yield: the Islamic financing is short-term and priced off AWPLR, which fell during 2025/26 (CFO's review, p. 24).",
-      "since": "2026-12-18"
+      "reason": "scripts/reinvestment.py, 23 Dec 2026 (unchanged from 18 Dec): 8.24% + 0.64 × (4.2% + 6.08%); bear +1.5, bull −1.5 points. WACC with debt weight 23.7% (net debt Rs 2.26bn, market value Rs 7.26bn at Rs 82.50, CSE close 22 Dec 2026) and cost of debt 8.23% (interest paid ÷ average borrowings and leases, 2025/26) after 18.3% tax. Cost of debt is just over 4 points below the 12.24% bond yield: the Islamic financing is short-term and priced off AWPLR, which fell during 2025/26 (CFO's review, p. 24).",
+      "since": "2026-12-23"
     }
   ],
   "openQuestions": [
@@ -1818,6 +1818,16 @@
       "strongBuyPrice": 47.16,
       "priceAtTime": 82.6,
       "archive": "research/BFL.N0000/history/2026-11-22.json"
+    },
+    {
+      "date": "2026-12-23",
+      "basedOn": "H1 FY2027 (to Sep 2026)",
+      "summary": "Requested from Telegram (/redo BFL.N0000 full). Rebuilt from the same three CSE reports as on 18 Dec 2026 (annual report 2025/26, interims to June and September 2026); no newer report is out. All 272 stored figures re-checked against the reports' text (269 match a printed number directly; working-capital change for 2024/25 and 2025/26 and 2025/26 capex booked are sums of printed cash-flow and asset-note lines, as the record format defines them), plus the top shareholders and directors' holdings at 30 Sep 2026: no restatements or corrections. derived.py and modelInputs unchanged. Price Rs 82.50 (CSE close 22 Dec 2026) instead of Rs 82.60; beta still 0.64 (provisional: Damodaran's emerging-markets file and local 5-year betas still can't be reached from this run), cost of equity 14.8%, WACC 12.9%, all unchanged. Fair value, buy and strong-buy prices unchanged. Business tests 2/4 (debt, cash pass): category 3, unchanged. Health checks unchanged (Piotroski 8, Altman Z″ 4.22, Beneish −2.95).",
+      "fairValue": 62.88,
+      "buyPrice": 53.45,
+      "strongBuyPrice": 47.16,
+      "priceAtTime": 82.5,
+      "archive": "research/BFL.N0000/history/2026-12-18.json"
     }
   ]
 }
