@@ -1,0 +1,821 @@
+{
+ "schemaVersion": 2,
+ "date": "2026-12-24",
+ "source": "HNB Stockbrokers",
+ "posts": 3,
+ "messageIds": [
+  1008,
+  1009,
+  1010
+ ],
+ "commands": [
+  1011
+ ],
+ "callsPriceDate": null,
+ "note": "Summary of the three posts sent before /summary on 24 Dec (Sri Lanka time; the command arrived just after midnight on 25 Dec Sri Lanka time): the Bloomberg world indices screen at 09:06 Sri Lanka time on 24 Dec, the news highlights for 24 Dec and the Daily Market Update for the 24 Dec close. There was no recommendation table or research note, so there are no broker calls to compare with this site's fair values; no analysis was changed. Two global news links couldn't be downloaded (oil and US–China trade truce: HTTP 401), so the post's text is used. The foreign buying/selling by stock chart has no figures; values read against its gridlines are marked ≈. Heat-map tiles too small to show a percentage are left out.",
+ "highlights": [
+  {
+   "icon": "🌍",
+   "tone": "down",
+   "title": "Heavy foreign selling, led by CCS",
+   "figure": "−Rs 872.69M",
+   "text": "Foreigners sold Rs 903M and bought only Rs 30M (net −Rs 872.69M, −US$2.62M). Ceylon Cold Stores (CCS.N0000) alone accounted for ≈Rs 540M; JKH and Cargills' CTHR were also sold ≈Rs 100M each."
+  },
+  {
+   "icon": "📉",
+   "tone": "down",
+   "title": "ASPI dips; JKH weighs",
+   "figure": "ASPI −0.09%",
+   "text": "The ASPI slipped 19.75 points to 20,790.95 and the S&P SL20 fell 0.48% to 5,999.43 on Rs 1.33bn turnover. JKH (−2.56%), SLTL (−1.67%), LOLC (−1.43%) and AHPL (−5.83%) were among the fallers; insurers JINS (+3.97%) and CINS (+2.49%) gained."
+  },
+  {
+   "icon": "🏛️",
+   "tone": "info",
+   "title": "Rs 6,100bn borrowing plan for 2027",
+   "figure": "Rs 6,100bn",
+   "text": "The debt office plans Rs 6,100bn gross financing in 2027 (Rs 5,460bn domestic, Rs 640bn external), with debt-to-GDP expected at 88.9% at end-2026 and an interest-to-revenue ratio of 44.6%."
+  },
+  {
+   "icon": "💰",
+   "tone": "up",
+   "title": "Tax office beats its 2026 target",
+   "figure": "Rs 2,645.5bn",
+   "text": "Inland Revenue had collected Rs 2,645.5bn by 17 Dec, about 10% above the original Rs 2,402bn target and above the revised Rs 2,611.6bn."
+  },
+  {
+   "icon": "📈",
+   "tone": "up",
+   "title": "Global stocks rise on Christmas Eve",
+   "figure": "TAIEX +2.11%",
+   "text": "World indices were mostly up on the Bloomberg screen: DAX +1.41%, Euro Stoxx 50 +1.11%, S&P 500 +0.82%, Nikkei +0.53%; China's CSI 300 was the only fall (−0.07%). A US–China trade truce extension helped, while oil fell after Trump ruled out immediate action against Iran."
+  }
+ ],
+ "research": [],
+ "market": {
+  "aspi": 20790.95,
+  "aspiChangePct": -0.09,
+  "aspiPoints": -19.75,
+  "sp20": 5999.43,
+  "sp20ChangePct": -0.48,
+  "turnoverBn": 1.33,
+  "marketPE": 10.97,
+  "marketPBV": 1.23,
+  "marketCapTn": 7.53,
+  "foreignBuyMn": 30,
+  "foreignSellMn": 903,
+  "foreignNetMn": -872.69,
+  "gainers": [
+   "JINS.N0000",
+   "VLL.N0000",
+   "CINS.N0000",
+   "GRAN.N0000",
+   "BIL.N0000"
+  ],
+  "losers": [
+   "AHPL.N0000",
+   "BUKI.N0000",
+   "HUNA.N0000",
+   "JKH.N0000",
+   "MAL.N0000"
+  ],
+  "foreignFlows": [
+   {
+    "code": "SAMP.N0000",
+    "mn": -5,
+    "approx": true
+   },
+   {
+    "code": "SPEN.N0000",
+    "mn": -40,
+    "approx": true
+   },
+   {
+    "code": "CTHR.N0000",
+    "mn": -95,
+    "approx": true
+   },
+   {
+    "code": "JKH.N0000",
+    "mn": -110,
+    "approx": true
+   },
+   {
+    "code": "CCS.N0000",
+    "mn": -540,
+    "approx": true
+   }
+  ],
+  "momentum": [
+   {
+    "code": "MULL.N0000",
+    "pct": 42.2
+   },
+   {
+    "code": "RHL.X0000",
+    "pct": 11.7
+   },
+   {
+    "code": "EML.N0000",
+    "pct": 11.3
+   },
+   {
+    "code": "SCAP.N0000",
+    "pct": 9.3
+   },
+   {
+    "code": "CTHR.N0000",
+    "pct": 8.6
+   },
+   {
+    "code": "SDF.N0000",
+    "pct": 8.2
+   },
+   {
+    "code": "PEG.N0000",
+    "pct": 7.7
+   },
+   {
+    "code": "LHL.N0000",
+    "pct": 7.2
+   },
+   {
+    "code": "OFEQ.N0000",
+    "pct": 6.3
+   },
+   {
+    "code": "YORK.N0000",
+    "pct": 6.2
+   }
+  ],
+  "other": [
+   {
+    "label": "Daily turnover change",
+    "value": 0.54,
+    "unit": "%"
+   },
+   {
+    "label": "Market capitalisation change",
+    "value": 0.0,
+    "unit": "%"
+   },
+   {
+    "label": "Turnover to market cap",
+    "value": 0.02,
+    "unit": "%"
+   },
+   {
+    "label": "Dividend yield (previous 3.40)",
+    "value": 3.4,
+    "unit": "%"
+   },
+   {
+    "label": "Market PBV previous",
+    "value": 1.23,
+    "unit": "x"
+   },
+   {
+    "label": "Market PER previous",
+    "value": 10.99,
+    "unit": "x"
+   },
+   {
+    "label": "Net foreign outflow in US dollars",
+    "value": -2.62,
+    "unit": "US$ mn"
+   },
+   {
+    "label": "Foreign selling 'Other' bar",
+    "value": "≈-65",
+    "unit": "Rs mn"
+   },
+   {
+    "label": "Foreign buying in CINS, PLR, GUAR, APLAX, ACL",
+    "value": "≈0 (tiny bars)",
+    "unit": "Rs mn"
+   }
+  ],
+  "heatmap": [
+   {
+    "code": "CTC.N0000",
+    "pct": -0.07
+   },
+   {
+    "code": "LION.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CARS.N0000",
+    "pct": -0.74
+   },
+   {
+    "code": "CCS.N0000",
+    "pct": 0.2
+   },
+   {
+    "code": "DIST.N0000",
+    "pct": 0.37
+   },
+   {
+    "code": "BUKI.N0000",
+    "pct": -2.98
+   },
+   {
+    "code": "BREW.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "WATA.N0000",
+    "pct": -0.88
+   },
+   {
+    "code": "LAMB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "MELS.N0000",
+    "pct": 1.18
+   },
+   {
+    "code": "BIL.N0000",
+    "pct": 2.17
+   },
+   {
+    "code": "LMF.N0000",
+    "pct": -0.24
+   },
+   {
+    "code": "NAMU.N0000",
+    "pct": 1.59
+   },
+   {
+    "code": "TAFL.N0000",
+    "pct": -0.51
+   },
+   {
+    "code": "MAL.N0000",
+    "pct": -2.28
+   },
+   {
+    "code": "CTEA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "GRAN.N0000",
+    "pct": 2.33
+   },
+   {
+    "code": "SUN.N0000",
+    "pct": 0.67
+   },
+   {
+    "code": "COMB.N0000",
+    "pct": -0.36
+   },
+   {
+    "code": "HNB.N0000",
+    "pct": -0.13
+   },
+   {
+    "code": "SAMP.N0000",
+    "pct": 0.33
+   },
+   {
+    "code": "NTB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "NDB.N0000",
+    "pct": -0.23
+   },
+   {
+    "code": "SEYB.N0000",
+    "pct": 1.32
+   },
+   {
+    "code": "PABC.N0000",
+    "pct": -0.4
+   },
+   {
+    "code": "DFCC.N0000",
+    "pct": -1.37
+   },
+   {
+    "code": "HNB.X0000",
+    "pct": -0.58
+   },
+   {
+    "code": "SEYB.X0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CBNK.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "DIAL.N0000",
+    "pct": -0.44
+   },
+   {
+    "code": "SLTL.N0000",
+    "pct": -1.67
+   },
+   {
+    "code": "HAYC.N0000",
+    "pct": 0.23
+   },
+   {
+    "code": "GLAS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LLUB.N0000",
+    "pct": 0.49
+   },
+   {
+    "code": "DIPD.N0000",
+    "pct": 1.47
+   },
+   {
+    "code": "TKYO.N0000",
+    "pct": -0.49
+   },
+   {
+    "code": "JAT.N0000",
+    "pct": 1.34
+   },
+   {
+    "code": "CIC.N0000",
+    "pct": -0.73
+   },
+   {
+    "code": "CARG.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CTHR.N0000",
+    "pct": 0.09
+   },
+   {
+    "code": "SINS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "OSEA.N0000",
+    "pct": -0.2
+   },
+   {
+    "code": "JKH.N0000",
+    "pct": -2.56
+   },
+   {
+    "code": "HAYL.N0000",
+    "pct": -0.22
+   },
+   {
+    "code": "VONE.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "HHL.N0000",
+    "pct": 1.26
+   },
+   {
+    "code": "AEL.N0000",
+    "pct": -0.37
+   },
+   {
+    "code": "ACL.N0000",
+    "pct": 1.16
+   },
+   {
+    "code": "SPEN.N0000",
+    "pct": -0.66
+   },
+   {
+    "code": "RICH.N0000",
+    "pct": 1.18
+   },
+   {
+    "code": "RCL.N0000",
+    "pct": 0.95
+   },
+   {
+    "code": "BRWN.N0000",
+    "pct": 1.61
+   },
+   {
+    "code": "KCAB.N0000",
+    "pct": -0.97
+   },
+   {
+    "code": "DOCK.N0000",
+    "pct": -0.48
+   },
+   {
+    "code": "LOLC.N0000",
+    "pct": -1.43
+   },
+   {
+    "code": "LOFC.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LFIN.N0000",
+    "pct": -0.16
+   },
+   {
+    "code": "CFIN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "PLC.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "COCR.N0000",
+    "pct": 0.21
+   },
+   {
+    "code": "CALH.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "SFCL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JXG.N0000",
+    "pct": 1.02
+   },
+   {
+    "code": "VFIN.N0000",
+    "pct": -0.24
+   },
+   {
+    "code": "CDB.N0000",
+    "pct": -1.49
+   },
+   {
+    "code": "MERC.N0000",
+    "pct": 0.96
+   },
+   {
+    "code": "CINS.N0000",
+    "pct": 2.49
+   },
+   {
+    "code": "JINS.N0000",
+    "pct": 3.97
+   },
+   {
+    "code": "AAIC.N0000",
+    "pct": 2.02
+   },
+   {
+    "code": "UAL.N0000",
+    "pct": -0.29
+   },
+   {
+    "code": "EDEN.N0000",
+    "pct": 1.15
+   },
+   {
+    "code": "AHUN.N0000",
+    "pct": -0.49
+   },
+   {
+    "code": "PALM.N0000",
+    "pct": -1.06
+   },
+   {
+    "code": "HUNA.N0000",
+    "pct": -2.94
+   },
+   {
+    "code": "KHL.N0000",
+    "pct": 0.62
+   },
+   {
+    "code": "AHPL.N0000",
+    "pct": -5.83
+   },
+   {
+    "code": "NEH.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "GREG.N0000",
+    "pct": -0.3
+   },
+   {
+    "code": "TJL.N0000",
+    "pct": -0.59
+   },
+   {
+    "code": "ASIR.N0000",
+    "pct": 0.66
+   },
+   {
+    "code": "NHL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "WIND.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "VLL.N0000",
+    "pct": 3.83
+   },
+   {
+    "code": "LIOC.N0000",
+    "pct": -0.4
+   },
+   {
+    "code": "PKME.N0000",
+    "pct": -0.27
+   }
+  ],
+  "world": [
+   {
+    "name": "Dow Jones",
+    "pct": 0.65,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "S&P 500",
+    "pct": 0.82,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "S&P/TSX Comp",
+    "pct": 0.92,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "Ibovespa",
+    "pct": 0.63,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "pct": 1.11,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "FTSE 100",
+    "pct": 0.97,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "CAC 40",
+    "pct": 1.07,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "DAX",
+    "pct": 1.41,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "Nikkei",
+    "pct": 0.53,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "Hang Seng",
+    "pct": 0.18,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "CSI 300",
+    "pct": -0.07,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "S&P/ASX 200",
+    "pct": 0.65,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "KOSPI",
+    "pct": 0.5,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "Nifty",
+    "pct": 0.24,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "TAIEX",
+    "pct": 2.11,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "Jakarta Comp",
+    "pct": 0.05,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "FTSE/BM KLCI",
+    "pct": 0.52,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "FTSE/ST",
+    "pct": 0.09,
+    "asOf": "2026-12-24T09:06+05:30"
+   },
+   {
+    "name": "BBG World L/M",
+    "pct": 0.16,
+    "asOf": "2026-12-24T09:06+05:30"
+   }
+  ]
+ },
+ "calls": [],
+ "dividends": [],
+ "news": [
+  {
+   "title": "Rs 6,100bn gross borrowing planned for 2027",
+   "text": "The Public Debt Management Office told Parliament's finance committee it will raise Rs 6,100bn gross in 2027 (Rs 5,460bn domestic, Rs 640bn external, including T-bill rollovers), within a Rs 3,800bn borrowing limit excluding bills. Government debt was $96bn (Rs 32tn) in September; debt-to-GDP should fall from 94.9% at end-2025 to 88.9% at end-2026 and 78% by 2031. Repayments rise from 2028 and peak in 2032; a $300mn domestic dollar bond is planned.",
+   "topic": "Economy",
+   "figure": "Rs 6,100bn"
+  },
+  {
+   "title": "Inland Revenue clears 2026 target early",
+   "text": "IRD collections reached Rs 2,645.5bn by 17 Dec, Rs 243.5bn (about 10%) above the original Rs 2,402bn target and Rs 33.9bn above the revised Rs 2,611.6bn. The review called for simpler administration, more e-filing, RAMIS fixes and more POS machines for VAT.",
+   "topic": "Policy",
+   "figure": "Rs 2,645.5bn"
+  },
+  {
+   "title": "Hayleys Fentons consortium wins Kolonnawa battery contract",
+   "text": "Cabinet approved a $23.96mn (plus Rs 8.58mn, before VAT) contract for a 100 MW / 100 MWh battery storage system at the Kolonnawa substation, funded with ADB help, to a joint venture of Hayleys Fentons and three Envision and Shanghai Ruijing companies; it was the lowest responsive of eight bids.",
+   "topic": "Energy",
+   "figure": "$23.96mn"
+  },
+  {
+   "title": "Rooftop solar of 100–500 kW cut off over Christmas",
+   "text": "The grid operator is temporarily disconnecting 100–500 kW rooftop solar systems over the holidays as demand falls, to keep the system stable. Renewable developers already threaten legal action over Rs 5.5bn of unpaid curtailment compensation.",
+   "topic": "Energy",
+   "figure": "Rs 5.5bn"
+  },
+  {
+   "title": "Two Russian companies register as fuel suppliers",
+   "text": "Two Russian firms have registered with the Ceylon Petroleum Corporation and can bid in the January–February 2027 procurement round, the Energy Minister said, after Sri Lanka told Moscow it is willing to buy Russian fuel. Fuel disruptions in 2026 brought back QR-code rationing.",
+   "topic": "Energy"
+  },
+  {
+   "title": "LAUGFS Gas says LPG supply is secure to end-January",
+   "text": "LAUGFS Gas holds over 6,500 MT of LPG with a 3,500 MT shipment due 12–16 Jan 2027 (about 10,000 MT in all), plans to release over 200,000 extra cylinders in December and has signed a 2027 annual supply deal; local shortages are a distribution issue, it said.",
+   "topic": "Energy",
+   "figure": "10,000 MT"
+  },
+  {
+   "title": "Oil falls as Trump rules out immediate Iran action",
+   "text": "Oil extended losses on Thursday as US President Trump ruled out immediate military action against Iran, easing fears of further Middle East supply disruption.",
+   "topic": "Global markets"
+  },
+  {
+   "title": "US–China truce extension lifts stocks",
+   "text": "Stocks edged up on Christmas Eve on the extended US–China trade truce, while sticky US inflation and bets on rate hikes kept the dollar on course for its biggest annual rise in four years.",
+   "topic": "Global markets"
+  }
+ ],
+ "coverage": [
+  {
+   "post": 1008,
+   "kind": "image",
+   "title": "Bloomberg WEI World Equity Indices, 24 Dec 2026 09:06",
+   "items": [
+    {
+     "item": "Daily % change for 19 indices (Americas, EMEA, Asia/Pacific, global)",
+     "status": "included"
+    },
+    {
+     "item": "Futures, % mispricing, index values, net change",
+     "status": "left-out",
+     "reason": "the page shows the daily % change for world indices; levels not needed"
+    },
+    {
+     "item": "Δ AVAT, P/E, estimated FY1/FY2 P/E, dividend yield and YTD % change columns",
+     "status": "left-out",
+     "reason": "not about the day's move; no field for foreign index valuations"
+    },
+    {
+     "item": "2-day sparkline charts",
+     "status": "left-out",
+     "reason": "tiny charts with no figures"
+    }
+   ]
+  },
+  {
+   "post": 1009,
+   "kind": "text",
+   "title": "News highlights, 24 Dec 2026",
+   "items": [
+    {
+     "item": "CoPF scrutinises Public Debt Office (with linked article: borrowing limits, debt mix, debt-to-GDP path, repayment profile)",
+     "status": "included",
+     "source": "https://tinyurl.com/ywukv9xd"
+    },
+    {
+     "item": "NSO disconnects 100–500 kW rooftop solar over Christmas (with linked article: Rs 5.5bn curtailment dispute)",
+     "status": "included",
+     "source": "https://tinyurl.com/4hhxb36v"
+    },
+    {
+     "item": "Two Russian companies register with CPC (with linked article: Moscow consent, 2026 fuel rationing)",
+     "status": "included",
+     "source": "https://tinyurl.com/5n895yy2"
+    },
+    {
+     "item": "LAUGFS Gas confirms LPG supplies (with linked article: stock, shipment, cylinders, 2027 supply deal)",
+     "status": "included",
+     "source": "https://tinyurl.com/2wwh9eyu"
+    },
+    {
+     "item": "IRD beats 2026 targets (with linked article: exact collections and targets, review topics)",
+     "status": "included",
+     "source": "https://tinyurl.com/bdd5nz66"
+    },
+    {
+     "item": "Hayleys Fentons consortium awarded battery storage tender (with linked article: contract sum, partners, eight bids)",
+     "status": "included",
+     "source": "https://tinyurl.com/2zsy3zcy"
+    },
+    {
+     "item": "Linked articles: site menus, other headlines, MP's currency-risk remarks and further background",
+     "status": "left-out",
+     "reason": "page navigation and background not needed for a market summary",
+     "source": "https://tinyurl.com/ywukv9xd"
+    },
+    {
+     "item": "Oil prices drop after Trump rules out immediate Iran action",
+     "status": "included"
+    },
+    {
+     "item": "Link for the oil item (tinyurl.com/r9m5yxzm)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 401: HTTP Forbidden; the post's text is used",
+     "source": "https://tinyurl.com/r9m5yxzm"
+    },
+    {
+     "item": "US–China trade truce lends Christmas lift to stocks",
+     "status": "included"
+    },
+    {
+     "item": "Link for the trade truce item (tinyurl.com/esfr44kf)",
+     "status": "left-out",
+     "reason": "download failed: HTTP Error 401: HTTP Forbidden; the post's text is used",
+     "source": "https://tinyurl.com/esfr44kf"
+    }
+   ]
+  },
+  {
+   "post": 1010,
+   "kind": "pdf",
+   "title": "HNB Research Daily Market Update, 24 Dec 2026 (2 pages)",
+   "items": [
+    {
+     "item": "ASPI and S&P SL20 levels, points and % change",
+     "status": "included"
+    },
+    {
+     "item": "Daily turnover, market capitalisation, % changes and turnover to market cap",
+     "status": "included"
+    },
+    {
+     "item": "Net foreign flow in Rs and US$",
+     "status": "included"
+    },
+    {
+     "item": "Metrics table: dividend yield, market PBV, market PER (current and previous)",
+     "status": "included"
+    },
+    {
+     "item": "Total foreign buying/selling donut (Rs 30M buying, Rs 903M selling)",
+     "status": "included"
+    },
+    {
+     "item": "Top 10 momentum stocks (10 days) chart",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling by stock chart (no figures on bars)",
+     "status": "approx"
+    },
+    {
+     "item": "Heat map of shares above Rs 5bn market cap (p. 2)",
+     "status": "included"
+    },
+    {
+     "item": "Heat-map tiles too small to show a percentage",
+     "status": "left-out",
+     "reason": "no figure printed on the tile"
+    }
+   ]
+  }
+ ]
+}
