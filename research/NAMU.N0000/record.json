@@ -2911,11 +2911,10 @@
    "name": "WACC",
    "value": "Bear 14.8% / Base 13.3% / Bull 11.8%",
    "since": "2026-12-25",
-   "reason": "From scripts/reinvestment.py at Rs 66.10: net cash (net debt −Rs 6.34bn at 30 Sep 2026), so the debt weight is 0% and WACC equals the cost of equity. Cost of debt 13.36% (lease interest ÷ average lease liabilities, FY 2026) isn't used."
+   "reason": "From scripts/reinvestment.py at Rs 64.00 (CSE close 24 Dec 2026): net cash (net debt −Rs 6.34bn at 30 Sep 2026), so the debt weight is 0% and WACC equals the cost of equity. Cost of debt 13.36% (lease interest ÷ average lease liabilities, FY 2026) isn't used."
   }
  ],
  "openQuestions": [
-  "Price: replace the 30 Sep 2026 last trade (Rs 66.10) with the CSE close once the share is in generated/prices.json, and re-check the buy plan.",
   "Cash pool: Rs 7.1bn sits in Richard Pieris & Company PLC's pooling account (note 32.1, AR p. 324). Watch the balance, the interest rate paid (about 8% in 2025/26) and any sign of strain at the parent; also the Rs 0.68bn due from group companies (Kegalle Plantations Rs 0.40bn at March).",
   "What were the Rs 992mn of 'financial instruments' bought in April–September 2026 (interim p. 4)? The annual report should name them.",
   "Dividend: will 2026/27's be more than Rs 2.00 (25% payout), or will cash keep piling up?",
@@ -2928,11 +2927,11 @@
   {
    "date": "2026-12-25",
    "basedOn": "Annual Report 2025/26 and the interim to 30 Sep 2026 (CSE copies)",
-   "summary": "Requested from Telegram (/add NAMU). First analysis. Research record built from the two reports in the 'report figures only' format (FY 2017–2024 from the ten-year summary, per-share figures restated for the 1:10 subdivision only where the report prints them, FY 2022–2025; FY 2025 and the H1/Q2 FY2026 comparative columns as their own periods; 2025/26 quarters from the investor page). Methods: whole-company DCF of the plantation business plus net cash and investments (financial assets and the AEN joint venture at book, less retirement obligations), P/E, dividend model, justified P/B, residual income. Beta 0.49 (provisional: Damodaran global Farming/Agriculture; net cash, so not relevered). Business tests 4 of 4: category 2, watch list. Health checks: Piotroski 7/9, Altman Z″ 9.35, Beneish −2.55. Price Rs 66.10, the last trade at 30 Sep 2026 (interim p. 5): the share isn't in the site's price file yet, the CSE site was blocked and no December 2026 web quote was found. Not found: a June 2026 interim (not downloaded), operating profit in the interim (worked from printed lines by code instead), a maintenance/growth split of capex, what the Rs 0.99bn of financial instruments bought in April–September 2026 are, local betas. No report had a download problem.",
+   "summary": "Requested from Telegram (/add NAMU). First analysis. Research record built from the two reports in the 'report figures only' format (FY 2017–2024 from the ten-year summary, per-share figures restated for the 1:10 subdivision only where the report prints them, FY 2022–2025; FY 2025 and the H1/Q2 FY2026 comparative columns as their own periods; 2025/26 quarters from the investor page). Methods: whole-company DCF of the plantation business plus net cash and investments (financial assets and the AEN joint venture at book, less retirement obligations), P/E, dividend model, justified P/B, residual income. Beta 0.49 (provisional: Damodaran global Farming/Agriculture; net cash, so not relevered). Business tests 4 of 4: category 2, watch list. Health checks: Piotroski 7/9, Altman Z″ 9.35, Beneish −2.55. Price Rs 64.00, the CSE close of 24 Dec 2026 (first written at the 30 Sep 2026 last trade, Rs 66.10, until the site's price file had the share; method values unchanged, as WACC equals the cost of equity). Not found: a June 2026 interim (not downloaded), operating profit in the interim (worked from printed lines by code instead), a maintenance/growth split of capex, what the Rs 0.99bn of financial instruments bought in April–September 2026 are, local betas. No report had a download problem.",
    "fairValue": 71.21,
    "buyPrice": 60.53,
    "strongBuyPrice": 53.4,
-   "priceAtTime": 66.1,
+   "priceAtTime": 64.0,
    "archive": null
   }
  ]
