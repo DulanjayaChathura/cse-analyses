@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "ticker": "CONN.N0000",
+  "analysisDate": "2026-12-25",
+  "valuation": {
+    "fairValue": 7.28,
+    "buyPrice": 6.19,
+    "strongBuyPrice": 5.46,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 12.9,
+    "note": "Fair value weights the bear/base/bull values of four methods (NAV multiple, whole-company DCF, justified P/E, justified price to book) 30/50/20 and averages them: about 0.56x NAV. The DCF, P/E and price to book come from scripts/valuation.py; the NAV multiple is written by hand. The DCF takes off the Rs 1.23bn owed to Hayleys PLC as debt; without it fair value would be about Rs 10.12."
+  },
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV method",
+      "bear": 9.03,
+      "base": 14.19,
+      "bull": 20.64,
+      "weighted": 13.93,
+      "comment": "0.70x / 1.10x / 1.60x NAV of Rs 12.90 (30 Sep 2026). Land is at valuation (Rs 1,039mn; Rs 127.6mn at cost), buildings at depreciated cost; NAV is after the Rs 1.23bn owed to Hayleys PLC. The share closed at 2.46x NAV in March 2026, 2.03x in March 2025 and 1.88x at 30 Sep 2026."
+    },
+    {
+      "id": "dcf",
+      "name": "DCF (whole company, at WACC)",
+      "bear": -11.49,
+      "base": -1.42,
+      "bull": 11.21,
+      "weighted": -1.91,
+      "comment": "Whole company at WACC 16.2% / 15.2% / 14.1%, less Rs 2,361mn (bank net debt Rs 1,119mn, Rs 1,227.5mn owed to Hayleys PLC, minorities Rs 14.7mn). After-tax operating profit Rs 274mn / 342mn / 376mn (twelve months to Sep 2026, before the write-off, taxed at 30%). Start cash Rs 212mn / 329mn / 392mn after upkeep of Rs 228mn / 221mn / 213mn. Growth 1/4/7% for five years, then 3/4/5%, reinvesting growth ÷ 10/15/20% return on capital. The firm is worth about Rs 1.1bn / 2.2bn / 3.6bn, so in the bear and base cases the debt and the parent's balance take more than all of it; 45% / 60% / 70% of the operating value comes after year 5. Without the parent's balance: Rs −0.12 / 9.95 / 22.58."
+    },
+    {
+      "id": "pe",
+      "name": "P/E method (justified P/E)",
+      "bear": 6.03,
+      "base": 10.02,
+      "bull": 14.62,
+      "weighted": 9.74,
+      "comment": "EPS to March 2027 Rs 1.60 / 2.20 / 2.70 × justified P/E 3.8x / 4.6x / 5.4x (long-run ROE 9 / 13 / 16%, growth 3/4/5%, cost of equity 20.7 / 19.2 / 17.7%). Base EPS is 2.7% below the Rs 2.26 underlying run-rate (twelve months to Sep 2026 without the write-off); the calculator's Rs 9.12 (July–September × 4) is the peak quarter, not a run-rate."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 4.37,
+      "base": 7.64,
+      "bull": 11.17,
+      "weighted": 7.37,
+      "comment": "NAV Rs 12.90 × (ROE − growth) ÷ (cost of equity − growth): ROE 9 / 13 / 16% against 20.7 / 19.2 / 17.7%, so about 0.34x / 0.59x / 0.87x book."
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 20.7,
+      "base": 19.2,
+      "bull": 17.7
+    },
+    "wacc": {
+      "bear": 16.2,
+      "base": 15.2,
+      "bull": 14.1
+    },
+    "debtWeight": 0.299,
+    "shares": 107.99,
+    "netDebt": 2.361,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.212,
+        "nopat": 0.274,
+        "growth": 1,
+        "longRun": 3,
+        "roc": 10,
+        "maintenance": 0.228
+      },
+      "base": {
+        "start": 0.329,
+        "nopat": 0.342,
+        "growth": 4,
+        "longRun": 4,
+        "roc": 15,
+        "maintenance": 0.221
+      },
+      "bull": {
+        "start": 0.392,
+        "nopat": 0.376,
+        "growth": 7,
+        "longRun": 5,
+        "roc": 20,
+        "maintenance": 0.213
+      },
+      "basis": {
+        "roc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-run growth",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs",
+        "maintenance": "valuationInputs: Maintenance capex basis"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 1.6,
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "eps": 2.2,
+        "roe": 13,
+        "longRun": 4
+      },
+      "bull": {
+        "eps": 2.7,
+        "roe": 16,
+        "longRun": 5
+      },
+      "basis": {
+        "eps": "valuationInputs: Next-year EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "pb": {
+      "book": 12.9,
+      "bear": {
+        "roe": 9,
+        "longRun": 3
+      },
+      "base": {
+        "roe": 13,
+        "longRun": 4
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 5
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": {
+        "calc": "latest.netDebt + annual.payableToParent + latest.nonControllingInterest",
+        "basis": "valuationInputs: Debt for the DCF"
+      },
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "ttm.depreciationAmortisation",
+      "dcf.base.maintenance": "maintenance.bear",
+      "dcf.bull.maintenance": "maintenance.base",
+      "dcf.bear.nopat": {
+        "calc": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome + ttm.receivablesImpairment) * (1 - 30 / 100) * 0.8",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.nopat": {
+        "calc": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome + ttm.receivablesImpairment) * (1 - 30 / 100)",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.nopat": {
+        "calc": "(ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome + ttm.receivablesImpairment) * (1 - 30 / 100) * 1.1",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bear.start": {
+        "calc": "(ttm.cashBeforeInterest + ttm.workingCapitalChange + ttm.taxPaid - 30 / 100 * (ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome + ttm.receivablesImpairment)) * 0.8 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.start": {
+        "calc": "ttm.cashBeforeInterest + ttm.workingCapitalChange + ttm.taxPaid - 30 / 100 * (ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome + ttm.receivablesImpairment) - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.start": {
+        "calc": "(ttm.cashBeforeInterest + ttm.workingCapitalChange + ttm.taxPaid - 30 / 100 * (ttm.profitBeforeTax + ttm.financeCosts - ttm.financeIncome + ttm.receivablesImpairment)) * 1.1 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      }
+    }
+  },
+  "company": {
+    "name": "Hayleys Leisure PLC",
+    "sector": "Hotels and resorts",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "CONN.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim to 30 Jun 2026",
+      "Interim to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 24.3,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 Sep 2026 (Interim to 30 Sep 2026, p. 7)",
+    "note": "The CSE site couldn't be reached from this run and no dated web quote newer than 17 Sep 2026 (Rs 25.70) was found; the site replaces this with the daily CSE close. July–September 2026 range Rs 24.00–29.80; 2025/26 range Rs 24.60–47.50."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Three Amaya resorts, a thin balance sheet and a loss on a loan to the parent's hotel",
+    "text": "Hayleys Leisure PLC (CONN.N0000, formerly Connaissance de Ceylan) owns three resorts under the Amaya brand (Amaya Lake at Dambulla, Amaya Hills at Kandy and Amaya Beach at Passikudah, the last through its 84%-owned Sun Tan Beach Resorts) and manages other Hayleys-group hotels, including The Kingsbury and The Fortress. Hayleys PLC owns 43.24% and Dean Foster 21.34%. The hotels are doing better: revenue was Rs 3.56bn in 2025/26 (+7%), occupancy 66%, and the six months to September 2026 earned Rs 147.8mn (EPS Rs 1.37), the same as a year earlier, with July–September up 25%. But 2025/26 ended in a Rs 239.3mn loss (EPS −Rs 2.22), because the company wrote off Rs 480.3mn owed by Luxury Resort (Pvt) Ltd, a Hayleys PLC subsidiary whose hotel lease is being sold. The company still owes Hayleys PLC Rs 1.23bn, interest free, and banks Rs 1.12bn net; equity is only Rs 1.39bn (NAV Rs 12.90) and current liabilities are more than twice current assets. Profit has been a loss in six of the last seven years, no dividend has been paid since 2018/19, and capex has stayed below depreciation. At Rs 24.30 the share is 1.9x NAV. Counting the parent's balance as debt, the methods put fair value at about Rs 7.28; I'd buy only at up to about Rs 6.19 and treat under Rs 5.46 as a strong buy. Category 3: avoid for now (2 of 4 business tests)."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, ten-year summary (p. 236) and cash flow statement (p. 187)",
+    "note": "No dividend since Rs 5.50 for 2018/19 (Rs 2.00 for 2016/17), and none in the first half of 2026/27."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price (30 Sep 2026)",
+      "value": 24.3,
+      "unit": "Rs"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 12.9,
+      "unit": "Rs",
+      "note": "30 Sep 2026; land at valuation, buildings at cost"
+    },
+    {
+      "id": "pb",
+      "label": "Price to book",
+      "value": 1.88,
+      "unit": "x"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": -2.22,
+      "unit": "Rs",
+      "note": "October 2025–September 2026, after the Rs 483.8mn receivables write-off; about Rs 2.26 without it"
+    },
+    {
+      "id": "pe",
+      "label": "P/E without the write-off",
+      "value": 10.8,
+      "unit": "x",
+      "note": "Rs 24.30 ÷ about Rs 2.26 underlying EPS; reported P/E not meaningful (loss)"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity, last 12 months",
+      "value": -15.8,
+      "unit": "%",
+      "note": "About 16% without the write-off; 11.95% in 2024/25, losses in 2019/20–2023/24"
+    },
+    {
+      "id": "netdebt",
+      "label": "Bank net debt",
+      "value": 1118.9,
+      "unit": "Rs mn",
+      "note": "Borrowings Rs 786.7mn and overdraft Rs 564.0mn less cash Rs 231.8mn (30 Sep 2026); plus Rs 1,227.5mn owed to Hayleys PLC, interest free (31 Mar 2026)"
+    },
+    {
+      "id": "occupancy",
+      "label": "Group occupancy 2025/26",
+      "value": 66,
+      "unit": "%",
+      "note": "Amaya Lake 75%, Amaya Hills 66%, Amaya Beach 60%"
+    },
+    {
+      "id": "capex",
+      "label": "Capex 2025/26",
+      "value": 204.5,
+      "unit": "Rs mn",
+      "note": "Below depreciation of Rs 220.8mn; Rs 163.2mn vs Rs 191.1mn in 2024/25"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share 2025/26",
+      "value": 0,
+      "unit": "Rs",
+      "note": "None since 2018/19"
+    },
+    {
+      "id": "coe",
+      "label": "Cost of equity (base)",
+      "value": 19.2,
+      "unit": "%"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Hotels busier, first half flat",
+      "text": "Six months to Sep 2026: revenue Rs 1,996.0mn (+9%), profit to owners Rs 147.8mn (Rs 148.4mn), EPS Rs 1.37 (Rs 1.37). July–September alone: revenue Rs 1,270.9mn (+16%), profit to owners Rs 246.4mn (+25%), EPS Rs 2.28; April–June lost Rs 98.6mn (Rs 48.5mn), with administrative costs up 13%."
+    },
+    {
+      "title": "A Rs 480mn write-off on the parent's hotel",
+      "text": "2025/26: revenue Rs 3,555.2mn (+7%), gross margin 65%, but a loss to owners of Rs 239.3mn (EPS −Rs 2.22) against a Rs 156.8mn profit. Rs 480.3mn owed by Luxury Resort (Pvt) Ltd, a wholly owned Hayleys PLC subsidiary, was fully provided for after Hayleys PLC agreed to sell that hotel's head lease and assets (note 29.2.1, p. 227). Another Rs 268.9mn of the balance was moved to the parent during the year. The Chairman puts profit before tax at Rs 285mn before the write-off; the printed figures give about Rs 352mn."
+    },
+    {
+      "title": "Owes the parent Rs 1.23bn",
+      "text": "Rs 1,227.5mn is payable to Hayleys PLC (note 24.1), interest free and unsecured, against owners' equity of Rs 1,245.2mn at March 2026. Bank loans fell from Rs 1,469.7mn to Rs 1,014.4mn as the Amaya Beach loan was repaid; overdrafts were Rs 499.0mn (Rs 564.0mn at Sep 2026). Current ratio 0.32 (0.43 at Sep 2026); Altman Z″ −1.36, in the distress zone."
+    },
+    {
+      "title": "Cash came in, capex stayed low",
+      "text": "Operating cash flow Rs 775.2mn in 2025/26 (Rs 531.4mn), helped by Rs 177.7mn of working capital released and almost no tax paid (Rs 0.5mn: tax losses of Rs 674mn and a BOI holiday). Capex Rs 202.3mn, below depreciation of Rs 220.8mn for the second year, all upkeep (room upgrades, fire systems, staff housing); no capital commitments."
+    },
+    {
+      "title": "No dividend, minorities squeezed",
+      "text": "No dividend since 2018/19. Retained earnings were −Rs 133.9mn at March 2026 (Rs 14.0mn at Sep 2026), so the company can't pay one soon. The public holds 31.45%."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY 2017",
+      "FY 2018",
+      "FY 2019",
+      "FY 2020",
+      "FY 2021",
+      "FY 2022",
+      "FY 2023",
+      "FY 2024",
+      "FY 2025",
+      "FY 2026"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          4.04,
+          0.22,
+          6.15,
+          -7.54,
+          -27.23,
+          -41.88,
+          -66.81,
+          -12.43,
+          11.95,
+          -19.47
+        ],
+        "notes": [
+          "Company figure (ten-year summary, p. 236)",
+          "",
+          "",
+          "Easter attacks",
+          "COVID",
+          "COVID",
+          "Economic crisis",
+          "",
+          "",
+          "Rs 480mn receivables write-off"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          16.03,
+          29.37,
+          6.7,
+          null,
+          null,
+          null,
+          null,
+          null,
+          19.42,
+          null
+        ],
+        "notes": [
+          "Company figure",
+          "",
+          "",
+          "Loss year",
+          "",
+          "",
+          "",
+          "Loss year",
+          "",
+          "Loss year"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          3.98,
+          1.8,
+          5.55,
+          -3.12,
+          -6.7,
+          -7.65,
+          -6.86,
+          -1.04,
+          1.45,
+          -2.22
+        ],
+        "notes": [
+          "Adjusted for the share subdivision",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV multiple",
+      "value": 13.93,
+      "reading": "About 1.1x a book of land at valuation and hotels at depreciated cost, after the Rs 1.23bn owed to the parent."
+    },
+    {
+      "method": "DCF (whole company)",
+      "value": -1.91,
+      "reading": "The hotels earn about 9% on the capital in them against a 15% WACC; after bank debt and the parent's balance little is left for shareholders."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 9.74,
+      "reading": "About 4.5x the Rs 2.20 expected for 2026/27: a 13% long-run ROE against a 19% required return."
+    },
+    {
+      "method": "Justified price to book",
+      "value": 7.37,
+      "reading": "About 0.6x book: what a 13% return on Rs 12.90 of book is worth to a shareholder wanting 19%."
+    }
+  ],
+  "modelsNote": "Growth check: assumed 1% / 4% / 7% against a supported −5.4% (2025/26, distorted by the write-off; reinvestment was also negative in 2024/25). Growth has come from room rates and filling rooms at three resorts that are 60–75% full, with capex below depreciation, and the DCF still charges reinvestment for it. The DCF takes off bank net debt, the Rs 1.23bn owed to Hayleys PLC and the minorities' share. The NAV method is written by hand; the others come from scripts/valuation.py.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "20.7%",
+        "base": "19.2%",
+        "bull": "17.7%"
+      },
+      {
+        "label": "WACC",
+        "bear": "16.2%",
+        "base": "15.2%",
+        "bull": "14.1%"
+      },
+      {
+        "label": "After-tax operating profit (before the write-off)",
+        "bear": "Rs 274mn",
+        "base": "Rs 342mn",
+        "bull": "Rs 376mn"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "Rs 212mn",
+        "base": "Rs 329mn",
+        "bull": "Rs 392mn"
+      },
+      {
+        "label": "Upkeep capex",
+        "bear": "Rs 228mn",
+        "base": "Rs 221mn",
+        "bull": "Rs 213mn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "1% / 3%",
+        "base": "4% / 4%",
+        "bull": "7% / 5%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "10%",
+        "base": "15%",
+        "bull": "20%"
+      },
+      {
+        "label": "EPS to March 2027",
+        "bear": "Rs 1.60",
+        "base": "Rs 2.20",
+        "bull": "Rs 2.70"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "13%",
+        "bull": "16%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.70x",
+        "base": "1.10x",
+        "bull": "1.60x"
+      }
+    ],
+    "averages": {
+      "bear": 1.99,
+      "base": 7.61,
+      "bull": 14.41
+    },
+    "common": "Cost of equity = 8.24% + 1.07 × (4.2% + 6.08%) = 19.2%, ±1.5 points. WACC weights bank net debt of Rs 1.12bn (29.9%) at 5.75% after tax. The DCF subtracts Rs 2,361mn: bank net debt, Rs 1,227.5mn owed to Hayleys PLC and the minorities' Rs 14.7mn. 107.99mn shares and NAV Rs 12.90 at 30 Sep 2026. Operating profit leaves out the Rs 483.8mn write-off and is taxed at the 30% statutory rate."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Cost of equity and WACC (base)",
+    "columnLabel": "Long-run growth (base)",
+    "rows": [
+      "17.7%",
+      "19.2%",
+      "20.7%"
+    ],
+    "columns": [
+      "3%",
+      "4%",
+      "5%"
+    ],
+    "values": [
+      [
+        8.68,
+        8.59,
+        8.51
+      ],
+      [
+        7.45,
+        7.28,
+        7.09
+      ],
+      [
+        6.47,
+        6.27,
+        6.03
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth). Growth barely matters, because returns are below the required return. Every cell is far below the Rs 24.30 price. Not counting the parent's Rs 1.23bn as debt lifts the base fair value to about Rs 10.12."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 6.19
+      },
+      {
+        "shares": 150,
+        "maxPrice": 5.83
+      },
+      {
+        "shares": 150,
+        "maxPrice": 5.46
+      }
+    ],
+    "averagePrice": 5.86,
+    "totalCost": 2931.5,
+    "note": "About Rs 2,900 in total, against Rs 12,150 at Rs 24.30. Thin trading (876 trades in July–September 2026): use limit orders.",
+    "realism": "Unrealistic. Rs 6.19 is 75% below Rs 24.30 and below every price in the reports: the lowest year-end close in ten years was Rs 16.20 (March 2022), the 2024/25 low Rs 17.60 and the July–September 2026 low Rs 24.00. Only a collapse in the share, or a big improvement in the business (and so a higher fair value), would bring the two together."
+  },
+  "changeMyView": {
+    "higher": [
+      "The Rs 1.23bn owed to Hayleys PLC turned into shares or written off by the parent, which would add about Rs 2.8 a share to fair value",
+      "Return on equity above 15% for two years running without one-offs, with tax at the normal rate",
+      "Capex back above depreciation and room rates rising faster than costs",
+      "A dividend once retained earnings turn positive, or the parent buying out minorities at a fair price"
+    ],
+    "lower": [
+      "Another related-party balance written off, or more money lent to group companies",
+      "Gulf or Eastern Europe tensions cutting winter bookings again (the MD's main named risk)",
+      "The overdraft rising further, or the banks asking for repayment while current liabilities are twice current assets",
+      "Kandy's room glut keeping Amaya Hills' revenue falling"
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 2,
+    "outOf": 4,
+    "reason": "Bank debt is below equity and the hotels turn profit into cash, but return on equity has never reached 15% in ten years and the company lost money in six of the last seven.",
+    "assessed": "2026-12-25",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "−15.8%",
+        "note": "Twelve months to Sep 2026, after the write-off; about 16% without it, helped by low tax. Company figures: 11.95% in 2024/25, negative from 2019/20 to 2023/24, at best 6.15% before."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "0.80x",
+        "note": "Bank net debt Rs 1,118.9mn against owners' equity Rs 1,393.0mn (30 Sep 2026). A narrow pass: counting the Rs 1,227.5mn owed to Hayleys PLC it would be 1.7x, and current liabilities are 2.3x current assets."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses in 4 of the last 5 years",
+        "note": "Losses in 2021/22, 2022/23, 2023/24 and 2025/26 (the write-off); profit only in 2024/25 (Rs 156.8mn)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "Yes, but no dividend",
+        "note": "Operating cash flow Rs 775.2mn in 2025/26 and Rs 531.4mn in 2024/25, above underlying profit, helped by little tax paid. No dividend since 2018/19, so the pass is on cash only."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 1.07,
+    "betaBasis": "Damodaran's global Hotel/Gaming unlevered beta (cash-corrected, January 2026) 0.66, the stand-in used for the other CSE hotels, relevered with debt of Rs 2,346mn (bank net debt Rs 1,119mn at 30 Sep 2026 plus Rs 1,227.5mn owed to Hayleys PLC) to market equity of Rs 2,624mn (Rs 24.30 × 107.99mn shares): D/E 0.89, tax 30%, 0.66 × (1 + 0.7 × 0.89) = 1.07. No local 5-year betas; the share trades thinly. Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 20.7,
+      "base": 19.2,
+      "bull": 17.7
+    },
+    "costOfDebt": 8.21,
+    "wacc": {
+      "bear": 16.2,
+      "base": 15.2,
+      "bull": 14.1
+    },
+    "debtWeight": 0.299,
+    "asOf": "2026-12-25",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Hotel/Gaming beta: Damodaran global sector table, January 2026 (same stand-in as other CSE hotels)",
+      "Weights: market cap Rs 2.62bn at Rs 24.30 (30 Sep 2026), bank net debt Rs 1.119bn (30 Sep 2026)",
+      "Cost of debt: interest paid Rs 151.6mn ÷ average borrowings and leases, 2025/26 annual report"
+    ],
+    "note": "Cost of equity 8.24% + 1.07 × 10.28% = 19.2%. The cost of debt (8.2%) is just over 4 points below the bond yield: the loans are priced off AWPLR, which fell during the year, and one is in dollars at SOFR plus a premium. The interest-free parent balance raises the beta but isn't in the WACC weights."
+  },
+  "management": {
+    "asOf": "2026-05-29",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 14–17), Managing Director's review (pp. 18–23), strategy (pp. 27–28), financial and manufactured capital (pp. 58–65)",
+    "takeaway": "Management talks about brand and guest experience, but says nothing about the Rs 480mn lost on a balance owed by the parent's own hotel or about repaying the Rs 1.23bn the company owes the parent.",
+    "said": [
+      {
+        "text": "Sri Lanka had a record 2.36mn tourist arrivals in 2025, but shorter stays and modest spending kept tourism earnings near USD 3.2bn, below pre-2019 levels.",
+        "ref": "pp. 15, 19–20"
+      },
+      {
+        "text": "Group occupancy held at 66% and average room rates rose 5% in dollars; Amaya Lake was the best performer (75% occupancy).",
+        "ref": "pp. 21, 59"
+      },
+      {
+        "text": "Amaya Hills had a hard year: Cyclone Ditwah in November 2025 and too many new rooms in Kandy; Amaya Beach was hurt by fewer CIS charter flights and Gulf-related cancellations.",
+        "ref": "pp. 20–21"
+      },
+      {
+        "text": "Profit before tax was Rs 285mn before the receivables impairment.",
+        "ref": "pp. 15, 20"
+      },
+      {
+        "text": "The group took over management of The Fortress Resort & Spa at Koggala.",
+        "ref": "pp. 16, 21"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Make Amaya the most preferred Sri Lankan hospitality brand and push brand visibility in all major source markets.",
+        "ref": "pp. 16, 22"
+      },
+      {
+        "text": "Grow the MICE and events business.",
+        "ref": "p. 28"
+      },
+      {
+        "text": "Reduce reliance on debt, build up equity and keep enough liquidity.",
+        "ref": "p. 61"
+      },
+      {
+        "text": "Install solar panels at Amaya Beach and run an energy audit across the hotels.",
+        "ref": "p. 65"
+      },
+      {
+        "text": "Expects geopolitical tensions to keep bookings soft in the near term.",
+        "ref": "p. 22"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Property, plant and equipment in 2025/26, all upgrades and replacements (rooms, fire systems, kitchens, staff housing).",
+        "amount": "Rs 202mn in 2025/26",
+        "ref": "pp. 27, 64"
+      },
+      {
+        "text": "Asset maintenance and structural repairs.",
+        "amount": "Rs 54mn in 2025/26",
+        "ref": "p. 27"
+      },
+      {
+        "text": "Brand building.",
+        "amount": "Rs 24mn in 2025/26",
+        "ref": "p. 27"
+      },
+      {
+        "text": "Rights issue in Kandyan Resorts (Amaya Hills), taken up in full by the company.",
+        "amount": "Rs 203.7mn, June 2026",
+        "ref": "Interim to 30 Jun 2026, p. 8"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Reduce reliance on debt (p. 61)",
+        "result": "Interest-bearing borrowings Rs 2,173.6mn (Mar 2025) → Rs 1,518.2mn (Mar 2026) → Rs 1,350.7mn (Sep 2026); but the Rs 1.23bn owed to Hayleys PLC is unchanged",
+        "status": "on-track",
+        "ref": "AR p. 217; Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Keep adequate liquidity (p. 61)",
+        "result": "Current ratio 0.62 → 0.32 (Mar 2026) → 0.43 (Sep 2026); overdraft up from Rs 499.0mn to Rs 564.0mn",
+        "status": "too-early",
+        "ref": "AR p. 10; Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Drive momentum across all source markets (p. 22)",
+        "result": "Revenue +9% in April–September 2026 and +16% in July–September; first-half profit flat at Rs 147.8mn",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Grow MICE and events (p. 28)",
+        "result": "No figures yet",
+        "status": "too-early",
+        "ref": "AR p. 28"
+      },
+      {
+        "promise": "Solar panels at Amaya Beach (p. 65)",
+        "result": "No figures yet",
+        "status": "too-early",
+        "ref": "AR p. 65"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, p. 7 (top 20, directors, public holding); comparison with the Interim to 30 Jun 2026, p. 7",
+    "takeaway": "Hayleys PLC (43.24%) and Dean Foster (21.34%) control 64.6%, and the EPF holds 9.47%. Almost nothing moved between June and September; the directors hold no shares.",
+    "groups": [
+      {
+        "name": "Hayleys PLC",
+        "pct": 43.24
+      },
+      {
+        "name": "Dean Foster (Pvt) Limited",
+        "pct": 21.34
+      },
+      {
+        "name": "Other non-public holders",
+        "pct": 3.97
+      },
+      {
+        "name": "Public",
+        "pct": 31.45
+      }
+    ],
+    "publicFloat": 31.45,
+    "publicHolders": 3107,
+    "publicHoldersPrev": 3091,
+    "directors": [
+      {
+        "name": "Mr. A.M. Pandithage",
+        "shares": 0
+      },
+      {
+        "name": "Mr. R.J. Karunarajah",
+        "shares": 0
+      },
+      {
+        "name": "Ms. R.N. Ponnambalam",
+        "shares": 0
+      },
+      {
+        "name": "Ms. W.D. De Costa",
+        "shares": 0
+      },
+      {
+        "name": "Mr. S.C. Ganegoda",
+        "shares": 0
+      },
+      {
+        "name": "Mr. D.T.R. De Silva",
+        "shares": 0
+      },
+      {
+        "name": "Ms. K.A.D.B. Perera",
+        "shares": 0
+      },
+      {
+        "name": "Ms. A.A.K. Amarasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Ms. H.D.K. Randiligama",
+        "shares": 0
+      },
+      {
+        "name": "Mr. T.M. Hewagama",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Hayleys PLC",
+        "shares": 46690587,
+        "pct": 43.24,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Dean Foster (Pvt) Limited",
+        "shares": 23049088,
+        "pct": 21.34,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Employees' Provident Fund",
+        "shares": 10222396,
+        "pct": 9.47,
+        "change": 0,
+        "new": false,
+        "note": "Printed 'Employee'S Provident Fund' in June"
+      },
+      {
+        "name": "Mercantile Investments And Finance PLC",
+        "shares": 1933440,
+        "pct": 1.79,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Toyo Cushion Lanka (Pvt) Ltd",
+        "shares": 1835420,
+        "pct": 1.7,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Deutsche Bank Ag-National Equity Fund",
+        "shares": 1569897,
+        "pct": 1.45,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Peoples' Leasing And Finance PLC/L.P.Hapangama",
+        "shares": 1476833,
+        "pct": 1.37,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Volanka Exports Limited",
+        "shares": 1445358,
+        "pct": 1.34,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Seylan Bank PLC/Mohamed Mushtaq Fuad",
+        "shares": 1230602,
+        "pct": 1.14,
+        "change": 502,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Kulappu Arachchige Don Dhammika Perera",
+        "shares": 1006422,
+        "pct": 0.93,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Ranavav Holdings (Pvt) Ltd",
+        "shares": 900000,
+        "pct": 0.83,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Peoples' Leasing & Finance PLC/L.H.L.M.P.Haradasa",
+        "shares": 647658,
+        "pct": 0.6,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Hatton National Bank PLC/Jn Lanka Holdings Company (Pvt) Ltd",
+        "shares": 633568,
+        "pct": 0.59,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Peoples' Leasing And Finance PLC /R.M.N.C. Bandara",
+        "shares": 625300,
+        "pct": 0.58,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Citizens Development Business Finance PLC/Rathnayake Mudiyanselage Nuwan Chathurange Bandara",
+        "shares": 444086,
+        "pct": 0.41,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Peoples' Leasing And Finance PLC/M.M.Fuad",
+        "shares": 333456,
+        "pct": 0.31,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Est.of Late Mr. Hitbandara Atapattu Mudiyanselage Premaratne Algama",
+        "shares": 312102,
+        "pct": 0.29,
+        "change": -2402,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Derek Joseph De Silva Wijeyeratne",
+        "shares": 300088,
+        "pct": 0.28,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Liyanage Sanjaya Upendra Perera",
+        "shares": 300000,
+        "pct": 0.28,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sampath Bank PLC/Andaradeniya Estate Private Limited",
+        "shares": 274789,
+        "pct": 0.25,
+        "change": 0,
+        "new": false,
+        "note": null
+      }
+    ],
+    "gone": [],
+    "note": "'Other non-public holders' is the 68.55% non-public holding less Hayleys PLC and Dean Foster; the reports don't name its members."
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim reports to June and September 2026. The interim figures are unaudited; check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**Hayleys Leisure PLC (CONN.N0000): long-term valuation, 25 December 2026**\n\n**Short summary**\n\nHayleys Leisure (formerly Connaissance de Ceylan) owns three Amaya resorts: Amaya Lake at Dambulla, Amaya Hills at Kandy and Amaya Beach at Passikudah (through 84.09%-owned Sun Tan Beach Resorts). It also manages other Hayleys-group hotels, among them The Kingsbury and, since 2025/26, The Fortress. Hayleys PLC owns 43.24% and Dean Foster 21.34%.\n\nThe hotels are trading better. Revenue rose 7% to Rs 3.56bn in 2025/26 and 9% in the six months to September 2026, and July–September profit was up 25%. But 2025/26 ended in a loss of Rs 239.3mn (EPS −Rs 2.22). The company wrote off Rs 480.3mn owed by Luxury Resort (Pvt) Ltd, a Hayleys PLC subsidiary whose hotel lease is being sold. It still owes Hayleys PLC Rs 1.23bn (interest free) and the banks Rs 1.12bn net, against owners' equity of only Rs 1.39bn.\n\nAt Rs 24.30 (30 Sep 2026) the share is 1.9x NAV of Rs 12.90 and about 10.8x underlying earnings. Return on equity has never reached 15% in ten years, and the company lost money in six of the last seven. Counting the parent's balance as debt, the methods give a fair value of about **Rs 7.28**. **Buy price Rs 6.19; strong buy Rs 5.46.** Verdict: overpriced. Business tests 2 of 4: category 3, avoid for now.\n\n| | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV method | 9.03 | 14.19 | 20.64 | 13.93 |\n| DCF (whole company, at WACC) | -11.49 | -1.42 | 11.21 | -1.91 |\n| P/E method (justified P/E) | 6.03 | 10.02 | 14.62 | 9.74 |\n| Justified price to book | 4.37 | 7.64 | 11.17 | 7.37 |\n| Average | 1.99 | 7.61 | 14.41 | **7.28** |\n\n**The business and the latest results**\n\n- 2025/26: revenue Rs 3,555.2mn (+7%), gross margin 65% (63%). Group occupancy was 66% (Amaya Lake 75%, Amaya Hills 66%, Amaya Beach 60%) and room rates rose 5% in dollars. Room revenue is 63% of the total.\n- The loss came from administrative expenses of Rs 2,257.4mn (+38%), which included Rs 484.5mn of receivables impairment. Without the Rs 483.8mn write-off (cash flow figure), profit before tax would have been about Rs 352mn; the Chairman says Rs 285mn, and the report doesn't show how he gets there.\n- Finance cost fell to Rs 167.4mn (Rs 231.7mn) as the Amaya Beach loan was repaid and AWPLR came down.\n- Tax: Rs 109.6mn in a loss year. That is current tax Rs 50.0mn, deferred tax Rs 37.1mn as tax losses were used, and Rs 22.5mn on a dividend from a subsidiary. Tax paid in cash was only Rs 0.5mn: Rs 674mn of tax losses remain and one hotel has a BOI tax holiday.\n- Six months to Sep 2026: revenue Rs 1,996.0mn (+9%), profit to owners Rs 147.8mn (Rs 148.4mn), EPS Rs 1.37. July–September is the strong quarter (EPS Rs 2.28); April–June lost Rs 0.91 a share.\n- Capex: Rs 202.3mn paid (Rs 204.5mn booked), against depreciation of Rs 220.8mn. In 2024/25 it was Rs 161.7mn against Rs 191.1mn. All of it was upkeep (room upgrades, fire protection, kitchens, staff housing), and Rs 709.7mn (gross) of the assets are fully depreciated. Two years of capex below depreciation is a warning: the hotels are being run down slightly, not expanded. There are no capital commitments.\n\n**Related parties: the main risk for a minority shareholder**\n\n- Hayleys Leisure had lent money (as trade and other receivables) to Luxury Resort (Pvt) Ltd, which is wholly owned by Hayleys PLC. The balance was Rs 724.4mn at March 2025. During 2025/26 Rs 268.9mn of it was moved to the parent's account. Hayleys PLC then agreed to sell Luxury Resort's head lease and operating assets (letter of intent 3 February 2026, agreement 17 May 2026). The remaining Rs 480.3mn was fully provided for, because recovery is now uncertain (note 29.2.1). Shareholders other than Hayleys bore 56.76% of that loss.\n- The company owes Hayleys PLC Rs 1,227.5mn (Rs 1,259.3mn a year earlier). The balance is interest free and unsecured, and the group's policy is to settle it in cash. That is almost as much as owners' equity (Rs 1,245.2mn at March 2026). This analysis treats it as debt in the DCF; NAV already deducts it.\n- The Kingsbury PLC, another group hotel, pays the company management fees (Rs 292.6mn in 2025/26) and has working-capital arrangements with it. At March 2026 the company owed The Kingsbury Rs 139.4mn (note 24.1).\n\n**Balance sheet (30 Sep 2026)**\n\n- Interest-bearing borrowings Rs 786.7mn and overdraft Rs 564.0mn, less cash Rs 231.8mn: bank net debt Rs 1,118.9mn, 0.80x owners' equity of Rs 1,393.0mn.\n- Including the parent's balance, the debt is about 1.7x equity. Current liabilities (Rs 1,765.1mn) are 2.3x current assets (Rs 751.6mn), and the overdraft is up Rs 65mn since March.\n- The term loans are secured on Amaya Beach's leasehold and hotel, and repayments run to 2027–2030.\n- NAV Rs 12.90 a share. Land is at valuation (Rs 1,039mn; Rs 127.6mn at cost) and buildings at cost less depreciation. Retained earnings were only Rs 14.0mn, so a dividend is unlikely soon.\n\n**Health checks (scores.py, 2025/26 vs 2024/25)**\n\n- Piotroski F-score 6 of 9 (amber).\n- Altman Z″ −1.36: **red zone**. Working capital is negative (current ratio 0.32 at March 2026), and operating profit after the write-off was close to nil.\n- Beneish M −4.23 (green). Only the overheads-to-sales check is flagged, because of the write-off.\n\n**Required return**\n\nCost of equity = 8.24% + 1.07 × (4.2% + 6.08%) = **19.2%** (bear 20.7%, bull 17.7%).\n\nThe beta is Damodaran's global hotel unlevered beta of 0.66, relevered for bank net debt plus the parent's balance against market equity (D/E 0.89). No local beta is usable, because the share trades thinly. WACC is 15.2% (16.2% / 14.1%), with bank net debt at 29.9% of capital at a 5.75% after-tax cost.\n\n**How the methods work**\n\n- **NAV multiple.** 0.70x / 1.10x / 1.60x of Rs 12.90. The bear case reflects the distress-zone balance sheet and loss record; the bull case assumes the resorts are worth well above their depreciated cost. The share has traded at 1.9–2.5x NAV.\n- **DCF (whole company).** Operating profit before the write-off was Rs 488.5mn for the twelve months to Sep 2026, or Rs 342mn after tax at 30% (bear −20%, bull +10%). Start cash is Rs 329mn after Rs 221mn of upkeep. It uses tax at 30% rather than the near-zero tax paid today, and leaves out the one-off working-capital release.\n  - Growth is 1/4/7% for five years, then 3/4/5%, with new capital earning 10/15/20%.\n  - The firm is worth about Rs 2.2bn in the base case, slightly less than the Rs 2.36bn of bank debt, parent balance and minorities. In the bear and base cases, then, the shares are worth nothing on this method.\n  - Without the parent's balance the DCF gives Rs −0.12 / 9.95 / 22.58.\n  - 60% of the base value comes after year 5.\n- **Justified P/E.** EPS for 2026/27 is taken as Rs 1.60 / 2.20 / 2.70: the first half's Rs 1.37 plus a second half like last year's before the write-off (Rs 0.89). That is multiplied by P/E 3.8x / 4.6x / 5.4x, from a long-run ROE of 9/13/16% against the 20.7/19.2/17.7% required return.\n- **Justified price to book.** 0.34x / 0.59x / 0.87x book, from the same ROE and required returns.\n- **No dividend model.** No dividend has been paid since 2018/19, and retained earnings are near zero.\n\n**Growth check**\n\n- Assumed 1% / 4% / 7%; the supported rate is −5.4%. The 2025/26 figure is distorted by the write-off (return on capital 0.4%), and reinvestment was negative in both 2024/25 and 2025/26.\n- Revenue has grown with capex below depreciation, from room rates and occupancy at three resorts that are only 60–75% full. That is the reason for assuming growth above the supported rate.\n- The DCF still charges reinvestment of growth ÷ return on capital.\n\n**Business tests (2 of 4: weak, category 3)**\n\n- Returns: fail. −15.8% for the twelve months to Sep 2026, about 16% without the write-off; never 15% in the ten-year summary.\n- Debt: pass, narrowly. Bank net debt is 0.80x equity, but 1.7x with the parent's balance.\n- Steady profit: fail. Losses in four of the last five years.\n- Cash: pass. Operating cash flow of Rs 775.2mn and Rs 531.4mn is above profit, but there is no dividend.\n\n**Buy plan for 500 shares**\n\n- 200 at up to Rs 6.19, 150 at up to Rs 5.83 and 150 at up to Rs 5.46: average Rs 5.86, about Rs 2,930 in total.\n- This is unrealistic. The buy price is 75% below Rs 24.30, and below every price in the reports: the 2024/25 low was Rs 17.60 and July–September 2026's Rs 24.00. Wait for a real change: the parent settling or converting its balance, two years of ROE above 15%, or capex back above depreciation.\n\n**What would change the view**\n\n- Higher:\n  - Hayleys PLC converting or forgiving the Rs 1.23bn (about +Rs 2.8 a share on fair value).\n  - ROE above 15% without one-offs.\n  - Room rates rising faster than costs.\n  - A dividend.\n- Lower:\n  - Another related-party write-off.\n  - Geopolitics cutting winter bookings.\n  - Banks tightening the overdraft.\n  - Amaya Hills losing more ground in Kandy.\n\n**Uncertain or missing**\n\n- No CSE close after 30 Sep 2026 could be fetched; the site will use the latest close.\n- The 2024/25 annual report wasn't read, so last year's promises can't be checked.\n- The interim doesn't split leases or the parent's balance, so the March 2026 parent figure is used.\n- R&D isn't disclosed.\n- The hotels' market values aren't disclosed.\n"
+}
