@@ -1,0 +1,1020 @@
+{
+  "schemaVersion": 1,
+  "ticker": "NHL.N0000",
+  "analysisDate": "2026-12-25",
+  "company": {
+    "name": "Nawaloka Hospitals PLC",
+    "sector": "Healthcare (private hospitals)",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "NHL.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26",
+      "Interim to 30 Sep 2026"
+    ]
+  },
+  "price": {
+    "value": 11.5,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 Sep 2026 (Interim to 30 Sep 2026, p. 7)",
+    "note": "NHL isn't yet in the site's CSE price file, the CSE site couldn't be reached from this run and no dated web quote was found; the site replaces this with the daily CSE close. July–September 2026 range Rs 11.20–15.30; 2025/26 range Rs 9.70–15.20."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A growing Colombo hospital, but heavy debt, thin cash after upkeep and Rs 1.7bn owed by the Chairman's other companies",
+    "text": "Nawaloka Hospitals PLC runs a large private hospital in Colombo 2 with its two property subsidiaries, plus Nawaloka Laboratories (10 labs, 500+ collection centres). The Chairman and CEO, Dr H.K.J. Dharmadasa, holds 32.83% and Nawaloka Construction Company 31.34%; Mr K.A.D.D. Perera holds 27.74%.\n\nThe business is growing: revenue rose 20% to Rs 13.24bn in 2025/26 and 14% in the six months to September 2026, and profit from operations was Rs 1.73bn (+72%). But the record Rs 1,054mn profit for 2025/26 includes a one-off Rs 661mn gain on settling loans, and tax has eaten half of profit since: the six months to September earned Rs 341mn (EPS Rs 0.24). Net debt is Rs 7.64bn, 1.12x equity, and Rs 1.73bn is owed to the group by companies controlled by the Chairman (steel, polysacks, construction), up from Rs 1.10bn in March 2025, unsecured and interest free. No dividend has been paid since 2018/19, and the company lost money in four of the last eight years.\n\nAt Rs 11.50 the share is 2.4x NAV and about 15x the July–September earnings rate. The four methods give a fair value of about **Rs 2.31**, with a buy price of **Rs 1.97** and strong buy **Rs 1.73**: cash after upkeep (about Rs 0.9bn a year) barely covers the debt, and returns are below the 16.2% required return. Business tests 1 of 4: category 3, avoid for now."
+  },
+  "valuation": {
+    "fairValue": 2.31,
+    "buyPrice": 1.97,
+    "strongBuyPrice": 1.73,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 4.84,
+    "note": "Fair value weights the bear/base/bull values of four methods (NAV multiple, whole-company DCF plus the associate and investment property, justified P/E, justified price to book) 30/50/20 and averages them: about 0.48x NAV. The DCF, P/E and price to book come from scripts/valuation.py; the NAV multiple is written by hand. The DCF is negative in the bear and base cases: the firm's cash flow is worth less than its Rs 7.64bn net debt."
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025/26",
+    "source": "Annual Report 2025/26, ten-year summary (p. 249)",
+    "note": "No dividend since Rs 0.05 for 2018/19, and none in the first half of 2026/27."
+  },
+  "keyMetrics": [
+    {
+      "id": "price",
+      "label": "Price (30 Sep 2026)",
+      "value": 11.5,
+      "unit": "Rs"
+    },
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 4.84,
+      "unit": "Rs",
+      "note": "30 Sep 2026; buildings revalued at March 2026 (depreciated replacement cost)"
+    },
+    {
+      "id": "pb",
+      "label": "Price to book",
+      "value": 2.38,
+      "unit": "x"
+    },
+    {
+      "id": "eps",
+      "label": "EPS, last 12 months",
+      "value": 0.26,
+      "unit": "Rs",
+      "note": "October 2025–September 2026, after a 67% tax charge; July–September × 4 = Rs 0.76"
+    },
+    {
+      "id": "pe",
+      "label": "P/E on the quarterly run-rate",
+      "value": 15.1,
+      "unit": "x",
+      "note": "Rs 11.50 ÷ Rs 0.76; 44x on the last twelve months"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity, last 12 months",
+      "value": 5.7,
+      "unit": "%",
+      "note": "2025/26 18.5% only with the Rs 661mn loan-settlement gain; 2024/25 about 1%"
+    },
+    {
+      "id": "netdebt",
+      "label": "Net debt",
+      "value": 7.64,
+      "unit": "Rs bn",
+      "note": "Borrowings Rs 7.03bn + overdraft Rs 0.63bn + leases Rs 0.28bn − cash Rs 0.30bn (30 Sep 2026); 1.12x equity, 2.6x twelve-month EBITDA"
+    },
+    {
+      "id": "rp",
+      "label": "Owed by related companies",
+      "value": 1731.6,
+      "unit": "Rs mn",
+      "note": "Amounts due from related parties, 30 Sep 2026 (Rs 1,478.7mn at March 2026, Rs 1,100.7mn at March 2025); unsecured, interest free"
+    },
+    {
+      "id": "rev",
+      "label": "Revenue 2025/26",
+      "value": 13.24,
+      "unit": "Rs bn",
+      "note": "+20%; six months to Sep 2026 Rs 7.39bn (+14%)"
+    },
+    {
+      "id": "dps",
+      "label": "Dividend per share",
+      "value": 0,
+      "unit": "Rs",
+      "note": "None since 2018/19"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Revenue up 14%, tax takes half the profit",
+      "text": "Six months to Sep 2026: revenue Rs 7,386.9mn (+13.7%), gross profit Rs 4,209.1mn (+17.9%), profit from operations Rs 1,163.7mn (+14.7%). Finance costs fell to Rs 448.0mn (Rs 496.4mn) after the refinancing. Profit before tax Rs 723.6mn against Rs 534.2mn a year earlier without that year's Rs 660.8mn loan-settlement gain (+35%). But tax was Rs 382.3mn (53%), so profit was Rs 341.3mn (EPS Rs 0.24) against Rs 1,029.0mn (Rs 0.73)."
+    },
+    {
+      "title": "July–September: hospital and radiology lead, pharmacy falls",
+      "text": "Quarter revenue Rs 3,852.3mn (+8.9%): hospital services Rs 1,599.4mn (+19.9%), radiology Rs 476.9mn (+26.8%), laboratories Rs 761.8mn (+7.0%), pharmacy Rs 1,014.2mn (−9.0%). Profit Rs 270.2mn (−8.2%), EPS Rs 0.19 (Rs 0.21), with tax at 37.5%."
+    },
+    {
+      "title": "2025/26: a record profit, mostly a one-off",
+      "text": "Revenue Rs 13,242.9mn (+20.3%), profit from operations Rs 1,734.2mn (Rs 1,008.2mn), profit Rs 1,054.4mn (Rs 56.4mn), EPS Rs 0.75. Rs 660.8mn of it is the gain from the May 2025 restructuring, when Bank of Ceylon loans replaced Hatton National Bank's (notes 30.5 and 25.2). Without it profit before tax was about Rs 909mn. Tax included Rs 169.5mn for earlier years."
+    },
+    {
+      "title": "Rs 1.7bn owed by the Chairman's other companies",
+      "text": "Amounts due from related parties rose to Rs 1,731.6mn at Sep 2026 (Rs 1,478.7mn at March 2026, Rs 1,100.7mn at March 2025), net of a Rs 193.1mn provision. The largest are Nawaloka Steel Industries Rs 398.6mn, Sasiri Polysacks Rs 322.9mn, Nawaloka Construction Rs 167.2mn and Sasiri Flexipack Rs 121.5mn (note 23, p. 205). In 2025/26 the rise in these receivables took Rs 1,118mn of operating cash (a Rs 925mn related-party payable line offset most of it)."
+    },
+    {
+      "title": "Rs 2.2bn of capex, debt refinanced",
+      "text": "2025/26 capex Rs 2,199.7mn: Rs 1,543.7mn of medical equipment (AI radiology, cardiology, bone marrow transplant, laparoscopy) and Rs 500mn of land at Moratuwa, now investment property. Borrowings Rs 7.24bn at March 2026 (Bank of Ceylon Rs 6.64bn at AWPLR + 1.5%, 11.5% floor) and Rs 7.03bn at Sep 2026; 2026/27 plan: Rs 800mn of medical equipment and lower debt (p. 74)."
+    }
+  ],
+  "history": {
+    "periods": [
+      "FY 2017",
+      "FY 2018",
+      "FY 2019",
+      "FY 2020",
+      "FY 2021",
+      "FY 2022",
+      "FY 2023",
+      "FY 2024",
+      "FY 2025",
+      "FY 2026"
+    ],
+    "series": [
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          null,
+          4.1,
+          -15.2,
+          0.5,
+          13.3,
+          -1.8,
+          -42.0,
+          -6.4,
+          1.2,
+          18.5
+        ],
+        "notes": [
+          "Profit ÷ average equity (ten-year summary, p. 249)",
+          "",
+          "",
+          "",
+          "",
+          "Rupee crisis",
+          "Rupee crisis; big loss",
+          "",
+          "",
+          "Includes the Rs 661mn one-off gain"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E at year end",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          132.5,
+          14.1
+        ],
+        "notes": [
+          "Year-end prices only in the 2025/26 report",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Rs 5.30 ÷ Rs 0.04",
+          "Rs 10.60 ÷ Rs 0.75"
+        ]
+      },
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          0.17,
+          0.13,
+          -0.42,
+          0.01,
+          0.36,
+          -0.07,
+          -1.73,
+          -0.22,
+          0.04,
+          0.75
+        ],
+        "notes": [
+          "After the share split (p. 249)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV multiple",
+      "value": 4.31,
+      "reading": "About 0.9x a book that carries the buildings at replacement cost, less deferred tax."
+    },
+    {
+      "method": "DCF (whole company) + other assets",
+      "value": -2.28,
+      "reading": "Cash after upkeep of about Rs 0.9bn a year is worth less than the Rs 7.6bn net debt in the bear and base cases."
+    },
+    {
+      "method": "Justified P/E",
+      "value": 3.74,
+      "reading": "About 5.5x the Rs 0.70 expected: a 13% long-run ROE against a 16.2% required return."
+    },
+    {
+      "method": "Justified price to book",
+      "value": 3.48,
+      "reading": "About 0.7x book: what a 13% return on Rs 4.84 of book is worth to a shareholder wanting 16.2%."
+    }
+  ],
+  "models": [
+    {
+      "id": "nav",
+      "name": "NAV multiple",
+      "bear": 2.9,
+      "base": 4.36,
+      "bull": 6.29,
+      "weighted": 4.31,
+      "comment": "0.60x / 0.90x / 1.30x NAV of Rs 4.84 (30 Sep 2026). Buildings are at a March 2026 replacement-cost valuation (Rs 14.6bn) with Rs 3.72bn of deferred tax deducted; Rs 1.73bn of the assets is owed by related companies. The share closed at 1.52x NAV in March 2025, 2.31x in March 2026 and 2.38x at 30 Sep 2026; the multiples are lower because returns are below the required return."
+    },
+    {
+      "id": "sotp",
+      "name": "DCF (whole company) + other assets",
+      "bear": -6.12,
+      "base": -1.34,
+      "bull": 1.12,
+      "weighted": -2.28,
+      "comment": "Whole company at WACC 14.7% / 13.7% / 12.7%, less net debt Rs 7,635mn, plus Rs 1.09 a share for the associate and investment property at book. After-tax operating profit Rs 1,120mn / 1,318mn / 1,450mn (twelve months to Sep 2026, taxed at 30%). Start cash Rs 61mn / 874mn / 1,160mn after upkeep of Rs 1,700mn / 1,082mn / 894mn. Growth 3/6/9% for five years, then 4/5/6%, reinvesting growth ÷ 9/12/15% return on capital (WACC after year 5). The operating business is worth about −Rs 2.5bn / Rs 4.2bn / Rs 7.7bn: less than the debt in the bear and base cases. 79% (base) and 83% (bull) of the operating value comes after year 5, because the early years' cash goes on reinvestment; in the bear case both parts are negative."
+    },
+    {
+      "id": "pe",
+      "name": "Justified P/E",
+      "bear": 1.97,
+      "base": 3.85,
+      "bull": 6.11,
+      "weighted": 3.74,
+      "comment": "Forward justified P/E: payout (1 − g ÷ ROE) ÷ (cost of equity − g): 4.4x / 5.5x / 7.2x on EPS of Rs 0.45 / 0.70 / 0.85. Base EPS is 8% below the July–September run-rate of Rs 0.76, because tax has run above 30% for three quarters."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 2.12,
+      "base": 3.46,
+      "bull": 5.56,
+      "weighted": 3.48,
+      "comment": "Book Rs 4.84 × (ROE − g) ÷ (cost of equity − g): 0.44x / 0.71x / 1.15x with long-run ROE 10% / 13% / 16%."
+    }
+  ],
+  "modelsNote": "Growth check: assumed 3% / 6% / 9% against a supported 11.3% (2025/26 reinvestment rate 119.6% × return on capital 9.4%); that rate is inflated by the land purchase and the catch-up in equipment after 2024/25, so the scenarios stay below it. The DCF adds the associate and investment property at book (Rs 1.09 a share) and takes off net debt. The NAV method is written by hand; the others come from scripts/valuation.py.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "17.7%",
+        "base": "16.2%",
+        "bull": "14.7%"
+      },
+      {
+        "label": "WACC",
+        "bear": "14.7%",
+        "base": "13.7%",
+        "bull": "12.7%"
+      },
+      {
+        "label": "After-tax operating profit",
+        "bear": "Rs 1,120mn",
+        "base": "Rs 1,318mn",
+        "bull": "Rs 1,450mn"
+      },
+      {
+        "label": "DCF start cash (before interest, after upkeep)",
+        "bear": "Rs 61mn",
+        "base": "Rs 874mn",
+        "bull": "Rs 1,160mn"
+      },
+      {
+        "label": "Upkeep capex",
+        "bear": "Rs 1,700mn",
+        "base": "Rs 1,082mn",
+        "bull": "Rs 894mn"
+      },
+      {
+        "label": "Growth, next 5 years / long run",
+        "bear": "3% / 4%",
+        "base": "6% / 5%",
+        "bull": "9% / 6%"
+      },
+      {
+        "label": "Return on new capital",
+        "bear": "9%",
+        "base": "12%",
+        "bull": "15%"
+      },
+      {
+        "label": "EPS, next twelve months",
+        "bear": "Rs 0.45",
+        "base": "Rs 0.70",
+        "bull": "Rs 0.85"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "10%",
+        "base": "13%",
+        "bull": "16%"
+      },
+      {
+        "label": "NAV multiple",
+        "bear": "0.60x",
+        "base": "0.90x",
+        "bull": "1.30x"
+      }
+    ],
+    "averages": {
+      "bear": 0.22,
+      "base": 2.58,
+      "bull": 4.77
+    },
+    "common": "Cost of equity = 8.24% + 0.77 × (4.2% + 6.08%) = 16.2%, ±1.5 points. WACC weights net debt of Rs 7.64bn (32.0%) at 8.4% after tax (12.5% before). The DCF subtracts net debt of Rs 7,635mn and adds Rs 1.09 a share for the associate and investment property; after the growth years the return on capital equals WACC."
+  },
+  "sensitivity": {
+    "title": "Fair value, Rs per share",
+    "rowLabel": "Cost of equity and WACC (base)",
+    "columnLabel": "Long-run growth (base)",
+    "rows": [
+      "14.7%",
+      "16.2%",
+      "17.7%"
+    ],
+    "columns": [
+      "4%",
+      "5%",
+      "6%"
+    ],
+    "values": [
+      [
+        2.78,
+        2.63,
+        2.45
+      ],
+      [
+        2.43,
+        2.31,
+        2.16
+      ],
+      [
+        2.16,
+        2.05,
+        1.91
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "All three cases moved together (±1.5 points of required return, ±1 point of long-run growth). Higher growth lowers the value slightly, because the P/E and price-to-book methods assume returns below the required return. Every cell is far below the Rs 11.50 price."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 200,
+        "maxPrice": 1.97
+      },
+      {
+        "shares": 150,
+        "maxPrice": 1.85
+      },
+      {
+        "shares": 150,
+        "maxPrice": 1.73
+      }
+    ],
+    "averagePrice": 1.86,
+    "totalCost": 931.0,
+    "note": "About Rs 930 in total, against Rs 5,750 at Rs 11.50. Use limit orders.",
+    "realism": "Unrealistic. Rs 1.97 is 83% below Rs 11.50 and far below every price in the reports: the 2025/26 low was Rs 9.70, the July–September 2026 low Rs 11.20 and the March 2025 close Rs 5.30. Only a collapse in the share, or a big change in the business (debt down, related-party balances repaid, returns above 16%), would bring the two together."
+  },
+  "changeMyView": {
+    "higher": [
+      "The Rs 1.73bn owed by the Chairman's companies repaid in cash, which would cut net debt by a fifth",
+      "Net debt brought below equity and finance costs well under Rs 0.8bn a year",
+      "Tax back to about 30% and profit from operations above Rs 2bn, lifting ROE above 16% without one-offs",
+      "A dividend restarted once accumulated losses are cleared (retained earnings turned positive in September 2026)"
+    ],
+    "lower": [
+      "More money lent to related companies, or more of it written off",
+      "Equipment spending staying near 2025/26's Rs 1.5bn every year (it's then upkeep, not growth)",
+      "The associate's shares lost in the Supreme Court appeal, or a settlement that costs the company",
+      "Interest rates rising: the Bank of Ceylon loans float at AWPLR + 1.5%"
+    ]
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 1,
+    "outOf": 4,
+    "assessed": "2026-12-25",
+    "reason": "Operating cash runs ahead of profit, but return on equity is below 15% without one-offs, net debt is above equity, and the company lost money in four of the last eight years.",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "5.7%",
+        "note": "Twelve months to Sep 2026 (derived.py). 2025/26 18.5% only because of the Rs 661mn loan-settlement gain; 2024/25 1.2%; negative in 2021/22–2023/24 and 2018/19. The July–September run-rate is about 16% but not yet sustained."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": false,
+        "value": "1.12x",
+        "note": "Net debt Rs 7,635mn against equity Rs 6,816mn (30 Sep 2026); 1.22x at March 2026. The company's own debt/equity is 1.16x (Interim p. 5). Equity includes a Rs 5.34bn revaluation reserve."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses in 3 of the last 5 years",
+        "note": "Losses in 2021/22, 2022/23 (Rs 2.44bn) and 2023/24; 2024/25 Rs 56mn; 2025/26 depends on a Rs 661mn one-off gain."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": true,
+        "value": "OCF Rs 1.90bn vs profit Rs 1.11bn (2 years)",
+        "note": "Operating cash flow Rs 1,133mn (2024/25) and Rs 770mn (2025/26) against profit of Rs 56mn and Rs 1,054mn (Rs 661mn of it non-cash); twelve months to Sep 2026 Rs 1,006mn against Rs 367mn. A narrow pass: no dividend since 2018/19, and Rs 1.1bn of 2025/26 operating cash went into related-party receivables."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.77,
+    "betaBasis": "Damodaran's global Hospitals/Healthcare Facilities unlevered beta (cash-corrected, January 2026) 0.58, the stand-in used for Asiri Hospital Holdings, relevered with net debt Rs 7,635mn (30 Sep 2026) to market equity Rs 16,209mn (Rs 11.50 × 1,409.5mn shares): D/E 0.47, tax 30%, 0.58 × (1 + 0.7 × 0.47) = 0.77. No local 5-year betas could be fetched. Damodaran's emerging-markets file couldn't be reached from this run. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 17.7,
+      "base": 16.2,
+      "bull": 14.7
+    },
+    "costOfDebt": 12.5,
+    "wacc": {
+      "bear": 14.7,
+      "base": 13.7,
+      "bull": 12.7
+    },
+    "debtWeight": 0.32,
+    "asOf": "2026-12-25",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Hospitals/Healthcare Facilities beta: Damodaran global sector table, January 2026 (same stand-in as Asiri Hospital Holdings)",
+      "Weights: market cap Rs 16.21bn at Rs 11.50 (30 Sep 2026) and net debt Rs 7.64bn (Interim to 30 Sep 2026, p. 2)",
+      "Cost of debt: finance costs 2025/26 ÷ average borrowings, overdraft and leases (Annual Report 2025/26, pp. 173, 187, 217, 222)"
+    ],
+    "note": "Cost of debt uses the finance cost charged, not the Rs 1,530mn of interest paid in 2025/26, which includes 2024/25 interest paid late at the restructuring (19.1% if used)."
+  },
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 17.7,
+      "base": 16.2,
+      "bull": 14.7
+    },
+    "wacc": {
+      "bear": 14.7,
+      "base": 13.7,
+      "bull": 12.7
+    },
+    "debtWeight": 0.32,
+    "shares": 1409.506,
+    "netDebt": 7.635,
+    "dcf": {
+      "years": 5,
+      "bear": {
+        "start": 0.061,
+        "nopat": 1.12,
+        "growth": 3,
+        "longRun": 4,
+        "roc": 9,
+        "stableRoc": 14.7,
+        "maintenance": 1.7
+      },
+      "base": {
+        "start": 0.874,
+        "nopat": 1.318,
+        "growth": 6,
+        "longRun": 5,
+        "roc": 12,
+        "stableRoc": 13.7,
+        "maintenance": 1.082
+      },
+      "bull": {
+        "start": 1.16,
+        "nopat": 1.45,
+        "growth": 9,
+        "longRun": 6,
+        "roc": 15,
+        "stableRoc": 12.7,
+        "maintenance": 0.894
+      },
+      "addOn": {
+        "bear": 1.091,
+        "base": 1.091,
+        "bull": 1.091
+      },
+      "addOnNote": "Associate (Nawaloka College of Higher Studies, 49.995%) Rs 735.2mn and investment property Rs 803.0mn at book, 30 Sep 2026: Rs 1.09 a share",
+      "basis": {
+        "roc": "valuationInputs: Return on new capital",
+        "stableRoc": "valuationInputs: Return on new capital",
+        "growth": "valuationInputs: Growth check",
+        "longRun": "valuationInputs: Long-run growth",
+        "start": "valuationInputs: DCF inputs",
+        "nopat": "valuationInputs: DCF inputs",
+        "maintenance": "valuationInputs: Maintenance capex basis",
+        "addOn": "valuationInputs: Other assets (sum of the parts)"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 0.45,
+        "roe": 10,
+        "longRun": 4
+      },
+      "base": {
+        "eps": 0.7,
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "eps": 0.85,
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "eps": "valuationInputs: Next-year EPS",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "pb": {
+      "book": 4.84,
+      "bear": {
+        "roe": 10,
+        "longRun": 4
+      },
+      "base": {
+        "roe": 13,
+        "longRun": 5
+      },
+      "bull": {
+        "roe": 16,
+        "longRun": 6
+      },
+      "basis": {
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare",
+      "dcf.bear.maintenance": "maintenance.bear",
+      "dcf.base.maintenance": "maintenance.base",
+      "dcf.bull.maintenance": "maintenance.bull",
+      "dcf.bear.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 30 / 100) * 0.85",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 30 / 100)",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.nopat": {
+        "calc": "ttm.operatingProfit * (1 - 30 / 100) * 1.1",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bear.start": {
+        "calc": "(ttm.operatingCashFlow + ttm.interestPaid - 30 / 100 * ttm.financeCosts + ttm.workingCapitalChange) * 0.9 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.base.start": {
+        "calc": "ttm.operatingCashFlow + ttm.interestPaid - 30 / 100 * ttm.financeCosts + ttm.workingCapitalChange - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.bull.start": {
+        "calc": "(ttm.operatingCashFlow + ttm.interestPaid - 30 / 100 * ttm.financeCosts + ttm.workingCapitalChange) * 1.05 - maintenance",
+        "basis": "valuationInputs: DCF inputs"
+      },
+      "dcf.addOn.bear": {
+        "calc": "(latest.investmentInAssociate + latest.investmentProperty) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Other assets (sum of the parts)"
+      },
+      "dcf.addOn.base": {
+        "calc": "(latest.investmentInAssociate + latest.investmentProperty) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Other assets (sum of the parts)"
+      },
+      "dcf.addOn.bull": {
+        "calc": "(latest.investmentInAssociate + latest.investmentProperty) * 1000 / latest.sharesOutstanding",
+        "basis": "valuationInputs: Other assets (sum of the parts)"
+      }
+    }
+  },
+  "management": {
+    "asOf": "2026-08-31",
+    "source": "Annual Report 2025/26: Chairman's message (pp. 14–16), Deputy Chairman's message (pp. 17–18), Director/General Manager's review (pp. 19–22), business strategy (pp. 40–41), financial and manufactured capital (pp. 71–78)",
+    "takeaway": "Management presents 2025/26 as the end of the recovery and the start of a technology-led growth phase, but says nothing about the Rs 1.5bn owed by the Chairman's other companies or about tax eating half of profit.",
+    "said": [
+      {
+        "text": "Revenue grew 20% to Rs 13.24bn on medical tourism and more patients; profit of Rs 1,054mn was the highest in the group's history.",
+        "ref": "pp. 15, 72"
+      },
+      {
+        "text": "Refinancing the Hatton National Bank loans through Bank of Ceylon at a lower rate cut finance costs and gave room to plan capex.",
+        "ref": "pp. 15, 72"
+      },
+      {
+        "text": "Insurance-funded admissions rose to 35% of the total; more than 1,000 fixed-price packages are published online.",
+        "ref": "pp. 71–73"
+      },
+      {
+        "text": "South Asia's first AI-powered radiology suite was commissioned and extended into AI-DOC, an in-house digital front door.",
+        "ref": "pp. 16, 76"
+      },
+      {
+        "text": "Costs are rising and skilled medical staff are scarce; currency moves raise the cost of imported drugs and equipment.",
+        "ref": "pp. 16, 22, 74"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Over 12 months: reorganise and upgrade facilities (patient flow, service locations, waiting areas).",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Over 24 months: bring infrastructure, technology and clinical standards up to international benchmarks.",
+        "ref": "p. 16"
+      },
+      {
+        "text": "Expand minimally invasive surgery and evaluate AI-assisted laparoscopy and robotic surgery; finalise supplier talks on robotic surgery.",
+        "ref": "pp. 22, 78"
+      },
+      {
+        "text": "Grow medical tourism (Maldives, Middle East, Europe, Australia) and Nawaloka Laboratories' island-wide network.",
+        "ref": "pp. 40, 43, 74"
+      },
+      {
+        "text": "Keep reducing debt after the refinancing.",
+        "ref": "p. 74"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Medical equipment for imaging, surgery, intensive care and diagnostics (Equipment Management and Development programme), 2025/26.",
+        "amount": "Rs 1,543.69 Mn. in 2025/26",
+        "ref": "pp. 71–72"
+      },
+      {
+        "text": "Capital expenditure for medical equipment planned for 2026/27.",
+        "amount": "Rs 800 Mn. in 2026/27",
+        "ref": "p. 74"
+      },
+      {
+        "text": "Land at Angulana, Moratuwa, bought and held as investment property.",
+        "amount": "Rs 500mn in 2025/26 (note 16.1)",
+        "ref": "pp. 192, 200"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Rs 800mn of medical-equipment capex in 2026/27",
+        "result": "Rs 198.0mn of PPE bought in April–September 2026",
+        "status": "too-early",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Continue reducing debt",
+        "result": "Borrowings Rs 7.24bn → Rs 7.03bn and overdraft Rs 688mn → Rs 635mn, March to September 2026",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 2"
+      },
+      {
+        "promise": "Lower finance costs after the Bank of Ceylon refinancing",
+        "result": "Finance costs Rs 448.0mn in the six months to Sep 2026, against Rs 496.4mn a year earlier",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      },
+      {
+        "promise": "Sustain the financial turnaround",
+        "result": "Profit before tax Rs 723.6mn (+35% on last year's figure without the one-off gain), but profit after tax fell to Rs 341.3mn as tax reached 53%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026, pp. 7–8 (top 20 with the June column, directors, public holding). The report lists 21 holders because four tie at 1,000,000; the 21st, Ranathunga Motors (Pvt) Ltd (1,000,000, 0.07%), is left out to keep 20.",
+    "takeaway": "Dr H.K.J. Dharmadasa (32.83%) and Nawaloka Construction Company (31.34%) control 64.2%; Mr K.A.D.D. Perera holds another 27.74% but is counted in the 34.28% public holding, so the real free float is about 6.5%. Nothing moved between June and September.",
+    "groups": [
+      {
+        "name": "Dr H.K.J. Dharmadasa",
+        "pct": 32.83
+      },
+      {
+        "name": "Nawaloka Construction Company (Private) Limited",
+        "pct": 31.34
+      },
+      {
+        "name": "Other non-public holders",
+        "pct": 1.55
+      },
+      {
+        "name": "Mr K.A.D.D. Perera (counted as public)",
+        "pct": 27.74
+      },
+      {
+        "name": "Other public",
+        "pct": 6.54
+      }
+    ],
+    "publicFloat": 34.28,
+    "publicHolders": 8505,
+    "publicHoldersPrev": 8379,
+    "directors": [
+      {
+        "name": "Mr. H K J Dharmadasa",
+        "shares": 462736182
+      },
+      {
+        "name": "Miss. A G Dharmadasa",
+        "shares": 5066686
+      },
+      {
+        "name": "Mr. Victor Rajamanner Ramanan",
+        "shares": 3110088
+      },
+      {
+        "name": "Mr. A G Dharmadasa",
+        "shares": 3004026
+      },
+      {
+        "name": "Vidya Jyothi Prof. Lal Chandrasena",
+        "shares": 601198
+      },
+      {
+        "name": "Deshabandu Tilak De Zoysa",
+        "shares": 218000
+      },
+      {
+        "name": "Dr. I.M.D.Z. Gunasekera",
+        "shares": 32000
+      },
+      {
+        "name": "Dr. M.Rajakaruna",
+        "shares": 0
+      },
+      {
+        "name": "Mr. T K Bandaranayake",
+        "shares": 0
+      },
+      {
+        "name": "Dr. M.T.D. Lakshan",
+        "shares": 0
+      },
+      {
+        "name": "Mr.V.T.De Zoysa",
+        "shares": 0
+      },
+      {
+        "name": "Dr.D.B.S.C.Bandara",
+        "shares": 0
+      },
+      {
+        "name": "Mr.C.P.Wijetilleke",
+        "shares": 0
+      },
+      {
+        "name": "Dr.R.M.S.Pushpakumara",
+        "shares": 0
+      },
+      {
+        "name": "Prof.P.P.M.Jayaweera",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Mr. H.K.J. Dharmadasa",
+        "shares": 462736182,
+        "pct": 32.83,
+        "change": 0,
+        "new": false,
+        "note": "Direct 282,736,182 plus nominee holdings with Seylan Bank (60,000,000) and Union Bank of Colombo (120,000,000), aggregated by the company"
+      },
+      {
+        "name": "Nawaloka Construction Company (Private) Limited",
+        "shares": 441778880,
+        "pct": 31.34,
+        "change": 0,
+        "new": false,
+        "note": "Direct 380,778,880 plus 61,000,000 through Union Bank of Colombo, aggregated by the company"
+      },
+      {
+        "name": "Mr. K.A.D.D. Perera",
+        "shares": 391055692,
+        "pct": 27.74,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Miss. A.G. Dharmadasa",
+        "shares": 5066686,
+        "pct": 0.36,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mrs. P. Nanayakkara",
+        "shares": 5066666,
+        "pct": 0.36,
+        "change": -20,
+        "new": false,
+        "note": "The June column prints 5,066,686; the March 2026 annual report gives 5,066,666, so the 20-share change is probably a misprint"
+      },
+      {
+        "name": "Mr. L. Hettiarachchi",
+        "shares": 4481592,
+        "pct": 0.32,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. V.R. Ramanan",
+        "shares": 3110088,
+        "pct": 0.22,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. A.G. Dharmadasa",
+        "shares": 3004026,
+        "pct": 0.21,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mrs. C.S. Dharmadasa",
+        "shares": 2581866,
+        "pct": 0.18,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. K.S. Warusavitarana",
+        "shares": 2472197,
+        "pct": 0.18,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Commecial Bank of Ceylon PLC/ W.Jinadasa",
+        "shares": 2000000,
+        "pct": 0.14,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Nawaloka Hardware (Private) Limited",
+        "shares": 2000000,
+        "pct": 0.14,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Tranz Dominion, L.L.C",
+        "shares": 2000000,
+        "pct": 0.14,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Seylan Bank PLC/Andaradeniya Estate (Pvt) Ltd",
+        "shares": 1947429,
+        "pct": 0.14,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. G.C.Goonetilleke",
+        "shares": 1205000,
+        "pct": 0.09,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. B.A.A.S Basnayaka",
+        "shares": 1100000,
+        "pct": 0.08,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. M.T. Rajab Khan",
+        "shares": 1020000,
+        "pct": 0.07,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr.P. Brahmage Premalal",
+        "shares": 1000000,
+        "pct": 0.07,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "People's Leasing and Finance PLC/Mr. Iresh Sridas Gurusinghe",
+        "shares": 1000000,
+        "pct": 0.07,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "H.K.S.R. Perera",
+        "shares": 1000000,
+        "pct": 0.07,
+        "change": 0,
+        "new": false,
+        "note": "Ties at 1,000,000 with Ranathunga Motors (Pvt) Ltd, listed 21st"
+      }
+    ],
+    "gone": []
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the 2025/26 annual report and the interim report to September 2026. The interim figures are unaudited; check the price before ordering. This is analysis, not personal financial advice."
+  },
+  "fullText": "**Nawaloka Hospitals PLC (NHL.N0000): long-term valuation, 25 December 2026**\n\n**Short summary**\n\nNawaloka Hospitals runs one of Colombo's largest private hospitals (Colombo 2), with two wholly owned property and hospital subsidiaries (New Nawaloka Hospitals and New Nawaloka Medical Centre) and Nawaloka Laboratories, which has 10 laboratories and more than 500 collection centres. It also owns 49.995% of Nawaloka College of Higher Studies. The Chairman and CEO, Dr H.K.J. Dharmadasa, holds 32.83%, Nawaloka Construction Company 31.34% and Mr K.A.D.D. Perera 27.74%.\n\nThe hospital is growing. Revenue rose 20% to Rs 13.24bn in 2025/26 and 14% in the six months to September 2026, and profit from operations reached Rs 1.73bn. But the record Rs 1,054mn profit for 2025/26 includes a one-off Rs 661mn gain from the May 2025 loan restructuring, and since then tax has taken about half of profit before tax. The six months to September 2026 earned Rs 341mn (EPS Rs 0.24).\n\nThree things weigh on the share: net debt of Rs 7.64bn (1.12x equity), Rs 1.73bn owed to the group by companies controlled by the Chairman (unsecured and interest free, and rising), and a record of losses in four of the last eight years with no dividend since 2018/19.\n\nAt Rs 11.50 (last traded price at 30 September 2026) the share is 2.4x NAV of Rs 4.84 and about 15x the July–September earnings rate. The four methods give a fair value of about **Rs 2.31**, a buy price of **Rs 1.97** and a strong buy of **Rs 1.73**. The share is well above fair value. Business tests: 1 of 4, so category 3 (avoid for now).\n\n**Valuation table (Rs per share)**\n\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| NAV multiple (0.60x / 0.90x / 1.30x) | 2.90 | 4.36 | 6.29 | 4.31 |\n| DCF (whole company) + associate and investment property | −6.12 | −1.34 | 1.12 | −2.28 |\n| Justified P/E | 1.97 | 3.85 | 6.11 | 3.74 |\n| Justified price to book | 2.12 | 3.46 | 5.56 | 3.48 |\n| **Average** | 0.22 | 2.58 | 4.77 | **2.31** |\n\nWeights: bear 30%, base 50%, bull 20%. Buy price = fair value less 15% (Rs 1.97); strong buy = less 25% (Rs 1.73).\n\n**Latest results**\n\n- Six months to September 2026: revenue Rs 7,386.9mn (+13.7%), gross profit Rs 4,209.1mn (+17.9%), profit from operations Rs 1,163.7mn (+14.7%). Finance costs fell to Rs 448.0mn from Rs 496.4mn after the refinancing. Profit before tax was Rs 723.6mn, against Rs 534.2mn a year earlier once that period's Rs 660.8mn loan-settlement gain is taken out (+35%). Tax was Rs 382.3mn (53%), so profit fell to Rs 341.3mn (EPS Rs 0.24) from Rs 1,029.0mn.\n- July–September 2026: revenue Rs 3,852.3mn (+8.9%). Hospital services rose 19.9% to Rs 1,599.4mn and radiology 26.8% to Rs 476.9mn; laboratories rose 7.0%, and pharmacy fell 9.0% to Rs 1,014.2mn. Profit Rs 270.2mn (EPS Rs 0.19) against Rs 294.2mn, with tax at 37.5%.\n- 2025/26: revenue Rs 13,242.9mn (+20.3%), profit from operations Rs 1,734.2mn (Rs 1,008.2mn), profit Rs 1,054.4mn (Rs 56.4mn), EPS Rs 0.75. Without the Rs 660.8mn one-off gain, profit before tax was about Rs 909mn. Tax included Rs 169.5mn for earlier years, and expenses included a Rs 162.4mn provision for statutory charges.\n- Balance sheet at 30 September 2026: borrowings Rs 7,025.8mn, overdraft Rs 634.7mn, leases Rs 276.6mn and cash Rs 301.7mn, so net debt was Rs 7,635mn against equity of Rs 6,816mn. Current assets cover only 0.71x current liabilities. Accumulated losses turned into retained earnings of Rs 264.9mn.\n\n**What is worrying**\n\n- **Money owed by related companies.** Amounts due from related parties were Rs 1,731.6mn at September 2026, up from Rs 1,478.7mn at March 2026 and Rs 1,100.7mn at March 2025, after a Rs 193.1mn provision. The largest debtors are Nawaloka Steel Industries (Rs 398.6mn), Sasiri Polysacks (Rs 322.9mn), Nawaloka Construction (Rs 167.2mn) and Sasiri Flexipack (Rs 121.5mn) (note 23, p. 205). In 2025/26 the rise in these receivables took Rs 1,118mn of operating cash, and Rs 155.7mn of older balances was written off. This is shareholders' money working for other businesses, at no interest.\n- **Debt.** The May 2025 restructuring moved almost everything to Bank of Ceylon, at AWPLR + 1.5% with an 11.5% floor (note 30.4). Rates float, so the company is exposed if rates rise. Finance costs of about Rs 1bn a year take more than half of profit from operations; interest cover is 2.92x (Interim p. 5).\n- **Tax.** Tax was 33% of profit before tax in 2025/26, 53% in the six months to September and 67% over the last twelve months. Group tax losses of Rs 3.87bn are carried forward (note 13.5), yet the tax charge has stayed high.\n- **The associate.** A former director won an order in December 2024 to cancel 5,049,500 of the company's shares in Nawaloka College of Higher Studies; the company has appealed to the Supreme Court (note 20.3).\n- **Track record.** Losses in 2018/19, 2021/22, 2022/23 (Rs 2.44bn) and 2023/24; no dividend since Rs 0.05 for 2018/19.\n\n**Assumptions (bear / base / bull)**\n\n- Cost of equity 17.7% / 16.2% / 14.7%: 8.24% risk-free + beta 0.77 × (4.2% + 6.08%). The beta is Damodaran's hospital-sector figure (0.58), relevered for net debt to market value of 0.47.\n- WACC 14.7% / 13.7% / 12.7%: debt weight 32%, cost of debt 12.5% before tax (8.4% after). It uses the finance cost charged, not the Rs 1,530mn of interest paid in 2025/26, which includes interest from 2024/25 paid late.\n- After-tax operating profit Rs 1,120mn / 1,318mn / 1,450mn (twelve months to September 2026 at 30% tax).\n- DCF start cash, before interest and after upkeep: Rs 61mn / 874mn / 1,160mn. Cash before interest and before upkeep is about Rs 1,956mn, against EBITDA of Rs 2,943mn; cash tax and gratuities take the difference. Upkeep is Rs 1,700mn / 1,082mn / 894mn.\n- Growth 3% / 6% / 9% for five years, then 4% / 5% / 6%; return on new capital 9% / 12% / 15%, then equal to WACC.\n- EPS for the next twelve months Rs 0.45 / 0.70 / 0.85 (run-rate Rs 0.76); long-run ROE 10% / 13% / 16%.\n- NAV multiple 0.60x / 0.90x / 1.30x.\n\n**Reinvestment and growth**\n\n2025/26 capex was Rs 2,199.7mn: Rs 1,543.7mn of medical equipment (AI radiology, interventional cardiology, bone marrow transplant, laparoscopy), Rs 500mn of land at Moratuwa now held as investment property, and the rest fixtures, vehicles and computers. 2024/25 capex was only Rs 340.7mn against Rs 802.4mn of depreciation, so part of 2025/26 was catch-up after years of cash strain. The company doesn't split upkeep from growth, so upkeep is taken as a range from Rs 894mn (depreciation) to Rs 1,700mn (2025/26 capex without the land). If equipment spending stays near Rs 1.5bn a year, it's the cost of keeping a high-tech hospital running, not growth. The company plans Rs 800mn for 2026/27.\n\nGrowth check: the scenarios assume 3% / 6% / 9% against a supported 11.3% (reinvestment rate 119.6% × return on capital 9.4% in 2025/26). The supported rate is high only because of one year's big capex; all scenarios stay below it.\n\n**DCF**\n\nThe whole-company DCF values the operating business at about −Rs 2.5bn / Rs 4.2bn / Rs 7.7bn. That is less than the Rs 7.64bn net debt in the bear and base cases, so those values per share are negative even after Rs 1.09 a share for the associate and investment property. In the base and bull cases 79% and 83% of the operating value comes after year 5, because the first years' cash goes on reinvestment. The reason is simple: after cash tax and upkeep, the hospital produces about Rs 0.9bn a year before interest, and it earns about 9–12% on the capital in it, below the 13.7% WACC.\n\n**Business tests (1 of 4 pass: weak)**\n\n- Return on equity of 15% or more: fail. 5.7% over the last twelve months; 18.5% in 2025/26 only because of the one-off gain; 1.2% in 2024/25.\n- Net debt no more than equity: fail. 1.12x at September 2026 (1.22x at March 2026).\n- Steady profit: fail. Losses in three of the last five years.\n- Profit turns into cash: pass, narrowly. Operating cash flow was Rs 1.90bn over two years against profit of Rs 1.11bn, but no dividend has been paid since 2018/19.\n\n**Health checks**\n\nAltman Z″ 0.30 (red zone): current liabilities exceed current assets, and there were still accumulated losses at March 2026. Beneish −2.16 (amber): 7 of 8 checks look normal; asset quality is flagged because investment property and the associate rose. Piotroski can't be worked out: it needs total assets for 2023/24, which the 2025/26 report doesn't print.\n\n**Buy plan for 500 shares**\n\n- 200 shares up to Rs 1.97\n- 150 shares up to Rs 1.85\n- 150 shares up to Rs 1.73\n\nAverage about Rs 1.86, about Rs 930 in total. This is unrealistic: Rs 1.97 is 83% below Rs 11.50, and far below every price in the reports (2025/26 low Rs 9.70; July–September 2026 low Rs 11.20; March 2025 close Rs 5.30). Only a collapse in the share, or a real change in the business, would bring the two together.\n\n**What would change the view**\n\nHigher: the related-party balances repaid in cash; net debt below equity; tax back near 30% and ROE above 16% without one-offs; a dividend restarted.\n\nLower: more money lent to related companies or written off; equipment spending staying near Rs 1.5bn a year; losing the associate's shares in court; rising interest rates on the floating-rate loans.\n\n**Management and plans**\n\nThe Chairman presents 2025/26 as the end of the recovery and the start of a growth phase built on technology: AI radiology, the AI-DOC digital front door, robotic surgery under evaluation, medical tourism and the laboratory network. The plan for 2026/27 is Rs 800mn of medical equipment and lower debt. Neither the Chairman nor the General Manager mentions the money owed by the Chairman's other companies.\n\n**Shareholders**\n\nDr H.K.J. Dharmadasa (32.83%) and Nawaloka Construction Company (31.34%) together hold 64.2%. Mr K.A.D.D. Perera's 27.74% is counted in the 34.28% public holding, so the shares really available to trade are about 6.5% of the company. Nothing changed between June and September 2026, and public shareholders rose from 8,379 to 8,505.\n\n**Uncertain or not found**\n\n- The price is the last traded price at 30 September 2026; no newer CSE close was available from this run.\n- The interim to June 2026 wasn't downloaded; the September report prints the June shareholder list beside September's.\n- Damodaran's emerging-markets beta file and local betas couldn't be reached; the hospital-sector stand-in used for Asiri Hospital Holdings is used.\n- R&D isn't disclosed. Total assets for 2023/24 isn't printed, so the Piotroski score is missing.\n- The 2024/25 annual report wasn't read, so last year's promises couldn't be checked against this year's results."
+}
