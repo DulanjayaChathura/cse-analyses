@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "ticker": "CALF.N0000",
+  "analysisDate": "2026-12-26",
+  "company": {
+    "name": "Dialog Finance PLC",
+    "sector": "Finance (digital lending, device finance and payments)",
+    "fiscalYearEnd": "12-31"
+  },
+  "valuation": {
+    "fairValue": 8.73,
+    "buyPrice": 7.42,
+    "strongBuyPrice": 6.55,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 25.06,
+    "note": "Fair value weights the bear/base/bull averages of three equity methods 30/50/20 (about 0.35x book). No cash-flow DCF for a finance company, and no dividend model: it has never paid a dividend in the reports read. All three methods are computed by scripts/valuation.py."
+  },
+  "models": [
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 6.82,
+      "base": 10.27,
+      "bull": 18.08,
+      "weighted": 10.8
+    },
+    {
+      "id": "pe",
+      "name": "P/E on 2027 earnings",
+      "bear": 4.84,
+      "base": 7.45,
+      "bull": 12.89,
+      "weighted": 7.76
+    },
+    {
+      "id": "ri",
+      "name": "Residual income",
+      "bear": 4.16,
+      "base": 7.05,
+      "bull": 14.34,
+      "weighted": 7.64
+    }
+  ],
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 19.7,
+      "base": 18.2,
+      "bull": 16.7
+    },
+    "wacc": null,
+    "debtWeight": null,
+    "shares": 117.399866,
+    "netDebt": null,
+    "pb": {
+      "book": 25.06,
+      "bear": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 11,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 14,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: 9M 2026.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "pe": {
+      "bear": {
+        "eps": 1.6,
+        "roe": 9,
+        "longRun": 5
+      },
+      "base": {
+        "eps": 2.0,
+        "roe": 11,
+        "longRun": 6
+      },
+      "bull": {
+        "eps": 2.5,
+        "roe": 14,
+        "longRun": 7
+      },
+      "basis": {
+        "eps": "valuationInputs: Normal EPS 2027",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "ri": {
+      "years": 5,
+      "book": 25.06,
+      "payout": 0,
+      "roeStart": 7.56,
+      "bear": {
+        "roe": 9,
+        "longRun": 5
+      },
+      "base": {
+        "roe": 11,
+        "longRun": 6
+      },
+      "bull": {
+        "roe": 14,
+        "longRun": 7
+      },
+      "basis": {
+        "book": "periods: 9M 2026.navPerShare",
+        "roeStart": "valuationInputs: Residual income path",
+        "payout": "valuationInputs: Residual income path",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-term growth"
+      }
+    },
+    "derive": {
+      "pb.book": "latest.navPerShare",
+      "ri.book": "latest.navPerShare",
+      "ri.roeStart": "ttm.roe"
+    }
+  },
+  "shareClasses": [
+    {
+      "symbol": "CALF.N0000",
+      "label": "Voting"
+    }
+  ],
+  "resultsCovered": {
+    "label": "Nine months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025 (year to 31 December 2025)",
+      "Interim financial statements to 30 June and 30 September 2026 (unaudited)"
+    ]
+  },
+  "price": {
+    "value": 120.75,
+    "date": "2026-09-30",
+    "source": "Last traded price at 30 September 2026, Interim to 30 Sep 2026, p. 8",
+    "note": "CSE close not in generated/prices.json and the CSE site couldn't be reached from this run; web snapshots were undated and conflicting (about Rs 97–160). The site uses the daily CSE close once it has one. July–September 2026 range Rs 120.00–145.00; April–June Rs 120.00–177.75; 2025 range Rs 39.00–105.00."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "A growing but low-return digital lender whose price, set by a 0.95% public float, is about 14 times what the business is worth",
+    "text": "Dialog Finance (CALF.N0000) is a small digital finance company, 99.05% owned by Dialog Axiata. It lends to consumers (much of it smartphone financing sold through Dialog) and to small businesses, takes deposits, and earns fees from payments through the Genie apps. After years of losses it turned profitable in 2025 (profit Rs 159.7m, EPS Rs 1.36), and the nine months to September 2026 brought Rs 179.1m (EPS Rs 1.53, up 44%). But the return on equity is still low: 6.0% in 2025 and about 7.6% over the latest twelve months (calculated), against the 18.2% a shareholder should demand (beta 0.97). The September quarter was weak (profit Rs 32.2m, EPS Rs 0.27), gross non-performing loans rose to 8.67% from 5.68% in December, and capital is getting tight: the capital ratio fell to 14.05% against a 12.5% minimum, so faster growth will need new capital from Dialog. About 44% of 2025 fee income came from Dialog Axiata itself. At Rs 120.75 (last trade on 30 September 2026, from the interim; no December close could be found) the share is 4.8x book value of Rs 25.06 and about 66x trailing EPS of Rs 1.83. Only 0.95% of the shares are publicly held, so the price is set by a tiny, thinly traded float, not by the business. Three equity methods put fair value at Rs 8.73, roughly a fourteenth of the price: overpriced. I'd buy only at Rs 7.42 or less (strong buy Rs 6.55), which the share hasn't been near in the record (lowest Rs 35 in 2024). It fails all four business tests, so it's in category 3, avoid for now."
+  },
+  "quality": {
+    "rating": "weak",
+    "passed": 0,
+    "outOf": 4,
+    "reason": "Profitable only since 2025, return on equity well below 15%, capital close to the minimum and no dividend yet.",
+    "assessed": "2026-12-26",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "About 7.6%",
+        "note": "Company ROE −3.52% (2021), 2.61%, 1.49%, −1.58%, 6.00% (2025) (p. 198); 7.6% for the twelve months to September 2026 (calculated, average equity); the company's own annualised 8.29% for nine months (Interim, p. 9)."
+      },
+      {
+        "id": "debt",
+        "label": "Capital comfortably above the minimum (finance company)",
+        "pass": false,
+        "value": "Capital ratio 14.05%",
+        "note": "Tier 1 and total capital 14.05% at September 2026 against minimums of 8.5% and 12.5% (Interim, p. 9), down from 28.47% (Dec 2024) and 17.03% (Dec 2025). Core capital Rs 2.94bn against a Rs 2.5bn minimum (AR p. 34). At 12.5%, risk-weighted assets of Rs 17.35bn could grow only about 12% more on the present capital (calculated)."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit: no loss in five years, no one-offs",
+        "pass": false,
+        "value": "Losses in 2021 and 2024",
+        "note": "Profit after tax −Rs 77.2m (2021), Rs 67.1m, Rs 39.4m, −Rs 41.1m (2024), Rs 159.7m (2025) (p. 198). 2025 included a Rs 71.2m gain on selling a building (note 9, p. 156)."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash and dividends",
+        "pass": false,
+        "value": "No dividend",
+        "note": "No dividend for 2024 or 2025 (directors' report, p. 115); accumulated losses of Rs 20.4m remained at September 2026. Operating cash flow −Rs 1.66bn in 2025 as loans grew; +Rs 0.89bn in the nine months to September 2026, helped by deposits."
+      }
+    ]
+  },
+  "dividend": {
+    "perShare": 0,
+    "label": "for 2025 (none)",
+    "source": "Annual Report 2025, directors' report (p. 115)",
+    "note": "No dividend for 2024 either; none declared in 2026 to September."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 25.06,
+      "unit": "Rs",
+      "note": "30 September 2026; Rs 23.53 in December 2025"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 4.82,
+      "unit": "x",
+      "note": "At Rs 120.75"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (trailing)",
+      "value": 66.0,
+      "unit": "x",
+      "note": "EPS Rs 1.83, twelve months to Sep 2026 (calculated)"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 7.6,
+      "unit": "%",
+      "note": "Twelve months to Sep 2026 (calculated); 6.0% in 2025"
+    },
+    {
+      "id": "car",
+      "label": "Capital ratio",
+      "value": 14.05,
+      "unit": "%",
+      "note": "Minimum 12.5% (total), 8.5% (Tier 1)"
+    },
+    {
+      "id": "npa",
+      "label": "Gross non-performing loans",
+      "value": 8.67,
+      "unit": "%",
+      "note": "September 2026; 5.68% in December 2025"
+    },
+    {
+      "id": "nim",
+      "label": "Net interest margin",
+      "value": 13.92,
+      "unit": "%",
+      "note": "Nine months; 14.82% a year earlier"
+    },
+    {
+      "id": "parentFees",
+      "label": "Fee income from Dialog Axiata",
+      "value": 44,
+      "unit": "%",
+      "note": "Rs 604.4m of Rs 1,371.0m fee and commission income in 2025 (calculated, note 41.3)"
+    },
+    {
+      "id": "publicFloat",
+      "label": "Public holding",
+      "value": 0.95,
+      "unit": "%",
+      "note": "Second Board since February 2020"
+    },
+    {
+      "id": "costOfEquity",
+      "label": "Required return",
+      "value": 18.2,
+      "unit": "%",
+      "note": "Beta 0.97"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 14.18,
+      "unit": "Rs bn",
+      "note": "At Rs 120.75 on 117.4m shares (calculated)"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Nine months to September 2026 (unaudited)",
+      "text": "Profit Rs 179.1m, up 44% (EPS Rs 1.53 against Rs 1.06). Total operating income up 49% to Rs 2.48bn: net interest income up 53% to Rs 1.41bn and net fees up 59% to Rs 1.02bn, from device financing and payments. Interest costs doubled (+101%) as deposits and borrowings grew, so the net interest margin slipped to 13.92% from 14.82%. Impairments up 63% to Rs 270m."
+    },
+    {
+      "title": "A weak September quarter",
+      "text": "Quarterly profit Rs 32.2m (EPS Rs 0.27), down from Rs 83.6m in June and Rs 101.8m a year earlier (which included most of a Rs 71.2m building-sale gain). Staff costs rose 18% and other costs 27% on the June quarter while income rose 5%, and income tax took 53% of profit before tax. Staff numbers went from 158 to 308 in a year."
+    },
+    {
+      "title": "Bad loans and capital",
+      "text": "Gross non-performing loans 8.67% at September (5.68% in December, 5.27% a year earlier); net 2.65%. Capital ratio 14.05%, down from 17.03% in December, against a 12.5% minimum: risk-weighted assets grew 40% in a year while capital stayed at Rs 2.44bn. Continued growth needs new capital, most likely from Dialog Axiata."
+    },
+    {
+      "title": "2025 (audited): first real profit",
+      "text": "Profit Rs 159.7m after a Rs 41.1m loss in 2024; EPS Rs 1.36, NAV Rs 23.53, ROE 6.0%. Loans up 77% to Rs 9.16bn, deposits up 46% to Rs 5.90bn, bank borrowings Rs 2.11bn (Rs 0.10bn). Exited leasing. No dividend."
+    },
+    {
+      "title": "Leaning on the parent",
+      "text": "Dialog Axiata paid Rs 604.4m of the Rs 1,371.0m fee and commission income in 2025 (Rs 233.5m in 2024) and held Rs 1.55bn of its deposits (note 41.3, pp. 179–180). The business depends on Dialog's customers, apps and funding."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "Last 12 months"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          -0.7,
+          0.57,
+          0.34,
+          -0.35,
+          1.36,
+          1.83
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "To Sep 2026 (calculated)"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          -3.52,
+          2.61,
+          1.49,
+          -1.58,
+          6.0,
+          7.6
+        ],
+        "notes": [
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "Company's figure",
+          "To Sep 2026 (calculated, average equity)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E (year-end)",
+        "unit": "x",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          68.9,
+          66.0
+        ],
+        "notes": [
+          "Loss",
+          "Year-end price not in the reports read",
+          "Year-end price not in the reports read",
+          "Loss",
+          "Rs 93.70 ÷ Rs 1.36 (calculated)",
+          "At Rs 120.75"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          null,
+          null,
+          null,
+          0,
+          0,
+          null
+        ],
+        "notes": [
+          "Not in the reports read",
+          "Not in the reports read",
+          "Not in the reports read",
+          "Nil",
+          "Nil",
+          "None declared to Sep 2026"
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          21.61,
+          22.18,
+          22.53,
+          22.17,
+          23.53,
+          25.06
+        ],
+        "notes": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "30 Sep 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 25.06",
+      "reading": "Book value at September 2026; the price is 4.8x. NAV has grown only from Rs 21.61 in 2021 because of the losses."
+    },
+    {
+      "method": "Return on equity",
+      "value": "About 7.6%",
+      "reading": "Best ever, but well below the 18.2% required return, so the business is worth less than its book value until returns rise."
+    },
+    {
+      "method": "P/E",
+      "value": "66x",
+      "reading": "On trailing EPS of Rs 1.83; the justified P/E at an 11% long-run ROE is under 4x."
+    },
+    {
+      "method": "Dividends",
+      "value": "None",
+      "reading": "No dividend in 2024 or 2025; with accumulated losses only just cleared and capital tight, none is likely soon."
+    },
+    {
+      "method": "Capital",
+      "value": "14.05%",
+      "reading": "1.55 points above the 12.5% minimum; growth will need new shares, which could dilute the 0.95% public holders unless they take up a rights issue."
+    },
+    {
+      "method": "What the price implies",
+      "value": "About 44% ROE",
+      "reading": "Rs 120.75 is what residual income gives at an 18.2% cost of equity if ROE climbs to about 44% within five years (calculated), far above anything a Sri Lankan finance company earns."
+    }
+  ],
+  "modelsNote": "Three equity methods, computed by scripts/valuation.py from modelInputs; no cash-flow DCF (a finance company) and no dividend model (no dividend has been paid in the reports read). Growth check: all profit is kept, and 100% × 6.1% ROE (2025) supports 6.1% growth; book value growth of 6% / 8% / 10% is assumed, base 1.9 points above it, bull 3.9 points above because ROE is already 7.6% over the latest twelve months and the bull case needs ROE to reach 14% (see Growth check). Ratio check (docs/ratio-ranges.md): beta 0.97 and cost of equity 18.2% are in range; long-run growth 5–7% is below the 12.24% bond yield; P/Es are the justified ones. ROE below 15% fails the business test, explained by the start-up losses and the small scale.",
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "19.7%",
+        "base": "18.2%",
+        "bull": "16.7%"
+      },
+      {
+        "label": "Long-run ROE",
+        "bear": "9%",
+        "base": "11%",
+        "bull": "14%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "5%",
+        "base": "6%",
+        "bull": "7%"
+      },
+      {
+        "label": "2027 EPS",
+        "bear": "Rs 1.60",
+        "base": "Rs 2.00",
+        "bull": "Rs 2.50"
+      },
+      {
+        "label": "Justified P/E (payout ÷ (r − g))",
+        "bear": "3.0x",
+        "base": "3.7x",
+        "bull": "5.2x"
+      },
+      {
+        "label": "ROE path (residual income)",
+        "bear": "7.6% to 9% in 5 years",
+        "base": "7.6% to 11% in 5 years",
+        "bull": "7.6% to 14% in 5 years"
+      }
+    ],
+    "averages": {
+      "bear": 5.27,
+      "base": 8.26,
+      "bull": 15.1
+    },
+    "common": "Cost of equity from the house formula: risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 0.97 × (4.2% + 6.08% country premium). Starting NAV Rs 25.06 (30 Sep 2026); 117.4m shares; no dividends paid during the five years (all profit kept to build capital)."
+  },
+  "sensitivity": {
+    "title": "Residual income base case, Rs per share",
+    "rowLabel": "Cost of equity",
+    "columnLabel": "Long-run ROE",
+    "rows": [
+      "16.7%",
+      "18.2%",
+      "19.7%"
+    ],
+    "columns": [
+      "9%",
+      "11%",
+      "14%"
+    ],
+    "values": [
+      [
+        4.86,
+        8.56,
+        14.86
+      ],
+      [
+        4.0,
+        7.05,
+        12.22
+      ],
+      [
+        3.35,
+        5.89,
+        10.22
+      ]
+    ],
+    "base": {
+      "row": 1,
+      "column": 1
+    },
+    "note": "Even a 14% ROE at a 16.7% cost of equity gives under Rs 15. Rs 120.75 needs ROE of about 44% (calculated)."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 150,
+        "maxPrice": 8.73
+      },
+      {
+        "shares": 200,
+        "maxPrice": 7.42
+      },
+      {
+        "shares": 150,
+        "maxPrice": 6.55
+      }
+    ],
+    "averagePrice": 7.55,
+    "totalCost": 3776,
+    "note": "About Rs 3,776 in total, against Rs 60,375 for 500 shares at Rs 120.75. Not a buy at today's price.",
+    "realism": "Not realistic: the lowest price in the reports read is Rs 35.00 (2024), four times the buy price. With 99.05% held by Dialog Axiata and few shares trading, the price has little to do with the value of the business; 500 shares may also be hard to buy at any price."
+  },
+  "changeMyView": {
+    "higher": [
+      "ROE rising to 15% or more for a full year as device financing and payments scale.",
+      "A capital injection from Dialog Axiata at a price close to book value that lets loans grow without breaching the capital minimum.",
+      "Bad loans falling back towards 5% while the book grows.",
+      "Interest costs easing so the 13.9% margin recovers."
+    ],
+    "lower": [
+      "Gross non-performing loans rising further from 8.67%.",
+      "A rights issue that public holders can't or don't take up, or a capital shortfall that forces growth to stop.",
+      "Dialog Axiata moving its device financing or payments elsewhere (44% of 2025 fee income came from it).",
+      "Action over the minimum public holding rule (the company is non-compliant and on the Second Board).",
+      "Another quarter like September 2026, when costs grew far faster than income."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the Annual Report 2025 and the interim reports to September 2026 (unaudited). This is analysis, not personal financial advice."
+  },
+  "requiredReturn": {
+    "beta": 0.97,
+    "betaBasis": "Damodaran's Financial Svcs. (Non-bank & Insurance) levered beta (January 2026), as for other finance companies on this site. Local betas ignored: only 0.95% of the shares trade. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 19.7,
+      "base": 18.2,
+      "bull": 16.7
+    },
+    "costOfDebt": null,
+    "wacc": null,
+    "debtWeight": null,
+    "asOf": "2026-12-26",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json (13 Oct 2026)",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran sector betas, January 2026 (as used for HNB Finance, Commercial Credit and Central Finance)"
+    ],
+    "note": "Cost of equity = 8.24% + 0.97 × (4.2% + 6.08%) = 18.2%; bear +1.5, bull −1.5 points. No WACC: a finance company is valued on its equity."
+  },
+  "management": {
+    "asOf": "2026-12-26",
+    "source": "Annual Report 2025: Chairperson's message (pp. 4–8), CEO's review (pp. 9–12), MD&A (pp. 31–34); progress from the interims to 30 June and 30 September 2026",
+    "takeaway": "Management is betting on Dialog's apps and customers to grow digital lending and payments fees fast; the growth is coming, but so are bad loans and a capital squeeze, and the report gives no targets or capital plan.",
+    "said": [
+      {
+        "text": "2025 was the turning point: profitable from the first quarter, profit Rs 159.7m after years of investment",
+        "ref": "pp. 5, 9"
+      },
+      {
+        "text": "Operating income more than doubled, driven by device financing fees, payments and small business lending",
+        "ref": "pp. 5, 32"
+      },
+      {
+        "text": "Exited leasing to put capital and attention into scalable digital products",
+        "ref": "p. 6"
+      },
+      {
+        "text": "Gross NPL 5.68%, said to be within risk appetite; cost-to-income down to 68.5% from 86.2%",
+        "ref": "pp. 5, 33"
+      },
+      {
+        "text": "Dialog Axiata supports it in technology, cybersecurity and AI",
+        "ref": "p. 8"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Grow device financing and payments fee income through Genie and Genie Business",
+        "ref": "p. 34"
+      },
+      {
+        "text": "Combine merchant payments with working-capital loans for small businesses",
+        "ref": "pp. 6, 10"
+      },
+      {
+        "text": "Raise more low-cost deposits, mainly through digital channels, to cut funding costs",
+        "ref": "p. 34"
+      },
+      {
+        "text": "Use analytics and AI for lending decisions and risk control",
+        "ref": "p. 8"
+      },
+      {
+        "text": "Keep investing in automation to improve efficiency",
+        "ref": "p. 34"
+      }
+    ],
+    "investing": [
+      {
+        "text": "Property, equipment and intangible assets (mainly systems)",
+        "amount": "Rs 186.65m in 2025; Rs 258.5m in the nine months to September 2026",
+        "ref": "p. 115; Interim to 30 Sep 2026, p. 5"
+      },
+      {
+        "text": "Loan book growth",
+        "amount": "Rs 9.16bn at December 2025, up 77%; Rs 11.23bn at September 2026",
+        "ref": "p. 3; Interim, p. 2"
+      },
+      {
+        "text": "Capital expenditure contracted",
+        "amount": "Rs 177.7m at September 2026",
+        "ref": "Interim to 30 Sep 2026, p. 7"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Grow fee income from device financing and payments",
+        "result": "Net fee and commission income up 59% to Rs 1,016m in nine months",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 3"
+      },
+      {
+        "promise": "Low-cost deposits to optimise funding costs",
+        "result": "Deposits up 36% to Rs 8.0bn since December, but interest expense up 101% against interest income up 64%; margin 13.92% (14.82% a year earlier)",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, pp. 2–3, 9"
+      },
+      {
+        "promise": "Robust risk management to safeguard asset quality",
+        "result": "Gross non-performing loans 8.67% at September 2026, up from 5.68% in December",
+        "status": "missed",
+        "ref": "Interim to 30 Sep 2026, p. 9"
+      },
+      {
+        "promise": "Efficiency through automation",
+        "result": "Cost-to-income 69.4% for nine months (69.9% a year earlier), but costs rose much faster than income in the September quarter",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, pp. 1, 3"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-06-30",
+    "source": "Interim to 30 Sep 2026: twenty largest shareholders, directors' and public holdings (p. 8); compared with the Interim to 30 Jun 2026 (p. 8).",
+    "takeaway": "Dialog Axiata owns 99.05% and controls the company; no director holds shares. The public float is 0.95% (1,153 holders), below the listing minimum, and the top-20 moves in July–September were tiny (largest: P. Poongunaseelan +10,253 shares).",
+    "groups": [
+      {
+        "name": "Dialog Axiata PLC",
+        "pct": 99.05
+      },
+      {
+        "name": "Public",
+        "pct": 0.95
+      }
+    ],
+    "publicFloat": 0.95,
+    "publicHolders": 1153,
+    "publicHoldersPrev": 1118,
+    "directors": [
+      {
+        "name": "Ms. Renuka Fernando (Chairperson)",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Supun Weerasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Ms. Lim Li San",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Alexander Lowback",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Shivaan Kanag-Isvaran",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Uditha Chinthana Jayasinghe",
+        "shares": 0
+      },
+      {
+        "name": "Mr. Nazeem Mohamed (CEO)",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Dialog Axiata PLC",
+        "shares": 116290376,
+        "pct": 99.05,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Hatton National Bank PLC / Dawi Investment Trust (Pvt) Ltd",
+        "shares": 180176,
+        "pct": 0.15,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. P. Poongunaseelan",
+        "shares": 97777,
+        "pct": 0.08,
+        "change": 10253,
+        "new": false
+      },
+      {
+        "name": "GF Capital Global Limited",
+        "shares": 81376,
+        "pct": 0.07,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Senkadagala Finance PLC / G.B.R.P.Gunawardana",
+        "shares": 51968,
+        "pct": 0.04,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Commercial Bank of Ceylon PLC / P. Gajendra",
+        "shares": 27301,
+        "pct": 0.02,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Golden Top Far East Limited",
+        "shares": 25000,
+        "pct": 0.02,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "J.B. Cocoshell (Pvt) Ltd",
+        "shares": 24203,
+        "pct": 0.02,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mrs. K.S.R.D. Fernando",
+        "shares": 24000,
+        "pct": 0.02,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. N.V.S.N. Chirantha",
+        "shares": 23261,
+        "pct": 0.02,
+        "change": -1322,
+        "new": false
+      },
+      {
+        "name": "Mr. R.J.K.I. Ranathunga",
+        "shares": 21714,
+        "pct": 0.02,
+        "change": -866,
+        "new": false
+      },
+      {
+        "name": "Senkadagala Finance PLC / A.N.S.Bandara",
+        "shares": 20959,
+        "pct": 0.02,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Seylan Bank PLC / Goluhewage Bindu Rasitha Poojitha Gunawardana",
+        "shares": 20143,
+        "pct": 0.02,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "People'S Leasing & Finance PLC / C.D.Kohombanwickramage",
+        "shares": 19452,
+        "pct": 0.02,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. M.A.T. Raaymakers",
+        "shares": 16030,
+        "pct": 0.01,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Citizens Development Business Finance PLC / K.D.C. Somalatha and K. Nandasiri",
+        "shares": 15850,
+        "pct": 0.01,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Senkadagala Finance PLC / A.K.G. Indika",
+        "shares": 15100,
+        "pct": 0.01,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. S.S. Thangarajah",
+        "shares": 12500,
+        "pct": 0.01,
+        "change": null,
+        "new": true
+      },
+      {
+        "name": "Mrs. A.P.L.D.D.N. Fernando",
+        "shares": 10000,
+        "pct": 0.01,
+        "change": 0,
+        "new": false
+      },
+      {
+        "name": "Mr. C. Thamotharampillai",
+        "shares": 10000,
+        "pct": 0.01,
+        "change": 0,
+        "new": false
+      }
+    ],
+    "gone": [
+      {
+        "name": "Seylan Bank PLC / S.R. Fernando",
+        "prevShares": 26872
+      },
+      {
+        "name": "Mr. B.V.L. Chamara",
+        "prevShares": 11219
+      }
+    ]
+  },
+  "fullText": "Summary: Dialog Finance (CALF.N0000) is a small digital finance company, 99.05% owned by Dialog Axiata. It lends to consumers (much of it smartphone financing sold through Dialog) and to small businesses, takes deposits, and earns fees from payments through the Genie apps. After years of losses it turned profitable in 2025 (profit Rs 159.7m, EPS Rs 1.36), and the nine months to September 2026 brought Rs 179.1m (EPS Rs 1.53, up 44%). But the return on equity is still low: 6.0% in 2025 and about 7.6% over the latest twelve months (calculated), against the 18.2% a shareholder should demand (beta 0.97). The September quarter was weak (profit Rs 32.2m, EPS Rs 0.27), gross non-performing loans rose to 8.67% from 5.68% in December, and capital is getting tight: the capital ratio fell to 14.05% against a 12.5% minimum, so faster growth will need new capital from Dialog. About 44% of 2025 fee income came from Dialog Axiata itself. At Rs 120.75 (last trade on 30 September 2026, from the interim; no December close could be found) the share is 4.8x book value of Rs 25.06 and about 66x trailing EPS of Rs 1.83. Only 0.95% of the shares are publicly held, so the price is set by a tiny, thinly traded float, not by the business. Three equity methods put fair value at Rs 8.73, roughly a fourteenth of the price: overpriced. I'd buy only at Rs 7.42 or less (strong buy Rs 6.55), which the share hasn't been near in the record (lowest Rs 35 in 2024). It fails all four business tests, so it's in category 3, avoid for now.\n\nPrice and key figures\nPrice: Rs 120.75, last trade at 30 September 2026 (Interim to 30 Sep 2026, p. 8). No December 2026 CSE close was available to this analysis; the site will show the daily CSE close when it has one. July–September 2026 range Rs 120.00–145.00; April–June Rs 120.00–177.75; 2025 range Rs 39.00–105.00.\nNine months to September 2026 (unaudited): interest income Rs 1,962.6m (+64%), interest expense Rs 555.6m (+101%), net interest income Rs 1,407.0m (+53%), net fees Rs 1,016.5m (+59%), impairment Rs 270.4m (+63%), profit before tax Rs 314.6m (+45%), profit Rs 179.1m (+44%), EPS Rs 1.53. September quarter profit Rs 32.2m (EPS Rs 0.27).\nBalance sheet at September 2026: loans Rs 11.23bn (Rs 9.16bn in December), deposits Rs 8.01bn, bank and other borrowings Rs 1.99bn, equity Rs 2.94bn, NAV Rs 25.06. Capital ratio 14.05% (minimum 12.5%), gross NPL 8.67%, net 2.65%, margin 13.92%.\n2025 (audited): profit Rs 159.7m (2024 loss Rs 41.1m), EPS Rs 1.36, ROE 6.0%, no dividend.\n\nValuation (Rs a share; bear / base / bull, weighted 30/50/20)\n- Justified price to book: 6.82 / 10.27 / 18.08 → 10.80. NAV Rs 25.06 × (ROE − g) ÷ (cost of equity − g), with long-run ROE 9% / 11% / 14%, growth 5% / 6% / 7%, cost of equity 19.7% / 18.2% / 16.7%.\n- P/E on 2027 earnings: 4.84 / 7.45 / 12.89 → 7.76. EPS Rs 1.60 / 2.00 / 2.50 at the justified P/E of 3.0x / 3.7x / 5.2x. Base EPS is 9% above the Rs 1.83 twelve-month run-rate (and the September quarter × 4 is only Rs 1.08).\n- Residual income: 4.16 / 7.05 / 14.34 → 7.64. Book Rs 25.06; ROE moves from 7.6% (latest twelve months) to 9% / 11% / 14% in five years with all profit kept; below the cost of equity, so value is below book.\nFair value Rs 8.73; buy price Rs 7.42 (15% below); strong buy Rs 6.55 (25% below).\nDividend model and DCF not used: no dividend has been paid, and a finance company is valued on its equity.\n\nWhy so far below the price\nThe price is set by a public float of 0.95%. At Rs 120.75 the market values the company at about Rs 14.2bn, 4.8 times its Rs 2.94bn of equity, for a business earning about Rs 214m a year (twelve months to September 2026). To justify that, ROE would have to climb to about 44% within five years and stay there. The best Sri Lankan finance companies earn 15–20%.\n\nGrowth check\nAll profit is kept, so supported growth is 100% × ROE: 6.1% on 2025, 7.6% on the latest twelve months. Book value growth of 6% / 8% / 10% is assumed. The bull case is 3.9 points above the 2025 figure, because it needs ROE to keep rising towards 14%. Faster loan growth than this needs new capital: at the 12.5% minimum, risk-weighted assets can grow only about 12% more on today's capital (calculated).\n\nRisks\n- Bad loans: gross NPL up from 5.68% to 8.67% in nine months as the book grew 23%.\n- Capital: 14.05% against a 12.5% minimum; a rights issue or parent injection is likely.\n- Dependence on Dialog Axiata: 44% of 2025 fee income and Rs 1.55bn of deposits came from the parent.\n- Listing: not compliant with the minimum public holding; on the Second Board since February 2020.\n- Thin trading: buying or selling 500 shares may move the price.\n\nBusiness tests: 0 of 4 (returns, capital, steady profit and dividends all fail). Category 3, avoid for now.\n"
+}
