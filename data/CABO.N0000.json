@@ -1,0 +1,851 @@
+{
+  "schemaVersion": 1,
+  "ticker": "CABO.N0000",
+  "company": {
+    "name": "Cargo Boat Development Company PLC",
+    "sector": "Investment company (listed shares) with one Colombo office building",
+    "fiscalYearEnd": "03-31"
+  },
+  "shareClasses": [
+    {
+      "symbol": "CABO.N0000",
+      "label": "Voting"
+    }
+  ],
+  "analysisDate": "2026-12-26",
+  "resultsCovered": {
+    "label": "Six months to 30 September 2026",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sources": [
+      "Annual Report 2025/26 (audited, BDO Partners; CSE download)",
+      "Interim financial statements to 30 September 2026 (unaudited; CSE download)"
+    ]
+  },
+  "price": {
+    "value": 234.0,
+    "date": "2026-12-24",
+    "source": "CSE close, 24 December 2026 (generated/market.json)",
+    "note": "Last trade at 30 Sep 2026 Rs 170.00; July–September 2026 range Rs 154.00–226.00 (interim note 5). 2025/26 range Rs 75.00–245.00, Rs 220.00 at 31 March 2026 (AR p. 51)."
+  },
+  "summary": {
+    "verdict": "overpriced",
+    "headline": "Rs 372 of assets a share at market, but they earn shareholders little: fair value about Rs 204 against Rs 234",
+    "text": "Cargo Boat Development (CABO.N0000) is a small investment company run by the Thambiayah family (Renuka Hotels group). It owns Rs 4.8bn of listed shares (62% of assets is Commercial Bank voting stock), the 11-storey CBD Business Centre office building in Colombo Fort (fully let, Rs 143m of rent a year), and about Rs 0.54bn of cash, deposits and Commercial Bank debentures. It has no loans. Family companies own 60.9% of the shares; the public 38.66%.\n\n2025/26 profit was Rs 271.5m (EPS Rs 15.06, +32%), mostly dividends (Rs 204m) and interest (Rs 47m); the first half of 2026/27 earned Rs 173.1m (EPS Rs 9.60, +9%). Book NAV is Rs 320.16 a share (September); with the shares at 24 December prices and the building at its 2024 valuation it is about Rs 372. But profit is only 5–6% of equity, because most of the portfolio's return (Rs 1.23bn of share price gains in 2025/26) goes straight to reserves, and shareholders receive just Rs 1.50 a share (10% of profit). Head-office costs are heavy for the size: administration Rs 117m (+38%), including Rs 52m of bonuses, key management pay Rs 85.7m, and a Rs 80m car bought in 2025/26.\n\nThree methods, 30/50/20 weighted: assets at market less the value of head-office costs (Rs 328), book NAV less a 25–45% holding-company discount (Rs 205), and the justified price to book on reported profit (Rs 79). Fair value **Rs 203.85**, buy at **Rs 173.27** or less, strong buy **Rs 152.88**. At Rs 234 the share is 15% above fair value (0.63x the market-value NAV). It passes three of four business tests (fails only return on equity): category 2, watch list."
+  },
+  "quality": {
+    "rating": "good",
+    "passed": 3,
+    "outOf": 4,
+    "reason": "No debt, steady dividend-and-rent profit that arrives as cash, but owners earn only about 5–6% on their equity in reported profit.",
+    "assessed": "2026-12-26",
+    "tests": [
+      {
+        "id": "returns",
+        "label": "Return on equity of 15% or more",
+        "pass": false,
+        "value": "5.3% (12 months to Sep 2026); 5.6% in 2025/26",
+        "note": "Profit ÷ average equity (derived.py on report figures): 5.9% in 2024/25, 5.6% in 2025/26, 5.3% for the twelve months to September 2026. Equity is mostly shares at market value whose price gains (Rs 1.23bn in 2025/26, Rs 1.04bn in 2024/25) go to reserves, not profit; counting them, the return was over 30% in both years, but that is the share market's rally, not a repeatable return."
+      },
+      {
+        "id": "debt",
+        "label": "Net debt no more than equity",
+        "pass": true,
+        "value": "No loans; net cash Rs 0.33bn (Sep 2026)",
+        "note": "Cash Rs 332m, fixed deposits Rs 150m and Commercial Bank debentures Rs 54m against no borrowings (the Rs 1.3m March overdraft was repaid) (Interim to 30 Sep 2026, p. 1). Liabilities are Rs 130m, mostly tenants' deposits, deferred rent and deferred tax."
+      },
+      {
+        "id": "steady",
+        "label": "Steady profit",
+        "pass": true,
+        "value": "Rs 206m, Rs 272m; H1 2026/27 Rs 173m (+9%)",
+        "note": "Profit of Rs 205.8m (2024/25) and Rs 271.5m (2025/26), and Rs 173.1m in April–September 2026, mostly dividends from large listed companies and rent from a fully let building. One-offs were Rs 29.5m in 2025/26 (a car sold for Rs 19.0m, share disposal gains Rs 10.5m). The reports read give only these years (no five-year summary), so the five-year record isn't confirmed."
+      },
+      {
+        "id": "cash",
+        "label": "Profit turns into cash",
+        "pass": true,
+        "value": "Cash received Rs 230m vs profit Rs 272m (2025/26)",
+        "note": "Dividends received Rs 165.4m and interest Rs 46.7m (both shown under investing) plus operating cash Rs 17.6m (AR p. 26). Most of the gap is Commercial Bank's dividend taken in new shares (holding up from 14,131,796 to 14,296,344, note 11.1) and the Rs 19m gain on the car sale. Dividends paid are only about 10% of profit."
+      }
+    ]
+  },
+  "requiredReturn": {
+    "beta": 0.83,
+    "betaBasis": "Provisional. Assets at 31 March 2026 (AR p. 24): listed shares 83.0% at the diversified/investment stand-in 0.94, the building and other fixed assets 9.4% at Real Estate (Development) 0.56, cash and debentures 7.6% at 0. Not relevered (no debt). Damodaran's file and local 5-year betas couldn't be checked from this run, and the share trades thinly. Refresh in January 2027.",
+    "riskFree": 8.24,
+    "matureERP": 4.2,
+    "countryPremium": 6.08,
+    "costOfEquity": {
+      "bear": 18.3,
+      "base": 16.8,
+      "bull": 15.3
+    },
+    "costOfDebt": null,
+    "wacc": {
+      "bear": 18.3,
+      "base": 16.8,
+      "bull": 15.3
+    },
+    "debtWeight": 0.0,
+    "asOf": "2026-12-26",
+    "sources": [
+      "10-year rupee bond 12.24%: research/market-inputs.json",
+      "Default spread 4.0%: market-based, Sri Lanka dollar bonds vs US Treasuries (14 Nov 2026)",
+      "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+      "Beta: Damodaran's January 2026 sector betas (stand-ins used across this site) weighted by assets, Annual Report 2025/26 p. 24"
+    ],
+    "note": "Cost of equity = 8.24% + 0.83 × (4.2% + 6.08%) = 16.8%; bear +1.5, bull −1.5 points. No borrowings, so there is no cost of debt and WACC equals the cost of equity (shown for reference; no DCF)."
+  },
+  "valuation": {
+    "fairValue": 203.85,
+    "buyPrice": 173.27,
+    "strongBuyPrice": 152.88,
+    "marginOfSafety": {
+      "buy": 15,
+      "strongBuy": 25
+    },
+    "scenarioWeights": {
+      "bear": 30,
+      "base": 50,
+      "bull": 20
+    },
+    "nav": 320.16,
+    "note": "Fair value weights each method's bear/base/bull 30/50/20 and averages three methods: assets at market less the value of head-office costs and book NAV less a holding-company discount (both by hand), and the justified price to book (scripts/valuation.py at a 16.8% cost of equity). It is 0.64x book NAV and 0.55x the market-value NAV (Rs 372). No DCF (the cash comes from other companies' dividends), no dividend model (10% payout) and no residual income (it would repeat the price-to-book view)."
+  },
+  "dividend": {
+    "perShare": 1.5,
+    "label": "final for 2025/26, paid 12 October 2026",
+    "source": "Annual Report 2025/26, report of the directors (p. 11); Interim to 30 Sep 2026, note 3",
+    "note": "Rs 1.00 for 2024/25. No interim dividend for 2026/27 so far."
+  },
+  "keyMetrics": [
+    {
+      "id": "nav",
+      "label": "NAV per share",
+      "value": 320.16,
+      "unit": "Rs",
+      "note": "30 Sep 2026, company figure (Rs 310.54 in March)"
+    },
+    {
+      "id": "mvnav",
+      "label": "NAV at market values",
+      "value": 372.26,
+      "unit": "Rs",
+      "note": "Shares at 24 Dec 2026 closes and the building at its 2024 valuation (Rs 1,277m against Rs 445m in the books)"
+    },
+    {
+      "id": "pnav",
+      "label": "Price to NAV",
+      "value": 0.73,
+      "unit": "x",
+      "note": "0.63x the market-value NAV"
+    },
+    {
+      "id": "pe",
+      "label": "P/E (12 months)",
+      "value": 14.8,
+      "unit": "x",
+      "note": "EPS Rs 15.86 for the twelve months to September 2026 (derived.py)"
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "value": 5.3,
+      "unit": "%",
+      "note": "Twelve months to September 2026; 5.6% in 2025/26. Share price gains go to reserves, not profit"
+    },
+    {
+      "id": "dividendYield",
+      "label": "Dividend yield",
+      "value": 0.6,
+      "unit": "%",
+      "note": "Rs 1.50 for 2025/26"
+    },
+    {
+      "id": "netCash",
+      "label": "Net cash",
+      "value": 0.33,
+      "unit": "Rs bn",
+      "note": "30 Sep 2026; plus Rs 0.15bn of fixed deposits and Rs 0.05bn of debentures"
+    },
+    {
+      "id": "marketCap",
+      "label": "Market cap",
+      "value": 4.22,
+      "unit": "Rs bn",
+      "note": "18.03m shares at Rs 234"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Six months to 30 September 2026 (unaudited)",
+      "text": "Rent Rs 76.6m (+9%), but direct costs rose 47% to Rs 30.3m, so gross profit fell 7% to Rs 46.3m. Other income Rs 190.8m (+10%): dividends Rs 138.9m (Rs 136.8m), interest Rs 32.3m (Rs 23.5m). Administration Rs 55.5m (+18%). Profit Rs 173.1m (+9%), EPS Rs 9.60 (Rs 8.80); the September quarter Rs 0.91 (Rs 0.29)."
+    },
+    {
+      "title": "Portfolio",
+      "text": "Shares held at fair value Rs 4.80bn at September (Rs 4.73bn in March): a Rs 34m gain in the half after Rs 822m a year earlier, and a Rs 149m fall in the September quarter. Rs 41.8m of shares bought, Rs 8.2m sold. At 24 December prices the March holdings are worth about Rs 4.87bn."
+    },
+    {
+      "title": "2025/26 audited",
+      "text": "Rent Rs 142.9m (+7.6%) with the building fully let; dividends Rs 204.2m (+42%), interest Rs 46.7m (−18%), plus Rs 29.5m of one-off gains. Profit before tax Rs 281.8m (+23%), tax only Rs 10.3m (dividends are tax-free), profit Rs 271.5m (+32%), EPS Rs 15.06. Share price gains of Rs 1.23bn went to reserves; equity rose 36% to Rs 5.60bn."
+    },
+    {
+      "title": "Costs at the top",
+      "text": "Administration Rs 117.4m (Rs 85.1m): bonus and ex-gratia Rs 52.2m (Rs 25.1m), directors' fees Rs 20.5m. Key management pay Rs 85.7m (Rs 57.8m) against Rs 142.9m of rent. The only capex was an Rs 80m motor vehicle (note 9)."
+    },
+    {
+      "title": "Dividend",
+      "text": "Rs 1.50 a share for 2025/26 (Rs 1.00), paid 12 October 2026: about 10% of profit and 0.6% of today's price."
+    },
+    {
+      "title": "Car-park land case",
+      "text": "A partition case over the bare car-park land at 35–37 Janadhipathi Mawatha (valued at Rs 167.5m) is on appeal; the argument was fixed for 25 November 2026 (AR note 24). The outcome isn't in the reports yet."
+    }
+  ],
+  "history": {
+    "periods": [
+      "2024/25",
+      "2025/26",
+      "Last 12 months"
+    ],
+    "series": [
+      {
+        "id": "eps",
+        "label": "EPS",
+        "unit": "Rs",
+        "values": [
+          11.41,
+          15.06,
+          15.86
+        ],
+        "notes": [
+          null,
+          "Includes Rs 1.64 of one-off gains",
+          "To Sep 2026: 15.06 + 9.60 − 8.80 (derived.py)"
+        ]
+      },
+      {
+        "id": "roe",
+        "label": "Return on equity",
+        "unit": "%",
+        "values": [
+          5.88,
+          5.59,
+          5.27
+        ],
+        "notes": [
+          "Profit ÷ average equity",
+          "Profit ÷ average equity",
+          "Last 12 months (derived.py)"
+        ]
+      },
+      {
+        "id": "pe",
+        "label": "P/E",
+        "unit": "x",
+        "values": [
+          6.9,
+          14.6,
+          14.8
+        ],
+        "notes": [
+          "Year-end price Rs 78.90",
+          "Year-end price Rs 220.00",
+          "Rs 234 (24 Dec 2026)"
+        ]
+      },
+      {
+        "id": "dps",
+        "label": "Dividend per share",
+        "unit": "Rs",
+        "values": [
+          1.0,
+          1.5,
+          null
+        ],
+        "notes": [
+          null,
+          "Paid October 2026",
+          "No interim declared"
+        ]
+      },
+      {
+        "id": "nav",
+        "label": "NAV per share",
+        "unit": "Rs",
+        "values": [
+          null,
+          310.54,
+          320.16
+        ],
+        "notes": [
+          "Not printed for March 2025",
+          "Company figure, March 2026",
+          "Company figure, 30 Sep 2026"
+        ]
+      }
+    ]
+  },
+  "methodReadings": [
+    {
+      "method": "NAV",
+      "value": "Rs 320.16",
+      "reading": "0.73x book NAV. The books carry the shares at market value but the building at cost less depreciation (Rs 445m against a 2024 valuation of Rs 1,277m). Family control and a 10% payout justify a 25–45% holding-company discount."
+    },
+    {
+      "method": "Sum of the parts",
+      "value": "Rs 316–338",
+      "reading": "Shares at 24 December prices Rs 272 a share, building Rs 62–71, cash and other net assets Rs 29, less the value of head-office costs (Rs 34–47). It assumes the portfolio is worth what the market says and the costs never come down."
+    },
+    {
+      "method": "Return on equity",
+      "value": "5.3% (12 months)",
+      "reading": "Reported profit is just the dividends, interest and rent, less costs: 5–6% of equity, against a 16.8% required return. The portfolio's price gains don't pass through profit."
+    },
+    {
+      "method": "P/E",
+      "value": "14.8x (12 months)",
+      "reading": "On EPS of Rs 15.86. The justified P/E at a 6% long-run ROE and 3% growth is only about 3.7x (Rs 59): it repeats the price-to-book reading, so it isn't counted separately."
+    },
+    {
+      "method": "Dividends",
+      "value": "0.6% yield",
+      "reading": "Rs 1.50 for 2025/26 on Rs 15.06 of EPS. Dividends received (Rs 165m in cash) cover it six times, so it is safe, but small; a dividend model would mostly price what is kept back."
+    },
+    {
+      "method": "Residual income",
+      "value": "Not used",
+      "reading": "With a 5–6% reported ROE against 16.8% it gives Rs 26–69, the same view as price to book but harsher, because the model assumes all gains pass through profit, and here the portfolio's gains go to reserves instead."
+    },
+    {
+      "method": "DCF",
+      "value": "Not used",
+      "reading": "The cash comes from other companies' dividends and one building's rent; the shares are valued at market and the building at its valuation instead."
+    }
+  ],
+  "models": [
+    {
+      "id": "sotp",
+      "name": "Assets at market less head-office costs",
+      "bear": 315.78,
+      "base": 331.57,
+      "bull": 338.06,
+      "weighted": 328.13,
+      "comment": "By hand, Rs a share: March 2026 holdings (note 11.1) at 24 Dec 2026 closes plus net April–September purchases Rs 272.18; building at its 31 March 2024 valuation Rs 70.84 (bear Rs 61.55, leaving out the Rs 167.5m car-park land in the partition case); cash, deposits, debentures, receivables and the car less all liabilities Rs 29.24 (Sep 2026); less administration costs capitalised at 16.8% less 3% growth: Rs 117.4m (2025/26) / Rs 101.3m (two-year average) / Rs 85.1m (2024/25) = Rs 47.18 / 40.69 / 34.20."
+    },
+    {
+      "id": "nav",
+      "name": "NAV less holding-company discount",
+      "bear": 176.09,
+      "base": 208.1,
+      "bull": 240.12,
+      "weighted": 204.9,
+      "comment": "By hand: book NAV Rs 320.16 (30 Sep 2026, company figure) less a 45% / 35% / 25% discount. CSE holding companies usually trade 30–50% below NAV; CABO traded at 0.35x in March 2025, 0.71x in March 2026 and 0.53x in September 2026."
+    },
+    {
+      "id": "pb",
+      "name": "Justified price to book",
+      "bear": 58.93,
+      "base": 69.6,
+      "bull": 130.15,
+      "weighted": 78.51,
+      "comment": "Book Rs 320.16 × (long-run ROE − growth) ÷ (cost of equity − growth): ROE 5 / 6 / 8%, growth 2 / 3 / 3%, cost of equity 18.3 / 16.8 / 15.3%, so 0.18x / 0.22x / 0.41x book. This is what the reported profit alone supports."
+    }
+  ],
+  "modelsNote": "An investment company, so two of the three methods look at the assets: at market value less what the head office costs (Damodaran's way of valuing a holding company), and at book less the discount such companies usually trade at. The third, justified price to book, shows what the reported profit (dividends, interest and rent) supports; residual income and the justified P/E would give the same low reading, so they aren't counted again. Growth check: long-run growth 2% / 3% / 3% against 5.9% supported (90% of profit kept × 6.6% ROE on opening equity, reinvestment.py), all below it. Ratio ranges: cost of equity 16.8% is inside the usual 12–22%; ROE 5–6% is far below the 15% test, and long-run ROE below the cost of equity is why price to book values the share well under book. reinvestment.py's warning that dividends exceed cash after maintenance capex reads only operating cash: CABO shows the dividends it receives (Rs 165m) under investing, which cover its Rs 27m dividend six times.",
+  "modelInputs": {
+    "costOfEquity": {
+      "bear": 18.3,
+      "base": 16.8,
+      "bull": 15.3
+    },
+    "wacc": {
+      "bear": 18.3,
+      "base": 16.8,
+      "bull": 15.3
+    },
+    "debtWeight": 0.0,
+    "shares": 18.032,
+    "netDebt": -0.332,
+    "pb": {
+      "book": 320.16,
+      "bear": {
+        "roe": 5,
+        "longRun": 2
+      },
+      "base": {
+        "roe": 6,
+        "longRun": 3
+      },
+      "bull": {
+        "roe": 8,
+        "longRun": 3
+      },
+      "basis": {
+        "book": "periods: H1 2026/27.navPerShare",
+        "roe": "valuationInputs: Long-run ROE",
+        "longRun": "valuationInputs: Long-run growth"
+      }
+    },
+    "derive": {
+      "shares": "latest.sharesOutstanding",
+      "netDebt": "latest.netDebt",
+      "pb.book": "latest.navPerShare"
+    }
+  },
+  "scenarios": {
+    "assumptions": [
+      {
+        "label": "Cost of equity",
+        "bear": "18.3%",
+        "base": "16.8%",
+        "bull": "15.3%"
+      },
+      {
+        "label": "Share portfolio",
+        "bear": "24 Dec 2026 prices",
+        "base": "24 Dec 2026 prices",
+        "bull": "24 Dec 2026 prices"
+      },
+      {
+        "label": "Building",
+        "bear": "Rs 1,110m (without the car-park land)",
+        "base": "Rs 1,277m (2024 valuation)",
+        "bull": "Rs 1,277m"
+      },
+      {
+        "label": "Head-office costs a year",
+        "bear": "Rs 117m",
+        "base": "Rs 101m",
+        "bull": "Rs 85m"
+      },
+      {
+        "label": "Holding-company discount to book NAV",
+        "bear": "45%",
+        "base": "35%",
+        "bull": "25%"
+      },
+      {
+        "label": "Long-run ROE (reported profit)",
+        "bear": "5%",
+        "base": "6%",
+        "bull": "8%"
+      },
+      {
+        "label": "Long-run growth",
+        "bear": "2%",
+        "base": "3%",
+        "bull": "3%"
+      },
+      {
+        "label": "What it means",
+        "bear": "Costs keep rising, the land case is lost, payout stays at 10%",
+        "base": "Steady dividends and rent; costs at the two-year average",
+        "bull": "Bank dividends keep rising, costs back to 2024/25, a higher payout"
+      }
+    ],
+    "averages": {
+      "bear": 183.6,
+      "base": 203.09,
+      "bull": 236.11
+    },
+    "common": "Cost of equity from the house formula: risk-free 8.24% (12.24% bond less a 4.0% default spread) + beta 0.83 × (4.2% + 6.08% country premium). Book NAV Rs 320.16 (30 Sep 2026); 18,031,995 shares; no borrowings. The share portfolio is never forecast: every case uses the 24 December 2026 prices."
+  },
+  "sensitivity": {
+    "title": "Market-value NAV less a discount, Rs per share",
+    "rowLabel": "Share portfolio vs 24 Dec 2026 prices",
+    "columnLabel": "Discount to market-value NAV",
+    "rows": [
+      "−20%",
+      "−10%",
+      "0%",
+      "+10%"
+    ],
+    "columns": [
+      "25%",
+      "35%",
+      "45%"
+    ],
+    "values": [
+      [
+        238,
+        207,
+        175
+      ],
+      [
+        259,
+        224,
+        190
+      ],
+      [
+        279,
+        242,
+        205
+      ],
+      [
+        300,
+        260,
+        220
+      ]
+    ],
+    "base": {
+      "row": 2,
+      "column": 1
+    },
+    "note": "Market-value NAV Rs 372.26 at today's prices: shares Rs 272.18, building Rs 70.84 and other net assets Rs 29.24 a share. Today's Rs 234 is about a 37% discount; the buy price of Rs 173.27 would need a 53% discount, or the market down about 20% at a 45% discount."
+  },
+  "buyPlan": {
+    "totalShares": 500,
+    "tiers": [
+      {
+        "shares": 150,
+        "maxPrice": 203.85
+      },
+      {
+        "shares": 200,
+        "maxPrice": 173.27
+      },
+      {
+        "shares": 150,
+        "maxPrice": 152.88
+      }
+    ],
+    "averagePrice": 176.33,
+    "totalCost": 88165,
+    "note": "About Rs 88,200 in total, against Rs 117,000 for 500 shares at Rs 234.",
+    "realism": "Possible but needs patience: Rs 173.27 is 26% below Rs 234, yet the share traded at Rs 154–226 in July–September 2026 and closed the quarter at Rs 170. The strong-buy price Rs 152.88 is just under that quarter's low. The share trades thinly (five holders own 88% of it): use limit orders."
+  },
+  "changeMyView": {
+    "higher": [
+      "A higher payout: the company keeps 90% of profit while it receives Rs 165m+ of cash dividends a year.",
+      "Lower head-office costs (bonuses and directors' pay back to 2024/25 levels or below) or no more large car purchases.",
+      "A new valuation of the building, or the car-park land case won.",
+      "Local 5-year betas or Damodaran's own file (the beta here is provisional, from stand-in sector betas)."
+    ],
+    "lower": [
+      "A fall in Commercial Bank's share price or dividend: it is 62% of the assets.",
+      "Head-office costs rising again (administration +38% in 2025/26, +18% in the half).",
+      "Losing the partition case over the car-park land (Rs 167.5m in the 2024 valuation).",
+      "Money spent outside the business or on related parties; the 2025/26 related-party amounts were small (AR note 26)."
+    ]
+  },
+  "notes": {
+    "disclaimer": "These are estimates from the audited 2025/26 annual report and the interim report to 30 September 2026 (unaudited and not reviewed). Portfolio and share prices are CSE closes of 24 December 2026. This is analysis, not personal financial advice."
+  },
+  "management": {
+    "asOf": "2026-12-26",
+    "source": "Annual Report 2025/26: Chairman's report (p. 4) and report of the directors (pp. 9–12); progress from the interim to 30 September 2026 (pp. 1–2). Page numbers are the printed ones. The report has no CEO's review or strategy pages, and no earlier annual report was read, so the track record checks this year's statements against the half-year figures.",
+    "takeaway": "Management reports a fully let building and a steady portfolio but sets out no plan, targets or use for the cash it builds up; the money it did spend went on a Rs 80m car and larger bonuses, not on shareholders.",
+    "said": [
+      {
+        "text": "The CBD Business Centre stayed fully let in 2025/26; rent rose about Rs 10m as leases were renewed at higher rates.",
+        "ref": "AR p. 4"
+      },
+      {
+        "text": "Operating profit from the building was about Rs 20m (Rs 25m the year before); profit before tax Rs 281m came mainly from Rs 260m of interest and other income.",
+        "ref": "AR p. 4"
+      },
+      {
+        "text": "The portfolio of listed shares was worth Rs 4,733m at the year end and brought in Rs 215m of investment income.",
+        "ref": "AR p. 4"
+      },
+      {
+        "text": "Tenants are foreign, local and government organisations; the building has 54,400 sq ft of office space over 11 floors.",
+        "ref": "AR p. 4"
+      }
+    ],
+    "plans": [
+      {
+        "text": "Keep holding the portfolio of listed shares (no change of approach stated).",
+        "ref": "AR p. 4"
+      },
+      {
+        "text": "Keep letting the building at reasonable rents; no expansion or new property is mentioned.",
+        "ref": "AR p. 4"
+      },
+      {
+        "text": "A final dividend of Rs 1.50 a share for 2025/26 (Rs 1.00 the year before).",
+        "ref": "AR p. 11"
+      }
+    ],
+    "investing": [
+      {
+        "text": "A motor vehicle, the only addition to property, plant and equipment.",
+        "amount": "Rs 80m in 2025/26",
+        "ref": "AR note 9, p. 44"
+      },
+      {
+        "text": "Listed shares bought (net of Rs 27.2m sold).",
+        "amount": "Rs 50.0m in 2025/26; Rs 41.8m in April–September 2026",
+        "ref": "AR p. 26; Interim p. 1"
+      },
+      {
+        "text": "Fixed deposits placed in the half.",
+        "amount": "Rs 150.5m (April–September 2026)",
+        "ref": "Interim p. 1"
+      },
+      {
+        "text": "No capital commitments at 31 March 2026.",
+        "amount": null,
+        "ref": "AR note 23, p. 49"
+      }
+    ],
+    "track": [
+      {
+        "promise": "Keep the building fully let at higher rents",
+        "result": "Rent Rs 76.6m in April–September 2026, +9%",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      },
+      {
+        "promise": "Keep the investment portfolio",
+        "result": "Shares held Rs 4.80bn at September (Rs 4.73bn in March); dividends Rs 138.9m in the half (Rs 136.8m)",
+        "status": "on-track",
+        "ref": "Interim to 30 Sep 2026, p. 1"
+      },
+      {
+        "promise": "Pay a Rs 1.50 final dividend for 2025/26",
+        "result": "Paid on 12 October 2026",
+        "status": "done",
+        "ref": "Interim to 30 Sep 2026, note 3"
+      },
+      {
+        "promise": "Defend the car-park land in the partition case",
+        "result": "Appeal argument fixed for 25 November 2026; no result in the reports yet",
+        "status": "too-early",
+        "ref": "AR note 24, p. 49"
+      }
+    ]
+  },
+  "shareholders": {
+    "asOf": "2026-09-30",
+    "compareTo": "2026-03-31",
+    "source": "Interim to 30 Sep 2026: top 20 shareholders (note 9), directors' holdings (note 6) and public holding (notes 7–8), p. 2; March 2026 figures from the Annual Report 2025/26 (p. 51).",
+    "takeaway": "Three Thambiayah family companies (Renuka Properties, Lancaster Holdings and Renuka Consultants & Services) own 60.87% and control the company. The biggest outside holder, Senthilverl Holdings (through a Sampath Bank account), built up a 19.86% stake during 2025/26 and added 44,718 shares to 20.11% by September; J.B. Cocoshell halved its holding.",
+    "groups": [
+      {
+        "name": "Thambiayah family companies",
+        "pct": 60.87
+      },
+      {
+        "name": "Directors and other non-public (100 − 60.87 − 38.66)",
+        "pct": 0.47
+      },
+      {
+        "name": "Public (incl. Senthilverl Holdings 20.11%)",
+        "pct": 38.66
+      }
+    ],
+    "publicFloat": 38.66,
+    "publicHolders": 1095,
+    "publicHoldersPrev": 972,
+    "directors": [
+      {
+        "name": "Mr. R. B. Thambiayah (Chairman), joint with Mrs N.A. and Ms N.R. Thambiayah",
+        "shares": 6006
+      },
+      {
+        "name": "Mrs. N. A. Thambiayah (Deputy Chairman), joint with Mr R.B. and Ms N.R. Thambiayah",
+        "shares": 3334
+      },
+      {
+        "name": "Ms. N. R. Thambiayah (Managing Director)",
+        "shares": 41451
+      },
+      {
+        "name": "Ms. A. L. Thambiayah",
+        "shares": 228
+      },
+      {
+        "name": "Mr. D. C. Fernando",
+        "shares": 34320
+      },
+      {
+        "name": "Ms. S. R. Thambiayah",
+        "shares": 0
+      },
+      {
+        "name": "Mr. R. S. Tissanayagam",
+        "shares": 0
+      },
+      {
+        "name": "Mr. D. T. S. H. Mudalige",
+        "shares": 0
+      },
+      {
+        "name": "Mr. S. A. R. S. Karunanayake",
+        "shares": 0
+      }
+    ],
+    "top": [
+      {
+        "name": "Renuka Properties Limited",
+        "shares": 4113356,
+        "pct": 22.81,
+        "change": 0,
+        "new": false,
+        "note": "Mr R.B. and Mrs N.A. Thambiayah are directors (AR p. 10)"
+      },
+      {
+        "name": "Lancaster Holdings Limited",
+        "shares": 4087048,
+        "pct": 22.67,
+        "change": 0,
+        "new": false,
+        "note": "Family company (AR p. 10)"
+      },
+      {
+        "name": "Sampath Bank Plc/Senthilverl Holdings (Pvt) Ltd",
+        "shares": 3626661,
+        "pct": 20.11,
+        "change": 44718,
+        "new": false,
+        "note": "Not in the top 20 in March 2025 (AR p. 51); counted as public"
+      },
+      {
+        "name": "Renuka Consultants & Services Limited",
+        "shares": 2775248,
+        "pct": 15.39,
+        "change": 0,
+        "new": false,
+        "note": "Family company (AR p. 10)"
+      },
+      {
+        "name": "People's Leasing & Finance Plc/Mr. K.K. Shujeevan",
+        "shares": 1420176,
+        "pct": 7.88,
+        "change": 56379,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Merrill J Fernando & Sons (Pvt) Limited",
+        "shares": 339996,
+        "pct": 1.89,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Sampath Bank Plc/Ceylon Capital One Investment Private Limited",
+        "shares": 234518,
+        "pct": 1.3,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "J.B. Cocoshell (Pvt) Ltd",
+        "shares": 120133,
+        "pct": 0.67,
+        "change": -124805,
+        "new": false,
+        "note": "244,938 in March; 433,029 in March 2025"
+      },
+      {
+        "name": "Tranz Dominion, L.L.C.",
+        "shares": 90000,
+        "pct": 0.5,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Nathan George Nicholas",
+        "shares": 80000,
+        "pct": 0.44,
+        "change": 0,
+        "new": false,
+        "note": "Shown in March as joint with Mr Premjit Rajeev Nicholas, same 80,000 shares: taken as the same holding"
+      },
+      {
+        "name": "Cocoshell Activated Carbon Company (Private) Limited",
+        "shares": 59000,
+        "pct": 0.33,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mrs. Binanthi Shamani Rasanayagam",
+        "shares": 51042,
+        "pct": 0.28,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Commercial Bank of Ceylon Plc/H.M. Dawoodbhoy",
+        "shares": 50000,
+        "pct": 0.28,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Miss. Niruja Rajeswari Thambiayah",
+        "shares": 41451,
+        "pct": 0.23,
+        "change": 0,
+        "new": false,
+        "note": "Managing Director"
+      },
+      {
+        "name": "Mrs. Hene Kankanamge Sandamini Rukma Perera",
+        "shares": 40000,
+        "pct": 0.22,
+        "change": 0,
+        "new": false,
+        "note": "Spelt 'Rukmal' in March: same holder"
+      },
+      {
+        "name": "Mr. Dilhan Crishantha Fernando",
+        "shares": 34320,
+        "pct": 0.19,
+        "change": 0,
+        "new": false,
+        "note": "Director"
+      },
+      {
+        "name": "N.H. Dawoodbhoy & Co (Pvt) Ltd",
+        "shares": 30000,
+        "pct": 0.17,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Thelge Ajith Peiris / Mr. Premjit Rajeev Nicholas",
+        "shares": 30000,
+        "pct": 0.17,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Sinniah Sellaiurai Sithambaranathan",
+        "shares": 25739,
+        "pct": 0.14,
+        "change": 0,
+        "new": false,
+        "note": null
+      },
+      {
+        "name": "Mr. Periyasamy Pillai Barathamanickam",
+        "shares": 25000,
+        "pct": 0.14,
+        "change": null,
+        "new": true,
+        "note": null
+      }
+    ],
+    "gone": [
+      {
+        "name": "Mr. Weerakkody Thilina Pushpa Kumara De Silva",
+        "prevShares": 23250
+      }
+    ]
+  },
+  "fullText": "**Cargo Boat Development Company PLC (CABO.N0000): first analysis, 26 December 2026**\n\n**Summary.** A small, debt-free investment company of the Thambiayah family (Renuka Hotels group): Rs 4.8bn of listed shares, one fully let office building in Colombo Fort and about Rs 0.54bn of cash, deposits and debentures. Book NAV is Rs 320.16 a share and about Rs 372 with the shares at today's prices and the building at its valuation, but reported profit is only 5–6% of equity and shareholders get Rs 1.50 a year. Fair value **Rs 203.85**; buy at **Rs 173.27** or less; strong buy **Rs 152.88**. At Rs 234 (24 December) the share is 15% above fair value. Three of four business tests passed (fails return on equity): category 2, watch list.\n\n**What the company is.** Its one business is letting the CBD Business Centre at 41 Janadhipathi Mawatha, Colombo 1: 11 floors, 54,400 sq ft, fully let to foreign, local and government tenants (AR p. 4). Rent Rs 142.9m in 2025/26. The building is in the books at Rs 445m (cost less depreciation); a valuer put it and the car-park land next door at Rs 1,277m in March 2024. The real weight is the share portfolio, Rs 4,733m at March 2026 (82% of assets): Commercial Bank voting shares Rs 2,920m, Chevron Lubricants Rs 610m, DFCC Rs 470m, Melstacorp Rs 168m, Hayleys Rs 108m, Ceylon Hospitals Rs 84m and smaller holdings (note 11.1). Family companies own 60.87%; Senthilverl Holdings has built up 20.11%.\n\n**Latest results (six months to September 2026, unaudited).**\n- Rent Rs 76.6m (+9%); direct costs Rs 30.3m (+47%); gross profit Rs 46.3m (−7%).\n- Dividends Rs 138.9m (Rs 136.8m), interest Rs 32.3m (Rs 23.5m); administration Rs 55.5m (+18%).\n- Profit Rs 173.1m (+9%), EPS Rs 9.60 (Rs 8.80); September quarter EPS Rs 0.91 (Rs 0.29). Most bank dividends arrive in the first half, so the second half is usually much smaller.\n- Shares held Rs 4.80bn (Rs 4.73bn in March); a Rs 34m gain in OCI against Rs 822m a year earlier.\n- Equity Rs 5.77bn, NAV Rs 320.16 (Rs 310.54 in March); no borrowings, cash Rs 332m plus Rs 150m of new fixed deposits.\n\n**2025/26 (audited, BDO Partners, clean opinion).** Rent Rs 142.9m (+7.6%), dividends Rs 204.2m (+42%), interest Rs 46.7m (−18%), one-off gains Rs 29.5m (a car sold for Rs 19.0m, shares sold Rs 10.5m). Administration Rs 117.4m (+38%), of which bonus and ex-gratia Rs 52.2m (Rs 25.1m). Profit before tax Rs 281.8m, tax Rs 10.3m (dividends are tax-free), profit Rs 271.5m (+32%), EPS Rs 15.06 (Rs 11.41). Share price gains of Rs 1,228.5m went to reserves; equity +36% to Rs 5.60bn. Dividend Rs 1.50 (Rs 1.00).\n\n**Where the money goes.** Very little goes back to shareholders (10% of profit). Key management pay was Rs 85.7m (Rs 57.8m), 60% of the rent the company collects, and the only capital spending was an Rs 80m motor vehicle (note 9). The rest of the cash goes into more shares (Rs 50m in 2025/26) and deposits. There are no capital commitments or plans in the report.\n\n**Business tests (3 of 4: good).**\n- Return on equity: fail. 5.9%, 5.6% and 5.3% (12 months to September) on reported profit; the portfolio's price gains bypass profit.\n- Debt: pass. No loans; net cash Rs 0.33bn plus deposits and debentures.\n- Steady profit: pass. Rs 206m, Rs 272m and Rs 173m in the half; only these years are in the reports read.\n- Cash: pass. Dividends and interest received in cash (Rs 212m) plus operating cash (Rs 18m) against profit Rs 272m; the gap is mainly Commercial Bank's scrip dividend.\n\n**Health checks (warnings only).** Beneish M-score −2.15, amber: driven by the new Rs 80m car (depreciation as a share of PPE fell) and overheads rising faster than rent, not by receivables. Piotroski and Altman can't be worked out: the income statement has no operating profit line.\n\n**Required return.** Cost of equity 16.8% = 8.24% + beta 0.83 × (4.2% + 6.08%). The beta is provisional: assets weighted at the site's stand-in sector betas (shares 0.94, the building 0.56, cash 0); no debt, so WACC is the same.\n\n**Valuation (Rs a share; bear / base / bull, weighted 30/50/20).**\n- Assets at market less head-office costs: 315.78 / 331.57 / 338.06 → 328.13. Shares Rs 272.18 at 24 December prices, building Rs 70.84 (bear Rs 61.55 without the disputed car-park land), other net assets Rs 29.24, less administration costs capitalised at 16.8% less 3% growth (Rs 47.18 / 40.69 / 34.20).\n- NAV less a 45% / 35% / 25% discount: 176.09 / 208.10 / 240.12 → 204.90.\n- Justified price to book on reported ROE 5 / 6 / 8%: 58.93 / 69.60 / 130.15 → 78.51.\n- Fair value 203.85 (average of the three). Buy 173.27 (−15%), strong buy 152.88 (−25%).\nNot used: DCF, dividend model, residual income and justified P/E (see the method readings). Growth check: long-run growth 2–3% against 5.9% supported.\n\n**Buy plan (500 shares).** 150 at up to Rs 203.85, 200 at up to Rs 173.27, 150 at up to Rs 152.88: about Rs 88,200, average Rs 176.33. The share traded at Rs 154–226 in July–September 2026 and closed September at Rs 170, so the buy price is reachable on a pullback; it trades thinly, so use limit orders.\n\n**What would change the view.** Up: a higher payout, lower head-office costs, a new building valuation or the land case won. Down: a fall in Commercial Bank (62% of assets), costs rising again, losing the land case.\n\n**Checks on the reports.** The interim shows the Rs 27.0m 2025/26 final dividend as paid in April–September, but note 3 says it was paid on 12 October 2026. The annual report's income statement prints 'dividend per share Rs 1.00' for 2025/26: that is the dividend paid in the year; the dividend for the year is Rs 1.50 (directors' report). The text of notes 4–7 and 9 has no 2025/26 figures; they were read from the page images.\n"
+}
