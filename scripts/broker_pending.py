@@ -71,6 +71,13 @@ def load_messages():
 DONE = ROOT / "inbox" / "summary_commands.json"
 
 
+def is_saved(message_id, inbox=None):
+    """Has the collector saved this channel message (deleted ones included)?"""
+    return any(m.get("id") == message_id
+               for path in (inbox or ROOT / "inbox").glob("*/messages.json")
+               for m in read_json(path, {}).get("messages", []))
+
+
 def mark_deleted(message_id):
     """Mark a saved message as deleted in the channel, so it's ignored from now on."""
     for path in sorted((ROOT / "inbox").glob("*/messages.json")):

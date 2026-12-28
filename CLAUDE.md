@@ -143,6 +143,7 @@ Broker messages (HNB Stockbrokers, forwarded from WhatsApp) are posted to the Te
 - everything downloaded: it starts the "broker summary" Claude task, so the run begins with everything already collected; things that can never be read (videos, social media links) are listed in the "started" reply;
 - a file or link failed after its 3 tries: it asks in the channel first ("⚠️ Couldn't download these…", posted by the listener's bot with a **Build summary without them** button; `LISTENER_BOT_TOKEN`). The owner's tap (admins only) or a "yes" reply starts it anyway; with no answer in 5 minutes, the same run starts it without them (`broker_gate.py --action auto`, the `wait` and `autostart` jobs in `broker.yml`), and says nothing if the owner's answer already started it;
 - a command with no posts is recorded as handled and the channel told "nothing new";
+- Telegram can be slow to hand over a `/summary` just sent: the collector asks again for up to a minute until it's there (`broker_collect.py --expect <message id>`), and if it never comes the channel is told to send it again;
 - if the collection itself fails, Claude isn't started and the channel is told.
 
 The owner asks for a summary by posting a command in the channel:

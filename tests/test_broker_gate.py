@@ -155,6 +155,20 @@ class GateTest(unittest.TestCase):
         self.assertEqual(self.sent, [])
         self.assertEqual(self.handled(), [])
 
+    # ---- Telegram never delivered the /summary ----
+    def test_undelivered_summary_tells_the_channel(self):
+        self.inbox([post(100, "Market update")])
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "110"), 0)
+        self.assertEqual(self.texts(), ["⚠️ Telegram hasn't delivered your /summary yet. Send it again in a few minutes."])
+        self.assertEqual(self.sent[0]["reply_to_message_id"], "110")
+        self.assertEqual(FakeClaude.requests, [])
+
+    def test_summary_already_handled_by_another_run_stays_silent(self):
+        self.inbox([post(100, "Market update"), command(110)])
+        broker_pending.DONE.write_text(json.dumps({"done": {"110": {"date": "2026-12-04", "posts": 1}}}))
+        self.assertEqual(self.gate("--action", "summary", "--reply-to", "110"), 0)
+        self.assertEqual(self.sent, [])
+
     # ---- /summary, everything downloaded ----
     def test_posts_waiting_starts_claude_once_and_replies(self):
         self.three_posts_and_summary()
