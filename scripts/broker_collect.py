@@ -32,6 +32,9 @@ the PDF or page is saved to inbox/<date>/files/links/ and the post gets
 "links": [{url, finalUrl, file, textFile, type, status, error}]. Social media links are skipped.
 
   python scripts/broker_collect.py                   collect new posts (and their links)
+  python scripts/broker_collect.py --expect ID       the same, after /summary (message ID): Telegram can
+                                                     take a moment to hand over a post just sent, so ask
+                                                     again for up to a minute until that message is there
   python scripts/broker_collect.py --links-since D   fetch links again for posts saved from day D
                                                      (YYYY-MM-DD) on that don't have them yet
 """
@@ -45,6 +48,7 @@ import time
 import urllib.parse
 import urllib.request
 
+import broker_pending
 import cse
 import telegram
 from common import ROOT, read_json, write_json
@@ -54,6 +58,7 @@ LAST_ID = INBOX / "last_update_id.txt"
 MAX_FILE = 20 * 1024 * 1024        # the Bot API can't download larger files
 ATTEMPTS = 3                       # tries per file or link before it's recorded as failed
 RETRY_WAITS = (10, 30)             # seconds to wait before the 2nd and 3rd try
+EXPECT_WAITS = (5, 10, 15, 30)     # seconds between asks while the /summary itself is missing (a minute in all)
 NOT_READ = {                       # attachments the summary can't read: recorded, not downloaded
     "video": "videos aren't read by the summary",
     "video_note": "video messages aren't read by the summary",
@@ -326,18 +331,39 @@ def links_since(day):
     return 0
 
 
+def get_updates(params, chat_id, expect=None):
+    """The channel's new posts from Telegram. With `expect` (the /summary message that started this
+    run), ask again until it's among them or was saved by an earlier run, or EXPECT_WAITS run out.
+    Each ask uses the same offset, so Telegram repeats what it gave before and nothing is dropped
+    before it's saved."""
+    updates = telegram.call("getUpdates", params) or []
+    if expect is None or broker_pending.is_saved(expect, INBOX):
+        return updates
+    for wait in (*EXPECT_WAITS, None):
+        posts = [u.get("channel_post") or {} for u in updates]
+        if any(p.get("message_id") == expect and same_chat(p.get("chat", {}), chat_id) for p in posts):
+            return updates
+        if wait is not None:
+            print(f"Message {expect} isn't in Telegram's answer yet; asking again in {wait} s.")
+            time.sleep(wait)
+            updates = telegram.call("getUpdates", params) or []
+    print(f"::warning::Telegram hasn't delivered message {expect} after {sum(EXPECT_WAITS)} s.")
+    return updates
+
+
 def main():
     if len(sys.argv) == 3 and sys.argv[1] == "--links-since":
         return links_since(sys.argv[2])
     if not telegram.configured():
         print("::error::TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID are not set.")
         return 1
+    expect = int(sys.argv[2]) if len(sys.argv) == 3 and sys.argv[1] == "--expect" else None
     chat_id = os.environ["TELEGRAM_CHAT_ID"]
     last = int(LAST_ID.read_text().strip()) if LAST_ID.exists() else 0
     params = {"timeout": "0", "allowed_updates": json.dumps(["channel_post"])}
     if last:
         params["offset"] = str(last + 1)
-    updates = telegram.call("getUpdates", params) or []
+    updates = get_updates(params, chat_id, expect)
 
     day = cse.today_colombo()
     day_dir = INBOX / day

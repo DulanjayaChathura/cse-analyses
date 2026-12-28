@@ -21,6 +21,8 @@ For each /summary command not yet handled (broker_pending.py):
     main bot posts it and asks for a "yes" reply instead (the worker understands both).
     With no answer in 5 minutes, broker.yml runs --action auto: the same as go, and silent
     if the owner's answer already started it. Asking writes asked=1 to $GITHUB_OUTPUT.
+  - the /summary itself was never delivered by Telegram (broker_collect.py --expect asked for
+    a minute): the channel is told to send it again, so a command is never lost silently.
 Things the summary can never read (videos, voice notes, social media links) don't hold it up:
 they're listed in the "started" reply. A started command is noted in inbox/summary_started.json.
 
@@ -234,6 +236,9 @@ def main():
         print("No pending /summary commands.")
         if action == "go":
             say("ℹ️ Nothing is waiting to be summarised.", reply_to=reply_to)
+        elif action == "summary" and reply_to and not broker_pending.is_saved(int(reply_to)):
+            print(f"Message {reply_to} wasn't delivered by Telegram.")
+            say("⚠️ Telegram hasn't delivered your /summary yet. Send it again in a few minutes.", reply_to=reply_to)
         return 0
 
     for cmd in [c for c in pending if c.get("duplicateOf")]:

@@ -52,7 +52,9 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scripts/broker_collect.py
+          # After /summary: the command's message id. The collector asks Telegram again until it's there.
+          EXPECT: ${{ inputs.action != 'go' && inputs.summary || '' }}
+        run: python scripts/broker_collect.py ${EXPECT:+--expect "$EXPECT"}
 
       - name: Fetch links for earlier posts (catch-up)
         if: ${{ github.event.inputs.links_since != '' }}

@@ -43,6 +43,7 @@ class Telegram:
     """Stand-in for Telegram's bot API: getFile answers from `files`; getUpdates from `updates`."""
     def __init__(self, files=None, updates=None):
         self.files, self.updates, self.calls = files or {}, updates or [], []
+        self.later = []        # answers to give first, one per getUpdates, before `updates`
 
     def __call__(self, method, params=None, retries=2):
         self.calls.append((method, dict(params or {})))
@@ -52,7 +53,7 @@ class Telegram:
                 raise f
             return f
         if method == "getUpdates":
-            return self.updates
+            return self.later.pop(0) if self.later else self.updates
         return {}
 
 
@@ -219,9 +220,9 @@ class CollectTest(unittest.TestCase):
         self.assertEqual((entry["links"][0]["status"], entry["links"][0]["tries"]), ("failed", 1))
 
     # ---- the whole run ----
-    def run_main(self, updates, files=None, downloads=None):
+    def run_main(self, updates, files=None, downloads=None, args=()):
         self.tg.updates, self.tg.files = updates, files or {}
-        sys.argv = ["broker_collect.py"]
+        sys.argv = ["broker_collect.py", *args]
         with mock.patch.object(bc.urllib.request, "urlopen", downloads or Downloads()), \
              mock.patch.object(bc.cse, "today_colombo", return_value="2026-12-04"):
             self.assertEqual(bc.main(), 0)
@@ -253,6 +254,47 @@ class CollectTest(unittest.TestCase):
                                                                  video={"file_id": "v"})}]
         saved = self.run_main(updates)
         self.assertNotIn("command", saved[710])
+
+    # ---- --expect: the /summary that started the run, when Telegram is slow to hand it over ----
+    NEWS = {"update_id": 20, "channel_post": channel_post(1041, "Market news")}
+    ASKED = {"update_id": 21, "channel_post": channel_post(1042, "/summary")}
+
+    def asks(self):
+        return [params for method, params in self.tg.calls if method == "getUpdates"]
+
+    def waited(self):
+        return [c.args[0] for c in bc.time.sleep.call_args_list]
+
+    def test_late_summary_command_is_asked_for_again(self):
+        bc.INBOX.mkdir(parents=True)
+        bc.LAST_ID.write_text("19\n")
+        self.tg.later = [[], [self.NEWS]]                       # nothing, then only the news, then both
+        saved = self.run_main([self.NEWS, self.ASKED], args=("--expect", "1042"))
+        self.assertEqual(sorted(saved), [1041, 1042])
+        self.assertEqual(saved[1042]["command"], {"day": None})
+        self.assertEqual([p["offset"] for p in self.asks()], ["20"] * 3)   # same offset: nothing dropped unsaved
+        self.assertEqual(self.waited(), [5, 10])
+        self.assertEqual(bc.LAST_ID.read_text().strip(), "21")
+
+    def test_command_there_the_first_time_does_not_wait(self):
+        self.run_main([self.NEWS, self.ASKED], args=("--expect", "1042"))
+        self.assertEqual((len(self.asks()), self.waited()), (1, []))
+
+    def test_command_never_delivered_gives_up_after_a_minute_and_keeps_the_rest(self):
+        saved = self.run_main([self.NEWS], args=("--expect", "1042"))
+        self.assertEqual(list(saved), [1041])
+        self.assertEqual(sum(self.waited()), 60)
+        self.assertEqual(len(self.asks()), 5)
+
+    def test_command_saved_by_an_earlier_run_does_not_wait(self):
+        self.run_main([self.ASKED])                             # e.g. two /summary close together
+        self.tg.calls.clear()
+        self.run_main([], args=("--expect", "1042"))
+        self.assertEqual((len(self.asks()), self.waited()), (1, []))
+
+    def test_daily_run_never_waits(self):
+        self.run_main([])
+        self.assertEqual((len(self.asks()), self.waited()), (1, []))
 
 
 if __name__ == "__main__":
