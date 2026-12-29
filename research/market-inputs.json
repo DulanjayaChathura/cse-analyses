@@ -1,13 +1,22 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-15",
+  "updated": "2026-12-29",
   "note": "Shared inputs for the required return (CAPM) of every company. bondYield10y is updated automatically by scripts/bond_rate.py (Mondays, when it moves 0.25 point or more); refresh the rest each January. scripts/reinvestment.py reads this file; never type these figures into an analysis by hand.",
   "bondYield10y": {
-    "value": 12.24,
     "unit": "%",
-    "date": "2026-10-13",
-    "source": "Cbonds, yield to maturity on 10-year Sri Lanka government bonds (rupee)",
-    "note": "The rupee 10-year yield. Long-run growth must stay below this. Updated automatically by scripts/bond_rate.py from the Public Debt Management Office's daily trade summaries."
+    "note": "The rupee 10-year yield. Long-run growth must stay below this. Updated automatically by scripts/bond_rate.py from the Public Debt Management Office's daily trade summaries.",
+    "value": 11.95,
+    "date": "2026-12-28",
+    "source": "Public Debt Management Office, Government Securities Secondary Market Trade Summary 28 Dec 2026: weighted average yield of rupee treasury bonds with 9-11 years left, weighted by amount traded (scripts/bond_rate.py)",
+    "url": "https://www.treasury.gov.lk/api/file/5d857fff-1941-43d8-8f64-4584a92e4519",
+    "bonds": [
+      {
+        "isin": "LKB01136H151",
+        "years": 9.63,
+        "yield": 11.95,
+        "volumeMn": 250.0
+      }
+    ]
   },
   "defaultSpread": {
     "value": 4.0,
