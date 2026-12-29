@@ -1,0 +1,726 @@
+{
+ "schemaVersion": 2,
+ "date": "2026-12-29",
+ "source": "HNB Stockbrokers",
+ "posts": 2,
+ "messageIds": [
+  1048,
+  1049
+ ],
+ "commands": [
+  1050
+ ],
+ "callsPriceDate": null,
+ "note": "Summary of the two posts sent before /summary on 29 Dec: news highlights and the Daily Market Update for the 29 Dec close. Three of the eight linked articles (rupee and bond yields, exports to November, Fitch global housing outlook) could not be downloaded (HTTP 520); those stories use only the broker's own one-paragraph text. The foreign buying/selling by stock chart has no figures on its bars; values read against its gridlines are marked ≈. Heat-map tiles too small to show a percentage are left out. No recommendation table was sent today, so there are no broker calls. Site fair values are this site's own; no analysis was changed.",
+ "highlights": [
+  {
+   "icon": "📉",
+   "tone": "down",
+   "title": "ASPI slips 0.17%; telecoms lead the fall",
+   "figure": "ASPI −0.17%",
+   "text": "The ASPI lost 35.97 points to 20,642.84 and the S&P SL20 fell 0.32% to 5,946.61 on Rs 2.54bn turnover. Dialog (−1.53%), SLT (−1.69%), JKH (−1.08%), Seylan (−1.42%) and Glass (−4.84%) fell; Bukit Darah (+2.92%), BIL (+2.17%) and Malwatte (+2.08%) rose; HUNA dropped 9.03%."
+  },
+  {
+   "icon": "🌍",
+   "tone": "down",
+   "title": "Heavy foreign selling in JKH and Dialog",
+   "figure": "−Rs 299.34M",
+   "text": "Foreigners sold Rs 334M and bought Rs 35M (net −Rs 299.34M, −US$895.64K), much more than the previous day's −Rs 81.29M. JKH (≈Rs 127M) and Dialog (≈Rs 112M) took most of the selling; Sampath drew ≈Rs 30M of buying. JKH (Rs 18.60 on 4 Dec) and Dialog (Rs 46.90 on 11 Dec) were already well above this site's fair values (Rs 7.42 and Rs 29.14)."
+  },
+  {
+   "icon": "🏛️",
+   "tone": "warn",
+   "title": "IMF surcharges are back, peaking in 2027",
+   "figure": "US$ 21 million",
+   "text": "After the post-cyclone emergency loan lifted IMF credit above 300% of quota, Sri Lanka again pays surcharges: about $70mn over 2026–2031, peaking at about $21mn in 2027. A think tank (IPE) urges a new IMF deal on different terms and no new sovereign bonds."
+  },
+  {
+   "icon": "🤝",
+   "tone": "info",
+   "title": "Indian MPs push for more Sri Lankan exports",
+   "figure": "$5.52b vs $1.66b",
+   "text": "An Indian parliamentary panel wants trade barriers to Sri Lankan exports removed and the ETCA services deal finalised; trade runs $5.52bn to $1.66bn in India's favour."
+  },
+  {
+   "icon": "💱",
+   "tone": "down",
+   "title": "Rupee weaker at 334",
+   "figure": "334.00/20",
+   "text": "The rupee closed at 334.00/20 to the dollar on Monday from 333.60/90 on Friday; bond yields were steady."
+  }
+ ],
+ "research": [],
+ "market": {
+  "aspi": 20642.84,
+  "aspiChangePct": -0.17,
+  "aspiPoints": -35.97,
+  "sp20": 5946.61,
+  "sp20ChangePct": -0.32,
+  "turnoverBn": 2.54,
+  "marketPE": 10.9,
+  "marketPBV": 1.22,
+  "marketCapTn": 7.47,
+  "foreignBuyMn": 35,
+  "foreignSellMn": 334,
+  "foreignNetMn": -299.34,
+  "gainers": [
+   "BUKI.N0000",
+   "BIL.N0000",
+   "MAL.N0000",
+   "BRWN.N0000",
+   "GREG.N0000",
+   "KCAB.N0000",
+   "LION.N0000"
+  ],
+  "losers": [
+   "HUNA.N0000",
+   "GLAS.N0000",
+   "SLTL.N0000",
+   "DIAL.N0000",
+   "SEYB.N0000",
+   "CBNK.N0000",
+   "AAIC.N0000",
+   "CIC.N0000",
+   "JKH.N0000"
+  ],
+  "foreignFlows": [
+   {
+    "code": "SAMP.N0000",
+    "mn": 30,
+    "approx": true
+   },
+   {
+    "code": "DFCC.N0000",
+    "mn": -18,
+    "approx": true
+   },
+   {
+    "code": "GLAS.N0000",
+    "mn": -18,
+    "approx": true
+   },
+   {
+    "code": "TKYO.X0000",
+    "mn": -27,
+    "approx": true
+   },
+   {
+    "code": "DIAL.N0000",
+    "mn": -112,
+    "approx": true
+   },
+   {
+    "code": "JKH.N0000",
+    "mn": -127,
+    "approx": true
+   }
+  ],
+  "momentum": [
+   {
+    "code": "MULL.N0000",
+    "pct": 35.3
+   },
+   {
+    "code": "TESS.N0000",
+    "pct": 22.2
+   },
+   {
+    "code": "EML.N0000",
+    "pct": 15.9
+   },
+   {
+    "code": "TESS.X0000",
+    "pct": 13.3
+   },
+   {
+    "code": "SEMB.N0000",
+    "pct": 11.1
+   },
+   {
+    "code": "LHL.N0000",
+    "pct": 10.1
+   },
+   {
+    "code": "RGEM.N0000",
+    "pct": 7.6
+   },
+   {
+    "code": "TSML.N0000",
+    "pct": 6.5
+   },
+   {
+    "code": "SCAP.N0000",
+    "pct": 5.2
+   },
+   {
+    "code": "CABO.N0000",
+    "pct": 4.4
+   }
+  ],
+  "other": [
+   {
+    "label": "Daily turnover change",
+    "value": 0.28,
+    "unit": "%"
+   },
+   {
+    "label": "Market capitalisation change",
+    "value": 0.0,
+    "unit": "%"
+   },
+   {
+    "label": "Turnover to market cap",
+    "value": 0.03,
+    "unit": "%"
+   },
+   {
+    "label": "Dividend yield (previous 3.40)",
+    "value": 3.4,
+    "unit": "%"
+   },
+   {
+    "label": "Market PBV previous",
+    "value": 1.22,
+    "unit": "x"
+   },
+   {
+    "label": "Market PER previous",
+    "value": 10.92,
+    "unit": "x"
+   },
+   {
+    "label": "Net foreign outflow in US dollars",
+    "value": -0.89564,
+    "unit": "US$ mn"
+   },
+   {
+    "label": "Foreign selling 'Other' bar",
+    "value": "≈-25",
+    "unit": "Rs mn"
+   },
+   {
+    "label": "Foreign flows in TAP, AMSL, SINS, COMB.X",
+    "value": "≈0 (tiny bars)",
+    "unit": "Rs mn"
+   }
+  ],
+  "heatmap": [
+   {
+    "code": "CTC.N0000",
+    "pct": -0.29
+   },
+   {
+    "code": "LION.N0000",
+    "pct": 1.31
+   },
+   {
+    "code": "CARS.N0000",
+    "pct": -0.26
+   },
+   {
+    "code": "CCS.N0000",
+    "pct": 0.2
+   },
+   {
+    "code": "DIST.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "MELS.N0000",
+    "pct": 0.52
+   },
+   {
+    "code": "BUKI.N0000",
+    "pct": 2.92
+   },
+   {
+    "code": "BIL.N0000",
+    "pct": 2.17
+   },
+   {
+    "code": "SUN.N0000",
+    "pct": 1.02
+   },
+   {
+    "code": "BREW.N0000",
+    "pct": -0.11
+   },
+   {
+    "code": "WATA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LAMB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LMF.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "NAMU.N0000",
+    "pct": 0.16
+   },
+   {
+    "code": "TAFL.N0000",
+    "pct": -0.44
+   },
+   {
+    "code": "CTEA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "MAL.N0000",
+    "pct": 2.08
+   },
+   {
+    "code": "GRAN.N0000",
+    "pct": -0.61
+   },
+   {
+    "code": "COMB.N0000",
+    "pct": -0.36
+   },
+   {
+    "code": "HNB.N0000",
+    "pct": -0.51
+   },
+   {
+    "code": "SAMP.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "NTB.N0000",
+    "pct": 0.74
+   },
+   {
+    "code": "NDB.N0000",
+    "pct": -0.46
+   },
+   {
+    "code": "SEYB.N0000",
+    "pct": -1.42
+   },
+   {
+    "code": "DFCC.N0000",
+    "pct": -0.2
+   },
+   {
+    "code": "HNB.X0000",
+    "pct": -0.15
+   },
+   {
+    "code": "PABC.N0000",
+    "pct": 0.6
+   },
+   {
+    "code": "SEYB.X0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CBNK.N0000",
+    "pct": -1.41
+   },
+   {
+    "code": "DIAL.N0000",
+    "pct": -1.53
+   },
+   {
+    "code": "SLTL.N0000",
+    "pct": -1.69
+   },
+   {
+    "code": "HAYC.N0000",
+    "pct": 0.23
+   },
+   {
+    "code": "GLAS.N0000",
+    "pct": -4.84
+   },
+   {
+    "code": "LLUB.N0000",
+    "pct": 0.24
+   },
+   {
+    "code": "DIPD.N0000",
+    "pct": -0.29
+   },
+   {
+    "code": "TKYO.N0000",
+    "pct": -0.37
+   },
+   {
+    "code": "JAT.N0000",
+    "pct": 0.81
+   },
+   {
+    "code": "CIC.N0000",
+    "pct": -1.09
+   },
+   {
+    "code": "CARG.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CTHR.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "SINS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "OSEA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JKH.N0000",
+    "pct": -1.08
+   },
+   {
+    "code": "HAYL.N0000",
+    "pct": -0.44
+   },
+   {
+    "code": "VONE.N0000",
+    "pct": -0.59
+   },
+   {
+    "code": "HHL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "AEL.N0000",
+    "pct": 0.5
+   },
+   {
+    "code": "ACL.N0000",
+    "pct": 0.42
+   },
+   {
+    "code": "SPEN.N0000",
+    "pct": 0.17
+   },
+   {
+    "code": "RICH.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "RCL.N0000",
+    "pct": 0.23
+   },
+   {
+    "code": "BRWN.N0000",
+    "pct": 1.85
+   },
+   {
+    "code": "KCAB.N0000",
+    "pct": 1.49
+   },
+   {
+    "code": "DOCK.N0000",
+    "pct": -0.1
+   },
+   {
+    "code": "LOLC.N0000",
+    "pct": 0.32
+   },
+   {
+    "code": "LOFC.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LFIN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CFIN.N0000",
+    "pct": -0.36
+   },
+   {
+    "code": "PLC.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "COCR.N0000",
+    "pct": -0.22
+   },
+   {
+    "code": "CALH.N0000",
+    "pct": -0.79
+   },
+   {
+    "code": "SFCL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JXG.N0000",
+    "pct": -1.01
+   },
+   {
+    "code": "VFIN.N0000",
+    "pct": 0.61
+   },
+   {
+    "code": "CDB.N0000",
+    "pct": -0.91
+   },
+   {
+    "code": "MERC.N0000",
+    "pct": 0.98
+   },
+   {
+    "code": "WLTH.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CINS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JINS.N0000",
+    "pct": -0.27
+   },
+   {
+    "code": "AAIC.N0000",
+    "pct": -1.33
+   },
+   {
+    "code": "UAL.N0000",
+    "pct": 0.29
+   },
+   {
+    "code": "AHUN.N0000",
+    "pct": -0.37
+   },
+   {
+    "code": "PALM.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "EDEN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "HUNA.N0000",
+    "pct": -9.03
+   },
+   {
+    "code": "KHL.N0000",
+    "pct": 0.63
+   },
+   {
+    "code": "AHPL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "GREG.N0000",
+    "pct": 1.54
+   },
+   {
+    "code": "TJL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "ASIR.N0000",
+    "pct": 0.33
+   },
+   {
+    "code": "NHL.N0000",
+    "pct": 0.94
+   },
+   {
+    "code": "VLL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "WIND.N0000",
+    "pct": 0.84
+   },
+   {
+    "code": "LIOC.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "PKME.N0000",
+    "pct": 0.54
+   }
+  ]
+ },
+ "calls": [],
+ "dividends": [],
+ "news": [
+  {
+   "title": "Rupee weaker at 334.00/20; bond yields steady",
+   "text": "The rupee closed Monday at 334.00/20 to the US dollar, weaker than Friday's 333.60/90, while bond yields held steady.",
+   "topic": "Currency",
+   "figure": "334.00/20"
+  },
+  {
+   "title": "Exports pass $17bn in 11 months",
+   "text": "Earnings from goods and services exports reached about $17bn in January–November 2026, up 7.8% on a year earlier (Export Development Board), even though garments and tea earned less.",
+   "topic": "Exports",
+   "figure": "7.8%"
+  },
+  {
+   "title": "Indian panel urges wider access for Sri Lankan exports",
+   "text": "India's parliamentary External Affairs committee (chaired by Shashi Tharoor) wants rules-of-origin and non-tariff barriers eased, with trade at $5.52bn of Indian exports against $1.66bn from Sri Lanka, and the ETCA finalised to cover services. It proposes joint export chains (tea, spices, apparel, gems, rubber, coconut), a business model for the stalled Trincomalee oil tank farms, timely grant projects including 10,000 houses, more Indian PPP investment in refineries, minerals and airports, more flights to smaller Indian cities and wider UPI use (Indians were 22.5% of 2025 arrivals). Cumulative Indian FDI was $2.9bn to Dec 2025.",
+   "topic": "Trade",
+   "figure": "$5.52b"
+  },
+  {
+   "title": "IPE: avoid bond markets, seek a different IMF deal",
+   "text": "The Institute of Political Economy says Sri Lanka should stay out of international bond markets and take another IMF programme only on fundamentally different terms when the $3bn EFF ends in March, citing an estimate that $18.2bn (47%) more NPV debt relief is needed. The IMF's staff report assumes $1.5bn sovereign bonds in each of 2027 and 2028; the government says its plan has no 2027 issue. The IMF's primary surplus target rises from 2.3% of GDP in 2027 to 2.6% from 2028; interest took about 46% of revenue in 2025. IPE urges contesting the Hamilton Reserve Bank judgment (claim about $370mn; submissions due by 11 Jan). The IMF sees public debt at 80.4% of GDP by end-2032.",
+   "topic": "Debt",
+   "figure": "$18.2bn"
+  },
+  {
+   "title": "Leaving out ADB and other multilaterals cut debt relief to 19%",
+   "text": "Excluding multilateral lenders limited Sri Lanka's external debt reduction to 19% in NPV terms (26% for creditors that took part), says IPE. The ADB holds $6.89bn (about 47% of multilateral debt); debt service to it is projected to rise from $612mn in 2025 to $759mn in 2027, nearly a third of external public debt service, and 66% of the $790mn it lent in 2025 is at a floating SOFR + 0.5% rate.",
+   "topic": "Debt",
+   "figure": "19%"
+  },
+  {
+   "title": "IMF surcharges return, to peak in 2027",
+   "text": "The $206mn post-Cyclone Ditwah emergency loan took IMF credit to 306% of quota at end-2025 (above the 300% threshold), projected at 412% by end-2026, so surcharges are back: about SDR 50.9mn ($70mn) over 2026–2031, peaking at SDR 15.4mn (about $21mn) in 2027. Credit is expected to fall below the threshold only in 2031.",
+   "topic": "Debt",
+   "figure": "$21 million"
+  },
+  {
+   "title": "UN Security Council meets on US strikes on Cuba",
+   "text": "An emergency Security Council meeting, requested by Russia, China and Cuba, was set for 29 Dec after US strikes on a Havana naval shipyard ordered by President Trump; the UN Secretary-General called the attack a violation of international law.",
+   "topic": "Geopolitics"
+  },
+  {
+   "title": "Fitch: high mortgage rates to weigh on housing in 2027",
+   "text": "Fitch Ratings' Global Housing and Mortgage Outlook 2027 expects affordability to stay under pressure, with high mortgage rates, stretched incomes and short supply dampening sales.",
+   "topic": "Global markets"
+  }
+ ],
+ "coverage": [
+  {
+   "post": 1048,
+   "kind": "text",
+   "title": "News highlights, 29 Dec 2026",
+   "items": [
+    {
+     "item": "Rupee weaker at 334.00/20, bond yields steady (broker's text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article: rupee and bond yields (tinyurl.com)",
+     "status": "left-out",
+     "reason": "link failed to download after 3 tries (HTTP Error 520); the broker's text is used",
+     "source": "https://tinyurl.com/3t9ntme2"
+    },
+    {
+     "item": "Exports pass US$17bn in 11 months (broker's text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article: exports to November (tinyurl.com)",
+     "status": "left-out",
+     "reason": "link failed to download after 3 tries (HTTP Error 520); the broker's text is used",
+     "source": "https://tinyurl.com/4m9ne8ec"
+    },
+    {
+     "item": "Indian lawmakers press for wider access for Sri Lankan exports (with linked article: trade figures, ETCA, projects, investment, tourism)",
+     "status": "included",
+     "source": "https://tinyurl.com/2wtb73c3"
+    },
+    {
+     "item": "Linked article: defence supplies, Palk Bay fishing, refugees and digital ID recommendations",
+     "status": "left-out",
+     "reason": "not about the economy or listed companies",
+     "source": "https://tinyurl.com/2wtb73c3"
+    },
+    {
+     "item": "IPE: stay out of bond markets, seek new IMF deal (with linked article: debt relief estimate, bond assumptions, primary surplus, Hamilton case, IMF debt projection)",
+     "status": "included",
+     "source": "https://tinyurl.com/mszbfah5"
+    },
+    {
+     "item": "Linked article: poverty and real wage figures, and IPE's fallback of leaving the IMF",
+     "status": "left-out",
+     "reason": "background to the same story; the summary keeps the debt figures",
+     "source": "https://tinyurl.com/mszbfah5"
+    },
+    {
+     "item": "Sparing ADB and multilaterals limited debt relief to 19% (with linked article: ADB debt stock, debt service, floating-rate share)",
+     "status": "included",
+     "source": "https://tinyurl.com/ut8p6btm"
+    },
+    {
+     "item": "Linked article: GAIA criticism of ADB incineration projects",
+     "status": "left-out",
+     "reason": "not about Sri Lanka's markets or economy",
+     "source": "https://tinyurl.com/ut8p6btm"
+    },
+    {
+     "item": "IMF surcharges return, peak in 2027 (with linked article: quota thresholds, amounts, timing)",
+     "status": "included",
+     "source": "https://tinyurl.com/ywhvbm6t"
+    },
+    {
+     "item": "UN Security Council emergency meeting on Cuba (with linked article)",
+     "status": "included",
+     "source": "https://tinyurl.com/35p8sdx3"
+    },
+    {
+     "item": "Fitch global housing outlook 2027 (broker's text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article: Fitch global housing outlook (tinyurl.com)",
+     "status": "left-out",
+     "reason": "link failed to download after 3 tries (HTTP Error 520); the broker's text is used",
+     "source": "https://tinyurl.com/523pzh73"
+    }
+   ]
+  },
+  {
+   "post": 1049,
+   "kind": "pdf",
+   "title": "HNB Research Daily Market Update, 29 Dec 2026 (2 pages)",
+   "items": [
+    {
+     "item": "ASPI and S&P SL20 level, points and % change",
+     "status": "included"
+    },
+    {
+     "item": "Daily turnover, market capitalisation, % changes, turnover to market cap",
+     "status": "included"
+    },
+    {
+     "item": "Net foreign inflow/outflow (Rs and US$)",
+     "status": "included"
+    },
+    {
+     "item": "Metrics table: dividend yield, market PBV, market PER (current and previous)",
+     "status": "included"
+    },
+    {
+     "item": "Total foreign buying/selling donut",
+     "status": "included"
+    },
+    {
+     "item": "Top 10 momentum stocks (10 days) chart",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling by stock chart",
+     "status": "approx"
+    },
+    {
+     "item": "Market heat map by sector (p. 2), tiles with a printed % change",
+     "status": "included"
+    },
+    {
+     "item": "Heat-map tiles with no % shown (small tiles such as ELPL, COCO, AGPL, UBC, SDB, HNBF, CALF, FCT, CINV)",
+     "status": "left-out",
+     "reason": "tiles too small to print a percentage"
+    }
+   ]
+  }
+ ]
+}
