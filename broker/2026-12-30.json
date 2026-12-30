@@ -1,0 +1,857 @@
+{
+ "schemaVersion": 2,
+ "date": "2026-12-30",
+ "source": "HNB Stockbrokers",
+ "posts": 3,
+ "messageIds": [
+  1057,
+  1058,
+  1059
+ ],
+ "commands": [
+  1060
+ ],
+ "callsPriceDate": null,
+ "note": "Summary of the three posts sent before /summary on 30 Dec: news highlights, a Bloomberg world indices screen (09:08 Sri Lanka time) and the Daily Market Update for the 30 Dec close. One of the eight linked articles (foreign selling of rupee bonds) could not be downloaded (HTTP 520), so that story uses only the broker's own paragraph. The foreign buying/selling by stock chart has no figures on its bars; values read against its gridlines are marked ≈. Heat-map tiles too small to show a percentage are left out. No recommendation table was sent, so there are no broker calls. Site fair values are this site's own; no analysis was changed.",
+ "highlights": [
+  {
+   "icon": "📈",
+   "tone": "up",
+   "title": "ASPI edges up 0.18% on thin turnover",
+   "figure": "ASPI +0.18%",
+   "text": "The ASPI gained 36.83 points to 20,679.67 and the S&P SL20 rose 0.20% to 5,958.39, but turnover was only Rs 949.79M (−0.63%). CBNK (+2.86%), SEYB.X (+2.50%), LOFC (+2.38%), NHL (+2.80%) and HUNA (+6.87%) rose; DIST (−2.21%), PABC (−1.60%) and LION (−1.44%) fell."
+  },
+  {
+   "icon": "🌍",
+   "tone": "down",
+   "title": "Foreigners sell Aitken Spence",
+   "figure": "−Rs 110.07M",
+   "text": "Foreigners sold Rs 115M and bought Rs 5M (net −Rs 110.07M, −US$329.55K). Aitken Spence (≈Rs 67M) took most of the selling, then HNB (≈Rs 17M) and JKH (≈Rs 7M). SPEN (Rs 149.75 on 29 Dec) is well above this site's fair value of Rs 102.73; HNB (Rs 390.00) sits close to this site's buy price of Rs 383.25."
+  },
+  {
+   "icon": "🏛️",
+   "tone": "up",
+   "title": "Budget deficit almost gone in 11 months",
+   "figure": "Rs 15.3 b",
+   "text": "The January–November deficit shrank 95% to Rs 15.3bn and the primary surplus rose 10.2% to Rs 2,140.1bn, 5.9 times the full-year target. But revenue fell year on year in October and November as vehicle-import collections eased, and capital spending reached only 45.5% of its allocation."
+  },
+  {
+   "icon": "🏦",
+   "tone": "warn",
+   "title": "Pawning and construction lead credit growth; banks turning cautious",
+   "figure": "Rs 501 billion",
+   "text": "Pawning (Rs 306bn) and construction (Rs 195bn) took 28% of the Rs 1.8tn rise in private credit in January–October. New-loan rates averaged 12.82% in October, and the CBSL's credit supply index is expected to drop to 10.4 in Q4."
+  },
+  {
+   "icon": "🛢️",
+   "tone": "info",
+   "title": "Oil falls over 2% on US stock build",
+   "figure": "Brent $87.06",
+   "text": "Brent fell 2.58% to $87.06 and WTI 2.69% to $76.81 after US crude stocks rose 5mn barrels, despite Houthi strikes on Saudi facilities; Brent is still up 43% for the year."
+  }
+ ],
+ "research": [],
+ "market": {
+  "aspi": 20679.67,
+  "aspiChangePct": 0.18,
+  "aspiPoints": 36.83,
+  "sp20": 5958.39,
+  "sp20ChangePct": 0.2,
+  "turnoverBn": 0.94979,
+  "marketPE": 10.91,
+  "marketPBV": 1.22,
+  "marketCapTn": 7.48,
+  "foreignBuyMn": 5,
+  "foreignSellMn": 115,
+  "foreignNetMn": -110.07,
+  "gainers": [
+   "HUNA.N0000",
+   "CBNK.N0000",
+   "NHL.N0000",
+   "SEYB.X0000",
+   "LOFC.N0000",
+   "EDEN.N0000",
+   "DOCK.N0000",
+   "TAFL.N0000",
+   "NAMU.N0000",
+   "VFIN.N0000",
+   "LOLC.N0000"
+  ],
+  "losers": [
+   "DIST.N0000",
+   "PABC.N0000",
+   "LION.N0000",
+   "VLL.N0000",
+   "BRWN.N0000",
+   "CFIN.N0000",
+   "CIC.N0000",
+   "SINS.N0000"
+  ],
+  "foreignFlows": [
+   {
+    "code": "CRL.N0000",
+    "mn": 4,
+    "approx": true
+   },
+   {
+    "code": "TJL.N0000",
+    "mn": -4,
+    "approx": true
+   },
+   {
+    "code": "TESS.N0000",
+    "mn": -4.5,
+    "approx": true
+   },
+   {
+    "code": "JKH.N0000",
+    "mn": -7,
+    "approx": true
+   },
+   {
+    "code": "HNB.N0000",
+    "mn": -17,
+    "approx": true
+   },
+   {
+    "code": "SPEN.N0000",
+    "mn": -67,
+    "approx": true
+   }
+  ],
+  "momentum": [
+   {
+    "code": "TESS.N0000",
+    "pct": 27.8
+   },
+   {
+    "code": "TESS.X0000",
+    "pct": 26.7
+   },
+   {
+    "code": "MULL.N0000",
+    "pct": 20.7
+   },
+   {
+    "code": "ASPH.N0000",
+    "pct": 20.0
+   },
+   {
+    "code": "EML.N0000",
+    "pct": 11.1
+   },
+   {
+    "code": "UDPL.N0000",
+    "pct": 9.9
+   },
+   {
+    "code": "HPWR.N0000",
+    "pct": 9.2
+   },
+   {
+    "code": "TSML.N0000",
+    "pct": 6.8
+   },
+   {
+    "code": "CABO.N0000",
+    "pct": 6.6
+   },
+   {
+    "code": "KAHA.N0000",
+    "pct": 5.4
+   }
+  ],
+  "other": [
+   {
+    "label": "Daily turnover change",
+    "value": -0.63,
+    "unit": "%"
+   },
+   {
+    "label": "Market capitalisation change",
+    "value": 0.0,
+    "unit": "%"
+   },
+   {
+    "label": "Turnover to market cap",
+    "value": 0.01,
+    "unit": "%"
+   },
+   {
+    "label": "Dividend yield (previous 3.40)",
+    "value": 3.4,
+    "unit": "%"
+   },
+   {
+    "label": "Market PBV previous",
+    "value": 1.22,
+    "unit": "x"
+   },
+   {
+    "label": "Market PER previous",
+    "value": 10.9,
+    "unit": "x"
+   },
+   {
+    "label": "Net foreign outflow in US dollars",
+    "value": -0.32955,
+    "unit": "US$ mn"
+   },
+   {
+    "label": "Foreign selling 'Other' bar",
+    "value": "≈-15",
+    "unit": "Rs mn"
+   },
+   {
+    "label": "Foreign flows in DOCK, LLUB, LFIN, GRAN",
+    "value": "≈0 (tiny bars)",
+    "unit": "Rs mn"
+   }
+  ],
+  "heatmap": [
+   {
+    "code": "CTC.N0000",
+    "pct": -0.11
+   },
+   {
+    "code": "LION.N0000",
+    "pct": -1.44
+   },
+   {
+    "code": "CARS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CCS.N0000",
+    "pct": 0.2
+   },
+   {
+    "code": "DIST.N0000",
+    "pct": -2.21
+   },
+   {
+    "code": "MELS.N0000",
+    "pct": 0.65
+   },
+   {
+    "code": "BUKI.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "BIL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "SUN.N0000",
+    "pct": -0.34
+   },
+   {
+    "code": "BREW.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "WATA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LAMB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LMF.N0000",
+    "pct": 0.6
+   },
+   {
+    "code": "NAMU.N0000",
+    "pct": 1.28
+   },
+   {
+    "code": "TAFL.N0000",
+    "pct": 1.36
+   },
+   {
+    "code": "MAL.N0000",
+    "pct": 0.74
+   },
+   {
+    "code": "CTEA.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "GRAN.N0000",
+    "pct": -0.17
+   },
+   {
+    "code": "JKH.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "HAYL.N0000",
+    "pct": 0.33
+   },
+   {
+    "code": "HHL.N0000",
+    "pct": 0.31
+   },
+   {
+    "code": "VONE.N0000",
+    "pct": 0.12
+   },
+   {
+    "code": "AEL.N0000",
+    "pct": 0.75
+   },
+   {
+    "code": "ACL.N0000",
+    "pct": 0.11
+   },
+   {
+    "code": "SPEN.N0000",
+    "pct": 0.17
+   },
+   {
+    "code": "RICH.N0000",
+    "pct": -0.39
+   },
+   {
+    "code": "RCL.N0000",
+    "pct": 0.93
+   },
+   {
+    "code": "DOCK.N0000",
+    "pct": 1.6
+   },
+   {
+    "code": "BRWN.N0000",
+    "pct": -1.36
+   },
+   {
+    "code": "KCAB.N0000",
+    "pct": 0.98
+   },
+   {
+    "code": "COMB.N0000",
+    "pct": 0.12
+   },
+   {
+    "code": "NTB.N0000",
+    "pct": 0.24
+   },
+   {
+    "code": "DFCC.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "HNB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "SAMP.N0000",
+    "pct": 0.33
+   },
+   {
+    "code": "NDB.N0000",
+    "pct": -0.23
+   },
+   {
+    "code": "SEYB.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "PABC.N0000",
+    "pct": -1.6
+   },
+   {
+    "code": "HNB.X0000",
+    "pct": 0.66
+   },
+   {
+    "code": "SEYB.X0000",
+    "pct": 2.5
+   },
+   {
+    "code": "CBNK.N0000",
+    "pct": 2.86
+   },
+   {
+    "code": "LOLC.N0000",
+    "pct": 1.01
+   },
+   {
+    "code": "LOFC.N0000",
+    "pct": 2.38
+   },
+   {
+    "code": "LFIN.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CFIN.N0000",
+    "pct": -0.85
+   },
+   {
+    "code": "PLC.N0000",
+    "pct": 0.57
+   },
+   {
+    "code": "COCR.N0000",
+    "pct": 0.65
+   },
+   {
+    "code": "CALH.N0000",
+    "pct": 0.8
+   },
+   {
+    "code": "SFCL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JXG.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "VFIN.N0000",
+    "pct": 1.1
+   },
+   {
+    "code": "CDB.N0000",
+    "pct": -0.31
+   },
+   {
+    "code": "CFVF.N0000",
+    "pct": 0.71
+   },
+   {
+    "code": "CALT.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "DIAL.N0000",
+    "pct": 0.67
+   },
+   {
+    "code": "SLTL.N0000",
+    "pct": 0.57
+   },
+   {
+    "code": "CARG.N0000",
+    "pct": -0.38
+   },
+   {
+    "code": "CTHR.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CINS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "JINS.N0000",
+    "pct": 0.55
+   },
+   {
+    "code": "AAIC.N0000",
+    "pct": 0.4
+   },
+   {
+    "code": "UAL.N0000",
+    "pct": -0.15
+   },
+   {
+    "code": "AHUN.N0000",
+    "pct": -0.49
+   },
+   {
+    "code": "PALM.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "EDEN.N0000",
+    "pct": 2.27
+   },
+   {
+    "code": "HUNA.N0000",
+    "pct": 6.87
+   },
+   {
+    "code": "KHL.N0000",
+    "pct": 0.63
+   },
+   {
+    "code": "AHPL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "HAYC.N0000",
+    "pct": -0.23
+   },
+   {
+    "code": "GLAS.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "LLUB.N0000",
+    "pct": -0.37
+   },
+   {
+    "code": "DIPD.N0000",
+    "pct": -0.15
+   },
+   {
+    "code": "TKYO.N0000",
+    "pct": 0.74
+   },
+   {
+    "code": "JAT.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "CIC.N0000",
+    "pct": -0.74
+   },
+   {
+    "code": "SINS.N0000",
+    "pct": -0.57
+   },
+   {
+    "code": "OSEA.N0000",
+    "pct": 0.4
+   },
+   {
+    "code": "GREG.N0000",
+    "pct": 0.91
+   },
+   {
+    "code": "TJL.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "ASIR.N0000",
+    "pct": -0.33
+   },
+   {
+    "code": "NHL.N0000",
+    "pct": 2.8
+   },
+   {
+    "code": "WIND.N0000",
+    "pct": 0.0
+   },
+   {
+    "code": "VLL.N0000",
+    "pct": -1.4
+   },
+   {
+    "code": "PKME.N0000",
+    "pct": 0.54
+   },
+   {
+    "code": "LIOC.N0000",
+    "pct": 0.0
+   }
+  ],
+  "world": [
+   {
+    "name": "Dow Jones",
+    "pct": -0.05,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "S&P 500",
+    "pct": -0.34,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "S&P/TSX Composite",
+    "pct": 0.21,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "Ibovespa",
+    "pct": 0.74,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "pct": 0.1,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "FTSE 100",
+    "pct": 0.07,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "CAC 40",
+    "pct": -0.06,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "DAX",
+    "pct": 0.15,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "Nikkei",
+    "pct": 0.38,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "Hang Seng",
+    "pct": 1.22,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "CSI 300",
+    "pct": 0.45,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "S&P/ASX 200",
+    "pct": -0.08,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "KOSPI",
+    "pct": -1.58,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "Nifty",
+    "pct": -0.46,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "TAIEX",
+    "pct": 0.03,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "Jakarta Composite",
+    "pct": 0.28,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "FTSE/BM KLCI",
+    "pct": -0.01,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "FTSE/ST",
+    "pct": 0.01,
+    "asOf": "30 Dec 09:08 SL"
+   },
+   {
+    "name": "BBG World L/M",
+    "pct": -0.03,
+    "asOf": "30 Dec 09:08 SL"
+   }
+  ]
+ },
+ "calls": [],
+ "dividends": [],
+ "news": [
+  {
+   "title": "Foreigners sell rupee bonds for a 10th straight week",
+   "text": "Foreign investors kept selling Sri Lanka rupee government bonds in the week to 22 December, the tenth week in a row, Central Bank data showed, as the rupee stayed under pressure.",
+   "topic": "Currency",
+   "figure": "10th"
+  },
+  {
+   "title": "11-month budget deficit down 95% to Rs 15.3bn",
+   "text": "January–November revenue (excluding grants) rose 14% to Rs 5,621.0bn and spending 6.8% to Rs 5,648.5bn; the primary surplus of Rs 2,140.1bn is 5.9 times the Rs 360bn full-year target, helped by interest costs down 4.9% to Rs 2,155.4bn. November revenue fell 2.6%: motor vehicle excise was Rs 28.1bn against Rs 61.0bn a year earlier and import VAT fell 21.8%. Income tax rose 18% to Rs 1,288.7bn, and IRD overtook Customs as the largest collector. Capital spending doubled in November to Rs 128.0bn but reached only 45.5% of the Rs 1,719bn allocation. The government agreed with the IMF to remove the vehicle duty surcharge by end-December.",
+   "topic": "Economy",
+   "figure": "Rs 15.3bn"
+  },
+  {
+   "title": "Pawning and construction lead bank credit growth",
+   "text": "Private-sector credit rose Rs 1.8tn (17.5%) in January–October. Personal loans took Rs 600bn (34%); pawning grew Rs 306bn (34.1%) to Rs 1.2tn and construction Rs 195bn to Rs 2tn. Financial and business services credit fell Rs 31bn from July to October, and apparel credit fell Rs 23bn from June. Lending slowed after the May rate rise (June–October additions 20% below 2025); the policy rate is 9% after a 25bp rise on 20 November, new-loan rates averaged 12.82% in October (+236bp), and the CBSL credit supply index fell to 27.4 in Q3, expected 10.4 in Q4.",
+   "topic": "Banking",
+   "figure": "Rs 1.8tn"
+  },
+  {
+   "title": "SLTDA works with World Bank on real-time tourist spending data",
+   "text": "The tourism authority is partnering with the World Bank for card-transaction analytics, saying current spending estimates from airport exit surveys understate high-end visitors. 2026 revenue is projected just above $3bn; targets are 3.5mn arrivals and $5bn in 2027, and $10bn from 5mn visitors by 2030. Average spend is about $148 a person a day.",
+   "topic": "Tourism",
+   "figure": "$5 billion"
+  },
+  {
+   "title": "President meets apparel industry on exports and new factories",
+   "text": "President Dissanayake discussed export competitiveness, foreign investment, the National Single Window and district-level factories with the Joint Apparel Association Forum; apparel is about 25% of exports. No revenue targets were disclosed.",
+   "topic": "Exports",
+   "figure": "25%"
+  },
+  {
+   "title": "South Asia faces a climate adaptation finance gap",
+   "text": "Vulnerable economies need an estimated $365bn a year for adaptation by 2035 but have received about $26bn, a speaker told a webinar. The World Bank put Cyclone Ditwah's direct damage at $4.1bn; the government has spent Rs 87.6bn of the Rs 500bn allocated for recovery.",
+   "topic": "Climate",
+   "figure": "$365 billion"
+  },
+  {
+   "title": "Oil down over 2% after US stock build",
+   "text": "Brent fell $2.31 (2.58%) to $87.06 and WTI $2.12 (2.69%) to $76.81 after US crude stocks rose 5mn barrels to 428.3mn, against an expected draw. Houthi strikes on Saudi energy sites and the US strike on Cuba lifted prices only briefly; Brent is up 43% for the year.",
+   "topic": "Energy",
+   "figure": "$87.06"
+  },
+  {
+   "title": "US stocks flat as Santa rally falters; Fed minutes due",
+   "text": "US futures were little changed after two days of losses, with the 10-year Treasury yield above 5.06%. The Fed raised rates 25bp in December to 4–4.25%, and its median projection shows two more hikes in 2027. Cybersecurity stocks hit highs after Alphabet reported a cloud intrusion.",
+   "topic": "Global markets",
+   "figure": "5.06%"
+  }
+ ],
+ "coverage": [
+  {
+   "post": 1057,
+   "kind": "text",
+   "title": "News highlights, 30 Dec 2026",
+   "items": [
+    {
+     "item": "Foreign exit from rupee bonds for 10th week (broker's text)",
+     "status": "included"
+    },
+    {
+     "item": "Linked article: foreign selling of rupee bonds (tinyurl.com)",
+     "status": "left-out",
+     "reason": "link failed to download after 3 tries (HTTP Error 520); the broker's text is used",
+     "source": "https://tinyurl.com/bdd5khvu"
+    },
+    {
+     "item": "11M budget deficit and primary surplus (with linked article: revenue, tax, expenditure, interest, capex, IMF)",
+     "status": "included",
+     "source": "https://tinyurl.com/33s9kymj"
+    },
+    {
+     "item": "Linked article: Excise Department liquor collections, recurrent spending split, Governor's remarks",
+     "status": "left-out",
+     "reason": "detail beyond the summary's headline fiscal figures",
+     "source": "https://tinyurl.com/33s9kymj"
+    },
+    {
+     "item": "SLTDA and World Bank tourism data (with linked article: targets, spending estimates)",
+     "status": "included",
+     "source": "https://tinyurl.com/ytcyfyvd"
+    },
+    {
+     "item": "Linked article: per-nationality stay and spending examples, survey method changes",
+     "status": "left-out",
+     "reason": "methodology detail; the summary keeps the targets and average spend",
+     "source": "https://tinyurl.com/ytcyfyvd"
+    },
+    {
+     "item": "Pawning and construction lead bank credit (with linked article: sector totals, rates, credit supply survey)",
+     "status": "included",
+     "source": "https://tinyurl.com/2fxfzfdh"
+    },
+    {
+     "item": "Linked article: smaller shrinking sub-sectors (transport, printing, wood) and analyst quotes",
+     "status": "left-out",
+     "reason": "small amounts; the summary keeps the main sectors",
+     "source": "https://tinyurl.com/2fxfzfdh"
+    },
+    {
+     "item": "President and apparel industry meeting (with linked article)",
+     "status": "included",
+     "source": "https://tinyurl.com/5a7ku9sa"
+    },
+    {
+     "item": "Climate adaptation finance gap (with linked article: Ditwah damage and recovery spending)",
+     "status": "included",
+     "source": "https://tinyurl.com/49yfnmwu"
+    },
+    {
+     "item": "Linked article: V20 losses and grants-versus-loans argument",
+     "status": "left-out",
+     "reason": "advocacy background, not market-relevant",
+     "source": "https://tinyurl.com/49yfnmwu"
+    },
+    {
+     "item": "Oil prices dip despite Houthi strikes (with linked article: Brent, WTI, US inventories)",
+     "status": "included",
+     "source": "https://tinyurl.com/4rv5bh47"
+    },
+    {
+     "item": "US stock futures, Santa rally and Fed minutes (with linked article: Treasury yield, Fed path, cybersecurity rally)",
+     "status": "included",
+     "source": "https://tinyurl.com/wp88xk35"
+    },
+    {
+     "item": "Linked article: individual US company moves (SpaceX, NRG, J&J), gold, dollar index and technical commentary",
+     "status": "left-out",
+     "reason": "single US stocks and live-blog items not relevant to the CSE",
+     "source": "https://tinyurl.com/wp88xk35"
+    }
+   ]
+  },
+  {
+   "post": 1058,
+   "kind": "image",
+   "title": "Bloomberg WEI World Equity Indices, 30 Dec 2026 09:08",
+   "items": [
+    {
+     "item": "Daily % change for 19 indices (Americas, EMEA, Asia/Pacific, global)",
+     "status": "included"
+    },
+    {
+     "item": "Futures, % mispricing, index values, net change",
+     "status": "left-out",
+     "reason": "the page shows the daily % change for world indices; levels not needed"
+    },
+    {
+     "item": "Δ AVAT, P/E, estimated FY1/FY2 P/E, dividend yield and YTD % change columns",
+     "status": "left-out",
+     "reason": "not about the day's move; no field for foreign index valuations"
+    },
+    {
+     "item": "2-day sparkline charts",
+     "status": "left-out",
+     "reason": "tiny charts with no figures"
+    }
+   ]
+  },
+  {
+   "post": 1059,
+   "kind": "pdf",
+   "title": "HNB Research Daily Market Update, 30 Dec 2026 (2 pages)",
+   "items": [
+    {
+     "item": "ASPI and S&P SL20 level, points and % change",
+     "status": "included"
+    },
+    {
+     "item": "Daily turnover, market capitalisation, % changes, turnover to market cap",
+     "status": "included"
+    },
+    {
+     "item": "Net foreign inflow/outflow (Rs and US$)",
+     "status": "included"
+    },
+    {
+     "item": "Metrics table: dividend yield, market PBV, market PER (current and previous)",
+     "status": "included"
+    },
+    {
+     "item": "Total foreign buying/selling donut",
+     "status": "included"
+    },
+    {
+     "item": "Top 10 momentum stocks (10 days) chart",
+     "status": "included"
+    },
+    {
+     "item": "Foreign buying/selling by stock chart",
+     "status": "approx"
+    },
+    {
+     "item": "Market heat map by sector (p. 2), tiles with a printed % change",
+     "status": "included"
+    },
+    {
+     "item": "Heat-map tiles with no % shown (small tiles such as ELPL, COCO, AGPL, UBC, SDB, HNBF, CALF, FCT, CINV, HASU)",
+     "status": "left-out",
+     "reason": "tiles too small to print a percentage"
+    }
+   ]
+  }
+ ]
+}
