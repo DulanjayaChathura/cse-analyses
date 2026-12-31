@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "ticker": "JINS.N0000",
   "localFolder": "janashakthi insurance",
-  "updated": "2026-11-21",
+  "updated": "2026-12-31",
   "reportsRead": [
     {
       "file": "Annual Report 2024.pdf",
@@ -61,8 +61,8 @@
       "periodEnd": "2025-12-31",
       "type": "annual",
       "audited": true,
-      "readOn": "2026-11-21",
-      "note": "Printed page = PDF page − 2. Statements pp. 178–185, decade summary pp. 250–251, shareholder information pp. 244–247, Chairperson and CEO pp. 28–32. Read for /redo JINS.N0000 full."
+      "readOn": "2026-12-31",
+      "note": "Printed page = PDF page − 2. Statements pp. 178–185, decade summary pp. 250–251, shareholder information pp. 244–247, Chairperson and CEO pp. 28–32. Read for /redo JINS.N0000 full (21 Nov and again 31 Dec 2026)."
     },
     {
       "file": "reports/JINS.N0000/2026-05-13_quarterly_Interim-Financial-Statements-for-the-Quarter-ended-31st-Marc.pdf",
@@ -71,7 +71,7 @@
       "periodEnd": "2026-03-31",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
+      "readOn": "2026-12-31",
       "note": "Before the split: EPS and NAV on 226.5mn shares."
     },
     {
@@ -81,7 +81,7 @@
       "periodEnd": "2026-06-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
+      "readOn": "2026-12-31",
       "note": "Top 20 shareholders PDF p. 15."
     },
     {
@@ -91,7 +91,7 @@
       "periodEnd": "2026-09-30",
       "type": "interim",
       "audited": false,
-      "readOn": "2026-11-21",
+      "readOn": "2026-12-31",
       "note": "Management review PDF p. 2, statements pp. 3–10, top 20 and directors pp. 16, SLFRS 17 assessment pp. 17–19."
     }
   ],
@@ -1766,14 +1766,14 @@
     {
       "name": "Beta",
       "value": "0.80 (provisional)",
-      "reason": "8 steps, 21 Nov 2026. (1) Business: one business, a life insurer (Janashakthi Life), plus a 25% equity-accounted stake in First Capital Holdings (a primary dealer and investment group in the same parent group), so one sector beta, life insurance. (2)–(3) An insurer, so the sector's levered beta is used without relevering. Damodaran's emerging-markets file (betaEmerg) couldn't be opened from this run (pages.stern.nyu.edu blocked); his January 2026 global Insurance (Life) levered beta is 0.80 (143 firms; unlevered 0.52), from a web-search extract. (4) Local 5-year betas: only one found (StockAnalysis 0.49); a second and third source weren't available, and the share is closely held (19.97% public float, 8,777 public holders), so the local figure is noted but not relied on. (5) Higher of (3) and (4): 0.80. (6) Within 0.3–2. (7)–(8) Put into the calculator and shown as the Required return tile. Refresh in January 2027 with the emerging-markets figure.",
+      "reason": "8 steps, 21 Nov 2026. (1) Business: one business, a life insurer (Janashakthi Life), plus a 25% equity-accounted stake in First Capital Holdings (a primary dealer and investment group in the same parent group), so one sector beta, life insurance. (2)–(3) An insurer, so the sector's levered beta is used without relevering. Damodaran's emerging-markets file (betaEmerg) couldn't be opened from this run (pages.stern.nyu.edu blocked); his January 2026 global Insurance (Life) levered beta is 0.80 (143 firms; unlevered 0.52), from a web-search extract. (4) Local 5-year betas: only one found (StockAnalysis 0.49); a second and third source weren't available, and the share is closely held (19.97% public float, 8,777 public holders), so the local figure is noted but not relied on. (5) Higher of (3) and (4): 0.80. (6) Within 0.3–2. (7)–(8) Put into the calculator and shown as the Required return tile. Refresh in January 2027 with the emerging-markets figure. Rechecked 31 Dec 2026: Damodaran's site still blocked from the run, no new local betas; kept.",
       "since": "2026-11-21"
     },
     {
       "name": "Cost of equity",
-      "value": "Bear 18.0% / Base 16.5% / Bull 15.0%",
-      "reason": "From scripts/reinvestment.py (21 Nov 2026): 8.24% + 0.80 × (4.2% + 6.08%) = 16.5%, ±1.5 points. Replaces the hand-set 19% / 17.5% / 16% of 13 Nov. No WACC: an insurer is valued on equity.",
-      "since": "2026-11-21"
+      "value": "Bear 17.7% / Base 16.2% / Bull 14.7%",
+      "reason": "From scripts/reinvestment.py (31 Dec 2026): 7.95% risk-free (11.95% bond rate of 28 Dec 2026 less the 4.0% default spread) + 0.80 × (4.2% + 6.08%) = 16.2%, ±1.5 points. Was 16.5% (bond 12.24%) on 21 Nov. No WACC: an insurer is valued on equity.",
+      "since": "2026-12-31"
     },
     {
       "name": "Growth check",
@@ -1796,7 +1796,7 @@
     {
       "name": "Long-term growth",
       "value": "4% / 5% / 6%",
-      "reason": "Same in every method; below the 12.24% bond yield and the cost of equity. Was 5% / 6% / 7% (13 Nov) and is lowered with the lower ROE, since growth must be paid for by profit kept.",
+      "reason": "Same in every method; below the 11.95% bond yield and the cost of equity. Was 5% / 6% / 7% (13 Nov) and is lowered with the lower ROE, since growth must be paid for by profit kept.",
       "since": "2026-11-21"
     },
     {
@@ -1859,6 +1859,16 @@
       "strongBuyPrice": 12.05,
       "priceAtTime": 37.9,
       "archive": "research/JINS.N0000/history/2026-11-13.json"
+    },
+    {
+      "date": "2026-12-31",
+      "basedOn": "Interim to 30 Sep 2026",
+      "summary": "Requested from Telegram (/redo JINS.N0000 full). Rebuilt from the same four CSE downloads as on 21 Nov (Annual Report 2025, interims to March, June and September 2026); key figures in the record checked against the reports, none restated or corrected. Cost of equity 16.5% → 16.2% as the 10-year bond rate fell to 11.95% (28 Dec) from 12.24%; all other assumptions unchanged. modelInputs now fill shares and book from the record by code (modelInputs.derive). Added the framework sections (decision box, moat, governance, Sri Lanka checks, 2022-style stress test, five-year ratios, sell rules, suggested alerts, not covered). Business tests 3 of 4; category 2, watch list, unchanged. Not found: CAR in the interims, embedded value, SLFRS 17 impact, three local 5-year betas, the exact 2026 price low.",
+      "fairValue": 16.52,
+      "buyPrice": 14.04,
+      "strongBuyPrice": 12.39,
+      "priceAtTime": 36.5,
+      "archive": "research/JINS.N0000/history/2026-11-21.json"
     }
   ]
 }
