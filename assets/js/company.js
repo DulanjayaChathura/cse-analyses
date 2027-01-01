@@ -125,7 +125,7 @@
      each with how far today's price is from it. */
   function valueStrip() {
     const price = mainPrice && mainPrice.value;
-    if (!App.isNum(price) || !App.isNum(v.fairValue)) return "";
+    if (!App.isNum(price) || !App.isNum(v.fairValue) || v.fairValue <= 0) return "";
     const gap = (price / v.fairValue - 1) * 100, clamp = Math.max(-60, Math.min(100, gap));
     const ang = (clamp + 60) / 160 * 180;                       // −60% (left) … +100% (right)
     const R = 46, cx = 60, cy = 56, rad = (a) => Math.PI - a * Math.PI / 180;

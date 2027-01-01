@@ -23,6 +23,7 @@ const widthOf = (el, min = 320) => Math.max(min, Math.round(el.clientWidth || el
 Charts.ladder = function (el, { price, strongBuy, buy, fair, extra = [], targets = [] }) {
   const vals = [price, strongBuy, buy, fair, ...extra, ...targets.map((t) => t.price)].filter(App.isNum);
   if (!App.isNum(fair) || vals.length < 2) { el.innerHTML = '<p class="na">Not enough valuation levels to draw the price ladder.</p>'; return; }
+  if (fair <= 0) { el.innerHTML = `<p class="na">Fair value is ${App.rs(fair)}: nil or below zero, so there are no buy levels to draw.</p>`; return; }
   const lo = Math.min(...vals) * 0.8, hi = Math.max(...vals) * 1.1;
   const W = widthOf(el), L = 4, R = W - 4, barY = 34, barH = 24, fs = 12;
   const x = scale(lo, hi, L, R);
@@ -77,7 +78,7 @@ Charts.ladder = function (el, { price, strongBuy, buy, fair, extra = [], targets
 /* Thin version for home-page cards (HTML, no labels). */
 Charts.mini = function ({ price, strongBuy, buy, fair }) {
   const vals = [price, strongBuy, buy, fair].filter(App.isNum);
-  if (!App.isNum(fair) || !App.isNum(price)) return "";
+  if (!App.isNum(fair) || !App.isNum(price) || fair <= 0) return "";
   const lo = Math.min(...vals) * 0.8, hi = Math.max(...vals) * 1.1;
   const pc = (v) => ((v - lo) / (hi - lo)) * 100;
   const sb = App.isNum(strongBuy) ? strongBuy : lo, b = App.isNum(buy) ? buy : sb;

@@ -129,6 +129,8 @@ App.resolvePrice = function (symbol, analysisPrice, prices) {
 App.priceStatus = function (price, v) {
   if (!price || !v || !App.isNum(v.fairValue)) return null;
   const p = price.value;
+  // A fair value of nil or below (losses and debt outweigh the business) has no meaningful % gap.
+  if (v.fairValue <= 0) return { key: "above-fair", cls: "bad", label: "Fair value is nil or below zero", rel: "fair value nil or below zero", pct: null };
   const pct = ((p - v.fairValue) / v.fairValue) * 100;
   const rel = `${Math.abs(pct).toFixed(0)}% ${pct >= 0 ? "above" : "below"} fair value`;
   if (App.isNum(v.strongBuyPrice) && p <= v.strongBuyPrice) return { key: "strong-buy", cls: "good", label: "Strong-buy zone", rel, pct };

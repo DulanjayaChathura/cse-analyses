@@ -1,0 +1,841 @@
+{
+ "schemaVersion": 1,
+ "ticker": "MULL.N0000",
+ "analysisDate": "2027-01-01",
+ "company": {
+  "name": "Muller & Phipps (Ceylon) PLC",
+  "sector": "Pharmaceutical import and distribution (healthcare)",
+  "fiscalYearEnd": "03-31"
+ },
+ "shareClasses": [
+  {
+   "symbol": "MULL.N0000",
+   "label": "Voting"
+  }
+ ],
+ "resultsCovered": {
+  "label": "Six months to 30 September 2026",
+  "periodEnd": "2026-09-30",
+  "audited": false,
+  "sources": [
+   "Annual Report 2025/26 (CSE copy, 2 Jun 2026)",
+   "Interim report to 30 Jun 2026 (CSE copy)",
+   "Interim report to 30 Sep 2026 (CSE copy)"
+  ]
+ },
+ "price": {
+  "value": 2.1,
+  "date": "2026-09-30",
+  "source": "Last traded price for the quarter to 30 Sep 2026 (Interim to 30 Sep 2026, PDF p. 7)",
+  "note": "The share isn't in generated/prices.json and no live price could be reached from this run (the CSE site and StockAnalysis are blocked; Simply Wall St's Rs 2.20 is from November 2025). The daily CSE close replaces this once the site build has it. Quarter ranges: Rs 2.00–2.30 (Jul–Sep 2026), Rs 1.90–2.70 (Apr–Jun 2026); 2025/26 Rs 1.00–2.90."
+ },
+ "summary": {
+  "verdict": "overpriced",
+  "headline": "A loss-making medicine distributor with negative owners' equity: on its figures the shares are worth nothing, and Rs 2.10 is a bet on a turnaround the numbers don't show yet",
+  "text": "Muller & Phipps (Ceylon) is a holding company whose only business is Muller & Phipps (Health Care) Ltd, which imports, promotes and distributes medicines for overseas drug makers in Sri Lanka. E.B. Creasy & Company (Colombo Fort Land group) owns 51.26%.\n\nThe business has lost money in six of the last ten years. Revenue fell from Rs 1,065mn in 2021/22 to Rs 587mn in 2025/26 as principals dropped product lines; the 2025/26 loss was Rs 71.4mn (EPS −Rs 0.25). In April–September 2026 revenue fell another 11% to Rs 260.9mn and the loss was Rs 25.2mn (−Rs 0.09), although deep cuts in selling costs brought a small operating profit in the September quarter (partly a one-off gain). Owners' equity is negative (−Rs 165mn, −Rs 0.58 a share); only the parent's Rs 250mn of preference shares in the subsidiary and its Rs 115mn loan keep it going, and the auditors and directors flag a material uncertainty over the subsidiary as a going concern.\n\nAll three methods give a value at or below zero in the base case: the business would need to earn about Rs 134mn a year after tax, six times its best year in a decade, to justify Rs 2.10. **Fair value −Rs 0.47 (nil in practice: a share can't be worth less than zero); no buy price makes sense.** It fails all four business tests: category 3, avoid."
+ },
+ "quality": {
+  "rating": "weak",
+  "passed": 0,
+  "outOf": 4,
+  "reason": "Fails all four: losses, negative owners' equity, net debt above (negative) equity, and cash going out, not in.",
+  "assessed": "2027-01-01",
+  "tests": [
+   {
+    "id": "returns",
+    "label": "Return on equity of 15% or more",
+    "pass": false,
+    "value": "Not meaningful (negative equity)",
+    "note": "Owners' equity has been negative since 2024/25 (−Rs 63.5mn at March 2025, −Rs 135.4mn at March 2026, −Rs 165.0mn at September 2026). Losses in 2024/25 (Rs 83.7mn) and 2025/26 (Rs 71.4mn) and over the twelve months to September 2026 (Rs 67.5mn). The arithmetic ROE (52%) is a loss divided by negative equity."
+   },
+   {
+    "id": "debt",
+    "label": "Net debt no more than equity",
+    "pass": false,
+    "value": "Rs 188mn against −Rs 165mn",
+    "note": "30 Sep 2026: borrowings Rs 302.5mn (parent's loan Rs 115.5mn, bank trust receipts Rs 187.0mn) plus leases Rs 1.4mn less cash Rs 115.8mn (Interim p. 4). Even counting the Rs 250mn of preference shares as equity (total Rs 85.1mn), net debt is 2.2× equity. Trust receipt loans almost doubled in six months (Rs 99.5mn at March)."
+   },
+   {
+    "id": "steady",
+    "label": "Steady profit: no loss in five years, no one-offs",
+    "pass": false,
+    "value": "4 losses in 5 years",
+    "note": "Profit after tax (ten-year summary, p. 145): −Rs 36.7mn (2021/22), −88.3, +75.1, −83.7, −71.4 (2025/26). The one profit, 2023/24, included a Rs 25.5mn tax credit. Revenue has fallen by nearly half since 2021/22."
+   },
+   {
+    "id": "cash",
+    "label": "Profit turns into cash and dividends",
+    "pass": false,
+    "value": "Cash out: −Rs 67mn (2025/26)",
+    "note": "Operating cash −Rs 67.3mn in 2025/26 (+Rs 18.8mn in 2024/25) and −Rs 74.1mn in April–September 2026, as stock was built and suppliers paid down. No dividend in the last ten years."
+   }
+  ]
+ },
+ "shareholders": {
+  "asOf": "2026-09-30",
+  "compareTo": "2026-06-30",
+  "source": "Interim to 30 Sep 2026, PDF pp. 7–8 (top 20, directors, public holding); Interim to 30 Jun 2026, PDF pp. 7–8 for the comparison; Annual Report 2025/26, p. 144 for March 2026 and 2025. The September list prints 21 names (four tied at 1,000,000 shares); the 21st, Mr. Buwaneka Tissa Prathapasinghe & Mrs. Uma Kumari Prathapasinghe (1,000,000, 0.35%, unchanged), is left out to keep 20.",
+  "takeaway": "E.B. Creasy & Company controls 51.26% (25.82% directly and 25.44% through Amana Bank), and also holds the subsidiary's Rs 250mn of preference shares and lends it Rs 115mn. Senthilverl Holdings cut its stake from 29.70% to about 10% in 2025/26; the September quarter saw only small trades among individuals.",
+  "groups": [
+   {
+    "name": "E.B. Creasy & Company",
+    "pct": 51.26
+   },
+   {
+    "name": "Public (incl. Senthilverl Holdings 10.00%)",
+    "pct": 48.66
+   }
+  ],
+  "publicFloat": 48.66,
+  "publicHolders": 3849,
+  "publicHoldersPrev": 3900,
+  "directors": [],
+  "top": [
+   {
+    "name": "E.B. CREASY & COMPANY PLC",
+    "shares": 73061773,
+    "pct": 25.82,
+    "change": 0
+   },
+   {
+    "name": "AMANA BANK PLC/E.B. CREASY & COMPANY PLC",
+    "shares": 72000000,
+    "pct": 25.44,
+    "change": 0
+   },
+   {
+    "name": "SAMPATH BANK PLC/SENTHILVERL HOLDINGS (PVT) LTD",
+    "shares": 28300000,
+    "pct": 10.0,
+    "change": 0,
+    "note": "28,591,747 (10.10%) at March 2026 and 84,062,830 (29.70%) at March 2025 (AR p. 144)"
+   },
+   {
+    "name": "MR. DARANAKUMBURALAGE SHALIKA RANGAJITH DARANAKUMBURA",
+    "shares": 5490000,
+    "pct": 1.94,
+    "change": -10000
+   },
+   {
+    "name": "MR. AJITH KRISHANTHA PALLIYA GURUGE DON (DECEASED)",
+    "shares": 5248632,
+    "pct": 1.85,
+    "change": 0
+   },
+   {
+    "name": "GETZ BROS. & CO. INC.",
+    "shares": 3675000,
+    "pct": 1.3,
+    "change": 0
+   },
+   {
+    "name": "MR. SHANTILAL TISSA HERAT",
+    "shares": 2977216,
+    "pct": 1.05,
+    "change": 0
+   },
+   {
+    "name": "MR. ATTANAYAKA ERANTHA THARAKA FERNANDO",
+    "shares": 2416000,
+    "pct": 0.85,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "MR. WANNAKUWATTEMITIWADUGE DINUK SUNETH FERNANDO",
+    "shares": 1980000,
+    "pct": 0.7,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "MR. GAME KANKANAMGE KASUN MADUSANKA",
+    "shares": 1475000,
+    "pct": 0.52,
+    "change": -100000
+   },
+   {
+    "name": "SENKADAGALA FINANCE PLC/K.T.L.A.J.PEIRIS",
+    "shares": 1373881,
+    "pct": 0.49,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "MISS SHARMILA SHASHI PRABAH KANDAMBI",
+    "shares": 1288838,
+    "pct": 0.46,
+    "change": 0
+   },
+   {
+    "name": "SENKADAGALA FINANCE PLC/T.NITHYANANDALINGAM",
+    "shares": 1200000,
+    "pct": 0.42,
+    "change": 0
+   },
+   {
+    "name": "MR. BRIAN LESTER SEBASTIAN PEIRIS & MRS. LORRAINE BERNADETTE PEIRIS",
+    "shares": 1100000,
+    "pct": 0.39,
+    "change": 0
+   },
+   {
+    "name": "MR. KANAKA ARAVINDA GANGODAWILA",
+    "shares": 1088510,
+    "pct": 0.38,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "MR. COLAMBA PATABENDIGE CHRISTO CHATURA SUBHASHANA PEIRIS",
+    "shares": 1058572,
+    "pct": 0.37,
+    "change": 0
+   },
+   {
+    "name": "MISS. IMALKA MADUSHANI DE LIVERA & MRS. DONA ANUSHA SANJEEWANI WEERASINGHE",
+    "shares": 1002995,
+    "pct": 0.35,
+    "change": null,
+    "new": true,
+    "note": "22nd in the June list with 867,885 shares (+135,110)"
+   },
+   {
+    "name": "MRS. HARSHANI MARIAN SHARMALIE DE SILVA",
+    "shares": 1000000,
+    "pct": 0.35,
+    "change": null,
+    "new": true
+   },
+   {
+    "name": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC/R.RANAWEERA",
+    "shares": 1000000,
+    "pct": 0.35,
+    "change": 0
+   },
+   {
+    "name": "MRS. MAHEEKA RAJATHAMALA NANAYAKKARA & MRS. NANDA PADMINI DANGAMPOLA",
+    "shares": 1000000,
+    "pct": 0.35,
+    "change": 0
+   }
+  ],
+  "gone": [
+   {
+    "name": "MR. MOHAMED NAJUMUDEEN MOHAMED ZACKIE",
+    "prevShares": 1814097
+   },
+   {
+    "name": "COMMERCIAL BANK OF CEYLON PLC/ S.A. SENEVIRATNE",
+    "prevShares": 1500000
+   },
+   {
+    "name": "MR. NIRMALAN ARJUN",
+    "prevShares": 1100000
+   },
+   {
+    "name": "MR. SAMARAKOON MUDIYANSELAGE VIPULA SENARATH BANDARA SAMARAKOON",
+    "prevShares": 1077571
+   },
+   {
+    "name": "MR. RAVINDRA ERLE RAMBUKWELLE",
+    "prevShares": 1019000
+   }
+  ],
+  "note": "None of the directors holds shares directly (Interim Sep 2026, note 6.4)."
+ },
+ "management": {
+  "asOf": "2027-01-01",
+  "source": "Annual Report 2025/26: Chairman's review (pp. 13–14), financial capital (pp. 22–23), going concern note 2.9 (p. 92), notes 23.1 and 25 (pp. 119–121); interim reports to June and September 2026",
+  "takeaway": "Management's plan is to replace lost product lines with new principals and nutrition products (16 products awaiting approval, due in the first half of 2027/28) while cutting costs; so far costs are down sharply but sales are still falling, and the parent's money keeps the business running.",
+  "said": [
+   {
+    "text": "Revenue fell 19% to Rs 587mn because principals dropped some product lines and the brand portfolio was being reshaped.",
+    "ref": "p. 22"
+   },
+   {
+    "text": "The Dreavia Switzerland nutrition range was launched in February 2026, the first step into therapeutic nutrition.",
+    "ref": "pp. 13–14, 92"
+   },
+   {
+    "text": "The Chairman said tighter working-capital control cut stock and receivables and improved liquidity; in the accounts stock rose 65% and operating cash was −Rs 67mn.",
+    "ref": "pp. 13, 84, 88"
+   },
+   {
+    "text": "The subsidiary's net assets are below half its stated capital and there is a material uncertainty over it as a going concern; the directors rely on its working capital and unused trust receipt lines.",
+    "ref": "p. 92"
+   }
+  ],
+  "plans": [
+   {
+    "text": "Three pillars: move into higher-margin categories (therapeutic nutrition, specialised products), run the supply chain and stock better, and add global principals.",
+    "ref": "p. 14"
+   },
+   {
+    "text": "17 partnership agreements signed; 8 portfolios (16 products) submitted to the NMRA, to be sold from the first half of 2027/28; more agreements under negotiation.",
+    "ref": "p. 92"
+   },
+   {
+    "text": "In 2026/27, aim to stabilise results through existing categories, new brands, cost cuts and working-capital discipline.",
+    "ref": "p. 23"
+   }
+  ],
+  "investing": [
+   {
+    "text": "No material capital commitments; capex was Rs 0.15mn in 2025/26. Growth is funded through stock and receivables, financed by bank trust receipts and the parent.",
+    "amount": null,
+    "ref": "p. 89; Interim Sep 2026 note 3"
+   }
+  ],
+  "track": [
+   {
+    "promise": "Revenue recovery in 2026/27 through existing categories and new brands (p. 23).",
+    "result": "April–September 2026 revenue Rs 260.9mn, down 11% (Rs 294.3mn); the September quarter −11% too (Interim Sep 2026, PDF p. 2).",
+    "status": "missed",
+    "ref": "Interim Sep 2026, PDF p. 2"
+   },
+   {
+    "promise": "Cost optimisation to restore profitability (p. 23).",
+    "result": "Distribution costs −63% (Rs 26.3mn against Rs 71.5mn) and admin −9% in the half; operating loss down to Rs 13.2mn (Rs 25.0mn), and a Rs 3.4mn operating profit in the September quarter, of which Rs 4.3mn was a one-off gain on debentures.",
+    "status": "on-track",
+    "ref": "Interim Sep 2026, PDF pp. 2–3"
+   },
+   {
+    "promise": "Working-capital efficiency and stronger liquidity (pp. 13, 23).",
+    "result": "Operating cash −Rs 74.1mn in the half (+Rs 33.6mn a year earlier) as payables fell Rs 49.9mn; trust receipt loans up from Rs 99.5mn to Rs 187.0mn.",
+    "status": "missed",
+    "ref": "Interim Sep 2026, PDF pp. 4, 6"
+   },
+   {
+    "promise": "16 new products from 8 portfolios on sale in the first half of 2027/28 (p. 92).",
+    "result": "Not due yet; the interims give no update.",
+    "status": "too-early",
+    "ref": "p. 92"
+   },
+   {
+    "promise": "Dreavia nutrition range launched (pp. 13–14).",
+    "result": "Launched February 2026 (Rs 4.4mn of sample stock at March, note 19.1); its sales aren't disclosed.",
+    "status": "done",
+    "ref": "pp. 92, 117"
+   }
+  ]
+ },
+ "requiredReturn": {
+  "beta": 1.22,
+  "betaBasis": "Provisional. Damodaran's global Drugs (Pharmaceutical) unlevered beta corrected for cash (1.00, web-search extract; his emerging-markets file couldn't be opened), relevered at net debt ÷ market value 0.316 and 30% tax. No local beta: the share trades thinly.",
+  "riskFree": 7.95,
+  "matureERP": 4.2,
+  "countryPremium": 6.08,
+  "costOfEquity": {
+   "bear": 22.0,
+   "base": 20.5,
+   "bull": 19.0
+  },
+  "costOfDebt": 9.4,
+  "wacc": {
+   "bear": 18.3,
+   "base": 17.2,
+   "bull": 16.0
+  },
+  "debtWeight": 24.0,
+  "asOf": "2027-01-01",
+  "sources": [
+   "10-year rupee bond 11.95%: research/market-inputs.json (28 Dec 2026)",
+   "Default spread 4.0%: market-based (14 Nov 2026)",
+   "Mature-market premium 4.2% and volatility factor 1.52: Damodaran, Country Risk, July 2026",
+   "Cost of debt: interest expense Rs 16.6mn ÷ average borrowings and leases Rs 176.0mn (Annual Report 2025/26, notes 8, 25, 26); interest paid understates it because the parent's loan interest is accrued",
+   "Beta: Damodaran global sector betas (web-search extract); market value at Rs 2.10 (30 Sep 2026)"
+  ],
+  "note": "Cost of equity 7.95% + 1.22 × (4.2% + 6.08%) = 20.5%, at the top of the usual 12–22% range because the beta carries a drug-maker's business risk plus this company's debt; a pure distributor beta would be lower, but even at a 13–14% WACC the DCF stays below zero. Tax 30% standard, though the group pays none on its losses."
+ },
+ "valuation": {
+  "fairValue": -0.47,
+  "buyPrice": -0.4,
+  "strongBuyPrice": -0.35,
+  "marginOfSafety": {
+   "buy": 15,
+   "strongBuy": 25
+  },
+  "scenarioWeights": {
+   "bear": 30,
+   "base": 50,
+   "bull": 20
+  },
+  "nav": -0.58,
+  "note": "Fair value is the average of three methods (NAV, whole-company DCF, P/E), each weighted bear 30 / base 50 / bull 20. It comes out below zero because the business, even on the bull case, is worth less than its net debt. A share can't be worth less than nothing (shareholders aren't liable for the debts), so read it as nil: the price pays only for the chance of a turnaround or support from the parent. The buy and strong-buy figures are the formula's output and aren't prices to act on."
+ },
+ "dividend": {
+  "perShare": 0,
+  "label": "for 2025/26 (Nil)",
+  "source": "Annual Report 2025/26, pp. 86, 143, 145",
+  "note": "No dividend in any of the last ten years; none declared for 2026/27 by September 2026. Dividends can't be paid while the group has accumulated losses of Rs 270mn."
+ },
+ "keyMetrics": [
+  {
+   "id": "price",
+   "label": "Price",
+   "value": 2.1,
+   "unit": "Rs",
+   "note": "Last traded, 30 Sep 2026"
+  },
+  {
+   "id": "mcap",
+   "label": "Market value",
+   "value": 594.3,
+   "unit": "Rs mn",
+   "note": "283mn shares × Rs 2.10"
+  },
+  {
+   "id": "nav",
+   "label": "NAV per share",
+   "value": -0.58,
+   "unit": "Rs",
+   "note": "30 Sep 2026; Rs 0.30 counting the parent's Rs 250mn preference shares"
+  },
+  {
+   "id": "pnav",
+   "label": "Price to NAV",
+   "value": null,
+   "unit": "x",
+   "display": "n/m",
+   "note": "Book value is negative"
+  },
+  {
+   "id": "pe",
+   "label": "P/E (trailing)",
+   "value": null,
+   "unit": "x",
+   "display": "loss",
+   "note": "Twelve-month EPS −Rs 0.24 to Sep 2026"
+  },
+  {
+   "id": "roe",
+   "label": "Return on equity",
+   "value": null,
+   "unit": "%",
+   "display": "n/m",
+   "note": "Losses on negative equity"
+  },
+  {
+   "id": "revenue",
+   "label": "Revenue (12 months)",
+   "value": 553.9,
+   "unit": "Rs mn",
+   "note": "To Sep 2026; Rs 1,064.6mn in 2021/22"
+  },
+  {
+   "id": "netdebt",
+   "label": "Net debt",
+   "value": 0.188,
+   "unit": "Rs bn",
+   "note": "30 Sep 2026, incl. leases; Rs 0.138bn at March 2026"
+  },
+  {
+   "id": "yield",
+   "label": "Dividend yield",
+   "value": 0,
+   "unit": "%",
+   "note": "No dividend for ten years"
+  }
+ ],
+ "highlights": [
+  {
+   "title": "Three months to 30 September 2026 (unaudited)",
+   "text": "Revenue Rs 132.1mn (−11%). Gross margin 18.6% (20.7%). Distribution costs Rs 9.9mn (Rs 22.0mn). Operating profit Rs 3.4mn (−Rs 0.7mn), helped by a Rs 4.3mn gain on redeeming Kotagala debentures. Finance costs Rs 10.1mn (Rs 3.6mn). Loss Rs 3.0mn (Rs 0.6mn); EPS −Rs 0.011."
+  },
+  {
+   "title": "Six months to 30 September 2026 (unaudited)",
+   "text": "Revenue Rs 260.9mn (−11%). Gross margin 18.0% (25.6%). Operating loss Rs 13.2mn (Rs 25.0mn). Loss Rs 25.2mn (Rs 29.0mn), no tax charge (Rs 3.2mn). EPS −Rs 0.09 (−Rs 0.10)."
+  },
+  {
+   "title": "Cash and debt",
+   "text": "Operating cash −Rs 74.1mn in the half (+Rs 33.6mn): payables down Rs 49.9mn, stock up Rs 7.1mn. Bank trust receipts up to Rs 187.0mn (Rs 99.5mn at March); cash Rs 115.8mn. Net debt Rs 188mn against owners' equity of −Rs 165mn."
+  },
+  {
+   "title": "2025/26 (audited)",
+   "text": "Revenue Rs 587.3mn (−19%); operating loss Rs 49.2mn (Rs 56.8mn); loss Rs 71.4mn (Rs 83.7mn), including Rs 14.2mn of deferred tax written off. Stock up 65% to Rs 180.9mn. 60 staff (69)."
+  },
+  {
+   "title": "Going concern",
+   "text": "The directors and KPMG note a material uncertainty over the subsidiary (accumulated losses Rs 322.6mn at September 2026, net assets below half its stated capital); the group is kept going by the parent's Rs 250mn preference shares and Rs 115.5mn loan."
+  }
+ ],
+ "history": {
+  "periods": [
+   "FY2022",
+   "FY2023",
+   "FY2024",
+   "FY2025",
+   "FY2026",
+   "TTM Sep 2026"
+  ],
+  "series": [
+   {
+    "id": "eps",
+    "label": "EPS",
+    "unit": "Rs",
+    "values": [
+     -0.13,
+     -0.31,
+     0.27,
+     -0.3,
+     -0.25,
+     -0.24
+    ],
+    "notes": [
+     "Ten-year summary",
+     null,
+     "Includes a Rs 25.5mn tax credit",
+     null,
+     null,
+     "Latest annual + six months − six months a year earlier"
+    ]
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "unit": "%",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "notes": [
+     "Loss",
+     "Loss; negative equity",
+     "Profit on owners' equity of Rs 18.8mn at year end: not meaningful",
+     "Negative equity",
+     "Negative equity",
+     "Negative equity"
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "P/E at year end",
+    "unit": "x",
+    "values": [
+     null,
+     null,
+     4.07,
+     null,
+     null,
+     null
+    ],
+    "notes": [
+     "Loss",
+     "Loss",
+     "Rs 1.10 ÷ EPS Rs 0.27 (tax credit year)",
+     "Loss",
+     "Loss",
+     "Loss"
+    ]
+   },
+   {
+    "id": "revenue",
+    "label": "Revenue",
+    "unit": "Rs mn",
+    "values": [
+     1064.6,
+     526.9,
+     763.5,
+     724.6,
+     587.3,
+     553.9
+    ],
+    "notes": [
+     "Ten-year summary (p. 145)",
+     null,
+     null,
+     null,
+     null,
+     "Twelve months to Sep 2026"
+    ]
+   },
+   {
+    "id": "nav",
+    "label": "NAV per share",
+    "unit": "Rs",
+    "values": [
+     0.14,
+     -0.21,
+     0.07,
+     -0.22,
+     -0.48,
+     -0.58
+    ],
+    "notes": [
+     "Ten-year summary",
+     null,
+     null,
+     null,
+     null,
+     "30 Sep 2026"
+    ]
+   }
+  ]
+ },
+ "methodReadings": [
+  {
+   "method": "NAV",
+   "value": "−Rs 0.58",
+   "reading": "Owners' equity is −Rs 165mn. Counting the parent's Rs 250mn preference shares it is Rs 0.30. The listed company's own balance sheet shows Rs 0.63, but only because it carries the subsidiary at its Rs 324mn cost on management's value-in-use test, far above the subsidiary's own book value."
+  },
+  {
+   "method": "Return on equity",
+   "value": "n/m",
+   "reading": "Losses on negative equity: there are no returns to measure. The best year in a decade made Rs 75mn (2023/24), with a tax credit."
+  },
+  {
+   "method": "P/E",
+   "value": "Loss",
+   "reading": "Twelve-month EPS −Rs 0.24. Even the bull case (EPS Rs 0.05, a profit of about Rs 14mn) is worth only Rs 0.24 at a justified P/E of 4.8×."
+  },
+  {
+   "method": "Dividends",
+   "value": "Nil",
+   "reading": "No dividend in ten years; none possible while accumulated losses are Rs 270mn."
+  },
+  {
+   "method": "DCF",
+   "value": "−Rs 0.64 (base)",
+   "reading": "At a 17.2% WACC, Rs 5mn a year of after-tax operating profit is worth far less than the Rs 188mn of net debt. To justify Rs 2.10, the business would need about Rs 134mn a year after tax with no growth."
+  }
+ ],
+ "models": [
+  {
+   "id": "nav",
+   "name": "Net asset value",
+   "bear": -0.81,
+   "base": -0.58,
+   "bull": 0.63,
+   "weighted": -0.41,
+   "comment": "Base: owners' net assets per share at 30 Sep 2026, −Rs 0.58 (printed). Bear: less the Rs 65.4mn deferred tax asset, which needs profits the group hasn't made (Rs 131mn of its tax losses expire in March 2028): −Rs 0.81. Bull: the listed company's own net assets, Rs 0.63 (printed, Interim p. 4), which carry the subsidiary at its Rs 323.9mn cost on management's value-in-use test; the preference shares have no claim on net assets in a liquidation (note 23.1)."
+  },
+  {
+   "id": "dcf",
+   "name": "DCF (whole company)",
+   "bear": -1.24,
+   "base": -0.64,
+   "bull": -0.49,
+   "weighted": -0.79,
+   "comment": "After-tax operating profit −Rs 30mn / Rs 5mn / Rs 20mn a year (capex is close to nil, so it stands in for start cash; the twelve-month operating cash of −Rs 175mn is swung by stock and payables), growth 0% / 4% / 8% for five years then 0% / 4% / 5%, return on new capital 5% / 5% / 8% (growth needs stock and receivables of about 41% of sales), WACC 18.3% / 17.2% / 16.0%, less net debt Rs 188mn. The bull case's value comes entirely after year 5, because growth absorbs the early cash. Every case is below zero: growth earns less than WACC, so it doesn't help."
+  },
+  {
+   "id": "pe",
+   "name": "P/E method",
+   "bear": -0.68,
+   "base": -0.12,
+   "bull": 0.24,
+   "weighted": -0.22,
+   "comment": "EPS for the twelve months to September 2027 −Rs 0.15 / −Rs 0.03 / Rs 0.05 × justified P/E 4.5 / 4.0 / 4.8 (payout 1 − growth ÷ ROE at ROE 10% / 12% / 15%, growth 0% / 4% / 5%, cost of equity 22.0% / 20.5% / 19.0%). The base is a smaller loss than the run-rate (September quarter × 4 = −Rs 0.044, twelve months −Rs 0.24; the calculator's '32% below' reads the signs the wrong way round): selling costs have been cut and the quarter's loss was Rs 3.0mn, but finance costs of Rs 10mn a quarter stay and the September quarter's Rs 4.3mn debenture gain won't repeat."
+  }
+ ],
+ "modelsNote": "Three methods are averaged: net asset value, the whole-company DCF and the P/E method. Justified price to book and residual income aren't used because owners' equity is negative, and there is no dividend to model. Growth check: the calculator's supported rate (112%) is meaningless on a loss and negative equity; the 4% base and 8% bull rest on named new products (16 awaiting approval, due in the first half of 2027/28) rather than reinvestment, and new capital earns only 5–8% against a 16–18% WACC. Capex is almost nil (Rs 0.15mn against Rs 2.8mn of depreciation in 2025/26): a distributor that rents its premises, so under-investment isn't the issue. Ratio ranges: the cost of equity (20.5%) is at the top of the usual 12–22% because of the relevered pharmaceutical beta (1.22); the cost of debt (9.4%) is from interest expense, because interest paid (2.6%) leaves out the parent's accrued interest.",
+ "scenarios": {
+  "assumptions": [
+   {
+    "label": "Cost of equity (beta 1.22)",
+    "bear": "22.0%",
+    "base": "20.5%",
+    "bull": "19.0%"
+   },
+   {
+    "label": "WACC",
+    "bear": "18.3%",
+    "base": "17.2%",
+    "bull": "16.0%"
+   },
+   {
+    "label": "After-tax operating profit a year",
+    "bear": "−Rs 30mn",
+    "base": "Rs 5mn",
+    "bull": "Rs 20mn"
+   },
+   {
+    "label": "Growth for 5 years, then long run",
+    "bear": "0%, 0%",
+    "base": "4%, 4%",
+    "bull": "8%, 5%"
+   },
+   {
+    "label": "Return on new capital",
+    "bear": "5%",
+    "base": "5%",
+    "bull": "8%"
+   },
+   {
+    "label": "EPS for the twelve months to Sep 2027",
+    "bear": "−Rs 0.15",
+    "base": "−Rs 0.03",
+    "bull": "Rs 0.05"
+   },
+   {
+    "label": "NAV basis",
+    "bear": "Owners' less deferred tax asset",
+    "base": "Owners' (printed)",
+    "bull": "Listed company's own"
+   }
+  ],
+  "averages": {
+   "bear": -0.91,
+   "base": -0.45,
+   "bull": 0.13
+  },
+  "common": "Required return from CAPM with a country premium: risk-free 7.95% (11.95% bond less 4.0% default spread), mature premium 4.2% plus country premium 6.08%, beta 1.22. Weights bear 30 / base 50 / bull 20. Net debt Rs 188mn and 283mn shares at 30 Sep 2026; price Rs 2.10 (last traded, 30 Sep 2026)."
+ },
+ "sensitivity": {
+  "title": "DCF with no growth, Rs per share",
+  "rowLabel": "WACC",
+  "columnLabel": "After-tax operating profit a year",
+  "rows": [
+   "16.0%",
+   "17.2%",
+   "18.3%"
+  ],
+  "columns": [
+   "Rs 5mn",
+   "Rs 20mn",
+   "Rs 40mn",
+   "Rs 80mn",
+   "Rs 134mn"
+  ],
+  "values": [
+   [
+    -0.55,
+    -0.22,
+    0.22,
+    1.1,
+    2.3
+   ],
+   [
+    -0.56,
+    -0.25,
+    0.16,
+    0.98,
+    2.09
+   ],
+   [
+    -0.57,
+    -0.28,
+    0.11,
+    0.88,
+    1.92
+   ]
+  ],
+  "base": {
+   "row": 1,
+   "column": 0
+  },
+  "note": "Value = profit ÷ WACC − net debt Rs 188mn, per share. Rs 2.10 needs about Rs 134mn a year after tax, against a best of Rs 75mn (2023/24, with a tax credit) and losses in four of the last five years."
+ },
+ "buyPlan": {
+  "totalShares": 500,
+  "tiers": [
+   {
+    "shares": 500,
+    "maxPrice": 0
+   }
+  ],
+  "averagePrice": 0,
+  "totalCost": 0,
+  "note": "No buy plan: fair value is below zero, so there's no price at which the figures support buying. 500 shares at Rs 2.10 would cost Rs 1,050. Category 3: the business fails all four tests.",
+  "realism": "Not applicable. The lowest prices on record here are Rs 1.00 (2024/25 and 2025/26) and Rs 1.90 (April–June 2026); even Rs 1.00 is above what the figures support."
+ },
+ "changeMyView": {
+  "higher": [
+   "The 16 new products approved and selling from 2027/28, with revenue growing again for several quarters.",
+   "Two or three quarters of operating profit without one-off gains.",
+   "The parent converting its loan or preference shares into ordinary shares at a fair price, or a rights issue that repairs the balance sheet.",
+   "A takeover or buy-out offer by the parent (it owns 51.26%)."
+  ],
+  "lower": [
+   "More principals dropping product lines; revenue still falling.",
+   "Bank trust receipts rising further while cash goes out.",
+   "The Rs 65.4mn deferred tax asset written off (Rs 131mn of tax losses expire in March 2028).",
+   "The parent asking for its Rs 115mn loan or the preference shares back, or the going-concern doubt hardening."
+  ]
+ },
+ "notes": {
+  "disclaimer": "These are estimates from the annual report to March 2026 and the interim reports to June and September 2026. This is analysis, not personal financial advice."
+ },
+ "modelInputs": {
+  "costOfEquity": {
+   "bear": 22.0,
+   "base": 20.5,
+   "bull": 19.0
+  },
+  "wacc": {
+   "bear": 18.3,
+   "base": 17.2,
+   "bull": 16.0
+  },
+  "debtWeight": 24.0,
+  "shares": 283.0,
+  "netDebt": 0.188,
+  "dcf": {
+   "years": 5,
+   "bear": {
+    "start": -0.03,
+    "nopat": -0.03,
+    "growth": 0,
+    "longRun": 0,
+    "roc": 5,
+    "maintenance": 0.003
+   },
+   "base": {
+    "start": 0.005,
+    "nopat": 0.005,
+    "growth": 4,
+    "longRun": 4,
+    "roc": 5,
+    "maintenance": 0.002
+   },
+   "bull": {
+    "start": 0.02,
+    "nopat": 0.02,
+    "growth": 8,
+    "longRun": 5,
+    "roc": 8,
+    "maintenance": 0.0
+   },
+   "basis": {
+    "start": "valuationInputs: Normalised after-tax operating profit",
+    "nopat": "valuationInputs: Normalised after-tax operating profit",
+    "growth": "valuationInputs: Growth check",
+    "longRun": "valuationInputs: Long-term growth",
+    "roc": "valuationInputs: Return on new capital",
+    "maintenance": "valuationInputs: Maintenance capex basis"
+   }
+  },
+  "pe": {
+   "bear": {
+    "eps": -0.15,
+    "roe": 10,
+    "longRun": 0
+   },
+   "base": {
+    "eps": -0.03,
+    "roe": 12,
+    "longRun": 4
+   },
+   "bull": {
+    "eps": 0.05,
+    "roe": 15,
+    "longRun": 5
+   },
+   "basis": {
+    "eps": "valuationInputs: EPS for the next twelve months",
+    "roe": "valuationInputs: Long-run ROE",
+    "longRun": "valuationInputs: Long-term growth"
+   }
+  },
+  "derive": {
+   "shares": "latest.sharesOutstanding",
+   "netDebt": "latest.netDebt"
+  }
+ },
+ "fullText": "**Muller & Phipps (Ceylon) PLC (MULL.N0000)**\nFirst analysis, 1 January 2027, from the 2025/26 annual report and the interim reports to June and September 2026. Price: Rs 2.10 (last traded, 30 September 2026; no newer close could be reached).\n\n**Summary**\nMuller & Phipps (Ceylon) has no business of its own (its own pharmaceutical operations stopped in 1993). It owns Muller & Phipps (Health Care) Ltd, which imports, promotes and distributes medicines for overseas drug makers in Sri Lanka. E.B. Creasy & Company, part of the Colombo Fort Land & Building group, owns 51.26%.\n\nThe business is shrinking and losing money. Revenue fell from Rs 1,065mn in 2021/22 to Rs 587mn in 2025/26 as principals dropped product lines. The group lost money in four of the last five years; 2025/26 lost Rs 71.4mn (EPS −Rs 0.25). April–September 2026 revenue fell another 11% to Rs 260.9mn and the loss was Rs 25.2mn (−Rs 0.09). Selling costs were cut by almost two-thirds, and the September quarter showed a small operating profit (Rs 3.4mn), but that included a Rs 4.3mn one-off gain.\n\nOwners' equity is negative: −Rs 165mn, or −Rs 0.58 a share, at September 2026. The parent keeps the business going with Rs 250mn of preference shares in the subsidiary and a Rs 115.5mn loan, and the directors and auditors flag a material uncertainty over the subsidiary as a going concern.\n\n**Fair value −Rs 0.47 a share: nil in practice, since a share can't be worth less than zero. There is no sensible buy price.** The business fails all four business tests, so it is category 3 (avoid). At Rs 2.10 the market values the shares at Rs 594mn. To justify that, the business would need to earn about Rs 134mn a year after tax, six times its best year in a decade.\n\n**Valuation**\n| Method | Bear | Base | Bull | Weighted |\n|---|---|---|---|---|\n| Net asset value | −0.81 | −0.58 | 0.63 | −0.41 |\n| DCF (whole company) | −1.24 | −0.64 | −0.49 | −0.79 |\n| P/E | −0.68 | −0.12 | 0.24 | −0.22 |\n| Average | −0.91 | −0.45 | 0.13 | **−0.47** |\n\n- NAV: the printed −Rs 0.58 in the base case. The bear case also takes off the Rs 65.4mn deferred tax asset, which needs profits the group hasn't made. The bull case uses the listed company's own net assets (Rs 0.63), which rest on management's value-in-use test for the subsidiary.\n- DCF: after-tax operating profit of −Rs 30mn, Rs 5mn and Rs 20mn a year, discounted at a WACC of 18.3%, 17.2% and 16.0%, less net debt of Rs 188mn. Growth needs stock and receivables worth about 41% of new sales, so new capital earns 5–8%, below WACC, and growth doesn't add value. The bull case's value comes entirely after year 5.\n- P/E: EPS for the next twelve months of −Rs 0.15, −Rs 0.03 and Rs 0.05, times a justified P/E of 4.0–4.8×.\n- Not used: justified price to book and residual income (book value is negative) and the dividend model (no dividend in ten years).\n\n**Required return**\nBeta 1.22 (provisional): Damodaran's global pharmaceutical unlevered beta of 1.00, relevered for net debt at 0.32× market value. Cost of equity 20.5% (bear 22.0%, bull 19.0%). Cost of debt 9.4%, from interest expense, because the parent's loan interest is accrued rather than paid. WACC 17.2%.\n\n**Business tests (0 of 4)**\n- Return on equity: fail (losses on negative equity).\n- Net debt against equity: fail (Rs 188mn against −Rs 165mn; 2.2× even counting the preference shares).\n- Steady profit: fail (four losses in five years).\n- Cash: fail (operating cash −Rs 67mn in 2025/26 and −Rs 74mn in April–September 2026; no dividends).\n\n**Balance sheet and funding**\nAt 30 September 2026:\n- Bank trust receipt loans Rs 187.0mn, up from Rs 99.5mn in March, secured on stock and debtors.\n- The parent's loan Rs 115.5mn, at AWPLR + 2%, now over six years. Its interest is accrued: amounts due to related companies are Rs 37.9mn.\n- Cash Rs 115.8mn.\n- A Rs 38.8mn loan to Darley Butler, an affiliate.\n\nThe preference shares pay dividends only at the subsidiary's discretion, can be redeemed only at its choice, and carry no vote and no claim on net assets in a liquidation. Tax losses carried forward are Rs 378.8mn, and Rs 131.1mn of them expire in March 2028.\n\n**Management and plans**\nThe plan is to:\n- replace lost product lines with new principals: 17 agreements signed, and 16 products in 8 portfolios sent to the regulator for sale from the first half of 2027/28;\n- grow therapeutic nutrition (Dreavia, launched February 2026);\n- keep cutting costs.\n\nSo far the cost cuts are working but revenue recovery isn't: sales were down 11% in the half. Working capital went the wrong way: stock rose 65% in 2025/26, against the Chairman's description of lower stock.\n\n**Shareholders**\nE.B. Creasy holds 51.26% (25.82% directly and 25.44% through Amana Bank). Senthilverl Holdings cut its stake from 29.70% to 10.00% during 2025/26. Public holding is 48.66%, with 3,849 public shareholders. The directors hold no shares directly.\n\n**Buy plan**\nNone. 500 shares at Rs 2.10 would cost Rs 1,050, and no price in the recent range (as low as Rs 1.00) is supported by the figures. The case for the share rests on something outside the figures: a parent buy-out, a recapitalisation, or the new products turning the business round.\n\n**What would change the view**\nBetter:\n- The new products approved and selling, and revenue growing for several quarters.\n- Operating profit without one-offs.\n- The parent converting its debt or preference shares, or making an offer.\n\nWorse:\n- More lost principals.\n- Rising bank debt while cash goes out.\n- The deferred tax asset written off.\n- The parent calling its money back.\n\n**Health checks**\nAltman Z″ −0.32: distress zone, from accumulated losses and operating losses against assets. Beneish −2.88: no sign of earnings manipulation. Piotroski: can't be worked out, because 2023/24 total assets aren't printed.\n\n**Data gaps**\n- No live share price could be reached; the 30 September 2026 last trade is used.\n- Damodaran's emerging-markets betas couldn't be opened.\n- The ten-year summary doesn't print total assets, current assets or dividends for years before 2024/25."
+}
