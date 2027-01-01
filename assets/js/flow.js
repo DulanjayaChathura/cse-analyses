@@ -52,7 +52,9 @@
 
   /* Nodes and links. Node kinds: start (revenue), in (other inflows: income, gains, a tax credit),
      loss (a loss for the year), mid (EBITDA or operating profit), pool, cost, end (profit after tax).
-     Returns null when the figures can't be drawn this way (no revenue, or nothing left after costs). */
+     When costs took more than all of the revenue (an operating loss), there's no middle step: revenue
+     and the other inflows, the loss among them, meet in one "Total" bar that the costs are paid from.
+     Returns null when the figures can't be drawn this way (no revenue, or lines that don't fit together). */
   function build(flow) {
     const L = flow.lines, S = flow.sources, rev = L.revenue;
     if (!(rev > 0)) return null;
@@ -72,11 +74,13 @@
       mid = { id: "operatingProfit", name: "Operating profit", value: L.operatingProfit, src: S.operatingProfit, how: "" };
     // Without a middle step, revenue feeds the pool with profit before tax and finance costs, net of finance income.
     const first = mid ? mid.value : L.profitBeforeTax + (L.financeCosts || 0) - (L.financeIncome || 0);
-    if (!(first > 0)) return null;
-    const target = mid ? mid.id : "pool";
+    const short = !(first > 0);   // an operating loss: nothing of the revenue is left for a middle step
+    if (short && !mid && !(L.profitBeforeTax < 0)) return null;   // a profit, yet nothing left: the lines don't fit together
+    const target = mid && !short ? mid.id : "pool";
 
     add("revenue", "Revenue", rev, "start", S.revenue);
-    if (first > rev + noise) {   // more than revenue reaches the next step: other operating income makes up the rest
+    if (short) link("revenue", "pool", rev);   // the costs, more than the revenue, come out of the total below
+    else if (first > rev + noise) {   // more than revenue reaches the next step: other operating income makes up the rest
       add("otherIncome", "Other income (net)", first - rev, "in", "", "worked out by subtraction");
       link("otherIncome", target, first - rev);
       link("revenue", target, rev);
@@ -88,13 +92,15 @@
       }
       link("revenue", target, Math.min(first, rev));
     }
-    if (mid) { add(mid.id, mid.name, mid.value, "mid", mid.src, mid.how); link(mid.id, "pool", mid.value); }
+    if (mid && !short) { add(mid.id, mid.name, mid.value, "mid", mid.src, mid.how); link(mid.id, "pool", mid.value); }
 
     // Into the pool besides the middle step; out of it, everything below EBITDA.
     if (L.financeIncome > 0) { add("financeIncome", "Finance income", L.financeIncome, "in", S.financeIncome); link("financeIncome", "pool", L.financeIncome); }
     if (L.netProfit < 0) { add("loss", "Loss for the year", -L.netProfit, "loss", S.netProfit); link("loss", "pool", -L.netProfit); }
     if (L.incomeTax < 0) { add("taxCredit", "Tax credit", -L.incomeTax, "in", S.incomeTax); link("taxCredit", "pool", -L.incomeTax); }
     const outs = [];
+    if (short) outs.push(["costs", mid ? "Operating costs" : "Costs and other items", rev - first, "cost", "",
+      `revenue + the ${mid ? `loss at ${mid.name === "EBITDA" ? "EBITDA" : "operating"} level` : "loss before tax and finance costs"}, worked out`]);
     if (mid && mid.id === "ebitda" && L[da] > 0) outs.push(["da", "Depreciation & amort.", L[da], "cost", S[da]]);
     if (L.financeCosts > 0) outs.push(["financeCosts", "Finance costs", L.financeCosts, "cost", S.financeCosts]);
     if (L.incomeTax > 0) outs.push(["incomeTax", "Tax", L.incomeTax, "cost", S.incomeTax]);
@@ -106,10 +112,11 @@
     const gap = inSum - outSum;
     if (gap > noise) outs.push(["otherOut", "Other items (net)", gap, "cost", "", "worked out by subtraction"]);
     else if (gap < -noise) { add("otherIn", "Other items (net)", -gap, "in", "", "worked out by subtraction"); link("otherIn", "pool", -gap); }
-    add("pool", "Pre-tax pool", Math.max(inSum + Math.max(0, -gap), outSum), "pool", "",
-      "what's available before depreciation, interest and tax");
+    add("pool", short ? "Total" : "Pre-tax pool", Math.max(inSum + Math.max(0, -gap), outSum), "pool", "",
+      short ? "everything on the left together: the costs were more than the revenue"
+        : "what's available before depreciation, interest and tax");
     for (const [id, name, v, kind, src, how] of outs) { add(id, name, v, kind, src, how); link("pool", id, v); }
-    return { nodes, links, mid: mid ? mid.id : null };
+    return { nodes, links, mid: mid && !short ? mid.id : null, short };
   }
 
   /* Positions. Side columns are stacked biggest first; the middle step and the pool float between them,
@@ -161,25 +168,34 @@
     return `M${x0},${a0}C${m},${a0} ${m},${b0} ${x1},${b0}L${x1},${b1}C${m},${b1} ${m},${a1} ${x0},${a1}Z`;
   }
 
-  const fmt = (v, unit) => (unit === "Rs mn" ? Math.round(v).toLocaleString("en-US")
+  // A small company (revenue under Rs 100 mn) is shown to two decimals, or its smaller lines would all read 0.
+  const decimals = (flow) => (flow.lines.revenue * (TO_RS[flow.unit] || Infinity) < 1e8 ? 2 : undefined);
+
+  const fmt = (v, unit, dp) => (dp !== undefined ? v.toLocaleString("en-US", { minimumFractionDigits: dp, maximumFractionDigits: dp })
+    : unit === "Rs mn" ? Math.round(v).toLocaleString("en-US")
     : unit === "Rs bn" ? v.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })
       : v.toLocaleString("en-US", { maximumFractionDigits: 1 }));
 
   // An amount in the chart's unit, as the tooltips show it: "Rs 14,824 mn", "Rs 1.5 bn".
-  const amount = (v, unit) => (/^Rs (mn|bn)$/.test(unit) ? `Rs ${fmt(v, unit)} ${unit.slice(3)}` : `${fmt(v, unit)} ${unit}`);
+  const amount = (v, unit, dp) => (/^Rs (mn|bn)$/.test(unit) ? `Rs ${fmt(v, unit, dp)} ${unit.slice(3)}` : `${fmt(v, unit, dp)} ${unit}`);
 
   // An amount in words: "Rs 4.9 bn", "Rs 602 mn".
   function money(v, unit) {
     if (!(unit in TO_RS)) return `${fmt(v, unit)} ${unit}`;
     const rs = v * TO_RS[unit];
-    return Math.abs(rs) >= 1e9 ? `Rs ${(rs / 1e9).toFixed(1)} bn` : `Rs ${Math.round(rs / 1e6).toLocaleString("en-US")} mn`;
+    return Math.abs(rs) >= 1e9 ? `Rs ${(rs / 1e9).toFixed(1)} bn` : Math.abs(rs) < 1e7 ? `Rs ${(rs / 1e6).toFixed(1)} mn` : `Rs ${Math.round(rs / 1e6).toLocaleString("en-US")} mn`;
   }
 
   /* Two or three short sentences under the chart, from the figures alone. */
   function notes(flow, graph) {
     const L = flow.lines, u = flow.unit, pct = (x) => `${Math.round(x * 100)}%`, out = [];
     const ebitda = graph.nodes.find((n) => n.id === "ebitda");
+    if (graph.short) {
+      const costs = graph.nodes.filter((n) => n.id === "costs" || n.id === "da").reduce((s, n) => s + n.value, 0);
+      out.push(`Running the business cost ${money(costs, u)}, ${money(costs - L.revenue, u)} more than its revenue of ${money(L.revenue, u)}.`);
+    }
     if (L.netProfit < 0) out.push(`The year ended in a loss of ${money(-L.netProfit, u)}, shown as an inflow: it's the gap the balance sheet had to fund.`);
+    else if (graph.short) out.push(`The profit after tax of ${money(L.netProfit, u)} comes from ${L.incomeTax < 0 ? `a tax credit of ${money(-L.incomeTax, u)}` : "other items"}, not from the business itself.`);
     else out.push(`${ebitda ? `EBITDA is ${pct(ebitda.value / L.revenue)} of revenue, and ` : ""}${pct(L.netProfit / L.revenue)} of revenue is left as profit after tax.`);
     if (ebitda && L.financeCosts > 0) {
       const r = L.financeCosts / ebitda.value;
@@ -187,7 +203,7 @@
     }
     if (L.incomeTax > 0 && L.profitBeforeTax > 0) out.push(`Tax takes ${pct(L.incomeTax / L.profitBeforeTax)} of profit before tax.`);
     const other = graph.nodes.find((n) => n.id === "otherIn");
-    if (other && other.value > 0.2 * Math.max(L.profitBeforeTax, 0)) out.push(`Other items add ${money(other.value, u)}: profit isn't all from the business itself.`);
+    if (other && L.netProfit > 0 && !graph.short && other.value > 0.2 * Math.max(L.profitBeforeTax, 0)) out.push(`Other items add ${money(other.value, u)}: profit isn't all from the business itself.`);
     return out;
   }
 
@@ -210,14 +226,14 @@
     }
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
     const W = Math.max(340, Math.round(el.clientWidth || 700)), H = Math.max(300, Math.min(440, W * 0.5));
-    const g = layout(graph, W, H), u = flow.unit, col = (n) => COLOR[n.kind];
-    const nv = (n) => `${n.name} ${fmt(n.value, u)}`;
+    const g = layout(graph, W, H), u = flow.unit, dp = decimals(flow), col = (n) => COLOR[n.kind];
+    const nv = (n) => `${n.name} ${fmt(n.value, u, dp)}`;
     const grads = g.links.map((l, i) => `<linearGradient id="fg${i}" gradientUnits="userSpaceOnUse" x1="${g.byId[l.from].x1}" x2="${g.byId[l.to].x0}">
       <stop offset="0" stop-color="${col(g.byId[l.from])}"/><stop offset="1" stop-color="${col(g.byId[l.to])}"/></linearGradient>`).join("");
     const bands = g.links.map((l, i) => {
       const a = g.byId[l.from], b = g.byId[l.to];
       return `<path class="flow-band" data-from="${a.id}" data-to="${b.id}" d="${band(a.x1, l.sy0, l.sy1, b.x0, l.ty0, l.ty1)}" fill="url(#fg${i})"
-        data-tip="${esc(`${nv(a)} → ${nv(b)}: ${amount(l.value, u)}`)}"><title>${esc(`${nv(a)} → ${nv(b)}`)}</title></path>`;
+        data-tip="${esc(`${nv(a)} → ${nv(b)}: ${amount(l.value, u, dp)}`)}"><title>${esc(`${nv(a)} → ${nv(b)}`)}</title></path>`;
     }).join("");
     const bars = g.nodes.map((n) => `<rect class="flow-node" data-id="${n.id}" x="${n.x0}" y="${n.y0}" width="${n.x1 - n.x0}" height="${n.y1 - n.y0}" fill="${col(n)}"
       data-tip="${esc(nv(n))}" data-sub="${esc(n.worked ? n.how : n.source || "printed")}" data-color="${col(n)}"><title>${esc(nv(n))}</title></rect>`).join("");
@@ -234,7 +250,7 @@
       stroke="var(--surface)" stroke-width="3" paint-order="stroke" stroke-linejoin="round">${esc(nv(n))}${n.worked ? "*" : ""}</text>`).join("");
     const h = Math.max(g.height, ...Object.values(ly).map((y) => y + 10));
     el.innerHTML = `<div class="flow-wrap">
-      <svg class="flow-svg flow-pre" viewBox="0 0 ${W} ${h}" width="100%" role="img" aria-label="Where the money went: ${esc(flow.period)} revenue ${fmt(flow.lines.revenue, u)} to profit after tax ${fmt(flow.lines.netProfit, u)}, ${esc(u)}">
+      <svg class="flow-svg flow-pre" viewBox="0 0 ${W} ${h}" width="100%" role="img" aria-label="Where the money went: ${esc(flow.period)} revenue ${fmt(flow.lines.revenue, u, dp)} to profit after tax ${fmt(flow.lines.netProfit, u, dp)}, ${esc(u)}">
       <defs>${grads}</defs>${bands}${bars}${labels}</svg><div class="flow-tip" hidden></div></div>
       <p class="flow-note">${notes(flow, graph).map(esc).join(" ")}</p>`;
     const wrap = el.querySelector(".flow-wrap"), tip = el.querySelector(".flow-tip"), svg = wrap.querySelector("svg");
@@ -271,5 +287,5 @@
     return flow;
   }
 
-  root.IncomeFlow = { pick, build, layout, band, fmt, amount, money, notes, hoverTarget, draw };
+  root.IncomeFlow = { pick, build, layout, band, fmt, decimals, amount, money, notes, hoverTarget, draw };
 })(typeof window !== "undefined" ? window : globalThis);
