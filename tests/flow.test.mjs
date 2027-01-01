@@ -142,7 +142,6 @@ test("a tax credit is an inflow; rounding isn't drawn", () => {
 test("figures that can't be drawn this way draw nothing", () => {
   assert.equal(F.build(F.pick(rec({ revenue: fig(100), financeIncome: fig(500), profitBeforeTax: fig(30), incomeTax: fig(8), netProfit: fig(22) }))), null);
   assert.equal(F.build(F.pick(rec({ revenue: fig(0), profitBeforeTax: fig(3), incomeTax: fig(1), netProfit: fig(2) }))), null);
-  assert.equal(F.build(F.pick(rec({ revenue: fig(10), operatingProfit: fig(-8), depreciation: fig(1), profitBeforeTax: fig(-9), incomeTax: fig(0), netProfit: fig(-9) }))), null);
 });
 
 test("pick: the newest annual year with the needed lines, in one unit", () => {
@@ -238,4 +237,53 @@ test("profit saved as profitAfterTax (BFL's record) still draws; netProfit wins 
   near(node(g, "otherIn").value, 1000.926 + 223.535 + 208.613 + 373.207 - 1082 - 373.207, "other items in (share of joint ventures)");
   const both = F.pick(rec({ revenue: fig(100), profitBeforeTax: fig(30), incomeTax: fig(8), netProfit: fig(22), profitAfterTax: fig(21) }));
   assert.equal(both.lines.netProfit, 22);
+});
+
+// Operating losses: fixed copies of the records' printed lines (PARA, CPRT and DOCK, FY 2026), Rs mn.
+const PARA = rec({ revenue: fig(11.150121), operatingProfit: fig(-2.130198), depreciation: fig(0), financeIncome: fig(0.179164),
+  financeCosts: fig(0.049203), profitBeforeTax: fig(-2.000237), incomeTax: fig(0), netProfit: fig(-2.000237) });
+const CPRT = rec({ revenue: fig(6.192653), operatingProfit: fig(-6.475927), depreciation: fig(0.043501), financeIncome: fig(0.017743),
+  financeCosts: fig(0.612366), profitBeforeTax: fig(-7.070549), incomeTax: fig(-10.807141), netProfit: fig(3.736592) });
+const DOCK = rec({ revenue: fig(36196.077), depreciation: fig(892.509), financeIncome: fig(417.457), financeCosts: fig(2767.727),
+  profitBeforeTax: fig(-2874.717), incomeTax: fig(46.011), netProfit: fig(-2920.728) });
+
+test("an operating loss draws: all the revenue and the loss go into the costs, with no EBITDA bar", () => {
+  const p = F.pick(PARA), g = F.build(p);
+  assert.ok(g, "before the fix: null, so no chart for PARA");
+  balanced(g);
+  assert.equal(g.mid, null);
+  assert.equal(node(g, "ebitda"), undefined);
+  near(node(g, "costs").value, 11.150121 + 2.130198, "operating costs");
+  near(node(g, "loss").value, 2.000237, "loss");
+  near(node(g, "pool").value, 11.150121 + 0.179164 + 2.000237, "total");
+  assert.equal(node(g, "pool").name, "Total");
+  assert.deepEqual(g.links.filter((l) => l.from === "revenue").map((l) => l.to), ["pool"]);
+  assert.deepEqual(F.notes(p, g), ["Running the business cost Rs 13 mn, Rs 2.1 mn more than its revenue of Rs 11 mn.",
+    "The year ended in a loss of Rs 2.0 mn, shown as an inflow: it's the gap the balance sheet had to fund."]);
+  const l = F.layout(g, 760, 400);
+  assert.ok(l.byId.revenue.x0 < l.byId.pool.x0 && l.byId.pool.x0 < l.byId.costs.x0);
+});
+
+test("an operating loss turned into a profit by a tax credit says so", () => {
+  const p = F.pick(CPRT), g = F.build(p);
+  balanced(g);
+  near(node(g, "taxCredit").value, 10.807141, "tax credit");
+  near(node(g, "da").value, 0.043501, "depreciation kept apart from operating costs");
+  near(node(g, "netProfit").value, 3.736592, "profit after tax");
+  assert.equal(F.notes(p, g)[1], "The profit after tax of Rs 3.7 mn comes from a tax credit of Rs 11 mn, not from the business itself.");
+});
+
+test("an operating loss with no operating profit line saved (DOCK)", () => {
+  const g = F.build(F.pick(DOCK));
+  balanced(g);
+  assert.equal(node(g, "costs").name, "Costs and other items");
+  near(node(g, "costs").value, 36196.077 + 2874.717 - 2767.727 + 417.457, "costs");
+});
+
+test("a small company's figures keep two decimals; others are unchanged", () => {
+  assert.equal(F.decimals(F.pick(PARA)), 2);
+  assert.equal(F.decimals(F.pick(DOCK)), undefined);
+  assert.equal(F.decimals({ unit: "USD mn", lines: { revenue: 5 } }), undefined);
+  assert.equal(F.fmt(0.049203, "Rs mn", 2), "0.05");
+  assert.equal(F.amount(13.280319, "Rs mn", 2), "Rs 13.28 mn");
 });
